@@ -1,0 +1,1071 @@
+{
+ "language": "zh_CN",
+ "revision": 2,
+ "texts": {
+  "Link Checker does not start: the Qt libraries for Python are missing ({e}). Install python-pyqt6.": [
+   "Link Checker 无法启动：缺少 Python 的 Qt 库 ({e})。请安装 python-pyqt6。"
+  ],
+  "the password must have at least {MIN_PASSWORD} characters": [
+   "密码必须包含至少 {MIN_PASSWORD} 个字符"
+  ],
+  "time's up: the key was not touched": [
+   "超时：安全密钥未被触摸"
+  ],
+  "this key wants its PIN: write it and try again": [
+   "此密钥需要输入 PIN：请输入后重试"
+  ],
+  "wrong PIN (after too many attempts the key locks itself)": [
+   "PIN 错误（尝试次数过多后密钥将被锁定）"
+  ],
+  "PIN locked: unplug the key and plug it in again, or it has to be reset": [
+   "PIN 已锁定：请拔下密钥并重新插入，或者需要重置"
+  ],
+  "this key is not among the registered ones": [
+   "此密钥不在已注册的密钥列表中"
+  ],
+  "the key was not touched in time": [
+   "未能在规定时间内触摸密钥"
+  ],
+  "no message": [
+   "无消息"
+  ],
+  "the key did not reply: {x}": [
+   "密钥未响应：{x}"
+  ],
+  "the reply of the key is not valid: {x}": [
+   "密钥的回复无效：{x}"
+  ],
+  "this key is not among the registered ones (no PIN was sent)": [
+   "此密钥不在已注册的密钥列表中（未发送 PIN）"
+  ],
+  "the PIN of the key is needed too": [
+   "同时需要该密钥的 PIN"
+  ],
+  "the signature of the key is not valid": [
+   "密钥签名无效"
+  ],
+  "the settings cannot be read ({e}).\nFix or delete the file:\n{f}": [
+   "无法读取设置 ({e})。\n请修复或删除文件：\n{f}"
+  ],
+  "Gemini (AI)": [
+   "Gemini (AI)"
+  ],
+  "port {porta} not allowed": [
+   "不允许使用端口 {porta}"
+  ],
+  "the site does not exist (unknown name)": [
+   "网站不存在（未知名称）"
+  ],
+  "address of the home network: blocked": [
+   "家庭网络地址：已阻止"
+  ],
+  "HaGeZi fake shops": [
+   "HaGeZi 虚假网店"
+  ],
+  "List of short links": [
+   "短链接列表"
+  ],
+  "list too big": [
+   "列表太大"
+  ],
+  "list empty or unreadable": [
+   "列表为空或无法读取"
+  ],
+  "this address is in the list": [
+   "此地址在列表中"
+  ],
+  "the site {host} is in the list": [
+   "网站 {host} 在列表中"
+  ],
+  "unexpected DNS reply": [
+   "意外的 DNS 响应"
+  ],
+  "its safety filter blocks {host}": [
+   "其安全过滤器阻止了 {host}"
+  ],
+  "{x}: key refused or quota used up ({code})": [
+   "{x}：密钥被拒绝或配额已用完 ({code})"
+  ],
+  "key not valid": [
+   "密钥无效"
+  ],
+  "key refused or service not enabled": [
+   "密钥被拒绝或服务未启用"
+  ],
+  "error {code}": [
+   "错误 {code}"
+  ],
+  "quota used up for now": [
+   "当前配额已用完"
+  ],
+  "service not reachable ({e})": [
+   "无法连接到服务 ({e})"
+  ],
+  "an email address": [
+   "电子邮件地址"
+  ],
+  "a phone number": [
+   "电话号码"
+  ],
+  "a personal code": [
+   "个人代码"
+  ],
+  "a long code, maybe personal": [
+   "长代码，可能是个人代码"
+  ],
+  "urlscan.io: unexpected reply": [
+   "urlscan.io：意外响应"
+  ],
+  "urlscan.io did not accept the link: {x}": [
+   "urlscan.io 不接受此链接：{x}"
+  ],
+  "a key of urlscan.io is needed (free): Settings → AI and keys": [
+   "需要一个 urlscan.io 密钥（免费）：设置 → AI 和密钥"
+  ],
+  "urlscan.io is opening the page…": [
+   "urlscan.io 正在打开页面…"
+  ],
+  "urlscan.io did not finish in time: try again in a while": [
+   "urlscan.io 未能在时间内完成：请稍后再试"
+  ],
+  "photo not available": [
+   "照片不可用"
+  ],
+  "lists not downloaded yet": [
+   "列表尚未下载"
+  ],
+  "{x}: no reply": [
+   "{x}：无响应"
+  ],
+  "SILLY BUT SAFE LINK": [
+   "无害但滑稽的链接"
+  ],
+  "SPAM / CLICKBAIT": [
+   "垃圾信息 / 标题党"
+  ],
+  "DOUBTFUL: DON'T TRUST IT": [
+   "存疑：请勿轻信"
+  ],
+  "SUSPECTED SCAM": [
+   "疑似诈骗"
+  ],
+  "SUSPECTED PHISHING": [
+   "疑似钓鱼"
+  ],
+  "SUSPECTED VIRUS": [
+   "疑似病毒"
+  ],
+  "reported by {chi}": [
+   "由 {chi} 举报"
+  ],
+  "it tried to download “{x}”": [
+   "它尝试下载“{x}”"
+  ],
+  "the invitation to the Telegram bot “{bot}” hides behind {n} short link": [
+   "Telegram 机器人“{bot}”的邀请隐藏在 {n} 个短链接之后"
+  ],
+  "the page did not open: nobody can say that it is safe": [
+   "页面未能打开：无法确认其是否安全"
+  ],
+  "the page could not be read": [
+   "无法读取页面"
+  ],
+  "one antivirus reports it": [
+   "有一个杀毒软件报告了此链接"
+  ],
+  "the domain was born {n} day ago": [
+   "域名创建于 {n} 天前"
+  ],
+  "the command {x} is missing": [
+   "缺少命令 {x}"
+  ],
+  "GitHub did not reply in time": [
+   "GitHub 未能及时响应"
+  ],
+  "GitHub is not reachable or access denied:": [
+   "GitHub 无法访问或访问被拒绝："
+  ],
+  "the releases of {REPO_ORG} cannot be read (you need the invitation and “gh auth login”)": [
+   "无法读取 {REPO_ORG} 的发布版本（你需要邀请以及 “gh auth login”）"
+  ],
+  "the update failed:": [
+   "更新失败："
+  ],
+  "Close": [
+   "关闭"
+  ],
+  "Maximize / restore": [
+   "最大化 / 还原"
+  ],
+  "Minimize": [
+   "最小化"
+  ],
+  "Paste a link to begin": [
+   "粘贴链接以开始"
+  ],
+  "WAITING": [
+   "等待中"
+  ],
+  "Link Checker · authorization": [
+   "Link Checker · 授权"
+  ],
+  "Authorization": [
+   "授权"
+  ],
+  "Password": [
+   "密码"
+  ],
+  "Unlock": [
+   "解锁"
+  ],
+  "Security key": [
+   "安全密钥"
+  ],
+  "PIN of the key": [
+   "密钥的 PIN"
+  ],
+  "Press the name of your key, then touch it when it blinks.": [
+   "点击你的密钥名称，然后在它闪烁时触摸它。"
+  ],
+  "↻ Look for the keys": [
+   "↻ 查找密钥"
+  ],
+  "Cancel": [
+   "取消"
+  ],
+  "No key plugged in.": [
+   "未插入密钥。"
+  ],
+  "Wrong password.": [
+   "密码错误。"
+  ],
+  "Touch the security key (it is blinking)…": [
+   "请触摸安全密钥（它正在闪烁）…"
+  ],
+  "⚙ Settings": [
+   "⚙ 设置"
+  ],
+  "Paste here the link, or the whole message you received": [
+   "在此处粘贴链接，或你收到的整条消息"
+  ],
+  "Opens the link in the sandbox (Enter)": [
+   "在沙盒中打开链接 (Enter)"
+  ],
+  "1 · Without opening it": [
+   "1 · 不打开它"
+  ],
+  "2 · In the sandbox": [
+   "2 · 在沙盒中"
+  ],
+  "See on unshorten.it ↗": [
+   "在 unshorten.it 上查看 ↗"
+  ],
+  "Opens in your browser the page that explains where the link leads, not the link": [
+   "在浏览器中打开解释链接指向何处的页面，而不是链接本身"
+  ],
+  "1 · Where it leads": [
+   "1 · 指向何处"
+  ],
+  "Check on VirusTotal ↗": [
+   "在 VirusTotal 上检查 ↗"
+  ],
+  "Opens the VirusTotal report in your browser. If nobody has ever checked the link, VirusTotal analyzes it and the report is public": [
+   "在浏览器中打开 VirusTotal 报告。如果从未有人检查过该链接，VirusTotal 将对其进行分析且报告是公开的"
+  ],
+  "2 · Antivirus and archives": [
+   "2 · 杀毒软件与档案"
+  ],
+  "Take a photo now": [
+   "立即拍照"
+  ],
+  "urlscan.io opens the link in your place and takes a photo of it. The scan is never public": [
+   "urlscan.io 代替你打开链接并为其拍照。扫描结果绝不会公开"
+  ],
+  "See on urlscan.io ↗": [
+   "在 urlscan.io 上查看 ↗"
+  ],
+  "3 · What it looks like (urlscan.io)": [
+   "3 · 长相如何 (urlscan.io)"
+  ],
+  "Previous page": [
+   "上一页"
+  ],
+  "Reload the page": [
+   "重新加载页面"
+  ],
+  "F11 to enter and leave": [
+   "按 F11 进入和退出"
+  ],
+  "⛶ Full screen": [
+   "⛶ 全屏"
+  ],
+  "Closes the isolated browser and deletes everything it contained": [
+   "关闭隔离浏览器并删除其中的所有内容"
+  ],
+  "Destroy sandbox": [
+   "销毁沙盒"
+  ],
+  "Archives": [
+   "档案"
+  ],
+  "Network": [
+   "网络"
+  ],
+  "Why": [
+   "原因"
+  ],
+  "Ask Gemini again": [
+   "再次询问 Gemini"
+  ],
+  "Judges the page you see now in the sandbox": [
+   "评估你现在在沙盒中看到的页面"
+  ],
+  "The photo of the page, taken by urlscan.io, appears here: the site is not opened from your PC.": [
+   "由 urlscan.io 拍摄的页面照片将显示在此处：该网站不会从你的电脑上打开。"
+  ],
+  "See on bit.ly (+) ↗": [
+   "在 bit.ly (+) 上查看 ↗"
+  ],
+  "I see no link here.": [
+   "这里看不到任何链接。"
+  ],
+  "Found: {x}": [
+   "已找到：{x}"
+  ],
+  "Checking where it leads and whether it is already reported…": [
+   "正在检查其指向何处以及是否已被举报…"
+  ],
+  "CHECKING…": [
+   "正在检查…"
+  ],
+  "Searching the safety archives, without opening it": [
+   "正在搜索安全档案，而不打开它"
+  ],
+  "Check failed: {e}": [
+   "检查失败：{e}"
+  ],
+  "NOT CHECKED": [
+   "未检查"
+  ],
+  "The archives did not reply: try again": [
+   "档案未响应：请重试"
+  ],
+  "Arrives here": [
+   "到达此处"
+  ],
+  "Goes through ({i})": [
+   "经过 ({i})"
+  ],
+  "Link received": [
+   "已收到链接"
+  ],
+  "The short link does not say where it leads: only the sandbox finds out.": [
+   "短链接未说明其指向何处：只能在沙盒中查明。"
+  ],
+  "It is not a short link: it is already the real address. It can still lead elsewhere.": [
+   "这不是短链接：它已经是真实的地址。它仍然可能重定向到别处。"
+  ],
+  "{n} year": [
+   "{n} 年"
+  ],
+  "{n} day": [
+   "{n} 天"
+  ],
+  "Age of the domain: {quanto}.": [
+   "域名年龄：{quanto}。"
+  ],
+  "Careful: the link seems to contain {d}.": [
+   "小心：链接似乎包含 {d}。"
+  ],
+  "REPORTED by: {chi}.": [
+   "举报方：{chi}。"
+  ],
+  "This link is already reported as dangerous.": [
+   "此链接已被举报为危险链接。"
+  ],
+  "Already reported by {chi}": [
+   "已被 {chi} 举报"
+  ],
+  "The archives did not reply.": [
+   "档案库未响应。"
+  ],
+  "No archive replied: check the network.": [
+   "没有档案库响应：请检查网络。"
+  ],
+  "No archive replied": [
+   "没有档案库响应"
+  ],
+  "VirusTotal checks by itself only if you add the key; meanwhile there is the button.": [
+   "只有添加密钥后 VirusTotal 才会自动检查；在此之前请使用按钮。"
+  ],
+  "No reports in {n} archive. It does not mean that it is safe: new sites are not there yet.": [
+   "在 {n} 个档案库中没有举报记录。但这并不意味着安全：新网站可能尚未收录。"
+  ],
+  "No reports. Press CHECK to open it in the sandbox.": [
+   "无举报记录。请按 CHECK 以在沙盒中打开它。"
+  ],
+  "NO REPORTS": [
+   "无举报记录"
+  ],
+  "{n} archive checked. Press CHECK to see it in the sandbox": [
+   "已检查 {n} 个档案库。请按 CHECK 以在沙盒中查看它"
+  ],
+  "No reports.": [
+   "无举报记录。"
+  ],
+  "Consulted: {x}": [
+   "已咨询：{x}"
+  ],
+  "none": [
+   "无"
+  ],
+  "Looking for a photo already taken by urlscan.io…": [
+   "正在寻找 urlscan.io 已拍摄的照片…"
+  ],
+  "Nobody has taken a photo of this page yet.": [
+   "尚无人为此页面拍摄照片。"
+  ],
+  "Photo not available ({e}).": [
+   "照片不可用 ({e})。"
+  ],
+  "“Take a photo now” has urlscan.io open it (the scan is not public).": [
+   "“立即拍照”会由 urlscan.io 打开它（扫描结果不公开）。"
+  ],
+  "“Take a photo now” needs a free key of urlscan.io, in Settings → AI and keys.": [
+   "“立即拍照”需要一个免费的 urlscan.io 密钥，请在“设置 → AI 和密钥”中添加。"
+  ],
+  "Not exactly this page but another one of the same site, photographed now.": [
+   "并非确切的此页面，而是同一网站的另一个页面，现已拍摄。"
+  ],
+  "This page, photographed now.": [
+   "此页面，现已拍摄。"
+  ],
+  "This page, photographed on {giorno}.": [
+   "此页面，拍摄于 {giorno}。"
+  ],
+  "Not exactly this page but another one of the same site, photographed on {giorno}.": [
+   "并非确切的此页面，而是同一网站的另一个页面，拍摄于 {giorno}。"
+  ],
+  "urlscan.io judges it DANGEROUS.": [
+   "urlscan.io 判定其为危险。"
+  ],
+  "judged dangerous": [
+   "判定为危险"
+  ],
+  "Asking urlscan.io to open the page (about half a minute)…": [
+   "正在请求 urlscan.io 打开页面（大约半分钟）…"
+  ],
+  "Paste a link first.": [
+   "请先粘贴链接。"
+  ],
+  "The sandbox is being prepared: try again in a while.": [
+   "沙盒正在准备中：请稍后重试。"
+  ],
+  "This link is reported as dangerous by {chi}. To open it anyway in the sandbox your authorization is needed.": [
+   "此链接被 {chi} 举报为危险链接。要在沙盒中强行打开它，需要您的授权。"
+  ],
+  "Not opened: authorization canceled.": [
+   "未打开：授权已取消。"
+  ],
+  "Reported link": [
+   "已举报的链接"
+  ],
+  "This link is reported as dangerous by {chi}.\n\nOpen it anyway in the sandbox?": [
+   "此链接被 {chi} 举报为危险链接。\n\n仍要在沙盒中打开它吗？"
+  ],
+  "Open in the sandbox": [
+   "在沙盒中打开"
+  ],
+  "Not opened.": [
+   "未打开。"
+  ],
+  "Starting the sandbox…": [
+   "正在启动沙盒…"
+  ],
+  "OPENING…": [
+   "正在打开…"
+  ],
+  "The link opens in the isolated browser": [
+   "链接将在隔离浏览器中打开"
+  ],
+  "Sandbox started. Mouse and keyboard work in the screen area.": [
+   "沙盒已启动。鼠标和键盘可在屏幕区域内操作。"
+  ],
+  "The site tried to download “{x}”: it stays in the sandbox.": [
+   "该网站尝试下载“{x}”：它将留在沙盒中。"
+  ],
+  "The sandbox had a problem.": [
+   "沙盒遇到了问题。"
+  ],
+  "NOT OPENED": [
+   "未打开"
+  ],
+  "The sandbox did not start": [
+   "沙盒未能启动"
+  ],
+  "The browser in the sandbox closed.": [
+   "沙盒中的浏览器已关闭。"
+  ],
+  "Path": [
+   "路径"
+  ],
+  "It tried to reach your home network (blocked)": [
+   "它试图访问您的家庭网络（已被阻止）"
+  ],
+  "Sites contacted: {n}": [
+   "已联系的网站：{n}"
+  ],
+  "EXAMINING…": [
+   "正在检查…"
+  ],
+  "Gemini is looking at the page": [
+   "Gemini 正在查看此页面"
+  ],
+  "NOT JUDGED": [
+   "未作判定"
+  ],
+  "page not opened": [
+   "页面未打开"
+  ],
+  "Gemini was more optimistic, but the fixed rules of the app count more.": [
+   "Gemini 的态度更乐观，但应用程序的固定规则更为优先。"
+  ],
+  "Without the opinion of the AI: {errore}": [
+   "没有 AI 的意见：{errore}"
+  ],
+  "It holds for what was seen now, it is not a guarantee. Do not give passwords or card details anyway.": [
+   "这仅适用于当前看到的情况，并非安全保证。无论如何，请勿提供密码或银行卡信息。"
+  ],
+  "Examination finished.": [
+   "检查完成。"
+  ],
+  "Sandbox destroyed: nothing is left.": [
+   "沙盒已销毁：不留痕迹。"
+  ],
+  "Sandbox destroyed: page, cookies and downloaded files are gone.": [
+   "沙盒已销毁：页面、Cookie 和下载的文件均已清除。"
+  ],
+  "Here you will see the page opened in the isolated browser.\nMouse and keyboard work; F11 for full screen.": [
+   "您将在此处看到在隔离浏览器中打开的页面。\n鼠标和键盘可正常使用；按 F11 切换全屏。"
+  ],
+  "Preparing the sandbox for the first time (a few minutes, about 1 GB)": [
+   "首次准备沙盒（需要几分钟，约 1 GB）"
+  ],
+  "Updating the browser of the sandbox": [
+   "正在更新沙盒浏览器"
+  ],
+  "The sandbox is ready.": [
+   "沙盒已就绪。"
+  ],
+  "The sandbox was not built.": [
+   "沙盒未能构建。"
+  ],
+  "Link Checker {VERSIONE} is up to date.": [
+   "Link Checker {VERSIONE} 已是最新版本。"
+  ],
+  "Updates": [
+   "更新"
+  ],
+  "Link Checker {ultima} is available (here: {VERSIONE}).": [
+   "发现新版本 Link Checker {ultima}（当前版本：{VERSIONE}）。"
+  ],
+  "New version": [
+   "新版本"
+  ],
+  "Update": [
+   "更新"
+  ],
+  "Updating…": [
+   "正在更新…"
+  ],
+  "Done. Close and reopen Link Checker to use the new version.": [
+   "完成。请关闭并重新打开 Link Checker 以使用新版本。"
+  ],
+  "Link Checker is protected: your authorization is needed to open it.": [
+   "Link Checker 已受保护：需要您的授权才能打开它。"
+  ],
+  "no Gemini key": [
+   "没有 Gemini 密钥"
+  ],
+  "Gemini is not reachable: {e}": [
+   "无法连接到 Gemini：{e}"
+  ],
+  "no Gemini key: add it in Settings → AI and keys": [
+   "没有 Gemini 密钥：请在“设置 → AI 和密钥”中添加"
+  ],
+  "key": [
+   "密钥"
+  ],
+  "reply not valid ({name})": [
+   "回复无效 ({name})"
+  ],
+  "Gemini did not reply. {ultimo}": [
+   "Gemini 未响应。{ultimo}"
+  ],
+  "Accent": [
+   "强调色"
+  ],
+  "Background": [
+   "背景"
+  ],
+  "Borders": [
+   "边框"
+  ],
+  "Fields": [
+   "字段"
+  ],
+  "Panels": [
+   "面板"
+  ],
+  "Primary": [
+   "主要"
+  ],
+  "Buttons": [
+   "按钮"
+  ],
+  "Danger": [
+   "危险"
+  ],
+  "Doubtful": [
+   "存疑"
+  ],
+  "Faint text": [
+   "淡色文本"
+  ],
+  "Safe": [
+   "安全"
+  ],
+  "Text": [
+   "文本"
+  ],
+  "Text on the primary color": [
+   "主要颜色上的文本"
+  ],
+  "Add a key": [
+   "添加密钥"
+  ],
+  "Name to recognize it (optional)": [
+   "用于识别的名称（可选）"
+  ],
+  "Paste the key here": [
+   "在此处粘贴密钥"
+  ],
+  "Service": [
+   "服务"
+  ],
+  "Where to create it ↗": [
+   "获取途径 ↗"
+  ],
+  "Add": [
+   "添加"
+  ],
+  "Link Checker · settings": [
+   "Link Checker · 设置"
+  ],
+  "AI and keys": [
+   "AI 和密钥"
+  ],
+  "Appearance": [
+   "外观"
+  ],
+  "Protection": [
+   "保护"
+  ],
+  "Sandbox and version": [
+   "沙盒与版本"
+  ],
+  "Color theme": [
+   "颜色主题"
+  ],
+  "+ New theme from this one": [
+   "+ 基于此主题创建新主题"
+  ],
+  "Folder of the themes": [
+   "主题文件夹"
+  ],
+  "The colors of a theme of yours are changed by pressing the small squares. Those of the app cannot be changed: create a new one.": [
+   "点击小方块即可更改您自定义主题的颜色。应用程序自带的颜色无法修改：请创建一个新主题。"
+  ],
+  "Window": [
+   "窗口"
+  ],
+  "Size of the text": [
+   "文字大小"
+  ],
+  "Use the title bar of the system (from the next start)": [
+   "使用系统标题栏（自下次启动起生效）"
+  ],
+  "Language": [
+   "语言"
+  ],
+  "More languages…": [
+   "更多语言…"
+  ],
+  "Add a language with your own AI key, and look for corrected translations": [
+   "使用您自己的 AI 密钥添加语言，并查找更正后的翻译"
+  ],
+  "Valid from the next time you open the app.": [
+   "自下次打开应用时生效。"
+  ],
+  "Language of the system": [
+   "系统语言"
+  ],
+  "Languages": [
+   "语言"
+  ],
+  "Name of the theme:": [
+   "主题名称："
+  ],
+  "New theme": [
+   "新主题"
+  ],
+  "Keys of the services": [
+   "服务密钥"
+  ],
+  "You can add more than one per service: they are used from top to bottom, and when one is used up the next one takes over. At least one Gemini key is needed; the others add checks and are optional.": [
+   "每个服务可以添加多个密钥：系统会从上到下依次使用，当一个密钥用尽时会自动切换到下一个。至少需要一个 Gemini 密钥；其他密钥用于添加检查项，属于可选配置。"
+  ],
+  "Key": [
+   "密钥"
+  ],
+  "Name": [
+   "名称"
+  ],
+  "+ Add": [
+   "+ 添加"
+  ],
+  "Use it earlier": [
+   "优先使用"
+  ],
+  "Remove": [
+   "移除"
+  ],
+  "Try": [
+   "测试"
+  ],
+  "Use it later": [
+   "延后使用"
+  ],
+  "Gemini model": [
+   "Gemini 模型"
+  ],
+  "↻ Full list": [
+   "↻ 完整列表"
+  ],
+  "Asking Gemini for the list of the models…": [
+   "正在向 Gemini 请求模型列表…"
+  ],
+  "{n} model available.": [
+   "有 {n} 个可用模型。"
+  ],
+  "Saved in the keyring of the system.": [
+   "已保存到系统密钥环中。"
+  ],
+  "Keyring not available: saved in a file that only your user can read.": [
+   "密钥环不可用：已保存到仅限您的用户可读的文件中。"
+  ],
+  "This key is already there.": [
+   "此密钥已存在。"
+  ],
+  "Remove key": [
+   "移除密钥"
+  ],
+  "Remove “{x}” from Link Checker?": [
+   "从 Link Checker 中移除“{x}”？"
+  ],
+  "Key removed.": [
+   "密钥已移除。"
+  ],
+  "Trying “{x}”…": [
+   "正在尝试“{x}”…"
+  ],
+  "“{x}” does not work: {e}": [
+   "“{x}”无效：{e}"
+  ],
+  "“{x}” works.": [
+   "“{x}”有效。"
+  ],
+  "When to ask for the authorization": [
+   "何时要求授权"
+  ],
+  "To open Link Checker": [
+   "打开 Link Checker 时"
+  ],
+  "To open a link already reported as dangerous": [
+   "打开已被标记为危险的链接时"
+  ],
+  "With the security key ask for the PIN too, not only the touch": [
+   "使用安全密钥时同时要求输入 PIN，而不只是触摸"
+  ],
+  "Set password": [
+   "设置密码"
+  ],
+  "Remove password": [
+   "移除密码"
+  ],
+  "Security keys (YubiKey, Token2…)": [
+   "安全密钥（YubiKey、Token2…）"
+  ],
+  "+ Register a key": [
+   "+ 注册密钥"
+  ],
+  "One of the two is enough, password or registered key. It is there against starts by mistake: it does not encrypt the data, and whoever has access to your files can remove it. If you lose password and keys, delete ~/.config/link-checker/impostazioni.json.": [
+   "密码或注册密钥二选一即可。此功能用于防止误启动：它不会加密数据，任何能访问你文件的人都可以移除它。如果你丢失了密码和密钥，请删除 ~/.config/link-checker/impostazioni.json。"
+  ],
+  "To change the protection your authorization is needed.": [
+   "更改此保护需要您的授权。"
+  ],
+  "No password": [
+   "无密码"
+  ],
+  "Password set": [
+   "已设置密码"
+  ],
+  "Change password": [
+   "更改密码"
+  ],
+  "Protection off: set a password or register a key.": [
+   "保护已关闭：请设置密码或注册密钥。"
+  ],
+  "Neither of the two boxes is ticked: the authorization is never asked for.": [
+   "两个复选框均未勾选：从不要求授权。"
+  ],
+  "New password (at least {MIN_PASSWORD} characters):": [
+   "新密码（至少 {MIN_PASSWORD} 个字符）："
+  ],
+  "Write it again:": [
+   "请再次输入："
+  ],
+  "The two passwords are different.": [
+   "两次输入的密码不一致。"
+  ],
+  "The tools of libfido2 are missing (package “libfido2” or “fido2-tools”).": [
+   "缺少 libfido2 工具（软件包“libfido2”或“fido2-tools”）。"
+  ],
+  "No key plugged in: plug it in and try again.": [
+   "未插入密钥：请插入密钥后重试。"
+  ],
+  "Register a key": [
+   "注册密钥"
+  ],
+  "Write the PIN if the key has one, then press its name and touch it when it blinks.": [
+   "如果密钥有 PIN 码请输入，然后点击其名称并在闪烁时触摸它。"
+  ],
+  "PIN of the key (empty if it has none)": [
+   "密钥的 PIN 码（如果没有则留空）"
+  ],
+  "Name to give it, for example “YubiKey of the key ring”": [
+   "为此密钥起个名字，例如“钥匙串上的 YubiKey”"
+  ],
+  "Lists downloaded to the PC": [
+   "已下载到电脑的列表"
+  ],
+  "The search happens here, without sending the link to anyone. They update by themselves.": [
+   "搜索在此本地进行，不会将链接发送给任何人。列表会自动更新。"
+  ],
+  "List": [
+   "列表"
+  ],
+  "Updated": [
+   "已更新"
+  ],
+  "↻ Update now": [
+   "↻ 立即更新"
+  ],
+  "Consulted online at every check": [
+   "每次检查时在网上查询"
+  ],
+  "Safety filters: {filtri} (they receive only the name of the site). urlscan.io tells whether the page was already photographed; rdap.org tells since when the domain exists. VirusTotal, Google Safe Browsing and URLhaus only with a key.": [
+   "安全过滤器：{filtri}（它们只接收网站名称）。urlscan.io 用于查询该网页是否已被截图；rdap.org 用于查询域名存在的时间。VirusTotal、Google Safe Browsing 和 URLhaus 仅在使用密钥时生效。"
+  ],
+  "After pasting, check after": [
+   "粘贴后，检查时间为"
+  ],
+  "less than an hour ago": [
+   "不到一小时前"
+  ],
+  "never": [
+   "从不"
+  ],
+  "{n} hour ago": [
+   "{n} 小时前"
+  ],
+  "{n} day ago": [
+   "{n} 天前"
+  ],
+  "failed": [
+   "失败"
+  ],
+  "Downloading the lists…": [
+   "正在下载列表…"
+  ],
+  "All updated.": [
+   "全部已更新。"
+  ],
+  "{n} failed: the previous copy stays.": [
+   "{n} 个失败：保留先前的副本。"
+  ],
+  "Sandbox": [
+   "沙盒"
+  ],
+  "Size of the screen (from the next opening)": [
+   "屏幕大小（从下次打开时生效）"
+  ],
+  "Rebuild the sandbox by itself every {GIORNI_VECCHIA} days, to have an up-to-date browser": [
+   "每隔 {GIORNI_VECCHIA} 天自动重建沙盒，以保持浏览器为最新版本"
+  ],
+  "↻ Rebuild now": [
+   "↻ 立即重建"
+  ],
+  "Version": [
+   "版本"
+  ],
+  "Look for updates at every start (GitHub)": [
+   "每次启动时检查更新 (GitHub)"
+  ],
+  "↻ Look for updates now": [
+   "↻ 立即检查更新"
+  ],
+  "Built today.": [
+   "今天构建。"
+  ],
+  "Built {n} day ago.": [
+   "构建于 {n} 天前。"
+  ],
+  "Not built yet.": [
+   "尚未构建。"
+  ],
+  "First destroy the open sandbox.": [
+   "请先销毁已打开的沙盒。"
+  ],
+  "Rebuilding it from scratch: a few minutes…": [
+   "正在从头重建：需要几分钟…"
+  ],
+  "Rebuilding the sandbox": [
+   "正在重建沙盒"
+  ],
+  "Get new and corrected translations from GitHub": [
+   "从 GitHub 获取最新及更正的翻译"
+  ],
+  "Look for them now": [
+   "立即检查"
+  ],
+  "Add a language": [
+   "添加语言"
+  ],
+  "New language:": [
+   "新语言："
+  ],
+  "Translated by:": [
+   "翻译者："
+  ],
+  "Forget the key": [
+   "清除密钥"
+  ],
+  "Get one": [
+   "获取密钥"
+  ],
+  "Your key:": [
+   "您的密钥："
+  ],
+  "Translate and add": [
+   "翻译并添加"
+  ],
+  "The texts of the app go to the service you choose, with your key: any cost is yours. The language stays on this computer.": [
+   "应用文本将发送至您选择的服务并使用您的密钥：相关费用由您承担。语言将保留在此计算机上。"
+  ],
+  "Change the key…": [
+   "更改密钥…"
+  ],
+  "Enter the key…": [
+   "输入密钥…"
+  ],
+  "%1 (texts in English: %2)": [
+   "%1（英文文本：%2）"
+  ],
+  "Complete": [
+   "补全"
+  ],
+  "Save to a file…": [
+   "保存到文件…"
+  ],
+  "The key is not valid.": [
+   "密钥无效。"
+  ],
+  "The service is overloaded: try again in a while.": [
+   "服务负载过高：请稍后重试。"
+  ],
+  "The credit is over.": [
+   "额度已用完。"
+  ],
+  "The key is missing.": [
+   "缺少密钥。"
+  ],
+  "The limit of this key is reached: try again later.": [
+   "此密钥已达到使用限制：请稍后重试。"
+  ],
+  "It did not work: try again, or with another service.": [
+   "操作失败：请重试，或更换其他服务。"
+  ],
+  "No answer: check the connection.": [
+   "无响应：请检查网络连接。"
+  ],
+  "Working…": [
+   "处理中…"
+  ],
+  "Updated: %1": [
+   "已更新：%1"
+  ],
+  "The translations are up to date.": [
+   "翻译已是最新。"
+  ],
+  "%1 added. Texts still in English: %2.": [
+   "已添加 %1。仍为英文的文本：%2。"
+  ],
+  "%1 is ready: choose it above.": [
+   "%1 已就绪：请在上方选择。"
+  ],
+  "API key of %1:": [
+   "%1 的 API 密钥："
+  ],
+  "Key saved in the keyring.": [
+   "密钥已保存在密钥环中。"
+  ],
+  "There is no keyring: the key is in a file only you can read.": [
+   "未找到密钥环：密钥已保存在仅您可读的文件中。"
+  ],
+  "Where should the language be saved?": [
+   "语言文件应保存到哪里？"
+  ],
+  "Language saved.": [
+   "语言已保存。"
+  ],
+  "podman is missing (package “podman”): it is needed for the sandbox": [
+   "缺少 podman（软件包“podman”）：沙盒运行需要它"
+  ],
+  "the sandbox was not built:": [
+   "沙盒未构建："
+  ],
+  "the safety filter of podman is missing (seccomp.json, package “containers-common”)": [
+   "缺少 podman 的安全过滤器 (seccomp.json，软件包“containers-common”)"
+  ],
+  "the sandbox did not start": [
+   "沙盒未启动"
+  ],
+  "✕ leave full screen (F11)": [
+   "✕ 退出全屏 (F11)"
+  ],
+  "Red alert": [
+   "红色警报"
+  ],
+  "Amber watch": [
+   "琥珀色警示"
+  ],
+  "Purple magma": [
+   "紫色岩浆"
+  ],
+  "Classic neon": [
+   "经典霓虹"
+  ]
+ }
+}

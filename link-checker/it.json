@@ -1,0 +1,1082 @@
+{
+ "language": "it",
+ "revision": 3,
+ "texts": {
+  "Link Checker does not start: the Qt libraries for Python are missing ({e}). Install python-pyqt6.": [
+   "Link Checker non parte: mancano le librerie Qt per Python ({e}). Installa python-pyqt6."
+  ],
+  "the password must have at least {MIN_PASSWORD} characters": [
+   "la password deve avere almeno {MIN_PASSWORD} caratteri"
+  ],
+  "time's up: the key was not touched": [
+   "tempo scaduto: la chiave non è stata toccata"
+  ],
+  "this key wants its PIN: write it and try again": [
+   "questa chiave vuole il PIN: scrivilo e riprova"
+  ],
+  "wrong PIN (after too many attempts the key locks itself)": [
+   "PIN sbagliato (dopo troppi tentativi la chiave si blocca)"
+  ],
+  "PIN locked: unplug the key and plug it in again, or it has to be reset": [
+   "PIN bloccato: stacca e ricollega la chiave, oppure va reimpostata"
+  ],
+  "this key is not among the registered ones": [
+   "questa chiave non è tra quelle registrate"
+  ],
+  "the key was not touched in time": [
+   "la chiave non è stata toccata in tempo"
+  ],
+  "no message": [
+   "nessun messaggio"
+  ],
+  "the key did not reply: {x}": [
+   "la chiave non ha risposto: {x}"
+  ],
+  "the reply of the key is not valid: {x}": [
+   "la risposta della chiave non è valida: {x}"
+  ],
+  "this key is not among the registered ones (no PIN was sent)": [
+   "questa chiave non è tra quelle registrate (nessun PIN mandato)"
+  ],
+  "the PIN of the key is needed too": [
+   "serve anche il PIN della chiave"
+  ],
+  "the signature of the key is not valid": [
+   "firma della chiave non valida"
+  ],
+  "the settings cannot be read ({e}).\nFix or delete the file:\n{f}": [
+   "le impostazioni non si leggono ({e}).\nSistema o elimina il file:\n{f}"
+  ],
+  "Gemini (AI)": [
+   "Gemini (IA)"
+  ],
+  "port {porta} not allowed": [
+   "porta {porta} non permessa"
+  ],
+  "the site does not exist (unknown name)": [
+   "il sito non esiste (nome sconosciuto)"
+  ],
+  "address of the home network: blocked": [
+   "indirizzo della rete di casa: bloccato"
+  ],
+  "HaGeZi fake shops": [
+   "HaGeZi negozi finti"
+  ],
+  "List of short links": [
+   "Elenco dei link corti"
+  ],
+  "list too big": [
+   "elenco troppo grande"
+  ],
+  "list empty or unreadable": [
+   "elenco vuoto o illeggibile"
+  ],
+  "this address is in the list": [
+   "questo indirizzo è nell'elenco"
+  ],
+  "the site {host} is in the list": [
+   "il sito {host} è nell'elenco"
+  ],
+  "unexpected DNS reply": [
+   "risposta DNS inattesa"
+  ],
+  "its safety filter blocks {host}": [
+   "il suo filtro di sicurezza blocca {host}"
+  ],
+  "{x}: key refused or quota used up ({code})": [
+   "{x}: chiave rifiutata o quota finita ({code})"
+  ],
+  "key not valid": [
+   "chiave non valida"
+  ],
+  "key refused or service not enabled": [
+   "chiave rifiutata o servizio non attivato"
+  ],
+  "error {code}": [
+   "errore {code}"
+  ],
+  "quota used up for now": [
+   "quota finita per ora"
+  ],
+  "service not reachable ({e})": [
+   "servizio non raggiungibile ({e})"
+  ],
+  "an email address": [
+   "un indirizzo email"
+  ],
+  "a phone number": [
+   "un numero di telefono"
+  ],
+  "a personal code": [
+   "un codice personale"
+  ],
+  "a long code, maybe personal": [
+   "un codice lungo, forse personale"
+  ],
+  "urlscan.io: unexpected reply": [
+   "urlscan.io: risposta inattesa"
+  ],
+  "urlscan.io did not accept the link: {x}": [
+   "urlscan.io non ha accettato il link: {x}"
+  ],
+  "a key of urlscan.io is needed (free): Settings → AI and keys": [
+   "serve una chiave di urlscan.io (gratuita): Impostazioni → IA e chiavi"
+  ],
+  "urlscan.io is opening the page…": [
+   "urlscan.io sta aprendo la pagina…"
+  ],
+  "urlscan.io did not finish in time: try again in a while": [
+   "urlscan.io non ha finito in tempo: riprova tra poco"
+  ],
+  "photo not available": [
+   "foto non disponibile"
+  ],
+  "lists not downloaded yet": [
+   "elenchi non ancora scaricati"
+  ],
+  "{x}: no reply": [
+   "{x}: non risponde"
+  ],
+  "SILLY BUT SAFE LINK": [
+   "LINK SCEMO MA SICURO"
+  ],
+  "SPAM / CLICKBAIT": [
+   "SPAM / ACCHIAPPACLIC"
+  ],
+  "DOUBTFUL: DON'T TRUST IT": [
+   "DUBBIO: NON FIDARTI"
+  ],
+  "SUSPECTED SCAM": [
+   "SOSPETTO SCAM"
+  ],
+  "SUSPECTED PHISHING": [
+   "SOSPETTO PHISHING"
+  ],
+  "SUSPECTED VIRUS": [
+   "SOSPETTO VIRUS"
+  ],
+  "reported by {chi}": [
+   "segnalato da {chi}"
+  ],
+  "it tried to download “{x}”": [
+   "ha provato a scaricare «{x}»"
+  ],
+  "the invitation to the Telegram bot “{bot}” hides behind {n} short link": [
+   "dietro {n} link corto si nasconde l'invito al bot di Telegram «{bot}»",
+   "dietro {n} link corti si nasconde l'invito al bot di Telegram «{bot}»"
+  ],
+  "the page did not open: nobody can say that it is safe": [
+   "la pagina non si è aperta: non si può dire che sia sicura"
+  ],
+  "the page could not be read": [
+   "la pagina non si è potuta leggere"
+  ],
+  "one antivirus reports it": [
+   "un antivirus lo segnala"
+  ],
+  "the domain was born {n} day ago": [
+   "il dominio è nato da {n} giorno",
+   "il dominio è nato da {n} giorni"
+  ],
+  "the command {x} is missing": [
+   "manca il comando {x}"
+  ],
+  "GitHub did not reply in time": [
+   "GitHub non ha risposto in tempo"
+  ],
+  "GitHub is not reachable or access denied:": [
+   "GitHub non raggiungibile o accesso negato:"
+  ],
+  "the releases of {REPO_ORG} cannot be read (you need the invitation and “gh auth login”)": [
+   "non riesco a leggere le release di {REPO_ORG} (serve l'invito e «gh auth login»)"
+  ],
+  "the update failed:": [
+   "aggiornamento non riuscito:"
+  ],
+  "Close": [
+   "Chiudi"
+  ],
+  "Maximize / restore": [
+   "Ingrandisci / ripristina"
+  ],
+  "Minimize": [
+   "Riduci"
+  ],
+  "Paste a link to begin": [
+   "Incolla un link per cominciare"
+  ],
+  "WAITING": [
+   "IN ATTESA"
+  ],
+  "Link Checker · authorization": [
+   "Link Checker · autorizzazione"
+  ],
+  "Authorization": [
+   "Autorizzazione"
+  ],
+  "Password": [
+   "Password"
+  ],
+  "Unlock": [
+   "Sblocca"
+  ],
+  "Security key": [
+   "Chiave di sicurezza"
+  ],
+  "PIN of the key": [
+   "PIN della chiave"
+  ],
+  "Press the name of your key, then touch it when it blinks.": [
+   "Premi il nome della tua chiave, poi toccala quando lampeggia."
+  ],
+  "↻ Look for the keys": [
+   "↻ Cerca le chiavi"
+  ],
+  "Cancel": [
+   "Annulla"
+  ],
+  "No key plugged in.": [
+   "Nessuna chiave collegata."
+  ],
+  "Wrong password.": [
+   "Password sbagliata."
+  ],
+  "Touch the security key (it is blinking)…": [
+   "Tocca la chiave di sicurezza (lampeggia)…"
+  ],
+  "⚙ Settings": [
+   "⚙ Impostazioni"
+  ],
+  "Paste here the link, or the whole message you received": [
+   "Incolla qui il link, o tutto il messaggio che hai ricevuto"
+  ],
+  "Opens the link in the sandbox (Enter)": [
+   "Apre il link nella sandbox (Invio)"
+  ],
+  "1 · Without opening it": [
+   "1 · Senza aprirlo"
+  ],
+  "2 · In the sandbox": [
+   "2 · Nella sandbox"
+  ],
+  "See on unshorten.it ↗": [
+   "Vedi su unshorten.it ↗"
+  ],
+  "Opens in your browser the page that explains where the link leads, not the link": [
+   "Apre nel tuo browser la pagina che spiega dove porta il link, non il link"
+  ],
+  "1 · Where it leads": [
+   "1 · Dove porta"
+  ],
+  "Check on VirusTotal ↗": [
+   "Controlla su VirusTotal ↗"
+  ],
+  "Opens the VirusTotal report in your browser. If nobody has ever checked the link, VirusTotal analyzes it and the report is public": [
+   "Apre il rapporto di VirusTotal nel tuo browser. Se il link non è mai stato visto, VirusTotal lo analizza e il rapporto è pubblico"
+  ],
+  "2 · Antivirus and archives": [
+   "2 · Antivirus e archivi"
+  ],
+  "Take a photo now": [
+   "Fotografa ora"
+  ],
+  "urlscan.io opens the link in your place and takes a photo of it. The scan is never public": [
+   "urlscan.io apre il link al posto tuo e ne fa la foto. La scansione non è mai pubblica"
+  ],
+  "See on urlscan.io ↗": [
+   "Vedi su urlscan.io ↗"
+  ],
+  "3 · What it looks like (urlscan.io)": [
+   "3 · Che faccia ha (urlscan.io)"
+  ],
+  "Previous page": [
+   "Pagina precedente"
+  ],
+  "Reload the page": [
+   "Ricarica la pagina"
+  ],
+  "F11 to enter and leave": [
+   "F11 per entrare e uscire"
+  ],
+  "⛶ Full screen": [
+   "⛶ Tutto schermo"
+  ],
+  "Closes the isolated browser and deletes everything it contained": [
+   "Chiude il browser isolato e cancella tutto quello che conteneva"
+  ],
+  "Destroy sandbox": [
+   "Distruggi sandbox"
+  ],
+  "Archives": [
+   "Archivi"
+  ],
+  "Network": [
+   "Rete"
+  ],
+  "Why": [
+   "Perché"
+  ],
+  "Ask Gemini again": [
+   "Chiedi di nuovo a Gemini"
+  ],
+  "Judges the page you see now in the sandbox": [
+   "Giudica la pagina che vedi adesso nella sandbox"
+  ],
+  "The photo of the page, taken by urlscan.io, appears here: the site is not opened from your PC.": [
+   "Qui compare la foto della pagina, fatta da urlscan.io: il sito non viene aperto dal tuo PC."
+  ],
+  "See on bit.ly (+) ↗": [
+   "Vedi su bit.ly (+) ↗"
+  ],
+  "I see no link here.": [
+   "Qui non vedo nessun link."
+  ],
+  "Found: {x}": [
+   "Trovato: {x}"
+  ],
+  "Checking where it leads and whether it is already reported…": [
+   "Controllo dove porta e se è già segnalato…"
+  ],
+  "CHECKING…": [
+   "CONTROLLO…"
+  ],
+  "Searching the safety archives, without opening it": [
+   "Cerco negli archivi di sicurezza, senza aprirlo"
+  ],
+  "Check failed: {e}": [
+   "Controllo non riuscito: {e}"
+  ],
+  "NOT CHECKED": [
+   "NON CONTROLLATO"
+  ],
+  "The archives did not reply: try again": [
+   "Gli archivi non hanno risposto: riprova"
+  ],
+  "Arrives here": [
+   "Arriva qui"
+  ],
+  "Goes through ({i})": [
+   "Passa da ({i})"
+  ],
+  "Link received": [
+   "Link ricevuto"
+  ],
+  "The short link does not say where it leads: only the sandbox finds out.": [
+   "Il link corto non dice dove porta: si scopre solo nella sandbox."
+  ],
+  "It is not a short link: it is already the real address. It can still lead elsewhere.": [
+   "Non è un link corto: è già l'indirizzo vero. Può comunque rimandare altrove."
+  ],
+  "{n} year": [
+   "{n} anno",
+   "{n} anni"
+  ],
+  "{n} day": [
+   "{n} giorno",
+   "{n} giorni"
+  ],
+  "Age of the domain: {quanto}.": [
+   "Il dominio esiste da {quanto}."
+  ],
+  "Careful: the link seems to contain {d}.": [
+   "Attenzione: nel link sembra esserci {d}."
+  ],
+  "REPORTED by: {chi}.": [
+   "SEGNALATO da: {chi}."
+  ],
+  "This link is already reported as dangerous.": [
+   "Questo link è già segnalato come pericoloso."
+  ],
+  "Already reported by {chi}": [
+   "Già segnalato da {chi}"
+  ],
+  "The archives did not reply.": [
+   "Gli archivi non hanno risposto."
+  ],
+  "No archive replied: check the network.": [
+   "Nessun archivio ha risposto: controlla la rete."
+  ],
+  "No archive replied": [
+   "Nessun archivio ha risposto"
+  ],
+  "VirusTotal checks by itself only if you add the key; meanwhile there is the button.": [
+   "VirusTotal si controlla da sé solo se aggiungi la chiave; intanto c'è il pulsante."
+  ],
+  "No reports in {n} archive. It does not mean that it is safe: new sites are not there yet.": [
+   "Nessuna segnalazione in {n} archivio. Non vuol dire che sia sicuro: i siti nuovi non ci sono ancora.",
+   "Nessuna segnalazione in {n} archivi. Non vuol dire che sia sicuro: i siti nuovi non ci sono ancora."
+  ],
+  "No reports. Press CHECK to open it in the sandbox.": [
+   "Nessuna segnalazione. Premi CHECK per aprirlo nella sandbox."
+  ],
+  "NO REPORTS": [
+   "NESSUNA SEGNALAZIONE"
+  ],
+  "{n} archive checked. Press CHECK to see it in the sandbox": [
+   "{n} archivio controllato. Premi CHECK per vederlo nella sandbox",
+   "{n} archivi controllati. Premi CHECK per vederlo nella sandbox"
+  ],
+  "No reports.": [
+   "Nessuna segnalazione."
+  ],
+  "Consulted: {x}": [
+   "Consultati: {x}"
+  ],
+  "none": [
+   "nessuno"
+  ],
+  "Looking for a photo already taken by urlscan.io…": [
+   "Cerco una foto già fatta da urlscan.io…"
+  ],
+  "Nobody has taken a photo of this page yet.": [
+   "Nessuno ha ancora fotografato questa pagina."
+  ],
+  "Photo not available ({e}).": [
+   "Foto non disponibile ({e})."
+  ],
+  "“Take a photo now” has urlscan.io open it (the scan is not public).": [
+   "«Fotografa ora» la fa aprire a urlscan.io (scansione non pubblica)."
+  ],
+  "“Take a photo now” needs a free key of urlscan.io, in Settings → AI and keys.": [
+   "Per «Fotografa ora» serve una chiave gratuita di urlscan.io, in Impostazioni → IA e chiavi."
+  ],
+  "Not exactly this page but another one of the same site, photographed now.": [
+   "Non proprio questa pagina, ma un'altra dello stesso sito, fotografata adesso."
+  ],
+  "This page, photographed now.": [
+   "Questa pagina, fotografata adesso."
+  ],
+  "This page, photographed on {giorno}.": [
+   "Questa pagina, fotografata il {giorno}."
+  ],
+  "Not exactly this page but another one of the same site, photographed on {giorno}.": [
+   "Non proprio questa pagina, ma un'altra dello stesso sito, fotografata il {giorno}."
+  ],
+  "urlscan.io judges it DANGEROUS.": [
+   "urlscan.io la giudica PERICOLOSA."
+  ],
+  "judged dangerous": [
+   "giudicata pericolosa"
+  ],
+  "Asking urlscan.io to open the page (about half a minute)…": [
+   "Chiedo a urlscan.io di aprire la pagina (circa mezzo minuto)…"
+  ],
+  "Paste a link first.": [
+   "Incolla prima un link."
+  ],
+  "The sandbox is being prepared: try again in a while.": [
+   "La sandbox è in preparazione: riprova tra poco."
+  ],
+  "This link is reported as dangerous by {chi}. To open it anyway in the sandbox your authorization is needed.": [
+   "Questo link è segnalato come pericoloso da {chi}. Per aprirlo comunque nella sandbox serve la tua autorizzazione."
+  ],
+  "Not opened: authorization canceled.": [
+   "Non aperto: autorizzazione annullata."
+  ],
+  "Reported link": [
+   "Link segnalato"
+  ],
+  "This link is reported as dangerous by {chi}.\n\nOpen it anyway in the sandbox?": [
+   "Questo link è segnalato come pericoloso da {chi}.\n\nAprirlo comunque nella sandbox?"
+  ],
+  "Open in the sandbox": [
+   "Apri nella sandbox"
+  ],
+  "Not opened.": [
+   "Non aperto."
+  ],
+  "Starting the sandbox…": [
+   "Accendo la sandbox…"
+  ],
+  "OPENING…": [
+   "APRO…"
+  ],
+  "The link opens in the isolated browser": [
+   "Il link si apre nel browser isolato"
+  ],
+  "Sandbox started. Mouse and keyboard work in the screen area.": [
+   "Sandbox accesa. Mouse e tastiera funzionano nell'area schermo."
+  ],
+  "The site tried to download “{x}”: it stays in the sandbox.": [
+   "Il sito ha provato a scaricare «{x}»: resta nella sandbox."
+  ],
+  "The sandbox had a problem.": [
+   "La sandbox ha avuto un problema."
+  ],
+  "NOT OPENED": [
+   "NON APERTO"
+  ],
+  "The sandbox did not start": [
+   "La sandbox non è partita"
+  ],
+  "The browser in the sandbox closed.": [
+   "Il browser nella sandbox si è chiuso."
+  ],
+  "Path": [
+   "Percorso"
+  ],
+  "It tried to reach your home network (blocked)": [
+   "Ha provato a raggiungere la tua rete di casa (bloccato)"
+  ],
+  "Sites contacted: {n}": [
+   "Siti contattati: {n}"
+  ],
+  "EXAMINING…": [
+   "ESAMINO…"
+  ],
+  "Gemini is looking at the page": [
+   "Gemini sta guardando la pagina"
+  ],
+  "NOT JUDGED": [
+   "NON GIUDICATO"
+  ],
+  "page not opened": [
+   "pagina non aperta"
+  ],
+  "Gemini was more optimistic, but the fixed rules of the app count more.": [
+   "Gemini era più ottimista, ma le regole fisse dell'app contano di più."
+  ],
+  "Without the opinion of the AI: {errore}": [
+   "Senza il parere dell'IA: {errore}"
+  ],
+  "It holds for what was seen now, it is not a guarantee. Do not give passwords or card details anyway.": [
+   "Vale per quello che si è visto adesso, non è una garanzia. Non dare comunque password o dati della carta."
+  ],
+  "Examination finished.": [
+   "Esame finito."
+  ],
+  "Sandbox destroyed: nothing is left.": [
+   "Sandbox distrutta: non resta niente."
+  ],
+  "Sandbox destroyed: page, cookies and downloaded files are gone.": [
+   "Sandbox distrutta: pagina, cookie e file scaricati sono spariti."
+  ],
+  "Here you will see the page opened in the isolated browser.\nMouse and keyboard work; F11 for full screen.": [
+   "Qui vedrai la pagina aperta nel browser isolato.\nMouse e tastiera funzionano; F11 per il tutto schermo."
+  ],
+  "Preparing the sandbox for the first time (a few minutes, about 1 GB)": [
+   "Preparo la sandbox per la prima volta (qualche minuto, circa 1 GB)"
+  ],
+  "Updating the browser of the sandbox": [
+   "Aggiorno il browser della sandbox"
+  ],
+  "The sandbox is ready.": [
+   "La sandbox è pronta."
+  ],
+  "The sandbox was not built.": [
+   "La sandbox non si è costruita."
+  ],
+  "Link Checker {VERSIONE} is up to date.": [
+   "Link Checker {VERSIONE} è aggiornato."
+  ],
+  "Updates": [
+   "Aggiornamenti"
+  ],
+  "Link Checker {ultima} is available (here: {VERSIONE}).": [
+   "C'è Link Checker {ultima} (qui: {VERSIONE})."
+  ],
+  "New version": [
+   "Versione nuova"
+  ],
+  "Update": [
+   "Aggiorna"
+  ],
+  "Updating…": [
+   "Aggiornamento in corso…"
+  ],
+  "Done. Close and reopen Link Checker to use the new version.": [
+   "Fatto. Chiudi e riapri Link Checker per usare la versione nuova."
+  ],
+  "Link Checker is protected: your authorization is needed to open it.": [
+   "Link Checker è protetto: serve la tua autorizzazione per aprirlo."
+  ],
+  "no Gemini key": [
+   "nessuna chiave Gemini"
+  ],
+  "Gemini is not reachable: {e}": [
+   "Gemini non raggiungibile: {e}"
+  ],
+  "no Gemini key: add it in Settings → AI and keys": [
+   "nessuna chiave Gemini: aggiungila in Impostazioni → IA e chiavi"
+  ],
+  "key": [
+   "chiave"
+  ],
+  "reply not valid ({name})": [
+   "risposta non valida ({name})"
+  ],
+  "Gemini did not reply. {ultimo}": [
+   "Gemini non ha risposto. {ultimo}"
+  ],
+  "Accent": [
+   "Accento"
+  ],
+  "Background": [
+   "Sfondo"
+  ],
+  "Borders": [
+   "Bordi"
+  ],
+  "Fields": [
+   "Campi"
+  ],
+  "Panels": [
+   "Pannelli"
+  ],
+  "Primary": [
+   "Principale"
+  ],
+  "Buttons": [
+   "Pulsanti"
+  ],
+  "Danger": [
+   "Pericolo"
+  ],
+  "Doubtful": [
+   "Dubbio"
+  ],
+  "Faint text": [
+   "Testo tenue"
+  ],
+  "Safe": [
+   "Sicuro"
+  ],
+  "Text": [
+   "Testo"
+  ],
+  "Text on the primary color": [
+   "Testo sul principale"
+  ],
+  "Add a key": [
+   "Aggiungi una chiave"
+  ],
+  "Name to recognize it (optional)": [
+   "Nome per riconoscerla (facoltativo)"
+  ],
+  "Paste the key here": [
+   "Incolla qui la chiave"
+  ],
+  "Service": [
+   "Servizio"
+  ],
+  "Where to create it ↗": [
+   "Dove si crea ↗"
+  ],
+  "Add": [
+   "Aggiungi"
+  ],
+  "Link Checker · settings": [
+   "Link Checker · impostazioni"
+  ],
+  "AI and keys": [
+   "IA e chiavi"
+  ],
+  "Appearance": [
+   "Aspetto"
+  ],
+  "Protection": [
+   "Protezione"
+  ],
+  "Sandbox and version": [
+   "Sandbox e versione"
+  ],
+  "Color theme": [
+   "Tema dei colori"
+  ],
+  "+ New theme from this one": [
+   "+ Nuovo tema da questo"
+  ],
+  "Folder of the themes": [
+   "Cartella dei temi"
+  ],
+  "The colors of a theme of yours are changed by pressing the small squares. Those of the app cannot be changed: create a new one.": [
+   "I colori di un tema tuo si cambiano premendo i quadratini. Quelli dell'app non si modificano: creane uno nuovo."
+  ],
+  "Window": [
+   "Finestra"
+  ],
+  "Size of the text": [
+   "Dimensione del testo"
+  ],
+  "Use the title bar of the system (from the next start)": [
+   "Usa la barra del titolo del sistema (dal prossimo avvio)"
+  ],
+  "Language": [
+   "Lingua"
+  ],
+  "More languages…": [
+   "Altre lingue…"
+  ],
+  "Add a language with your own AI key, and look for corrected translations": [
+   "Aggiungi una lingua con la tua chiave IA, e cerca traduzioni corrette"
+  ],
+  "Valid from the next time you open the app.": [
+   "Vale dalla prossima apertura dell'app."
+  ],
+  "Language of the system": [
+   "Lingua del sistema"
+  ],
+  "Languages": [
+   "Lingue"
+  ],
+  "Name of the theme:": [
+   "Nome del tema:"
+  ],
+  "New theme": [
+   "Nuovo tema"
+  ],
+  "Keys of the services": [
+   "Chiavi dei servizi"
+  ],
+  "You can add more than one per service: they are used from top to bottom, and when one is used up the next one takes over. At least one Gemini key is needed; the others add checks and are optional.": [
+   "Puoi metterne più di una per servizio: si usano dall'alto in basso, e se una è esaurita si passa alla successiva. Serve almeno una chiave Gemini; le altre aggiungono controlli e sono facoltative."
+  ],
+  "Key": [
+   "Chiave"
+  ],
+  "Name": [
+   "Nome"
+  ],
+  "+ Add": [
+   "+ Aggiungi"
+  ],
+  "Use it earlier": [
+   "Usala prima"
+  ],
+  "Remove": [
+   "Togli"
+  ],
+  "Try": [
+   "Prova"
+  ],
+  "Use it later": [
+   "Usala dopo"
+  ],
+  "Gemini model": [
+   "Modello Gemini"
+  ],
+  "↻ Full list": [
+   "↻ Elenco completo"
+  ],
+  "Asking Gemini for the list of the models…": [
+   "Chiedo a Gemini l'elenco dei modelli…"
+  ],
+  "{n} model available.": [
+   "{n} modello disponibile.",
+   "{n} modelli disponibili."
+  ],
+  "Saved in the keyring of the system.": [
+   "Salvata nel portachiavi del sistema."
+  ],
+  "Keyring not available: saved in a file that only your user can read.": [
+   "Portachiavi non disponibile: salvata in un file leggibile solo dal tuo utente."
+  ],
+  "This key is already there.": [
+   "Questa chiave c'è già."
+  ],
+  "Remove key": [
+   "Togli chiave"
+  ],
+  "Remove “{x}” from Link Checker?": [
+   "Togliere «{x}» da Link Checker?"
+  ],
+  "Key removed.": [
+   "Chiave tolta."
+  ],
+  "Trying “{x}”…": [
+   "Provo «{x}»…"
+  ],
+  "“{x}” does not work: {e}": [
+   "«{x}» non va: {e}"
+  ],
+  "“{x}” works.": [
+   "«{x}» funziona."
+  ],
+  "When to ask for the authorization": [
+   "Quando chiedere l'autorizzazione"
+  ],
+  "To open Link Checker": [
+   "Per aprire Link Checker"
+  ],
+  "To open a link already reported as dangerous": [
+   "Per aprire un link già segnalato come pericoloso"
+  ],
+  "With the security key ask for the PIN too, not only the touch": [
+   "Con la chiave di sicurezza chiedi anche il PIN, non solo il tocco"
+  ],
+  "Set password": [
+   "Imposta password"
+  ],
+  "Remove password": [
+   "Togli password"
+  ],
+  "Security keys (YubiKey, Token2…)": [
+   "Chiavi di sicurezza (YubiKey, Token2…)"
+  ],
+  "+ Register a key": [
+   "+ Registra una chiave"
+  ],
+  "One of the two is enough, password or registered key. It is there against starts by mistake: it does not encrypt the data, and whoever has access to your files can remove it. If you lose password and keys, delete ~/.config/link-checker/impostazioni.json.": [
+   "Basta una cosa tra password e chiave registrata. Serve contro gli avvii per sbaglio: non cifra i dati, e chi ha accesso ai tuoi file può toglierla. Se perdi password e chiavi, elimina ~/.config/link-checker/impostazioni.json."
+  ],
+  "To change the protection your authorization is needed.": [
+   "Per cambiare la protezione serve la tua autorizzazione."
+  ],
+  "No password": [
+   "Non impostata"
+  ],
+  "Password set": [
+   "Impostata"
+  ],
+  "Change password": [
+   "Cambia password"
+  ],
+  "Protection off: set a password or register a key.": [
+   "Protezione spenta: imposta una password o registra una chiave."
+  ],
+  "Neither of the two boxes is ticked: the authorization is never asked for.": [
+   "Nessuna delle due caselle è accesa: l'autorizzazione non viene mai chiesta."
+  ],
+  "New password (at least {MIN_PASSWORD} characters):": [
+   "Nuova password (almeno {MIN_PASSWORD} caratteri):"
+  ],
+  "Write it again:": [
+   "Ripetila:"
+  ],
+  "The two passwords are different.": [
+   "Le due password sono diverse."
+  ],
+  "The tools of libfido2 are missing (package “libfido2” or “fido2-tools”).": [
+   "Mancano gli strumenti di libfido2 (pacchetto «libfido2» o «fido2-tools»)."
+  ],
+  "No key plugged in: plug it in and try again.": [
+   "Nessuna chiave collegata: inseriscila e riprova."
+  ],
+  "Register a key": [
+   "Registra una chiave"
+  ],
+  "Write the PIN if the key has one, then press its name and touch it when it blinks.": [
+   "Scrivi il PIN se la chiave ne ha uno, poi premi il suo nome e toccala quando lampeggia."
+  ],
+  "PIN of the key (empty if it has none)": [
+   "PIN della chiave (vuoto se non ce l'ha)"
+  ],
+  "Name to give it, for example “YubiKey of the key ring”": [
+   "Nome da darle, per esempio «YubiKey del portachiavi»"
+  ],
+  "Lists downloaded to the PC": [
+   "Elenchi scaricati sul PC"
+  ],
+  "The search happens here, without sending the link to anyone. They update by themselves.": [
+   "Si cercano qui, senza mandare il link a nessuno. Si aggiornano da soli."
+  ],
+  "List": [
+   "Elenco"
+  ],
+  "Updated": [
+   "Aggiornato"
+  ],
+  "↻ Update now": [
+   "↻ Aggiorna adesso"
+  ],
+  "Consulted online at every check": [
+   "Consultati in rete a ogni controllo"
+  ],
+  "Safety filters: {filtri} (they receive only the name of the site). urlscan.io tells whether the page was already photographed; rdap.org tells since when the domain exists. VirusTotal, Google Safe Browsing and URLhaus only with a key.": [
+   "Filtri di sicurezza: {filtri} (ricevono solo il nome del sito). urlscan.io cerca se la pagina è già stata fotografata; rdap.org dice da quando esiste il dominio. VirusTotal, Google Safe Browsing e URLhaus solo con una chiave."
+  ],
+  "After pasting, check after": [
+   "Dopo aver incollato, controlla dopo"
+  ],
+  "less than an hour ago": [
+   "meno di un'ora fa"
+  ],
+  "never": [
+   "mai"
+  ],
+  "{n} hour ago": [
+   "{n} ora fa",
+   "{n} ore fa"
+  ],
+  "{n} day ago": [
+   "{n} giorno fa",
+   "{n} giorni fa"
+  ],
+  "failed": [
+   "non riuscito"
+  ],
+  "Downloading the lists…": [
+   "Scarico gli elenchi…"
+  ],
+  "All updated.": [
+   "Tutti aggiornati."
+  ],
+  "{n} failed: the previous copy stays.": [
+   "{n} non riuscito: resta la copia di prima.",
+   "{n} non riusciti: resta la copia di prima."
+  ],
+  "Sandbox": [
+   "Sandbox"
+  ],
+  "Size of the screen (from the next opening)": [
+   "Grandezza dello schermo (dalla prossima apertura)"
+  ],
+  "Rebuild the sandbox by itself every {GIORNI_VECCHIA} days, to have an up-to-date browser": [
+   "Rifai la sandbox da sola ogni {GIORNI_VECCHIA} giorni, per avere il browser aggiornato"
+  ],
+  "↻ Rebuild now": [
+   "↻ Rifai adesso"
+  ],
+  "Version": [
+   "Versione"
+  ],
+  "Look for updates at every start (GitHub)": [
+   "Cerca aggiornamenti a ogni avvio (GitHub)"
+  ],
+  "↻ Look for updates now": [
+   "↻ Cerca aggiornamenti ora"
+  ],
+  "Built today.": [
+   "Costruita oggi."
+  ],
+  "Built {n} day ago.": [
+   "Costruita {n} giorno fa.",
+   "Costruita {n} giorni fa."
+  ],
+  "Not built yet.": [
+   "Non ancora costruita."
+  ],
+  "First destroy the open sandbox.": [
+   "Prima distruggi la sandbox aperta."
+  ],
+  "Rebuilding it from scratch: a few minutes…": [
+   "La rifaccio da capo: qualche minuto…"
+  ],
+  "Rebuilding the sandbox": [
+   "Rifaccio la sandbox"
+  ],
+  "Get new and corrected translations from GitHub": [
+   "Prendi da GitHub le traduzioni nuove e corrette"
+  ],
+  "Look for them now": [
+   "Cerca adesso"
+  ],
+  "Add a language": [
+   "Aggiungi una lingua"
+  ],
+  "New language:": [
+   "Lingua nuova:"
+  ],
+  "Translated by:": [
+   "Tradotta da:"
+  ],
+  "Forget the key": [
+   "Dimentica la chiave"
+  ],
+  "Get one": [
+   "Procurane una"
+  ],
+  "Your key:": [
+   "La tua chiave:"
+  ],
+  "Translate and add": [
+   "Traduci e aggiungi"
+  ],
+  "The texts of the app go to the service you choose, with your key: any cost is yours. The language stays on this computer.": [
+   "I testi dell'app vanno al servizio che scegli, con la tua chiave: gli eventuali costi sono tuoi. La lingua resta su questo computer."
+  ],
+  "Change the key…": [
+   "Cambia la chiave…"
+  ],
+  "Enter the key…": [
+   "Inserisci la chiave…"
+  ],
+  "%1 (texts in English: %2)": [
+   "%1 (testi in inglese: %2)"
+  ],
+  "Complete": [
+   "Completa"
+  ],
+  "Save to a file…": [
+   "Salva in un file…"
+  ],
+  "The key is not valid.": [
+   "La chiave non è valida."
+  ],
+  "The service is overloaded: try again in a while.": [
+   "Il servizio è sovraccarico: riprova tra un po'."
+  ],
+  "The credit is over.": [
+   "Il credito è finito."
+  ],
+  "The key is missing.": [
+   "Manca la chiave."
+  ],
+  "The limit of this key is reached: try again later.": [
+   "Questa chiave ha raggiunto il limite: riprova più tardi."
+  ],
+  "It did not work: try again, or with another service.": [
+   "Non ha funzionato: riprova, o prova con un altro servizio."
+  ],
+  "No answer: check the connection.": [
+   "Nessuna risposta: controlla la connessione."
+  ],
+  "Working…": [
+   "Al lavoro…"
+  ],
+  "Updated: %1": [
+   "Aggiornate: %1"
+  ],
+  "The translations are up to date.": [
+   "Le traduzioni sono aggiornate."
+  ],
+  "%1 added. Texts still in English: %2.": [
+   "%1 aggiunta. Testi ancora in inglese: %2."
+  ],
+  "%1 is ready: choose it above.": [
+   "%1 è pronta: sceglila qui sopra."
+  ],
+  "API key of %1:": [
+   "Chiave API di %1:"
+  ],
+  "Key saved in the keyring.": [
+   "Chiave salvata nel portachiavi."
+  ],
+  "There is no keyring: the key is in a file only you can read.": [
+   "Non c'è un portachiavi: la chiave è in un file che puoi leggere solo tu."
+  ],
+  "Where should the language be saved?": [
+   "Dove salvo la lingua?"
+  ],
+  "Language saved.": [
+   "Lingua salvata."
+  ],
+  "podman is missing (package “podman”): it is needed for the sandbox": [
+   "manca podman (pacchetto «podman»): serve per la sandbox"
+  ],
+  "the sandbox was not built:": [
+   "la sandbox non si è costruita:"
+  ],
+  "the safety filter of podman is missing (seccomp.json, package “containers-common”)": [
+   "manca il filtro di sicurezza di podman (seccomp.json, pacchetto «containers-common»)"
+  ],
+  "the sandbox did not start": [
+   "la sandbox non è partita"
+  ],
+  "✕ leave full screen (F11)": [
+   "✕ esci da schermo intero (F11)"
+  ],
+  "Red alert": [
+   "Allerta rossa"
+  ],
+  "Amber watch": [
+   "Ambra di guardia"
+  ],
+  "Purple magma": [
+   "Magma viola"
+  ],
+  "Classic neon": [
+   "Neon classico"
+  ]
+ }
+}

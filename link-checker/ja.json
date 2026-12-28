@@ -1,0 +1,1071 @@
+{
+ "language": "ja",
+ "revision": 2,
+ "texts": {
+  "Link Checker does not start: the Qt libraries for Python are missing ({e}). Install python-pyqt6.": [
+   "Link Checker を起動できません: Python 用の Qt ライブラリが見つかりません ({e})。python-pyqt6 をインストールしてください。"
+  ],
+  "the password must have at least {MIN_PASSWORD} characters": [
+   "パスワードは {MIN_PASSWORD} 文字以上である必要があります"
+  ],
+  "time's up: the key was not touched": [
+   "時間切れです: セキュリティキーがタッチされませんでした"
+  ],
+  "this key wants its PIN: write it and try again": [
+   "このキーには PIN が必要です: 入力してもう一度やり直してください"
+  ],
+  "wrong PIN (after too many attempts the key locks itself)": [
+   "間違った PIN です (試行回数が多すぎるとキーがロックされます)"
+  ],
+  "PIN locked: unplug the key and plug it in again, or it has to be reset": [
+   "PIN がロックされました: キーを一度抜いてからもう一度挿すか、リセットする必要があります"
+  ],
+  "this key is not among the registered ones": [
+   "このキーは登録されていません"
+  ],
+  "the key was not touched in time": [
+   "制限時間内にキーがタッチされませんでした"
+  ],
+  "no message": [
+   "メッセージはありません"
+  ],
+  "the key did not reply: {x}": [
+   "キーが応答しませんでした: {x}"
+  ],
+  "the reply of the key is not valid: {x}": [
+   "キーからの応答が無効です: {x}"
+  ],
+  "this key is not among the registered ones (no PIN was sent)": [
+   "このキーは登録されていません (PIN が送信されませんでした)"
+  ],
+  "the PIN of the key is needed too": [
+   "キーの PIN も必要です"
+  ],
+  "the signature of the key is not valid": [
+   "キーの署名が無効です"
+  ],
+  "the settings cannot be read ({e}).\nFix or delete the file:\n{f}": [
+   "設定を読み込めません ({e})。\n次のファイルを修正または削除してください:\n{f}"
+  ],
+  "Gemini (AI)": [
+   "Gemini (AI)"
+  ],
+  "port {porta} not allowed": [
+   "ポート {porta} は許可されていません"
+  ],
+  "the site does not exist (unknown name)": [
+   "サイトが存在しません (未知の名前)"
+  ],
+  "address of the home network: blocked": [
+   "ホームネットワークのアドレス: ブロックされました"
+  ],
+  "HaGeZi fake shops": [
+   "HaGeZi 偽ショップ"
+  ],
+  "List of short links": [
+   "短縮リンクの一覧"
+  ],
+  "list too big": [
+   "一覧が大きすぎます"
+  ],
+  "list empty or unreadable": [
+   "一覧が空であるか、読み込めません"
+  ],
+  "this address is in the list": [
+   "このアドレスは一覧に含まれています"
+  ],
+  "the site {host} is in the list": [
+   "サイト {host} は一覧に含まれています"
+  ],
+  "unexpected DNS reply": [
+   "予期しない DNS 応答です"
+  ],
+  "its safety filter blocks {host}": [
+   "安全フィルターが {host} をブロックします"
+  ],
+  "{x}: key refused or quota used up ({code})": [
+   "{x}: キーが拒否されたか、割当量を超過しました ({code})"
+  ],
+  "key not valid": [
+   "無効なキーです"
+  ],
+  "key refused or service not enabled": [
+   "キーが拒否されたか、サービスが有効になっていません"
+  ],
+  "error {code}": [
+   "エラー {code}"
+  ],
+  "quota used up for now": [
+   "現在の割当量が上限に達しました"
+  ],
+  "service not reachable ({e})": [
+   "サービスに接続できません ({e})"
+  ],
+  "an email address": [
+   "メールアドレス"
+  ],
+  "a phone number": [
+   "電話番号"
+  ],
+  "a personal code": [
+   "個人コード"
+  ],
+  "a long code, maybe personal": [
+   "長いコード (個人的なものの可能性があります)"
+  ],
+  "urlscan.io: unexpected reply": [
+   "urlscan.io: 予期しない応答です"
+  ],
+  "urlscan.io did not accept the link: {x}": [
+   "urlscan.io がリンクを受け付けませんでした: {x}"
+  ],
+  "a key of urlscan.io is needed (free): Settings → AI and keys": [
+   "urlscan.io のキー (無料) が必要です: [設定] → [AI とキー]"
+  ],
+  "urlscan.io is opening the page…": [
+   "urlscan.io がページを開いています…"
+  ],
+  "urlscan.io did not finish in time: try again in a while": [
+   "urlscan.io が時間内に完了しませんでした: しばらくしてからもう一度やり直してください"
+  ],
+  "photo not available": [
+   "写真を利用できません"
+  ],
+  "lists not downloaded yet": [
+   "一覧がまだダウンロードされていません"
+  ],
+  "{x}: no reply": [
+   "{x}: 応答がありません"
+  ],
+  "SILLY BUT SAFE LINK": [
+   "少し変ですが安全なリンク"
+  ],
+  "SPAM / CLICKBAIT": [
+   "スパム / クリックベイト"
+  ],
+  "DOUBTFUL: DON'T TRUST IT": [
+   "不審: 信用しないでください"
+  ],
+  "SUSPECTED SCAM": [
+   "詐欺の疑い"
+  ],
+  "SUSPECTED PHISHING": [
+   "フィッシングの疑い"
+  ],
+  "SUSPECTED VIRUS": [
+   "ウイルスの疑い"
+  ],
+  "reported by {chi}": [
+   "{chi} による報告"
+  ],
+  "it tried to download “{x}”": [
+   "「{x}」のダウンロードを試みました"
+  ],
+  "the invitation to the Telegram bot “{bot}” hides behind {n} short link": [
+   "Telegram ボット「{bot}」への招待が {n} 個の短縮リンクの背後に隠されています"
+  ],
+  "the page did not open: nobody can say that it is safe": [
+   "ページが開かなかったため、安全であると断言できません"
+  ],
+  "the page could not be read": [
+   "ページを読み込めませんでした"
+  ],
+  "one antivirus reports it": [
+   "1件のアンチウイルスが検出しました"
+  ],
+  "the domain was born {n} day ago": [
+   "ドメインは {n} 日前に作成されました"
+  ],
+  "the command {x} is missing": [
+   "コマンド {x} が見つかりません"
+  ],
+  "GitHub did not reply in time": [
+   "GitHub から時間内に応答がありませんでした"
+  ],
+  "GitHub is not reachable or access denied:": [
+   "GitHub に接続できないか、アクセスが拒否されました:"
+  ],
+  "the releases of {REPO_ORG} cannot be read (you need the invitation and “gh auth login”)": [
+   "{REPO_ORG} のリリースを読み込めません (招待と「gh auth login」が必要です)"
+  ],
+  "the update failed:": [
+   "アップデートに失敗しました:"
+  ],
+  "Close": [
+   "閉じる"
+  ],
+  "Maximize / restore": [
+   "最大化 / 元に戻す"
+  ],
+  "Minimize": [
+   "最小化"
+  ],
+  "Paste a link to begin": [
+   "リンクをここに貼り付けて開始します"
+  ],
+  "WAITING": [
+   "待機中"
+  ],
+  "Link Checker · authorization": [
+   "Link Checker · 認証"
+  ],
+  "Authorization": [
+   "認証"
+  ],
+  "Password": [
+   "パスワード"
+  ],
+  "Unlock": [
+   "ロック解除"
+  ],
+  "Security key": [
+   "セキュリティキー"
+  ],
+  "PIN of the key": [
+   "キーの PIN"
+  ],
+  "Press the name of your key, then touch it when it blinks.": [
+   "お使いのキーの名前を押して、点滅したらタッチしてください。"
+  ],
+  "↻ Look for the keys": [
+   "↻ キーを検索"
+  ],
+  "Cancel": [
+   "キャンセル"
+  ],
+  "No key plugged in.": [
+   "キーが接続されていません。"
+  ],
+  "Wrong password.": [
+   "パスワードが間違っています。"
+  ],
+  "Touch the security key (it is blinking)…": [
+   "セキュリティキーをタッチしてください (点滅しています)…"
+  ],
+  "⚙ Settings": [
+   "⚙ 設定"
+  ],
+  "Paste here the link, or the whole message you received": [
+   "リンク、または受信したメッセージ全体をここに貼り付けてください"
+  ],
+  "Opens the link in the sandbox (Enter)": [
+   "サンドボックスでリンクを開きます (Enter)"
+  ],
+  "1 · Without opening it": [
+   "1 · 開かずに確認"
+  ],
+  "2 · In the sandbox": [
+   "2 · サンドボックスで開く"
+  ],
+  "See on unshorten.it ↗": [
+   "unshorten.it で表示 ↗"
+  ],
+  "Opens in your browser the page that explains where the link leads, not the link": [
+   "リンクそのものではなく、リンクの移動先を説明するページをブラウザーで開きます"
+  ],
+  "1 · Where it leads": [
+   "1 · リンクの移動先"
+  ],
+  "Check on VirusTotal ↗": [
+   "VirusTotal で確認 ↗"
+  ],
+  "Opens the VirusTotal report in your browser. If nobody has ever checked the link, VirusTotal analyzes it and the report is public": [
+   "VirusTotal のレポートをブラウザーで開きます。誰もこのリンクを確認したことがない場合、VirusTotal が分析し、レポートは公開されます"
+  ],
+  "2 · Antivirus and archives": [
+   "2 · アンチウイルスとアーカイブ"
+  ],
+  "Take a photo now": [
+   "今すぐ撮影"
+  ],
+  "urlscan.io opens the link in your place and takes a photo of it. The scan is never public": [
+   "urlscan.io があなたの代わりにリンクを開き、その写真を撮影します。スキャン結果が公開されることはありません"
+  ],
+  "See on urlscan.io ↗": [
+   "urlscan.io で表示 ↗"
+  ],
+  "3 · What it looks like (urlscan.io)": [
+   "3 · ページの外観 (urlscan.io)"
+  ],
+  "Previous page": [
+   "前のページ"
+  ],
+  "Reload the page": [
+   "ページを再読み込み"
+  ],
+  "F11 to enter and leave": [
+   "F11 キーで全画面表示の切り替え"
+  ],
+  "⛶ Full screen": [
+   "⛶ 全画面"
+  ],
+  "Closes the isolated browser and deletes everything it contained": [
+   "隔離されたブラウザーを閉じ、含まれていたすべてのデータを削除します"
+  ],
+  "Destroy sandbox": [
+   "サンドボックスを破棄"
+  ],
+  "Archives": [
+   "アーカイブ"
+  ],
+  "Network": [
+   "ネットワーク"
+  ],
+  "Why": [
+   "理由"
+  ],
+  "Ask Gemini again": [
+   "Gemini にもう一度確認する"
+  ],
+  "Judges the page you see now in the sandbox": [
+   "今サンドボックスに表示されているページを判定します"
+  ],
+  "The photo of the page, taken by urlscan.io, appears here: the site is not opened from your PC.": [
+   "urlscan.io が撮影したページの写真はここに表示されます。お使いの PC からサイトが直接開かれることはありません。"
+  ],
+  "See on bit.ly (+) ↗": [
+   "bit.ly (+) で表示 ↗"
+  ],
+  "I see no link here.": [
+   "ここにリンクが見つかりません。"
+  ],
+  "Found: {x}": [
+   "見つかりました: {x}"
+  ],
+  "Checking where it leads and whether it is already reported…": [
+   "移動先と既知の報告を確認しています…"
+  ],
+  "CHECKING…": [
+   "確認中…"
+  ],
+  "Searching the safety archives, without opening it": [
+   "開かずにセキュリティアーカイブを検索しています"
+  ],
+  "Check failed: {e}": [
+   "確認に失敗しました: {e}"
+  ],
+  "NOT CHECKED": [
+   "未確認"
+  ],
+  "The archives did not reply: try again": [
+   "アーカイブからの応答がありません: もう一度やり直してください"
+  ],
+  "Arrives here": [
+   "ここに到着します"
+  ],
+  "Goes through ({i})": [
+   "経由地 ({i})"
+  ],
+  "Link received": [
+   "リンクを受信しました"
+  ],
+  "The short link does not say where it leads: only the sandbox finds out.": [
+   "短縮リンクの移動先は不明です。サンドボックスでのみ判明します。"
+  ],
+  "It is not a short link: it is already the real address. It can still lead elsewhere.": [
+   "短縮リンクではなく、すでに実際の住所です。それでも別の場所に誘導される可能性があります。"
+  ],
+  "{n} year": [
+   "{n} 年"
+  ],
+  "{n} day": [
+   "{n} 日"
+  ],
+  "Age of the domain: {quanto}.": [
+   "ドメインの経過期間: {quanto}。"
+  ],
+  "Careful: the link seems to contain {d}.": [
+   "注意: リンクに {d} が含まれているようです。"
+  ],
+  "REPORTED by: {chi}.": [
+   "報告者: {chi}。"
+  ],
+  "This link is already reported as dangerous.": [
+   "このリンクはすでに危険なサイトとして報告されています。"
+  ],
+  "Already reported by {chi}": [
+   "{chi} によってすでに報告されています"
+  ],
+  "The archives did not reply.": [
+   "アーカイブから応答がありませんでした。"
+  ],
+  "No archive replied: check the network.": [
+   "どのアーカイブからも応答がありません: ネットワークを確認してください。"
+  ],
+  "No archive replied": [
+   "アーカイブからの応答がありません"
+  ],
+  "VirusTotal checks by itself only if you add the key; meanwhile there is the button.": [
+   "VirusTotalはキーを追加した場合のみ自動で確認しますが、ボタンからも確認できます。"
+  ],
+  "No reports in {n} archive. It does not mean that it is safe: new sites are not there yet.": [
+   "{n} 件のアーカイブに報告はありません。安全であるとは限りません: 新しいサイトはまだ登録されていない場合があります。"
+  ],
+  "No reports. Press CHECK to open it in the sandbox.": [
+   "報告はありません。CHECKを押してサンドボックスで開いてください。"
+  ],
+  "NO REPORTS": [
+   "報告はありません"
+  ],
+  "{n} archive checked. Press CHECK to see it in the sandbox": [
+   "{n} 件のアーカイブを確認しました。CHECKを押してサンドボックスで確認してください"
+  ],
+  "No reports.": [
+   "報告はありません。"
+  ],
+  "Consulted: {x}": [
+   "参照先: {x}"
+  ],
+  "none": [
+   "なし"
+  ],
+  "Looking for a photo already taken by urlscan.io…": [
+   "urlscan.ioがすでに撮影した写真を探しています…"
+  ],
+  "Nobody has taken a photo of this page yet.": [
+   "このページの写真をまだ誰も撮影していません。"
+  ],
+  "Photo not available ({e}).": [
+   "写真を利用できません ({e})。"
+  ],
+  "“Take a photo now” has urlscan.io open it (the scan is not public).": [
+   "「今すぐ写真を撮る」を選ぶとurlscan.ioでページが開きます（スキャンは公開されません）。"
+  ],
+  "“Take a photo now” needs a free key of urlscan.io, in Settings → AI and keys.": [
+   "「今すぐ写真を撮る」には、設定の「AIとキー」でurlscan.ioの無料キーが必要です。"
+  ],
+  "Not exactly this page but another one of the same site, photographed now.": [
+   "このページではありませんが、同じサイトの別のページが今撮影されました。"
+  ],
+  "This page, photographed now.": [
+   "このページ（今撮影されました）。"
+  ],
+  "This page, photographed on {giorno}.": [
+   "このページ（{giorno}に撮影されました）。"
+  ],
+  "Not exactly this page but another one of the same site, photographed on {giorno}.": [
+   "このページではありませんが、同じサイトの別のページが{giorno}に撮影されました。"
+  ],
+  "urlscan.io judges it DANGEROUS.": [
+   "urlscan.ioはこのページを「危険」と判定しています。"
+  ],
+  "judged dangerous": [
+   "危険と判定されました"
+  ],
+  "Asking urlscan.io to open the page (about half a minute)…": [
+   "urlscan.ioにページを開くよう要求しています（30秒ほどかかります）…"
+  ],
+  "Paste a link first.": [
+   "先にリンクを貼り付けてください。"
+  ],
+  "The sandbox is being prepared: try again in a while.": [
+   "サンドボックスを準備中です: しばらくしてからもう一度お試しください。"
+  ],
+  "This link is reported as dangerous by {chi}. To open it anyway in the sandbox your authorization is needed.": [
+   "このリンクは {chi} によって危険なサイトとして報告されています。サンドボックスで無理に開くには、あなたの許可が必要です。"
+  ],
+  "Not opened: authorization canceled.": [
+   "開きませんでした: 許可がキャンセルされました。"
+  ],
+  "Reported link": [
+   "報告されたリンク"
+  ],
+  "This link is reported as dangerous by {chi}.\n\nOpen it anyway in the sandbox?": [
+   "このリンクは {chi} によって危険なサイトとして報告されています。\n\nそれでもサンドボックスで開きますか？"
+  ],
+  "Open in the sandbox": [
+   "サンドボックスで開く"
+  ],
+  "Not opened.": [
+   "開きませんでした。"
+  ],
+  "Starting the sandbox…": [
+   "サンドボックスを起動中…"
+  ],
+  "OPENING…": [
+   "開いています…"
+  ],
+  "The link opens in the isolated browser": [
+   "リンクを隔離されたブラウザで開いています"
+  ],
+  "Sandbox started. Mouse and keyboard work in the screen area.": [
+   "サンドボックスが起動しました。画面のエリア内でマウスとキーボードが使えます。"
+  ],
+  "The site tried to download “{x}”: it stays in the sandbox.": [
+   "サイトが「{x}」のダウンロードを試みました: ファイルはサンドボックス内に留まります。"
+  ],
+  "The sandbox had a problem.": [
+   "サンドボックスで問題が発生しました。"
+  ],
+  "NOT OPENED": [
+   "開きませんでした"
+  ],
+  "The sandbox did not start": [
+   "サンドボックスが起動しませんでした"
+  ],
+  "The browser in the sandbox closed.": [
+   "サンドボックス内のブラウザが閉じました。"
+  ],
+  "Path": [
+   "パス"
+  ],
+  "It tried to reach your home network (blocked)": [
+   "ホームネットワークへのアクセスが試行されました（ブロック済み）"
+  ],
+  "Sites contacted: {n}": [
+   "接続されたサイト: {n}"
+  ],
+  "EXAMINING…": [
+   "確認中…"
+  ],
+  "Gemini is looking at the page": [
+   "Geminiがページを確認しています"
+  ],
+  "NOT JUDGED": [
+   "未判定"
+  ],
+  "page not opened": [
+   "ページが開きませんでした"
+  ],
+  "Gemini was more optimistic, but the fixed rules of the app count more.": [
+   "Geminiの判定はより楽観的でしたが、アプリの固定ルールが優先されます。"
+  ],
+  "Without the opinion of the AI: {errore}": [
+   "AIの意見なし: {errore}"
+  ],
+  "It holds for what was seen now, it is not a guarantee. Do not give passwords or card details anyway.": [
+   "今回の結果は今見えているものに基づくものであり、安全を保証するものではありません。いずれにせよパスワードやカード情報を入力しないでください。"
+  ],
+  "Examination finished.": [
+   "確認が完了しました。"
+  ],
+  "Sandbox destroyed: nothing is left.": [
+   "サンドボックスを破棄しました: 何も残りません。"
+  ],
+  "Sandbox destroyed: page, cookies and downloaded files are gone.": [
+   "サンドボックスを破棄しました: ページ、Cookie、ダウンロードしたファイルはすべて消去されました。"
+  ],
+  "Here you will see the page opened in the isolated browser.\nMouse and keyboard work; F11 for full screen.": [
+   "ここに隔離されたブラウザで開いたページが表示されます。\nマウスとキーボードが使えます。F11キーで全画面表示になります。"
+  ],
+  "Preparing the sandbox for the first time (a few minutes, about 1 GB)": [
+   "はじめてサンドボックスを準備しています（数分かかります、約1 GB）"
+  ],
+  "Updating the browser of the sandbox": [
+   "サンドボックスのブラウザを更新中"
+  ],
+  "The sandbox is ready.": [
+   "サンドボックスの準備ができました。"
+  ],
+  "The sandbox was not built.": [
+   "サンドボックスの構築に失敗しました。"
+  ],
+  "Link Checker {VERSIONE} is up to date.": [
+   "Link Checker {VERSIONE} は最新です。"
+  ],
+  "Updates": [
+   "アップデート"
+  ],
+  "Link Checker {ultima} is available (here: {VERSIONE}).": [
+   "Link Checker {ultima} が利用可能です（現在のバージョン: {VERSIONE}）。"
+  ],
+  "New version": [
+   "新しいバージョン"
+  ],
+  "Update": [
+   "アップデート"
+  ],
+  "Updating…": [
+   "アップデート中…"
+  ],
+  "Done. Close and reopen Link Checker to use the new version.": [
+   "完了しました。Link Checkerを一度閉じてから再度開くと、新しいバージョンを使用できます。"
+  ],
+  "Link Checker is protected: your authorization is needed to open it.": [
+   "Link Checkerは保護されています: 開くにはあなたの許可が必要です。"
+  ],
+  "no Gemini key": [
+   "Geminiキーがありません"
+  ],
+  "Gemini is not reachable: {e}": [
+   "Geminiに接続できません: {e}"
+  ],
+  "no Gemini key: add it in Settings → AI and keys": [
+   "Geminiキーがありません: 「設定」→「AIとキー」から追加してください"
+  ],
+  "key": [
+   "キー"
+  ],
+  "reply not valid ({name})": [
+   "無効な応答 ({name})"
+  ],
+  "Gemini did not reply. {ultimo}": [
+   "Geminiからの応答がありません。{ultimo}"
+  ],
+  "Accent": [
+   "アクセント"
+  ],
+  "Background": [
+   "背景"
+  ],
+  "Borders": [
+   "境界線"
+  ],
+  "Fields": [
+   "入力欄"
+  ],
+  "Panels": [
+   "パネル"
+  ],
+  "Primary": [
+   "プライマリ"
+  ],
+  "Buttons": [
+   "ボタン"
+  ],
+  "Danger": [
+   "危険"
+  ],
+  "Doubtful": [
+   "要注意"
+  ],
+  "Faint text": [
+   "薄いテキスト"
+  ],
+  "Safe": [
+   "安全"
+  ],
+  "Text": [
+   "テキスト"
+  ],
+  "Text on the primary color": [
+   "プライマリカラー上のテキスト"
+  ],
+  "Add a key": [
+   "キーを追加"
+  ],
+  "Name to recognize it (optional)": [
+   "識別用の名前（任意）"
+  ],
+  "Paste the key here": [
+   "ここにキーを貼り付け"
+  ],
+  "Service": [
+   "サービス"
+  ],
+  "Where to create it ↗": [
+   "取得先 ↗"
+  ],
+  "Add": [
+   "追加"
+  ],
+  "Link Checker · settings": [
+   "Link Checker · 設定"
+  ],
+  "AI and keys": [
+   "AIとキー"
+  ],
+  "Appearance": [
+   "外観"
+  ],
+  "Protection": [
+   "保護"
+  ],
+  "Sandbox and version": [
+   "サンドボックスとバージョン"
+  ],
+  "Color theme": [
+   "カラーテーマ"
+  ],
+  "+ New theme from this one": [
+   "+ このテーマを元に新しいテーマを作成"
+  ],
+  "Folder of the themes": [
+   "テーマのフォルダ"
+  ],
+  "The colors of a theme of yours are changed by pressing the small squares. Those of the app cannot be changed: create a new one.": [
+   "自作テーマの色は小さな四角形をクリックして変更できます。アプリのテーマの色は変更できません。新しく作成してください。"
+  ],
+  "Window": [
+   "ウィンドウ"
+  ],
+  "Size of the text": [
+   "文字の大きさ"
+  ],
+  "Use the title bar of the system (from the next start)": [
+   "システムのタイトルバーを使用する（次回起動時から有効）"
+  ],
+  "Language": [
+   "言語"
+  ],
+  "More languages…": [
+   "その他の言語…"
+  ],
+  "Add a language with your own AI key, and look for corrected translations": [
+   "自分のAIキーを使用して言語を追加し、修正された翻訳を探す"
+  ],
+  "Valid from the next time you open the app.": [
+   "アプリを次に開いたときから有効になります。"
+  ],
+  "Language of the system": [
+   "システムの言語"
+  ],
+  "Languages": [
+   "言語"
+  ],
+  "Name of the theme:": [
+   "テーマの名前:"
+  ],
+  "New theme": [
+   "新しいテーマ"
+  ],
+  "Keys of the services": [
+   "サービスのキー"
+  ],
+  "You can add more than one per service: they are used from top to bottom, and when one is used up the next one takes over. At least one Gemini key is needed; the others add checks and are optional.": [
+   "サービスごとに複数のキーを追加できます。上から順に使用され、使い切ると次のキーに切り替わります。Geminiキーは最低1つ必要です。その他のキーは追加の確認用であり任意です。"
+  ],
+  "Key": [
+   "キー"
+  ],
+  "Name": [
+   "名前"
+  ],
+  "+ Add": [
+   "+ 追加"
+  ],
+  "Use it earlier": [
+   "優先して使用"
+  ],
+  "Remove": [
+   "削除"
+  ],
+  "Try": [
+   "テスト"
+  ],
+  "Use it later": [
+   "後で使用"
+  ],
+  "Gemini model": [
+   "Geminiモデル"
+  ],
+  "↻ Full list": [
+   "↻ すべての一覧"
+  ],
+  "Asking Gemini for the list of the models…": [
+   "Geminiにモデルの一覧を問い合わせています…"
+  ],
+  "{n} model available.": [
+   "{n} 個のモデルを利用できます。"
+  ],
+  "Saved in the keyring of the system.": [
+   "システムのキーリングに保存されました。"
+  ],
+  "Keyring not available: saved in a file that only your user can read.": [
+   "キーリングを利用できません: あなたのユーザーのみが読み取れるファイルに保存されました。"
+  ],
+  "This key is already there.": [
+   "このキーはすでに登録されています。"
+  ],
+  "Remove key": [
+   "キーを削除"
+  ],
+  "Remove “{x}” from Link Checker?": [
+   "Link Checker から「{x}」を削除しますか？"
+  ],
+  "Key removed.": [
+   "キーを削除しました。"
+  ],
+  "Trying “{x}”…": [
+   "「{x}」を試しています…"
+  ],
+  "“{x}” does not work: {e}": [
+   "「{x}」が機能しません: {e}"
+  ],
+  "“{x}” works.": [
+   "「{x}」は正常に機能しています。"
+  ],
+  "When to ask for the authorization": [
+   "認証を要求するタイミング"
+  ],
+  "To open Link Checker": [
+   "Link Checker を開くとき"
+  ],
+  "To open a link already reported as dangerous": [
+   "危険性があるとすでに報告されているリンクを開くとき"
+  ],
+  "With the security key ask for the PIN too, not only the touch": [
+   "セキュリティキーを使用する際、タッチだけでなく PIN も要求する"
+  ],
+  "Set password": [
+   "パスワードを設定"
+  ],
+  "Remove password": [
+   "パスワードを削除"
+  ],
+  "Security keys (YubiKey, Token2…)": [
+   "セキュリティキー (YubiKey、Token2 など)"
+  ],
+  "+ Register a key": [
+   "+ キーを登録"
+  ],
+  "One of the two is enough, password or registered key. It is there against starts by mistake: it does not encrypt the data, and whoever has access to your files can remove it. If you lose password and keys, delete ~/.config/link-checker/impostazioni.json.": [
+   "パスワードまたは登録済みキーのどちらか一方があれば十分です。これはうっかり起動してしまうのを防ぐためのものであり、データを暗号化するわけではありません。ファイルにアクセスできる人は誰でもこれを解除できます。パスワードとキーを紛失した場合は、~/.config/link-checker/impostazioni.json を削除してください。"
+  ],
+  "To change the protection your authorization is needed.": [
+   "保護設定を変更するには、ご本人の認証が必要です。"
+  ],
+  "No password": [
+   "パスワードなし"
+  ],
+  "Password set": [
+   "パスワード設定済み"
+  ],
+  "Change password": [
+   "パスワードを変更"
+  ],
+  "Protection off: set a password or register a key.": [
+   "保護が無効です: パスワードを設定するか、キーを登録してください。"
+  ],
+  "Neither of the two boxes is ticked: the authorization is never asked for.": [
+   "両方のボックスがオフになっています: 認証は一切求められません。"
+  ],
+  "New password (at least {MIN_PASSWORD} characters):": [
+   "新しいパスワード ({MIN_PASSWORD} 文字以上):"
+  ],
+  "Write it again:": [
+   "もう一度入力してください:"
+  ],
+  "The two passwords are different.": [
+   "入力された 2 つのパスワードが一致しません。"
+  ],
+  "The tools of libfido2 are missing (package “libfido2” or “fido2-tools”).": [
+   "libfido2 のツールが見つかりません（「libfido2」または「fido2-tools」パッケージが必要です）。"
+  ],
+  "No key plugged in: plug it in and try again.": [
+   "キーが接続されていません: 接続してもう一度やり直してください。"
+  ],
+  "Register a key": [
+   "キーを登録"
+  ],
+  "Write the PIN if the key has one, then press its name and touch it when it blinks.": [
+   "キーに PIN がある場合は入力し、名前を押してから、点滅したらキーに触れてください。"
+  ],
+  "PIN of the key (empty if it has none)": [
+   "キーの PIN (設定していない場合は空欄)"
+  ],
+  "Name to give it, for example “YubiKey of the key ring”": [
+   "キーに付ける名前（例：「キーホルダーの YubiKey」）"
+  ],
+  "Lists downloaded to the PC": [
+   "PC にダウンロードされたリスト"
+  ],
+  "The search happens here, without sending the link to anyone. They update by themselves.": [
+   "検索はここでローカルに行われ、誰にもリンクは送信されません。リストは自動的に更新されます。"
+  ],
+  "List": [
+   "リスト"
+  ],
+  "Updated": [
+   "更新日時"
+  ],
+  "↻ Update now": [
+   "↻ 今すぐ更新"
+  ],
+  "Consulted online at every check": [
+   "確認の都度オンラインで照会される項目"
+  ],
+  "Safety filters: {filtri} (they receive only the name of the site). urlscan.io tells whether the page was already photographed; rdap.org tells since when the domain exists. VirusTotal, Google Safe Browsing and URLhaus only with a key.": [
+   "安全性フィルター: {filtri} (サイト名のみが送信されます)。urlscan.io はページがすでに撮影されているかを確認し、rdap.org はドメインの作成日を伝えます。VirusTotal、Google Safe Browsing、URLhaus はキーを使用する場合のみ機能します。"
+  ],
+  "After pasting, check after": [
+   "貼り付け後、次の時間が経過した後に確認:"
+  ],
+  "less than an hour ago": [
+   "1 時間以内"
+  ],
+  "never": [
+   "確認しない"
+  ],
+  "{n} hour ago": [
+   "{n} 時間前"
+  ],
+  "{n} day ago": [
+   "{n} 日前"
+  ],
+  "failed": [
+   "失敗"
+  ],
+  "Downloading the lists…": [
+   "リストをダウンロード中…"
+  ],
+  "All updated.": [
+   "すべて更新されました。"
+  ],
+  "{n} failed: the previous copy stays.": [
+   "{n} 件失敗しました: 以前のコピーが保持されます。"
+  ],
+  "Sandbox": [
+   "サンドボックス"
+  ],
+  "Size of the screen (from the next opening)": [
+   "画面サイズ (次回の起動時から適用)"
+  ],
+  "Rebuild the sandbox by itself every {GIORNI_VECCHIA} days, to have an up-to-date browser": [
+   "ブラウザを常に最新の状態に保つため、{GIORNI_VECCHIA} 日ごとにサンドボックスを自動的に再構築する"
+  ],
+  "↻ Rebuild now": [
+   "↻ 今すぐ再構築"
+  ],
+  "Version": [
+   "バージョン"
+  ],
+  "Look for updates at every start (GitHub)": [
+   "起動時に毎回アップデートを確認する (GitHub)"
+  ],
+  "↻ Look for updates now": [
+   "↻ 今すぐアップデートを確認"
+  ],
+  "Built today.": [
+   "今日ビルドされました。"
+  ],
+  "Built {n} day ago.": [
+   "{n} 日前にビルドされました。"
+  ],
+  "Not built yet.": [
+   "まだビルドされていません。"
+  ],
+  "First destroy the open sandbox.": [
+   "まず開いているサンドボックスを破棄してください。"
+  ],
+  "Rebuilding it from scratch: a few minutes…": [
+   "最初から再構築しています。数分かかります…"
+  ],
+  "Rebuilding the sandbox": [
+   "サンドボックスを再構築中"
+  ],
+  "Get new and corrected translations from GitHub": [
+   "GitHubから新しい修正された翻訳を取得する"
+  ],
+  "Look for them now": [
+   "今すぐ確認する"
+  ],
+  "Add a language": [
+   "言語を追加"
+  ],
+  "New language:": [
+   "新しい言語:"
+  ],
+  "Translated by:": [
+   "翻訳者:"
+  ],
+  "Forget the key": [
+   "キーを忘れる"
+  ],
+  "Get one": [
+   "取得する"
+  ],
+  "Your key:": [
+   "あなたのキー:"
+  ],
+  "Translate and add": [
+   "翻訳して追加"
+  ],
+  "The texts of the app go to the service you choose, with your key: any cost is yours. The language stays on this computer.": [
+   "アプリのテキストは、お使いのキーを使用して選択したサービスに送信されます。費用は自己負担となります。言語はこのコンピューター上に保持されます。"
+  ],
+  "Change the key…": [
+   "キーを変更…"
+  ],
+  "Enter the key…": [
+   "キーを入力…"
+  ],
+  "%1 (texts in English: %2)": [
+   "%1 (英語テキスト: %2)"
+  ],
+  "Complete": [
+   "残りを翻訳"
+  ],
+  "Save to a file…": [
+   "ファイルに保存…"
+  ],
+  "The key is not valid.": [
+   "キーが無効です。"
+  ],
+  "The service is overloaded: try again in a while.": [
+   "サービスが混雑しています。しばらくしてからもう一度お試しください。"
+  ],
+  "The credit is over.": [
+   "クレジットが終了しました。"
+  ],
+  "The key is missing.": [
+   "キーがありません。"
+  ],
+  "The limit of this key is reached: try again later.": [
+   "このキーの制限に達しました。後で再度お試しください。"
+  ],
+  "It did not work: try again, or with another service.": [
+   "機能しませんでした。もう一度試すか、別のサービスを使用してください。"
+  ],
+  "No answer: check the connection.": [
+   "応答がありません。接続を確認してください。"
+  ],
+  "Working…": [
+   "処理中…"
+  ],
+  "Updated: %1": [
+   "更新日: %1"
+  ],
+  "The translations are up to date.": [
+   "翻訳は最新の状態です。"
+  ],
+  "%1 added. Texts still in English: %2.": [
+   "%1 が追加されました。まだ英語のテキスト: %2。"
+  ],
+  "%1 is ready: choose it above.": [
+   "%1 の準備ができました: 上から選択してください。"
+  ],
+  "API key of %1:": [
+   "%1 のAPIキー:"
+  ],
+  "Key saved in the keyring.": [
+   "キーがキーリングに保存されました。"
+  ],
+  "There is no keyring: the key is in a file only you can read.": [
+   "キーリングがありません。キーはあなただけが読み取れるファイルに保存されます。"
+  ],
+  "Where should the language be saved?": [
+   "言語をどこに保存しますか？"
+  ],
+  "Language saved.": [
+   "言語が保存されました。"
+  ],
+  "podman is missing (package “podman”): it is needed for the sandbox": [
+   "podman が見つかりません (「podman」パッケージ): サンドボックスに必要です"
+  ],
+  "the sandbox was not built:": [
+   "サンドボックスがビルドされませんでした:"
+  ],
+  "the safety filter of podman is missing (seccomp.json, package “containers-common”)": [
+   "podman の安全性フィルターが不足しています (seccomp.json、パッケージ「containers-common」)"
+  ],
+  "the sandbox did not start": [
+   "サンドボックスが起動しませんでした"
+  ],
+  "✕ leave full screen (F11)": [
+   "✕ フルスクリーンを終了 (F11)"
+  ],
+  "Red alert": [
+   "レッドアラート"
+  ],
+  "Amber watch": [
+   "アンバーウォッチ"
+  ],
+  "Purple magma": [
+   "パープルマグマ"
+  ],
+  "Classic neon": [
+   "クラシックネオン"
+  ]
+ }
+}

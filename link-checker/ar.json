@@ -1,0 +1,1126 @@
+{
+ "language": "ar",
+ "revision": 2,
+ "texts": {
+  "Link Checker does not start: the Qt libraries for Python are missing ({e}). Install python-pyqt6.": [
+   "لا يبدأ Link Checker: مكتبات Qt الخاصة بـ Python مفقودة ({e}). تثبيت python-pyqt6."
+  ],
+  "the password must have at least {MIN_PASSWORD} characters": [
+   "يجب أن تتكون كلمة المرور من {MIN_PASSWORD} أحرف على الأقل"
+  ],
+  "time's up: the key was not touched": [
+   "انتهى الوقت: لم يتم لمس المفتاح"
+  ],
+  "this key wants its PIN: write it and try again": [
+   "هذا المفتاح يحتاج إلى رقم PIN الخاص به: اكتبه وحاول مرة أخرى"
+  ],
+  "wrong PIN (after too many attempts the key locks itself)": [
+   "رقم PIN خاطئ (بعد محاولات كثيرة يتم قفل المفتاح تلقائيًا)"
+  ],
+  "PIN locked: unplug the key and plug it in again, or it has to be reset": [
+   "تم قفل رقم PIN: افصل المفتاح وأوصله مرة أخرى، أو يجب إعادة تعيينه"
+  ],
+  "this key is not among the registered ones": [
+   "هذا المفتاح ليس من بين المفاتيح المسجلة"
+  ],
+  "the key was not touched in time": [
+   "لم يتم لمس المفتاح في الوقت المناسب"
+  ],
+  "no message": [
+   "لا توجد رسالة"
+  ],
+  "the key did not reply: {x}": [
+   "لم يستجب المفتاح: {x}"
+  ],
+  "the reply of the key is not valid: {x}": [
+   "رد المفتاح غير صالح: {x}"
+  ],
+  "this key is not among the registered ones (no PIN was sent)": [
+   "هذا المفتاح ليس من بين المفاتيح المسجلة (لم يتم إرسال رقم PIN)"
+  ],
+  "the PIN of the key is needed too": [
+   "مطلوب أيضًا رقم PIN الخاص بالمفتاح"
+  ],
+  "the signature of the key is not valid": [
+   "توقيع المفتاح غير صالح"
+  ],
+  "the settings cannot be read ({e}).\nFix or delete the file:\n{f}": [
+   "تعذر قراءة الإعدادات ({e}).\nأصلح الملف أو احذفه:\n{f}"
+  ],
+  "Gemini (AI)": [
+   "Gemini (الذكاء الاصطناعي)"
+  ],
+  "port {porta} not allowed": [
+   "المنفذ {porta} غير مسموح به"
+  ],
+  "the site does not exist (unknown name)": [
+   "الموقع غير موجود (اسم غير معروف)"
+  ],
+  "address of the home network: blocked": [
+   "عنوان الشبكة المنزلية: محظور"
+  ],
+  "HaGeZi fake shops": [
+   "المتاجر الوهمية HaGeZi"
+  ],
+  "List of short links": [
+   "قائمة الروابط القصيرة"
+  ],
+  "list too big": [
+   "القائمة كبيرة جداً"
+  ],
+  "list empty or unreadable": [
+   "القائمة فارغة أو غير مقروءة"
+  ],
+  "this address is in the list": [
+   "هذا العنوان موجود في القائمة"
+  ],
+  "the site {host} is in the list": [
+   "الموقع {host} موجود في القائمة"
+  ],
+  "unexpected DNS reply": [
+   "رد DNS غير متوقع"
+  ],
+  "its safety filter blocks {host}": [
+   "فلتر الأمان الخاص به يحظر {host}"
+  ],
+  "{x}: key refused or quota used up ({code})": [
+   "{x}: تم رفض المفتاح أو استنفاد الحصة ({code})"
+  ],
+  "key not valid": [
+   "المفتاح غير صالح"
+  ],
+  "key refused or service not enabled": [
+   "تم رفض المفتاح أو الخدمة غير مفعلة"
+  ],
+  "error {code}": [
+   "خطأ {code}"
+  ],
+  "quota used up for now": [
+   "تم استنفاد الحصة مؤقتاً"
+  ],
+  "service not reachable ({e})": [
+   "الخدمة غير قابلة للوصول ({e})"
+  ],
+  "an email address": [
+   "عنوان بريد إلكتروني"
+  ],
+  "a phone number": [
+   "رقم هاتف"
+  ],
+  "a personal code": [
+   "رمز شخصي"
+  ],
+  "a long code, maybe personal": [
+   "رمز طويل، ربما يكون شخصياً"
+  ],
+  "urlscan.io: unexpected reply": [
+   "urlscan.io: رد غير متوقع"
+  ],
+  "urlscan.io did not accept the link: {x}": [
+   "لم يقبل urlscan.io الرابط: {x}"
+  ],
+  "a key of urlscan.io is needed (free): Settings → AI and keys": [
+   "مطلوب مفتاح urlscan.io (مجاني): الإعدادات ← الذكاء الاصطناعي والمفاتيح"
+  ],
+  "urlscan.io is opening the page…": [
+   "urlscan.io يفتح الصفحة..."
+  ],
+  "urlscan.io did not finish in time: try again in a while": [
+   "لم ينته urlscan.io في الوقت المحدد: حاول مرة أخرى بعد قليل"
+  ],
+  "photo not available": [
+   "الصورة غير متوفرة"
+  ],
+  "lists not downloaded yet": [
+   "لم يتم تنزيل القوائم بعد"
+  ],
+  "{x}: no reply": [
+   "{x}: لا يوجد رد"
+  ],
+  "SILLY BUT SAFE LINK": [
+   "رابط سخيف ولكنه آمن"
+  ],
+  "SPAM / CLICKBAIT": [
+   "رسائل مزعجة / عناوين مخادعة"
+  ],
+  "DOUBTFUL: DON'T TRUST IT": [
+   "مشبوه: لا تثق به"
+  ],
+  "SUSPECTED SCAM": [
+   "عملية نصب مشبوهة"
+  ],
+  "SUSPECTED PHISHING": [
+   "تصيد احتيالي مشبوه"
+  ],
+  "SUSPECTED VIRUS": [
+   "فيروس مشبوه"
+  ],
+  "reported by {chi}": [
+   "تم الإبلاغ عنه بواسطة {chi}"
+  ],
+  "it tried to download “{x}”": [
+   "حاول تنزيل \"{x}\""
+  ],
+  "the invitation to the Telegram bot “{bot}” hides behind {n} short link": [
+   "تخفي دعوة بوت Telegram \"{bot}\" خلف {n} من الروابط القصيرة",
+   "تخفي دعوة بوت Telegram \"{bot}\" خلف رابط قصير واحد",
+   "تخفي دعوة بوت Telegram \"{bot}\" خلف رابطين قصيرين",
+   "تخفي دعوة بوت Telegram \"{bot}\" خلف {n} روابط قصيرة",
+   "تخفي دعوة بوت Telegram \"{bot}\" خلف {n} رابطاً قصيراً",
+   "تخفي دعوة بوت Telegram \"{bot}\" خلف {n} رابط قصير"
+  ],
+  "the page did not open: nobody can say that it is safe": [
+   "لم تفتح الصفحة: لا يمكن لأحد الجزم بأنه آمن"
+  ],
+  "the page could not be read": [
+   "تعذر قراءة الصفحة"
+  ],
+  "one antivirus reports it": [
+   "برنامج مكافحة فيروسات واحد يُبلغ عنه"
+  ],
+  "the domain was born {n} day ago": [
+   "وُلِد النطاق قبل {n} يوماً",
+   "وُلِد النطاق قبل يوم واحد",
+   "وُلِد النطاق قبل يومين",
+   "وُلِد النطاق قبل {n} أيام",
+   "وُلِد النطاق قبل {n} يوماً",
+   "وُلِد النطاق قبل {n} يوم"
+  ],
+  "the command {x} is missing": [
+   "الأمر {x} مفقود"
+  ],
+  "GitHub did not reply in time": [
+   "لم تستجب GitHub في الوقت المناسب"
+  ],
+  "GitHub is not reachable or access denied:": [
+   "GitHub غير قابلة للوصول أو تم رفض الوصول:"
+  ],
+  "the releases of {REPO_ORG} cannot be read (you need the invitation and “gh auth login”)": [
+   "تعذر قراءة إصدارات {REPO_ORG} (تحتاج إلى الدعوة و \"gh auth login\")"
+  ],
+  "the update failed:": [
+   "فشل التحديث:"
+  ],
+  "Close": [
+   "إغلاق"
+  ],
+  "Maximize / restore": [
+   "تكبير / استعادة"
+  ],
+  "Minimize": [
+   "تصغير"
+  ],
+  "Paste a link to begin": [
+   "الصق رابطاً للبدء"
+  ],
+  "WAITING": [
+   "قيد الانتظار"
+  ],
+  "Link Checker · authorization": [
+   "Link Checker · الترخيص"
+  ],
+  "Authorization": [
+   "التفويض"
+  ],
+  "Password": [
+   "كلمة المرور"
+  ],
+  "Unlock": [
+   "فتح القفل"
+  ],
+  "Security key": [
+   "مفتاح الأمان"
+  ],
+  "PIN of the key": [
+   "رقم PIN الخاص بالمفتاح"
+  ],
+  "Press the name of your key, then touch it when it blinks.": [
+   "اضغط على اسم مفتاحك، ثم العبث به عندما ييوميض."
+  ],
+  "↻ Look for the keys": [
+   "↻ البحث عن المفاتيح"
+  ],
+  "Cancel": [
+   "إلغاء"
+  ],
+  "No key plugged in.": [
+   "لا توجد مفاتيح متصلة."
+  ],
+  "Wrong password.": [
+   "كلمة المرور خاطئة."
+  ],
+  "Touch the security key (it is blinking)…": [
+   "المس مفتاح الأمان (يومض)..."
+  ],
+  "⚙ Settings": [
+   "⚙ الإعدادات"
+  ],
+  "Paste here the link, or the whole message you received": [
+   "الصق هنا الرابط، أو الرسالة بأكملها التي تلقيتها"
+  ],
+  "Opens the link in the sandbox (Enter)": [
+   "يفتح الرابط في بيئة معزولة (Enter)"
+  ],
+  "1 · Without opening it": [
+   "1 · دون فتحه"
+  ],
+  "2 · In the sandbox": [
+   "2 · في البيئة المعزولة"
+  ],
+  "See on unshorten.it ↗": [
+   "عرض على unshorten.it ↗"
+  ],
+  "Opens in your browser the page that explains where the link leads, not the link": [
+   "يفتح في متصفحك الصفحة التي توضح أين يؤدي الرابط، وليس الرابط نفسه"
+  ],
+  "1 · Where it leads": [
+   "1 · إلى أين يؤدي"
+  ],
+  "Check on VirusTotal ↗": [
+   "التحقق على VirusTotal ↗"
+  ],
+  "Opens the VirusTotal report in your browser. If nobody has ever checked the link, VirusTotal analyzes it and the report is public": [
+   "يفتح تقرير VirusTotal في متصفحك. إذا لم يقم أحد فحص الرابط من قبل، يقوم VirusTotal بتحليله ويكون التقرير عاماً"
+  ],
+  "2 · Antivirus and archives": [
+   "2 · برامج مكافحة الفيروسات والأرشيفات"
+  ],
+  "Take a photo now": [
+   "التقاط صورة الآن"
+  ],
+  "urlscan.io opens the link in your place and takes a photo of it. The scan is never public": [
+   "يفتح urlscan.io الرابط نيابة عنك ويلتقط صورة له. الفحص ليس عاماً أبداً"
+  ],
+  "See on urlscan.io ↗": [
+   "عرض على urlscan.io ↗"
+  ],
+  "3 · What it looks like (urlscan.io)": [
+   "3 · شكل الرابط (urlscan.io)"
+  ],
+  "Previous page": [
+   "الصفحة السابقة"
+  ],
+  "Reload the page": [
+   "إعادة تحميل الصفحة"
+  ],
+  "F11 to enter and leave": [
+   "F11 للدخول والخروج"
+  ],
+  "⛶ Full screen": [
+   "⛶ ملء الشاشة"
+  ],
+  "Closes the isolated browser and deletes everything it contained": [
+   "يغلق المتصفح المعزول ويحذف كل ما كان يحتويه"
+  ],
+  "Destroy sandbox": [
+   "تدمير البيئة المعزولة"
+  ],
+  "Archives": [
+   "الأرشيفات"
+  ],
+  "Network": [
+   "الشبكة"
+  ],
+  "Why": [
+   "لماذا"
+  ],
+  "Ask Gemini again": [
+   "اسأل Gemini مرة أخرى"
+  ],
+  "Judges the page you see now in the sandbox": [
+   "يقيم الصفحة التي تراها الآن في البيئة المعزولة"
+  ],
+  "The photo of the page, taken by urlscan.io, appears here: the site is not opened from your PC.": [
+   "تظهر هنا صورة الصفحة التي التقطها urlscan.io: لا يتم فتح الموقع من جهاز الكمبيوتر الخاص بك."
+  ],
+  "See on bit.ly (+) ↗": [
+   "عرض على bit.ly (+) ↗"
+  ],
+  "I see no link here.": [
+   "لا أرى أي رابط هنا."
+  ],
+  "Found: {x}": [
+   "تم العثور على: {x}"
+  ],
+  "Checking where it leads and whether it is already reported…": [
+   "جارٍ التحقق من وجهته وما إذا كان مبلغاً عنه بالفعل..."
+  ],
+  "CHECKING…": [
+   "جاري التحقق…"
+  ],
+  "Searching the safety archives, without opening it": [
+   "البحث في أرشيفات الأمان، دون فتحه"
+  ],
+  "Check failed: {e}": [
+   "فشل التحقق: {e}"
+  ],
+  "NOT CHECKED": [
+   "لم يتم التحقق"
+  ],
+  "The archives did not reply: try again": [
+   "لم تستجب الأرشيفات: حاول مرة أخرى"
+  ],
+  "Arrives here": [
+   "يصل هنا"
+  ],
+  "Goes through ({i})": [
+   "يمر عبر ({i})"
+  ],
+  "Link received": [
+   "تم استلام الرابط"
+  ],
+  "The short link does not say where it leads: only the sandbox finds out.": [
+   "لا يوضح الرابط القصير إلى أين يؤدي: لا يمكن اكتشاف ذلك إلا في البيئة المعزولة."
+  ],
+  "It is not a short link: it is already the real address. It can still lead elsewhere.": [
+   "ليس رابطاً قصيراً: إنه العنوان الحقيقي بالفعل. ومع ذلك، قد يعيد توجيهك إلى مكان آخر."
+  ],
+  "{n} year": [
+   "{n} من السنين",
+   "سنة واحدة",
+   "سنتان",
+   "{n} سنوات",
+   "{n} سنة",
+   "{n} سنة"
+  ],
+  "{n} day": [
+   "{n} من الأيام",
+   "يوم واحد",
+   "يومان",
+   "{n} أيام",
+   "{n} يوماً",
+   "{n} يوماً"
+  ],
+  "Age of the domain: {quanto}.": [
+   "عمر النطاق: {quanto}."
+  ],
+  "Careful: the link seems to contain {d}.": [
+   "تنبيه: يبدو أن الرابط يحتوي على {d}."
+  ],
+  "REPORTED by: {chi}.": [
+   "مُبَلَّغ عنه من قِبل: {chi}."
+  ],
+  "This link is already reported as dangerous.": [
+   "تم الإبلاغ عن هذا الرابط مسبقاً باعتباره خطيراً."
+  ],
+  "Already reported by {chi}": [
+   "مُبَلَّغ عنه مسبقاً من قِبل {chi}"
+  ],
+  "The archives did not reply.": [
+   "لم ترد الأرشيفات."
+  ],
+  "No archive replied: check the network.": [
+   "لم يرد أي أرشيف: تحقق من الشبكة."
+  ],
+  "No archive replied": [
+   "لم يرد أي أرشيف"
+  ],
+  "VirusTotal checks by itself only if you add the key; meanwhile there is the button.": [
+   "يقوم VirusTotal بالفحص تلقائياً فقط إذا أضفت المفتاح؛ وفي الوقت الحالي يوجد الزر."
+  ],
+  "No reports in {n} archive. It does not mean that it is safe: new sites are not there yet.": [
+   "لا توجد بلاغات في أرشيف {n}. هذا لا يعني أنه آمن: فالواقعة غير موجودة بعد في المواقع الجديدة.",
+   "لا توجد بلاغات في أرشيف {n}. هذا لا يعني أنه آمن: فالواقعة غير موجودة بعد في المواقع الجديدة.",
+   "لا توجد بلاغات في أرشيفين {n}. هذا لا يعني أنه آمن: فالواقعة غير موجودة بعد في المواقع الجديدة.",
+   "لا توجد بلاغات في {n} أرشيفات. هذا لا يعني أنه آمن: فالواقعة غير موجودة بعد في المواقع الجديدة.",
+   "لا توجد بلاغات في {n} أرشيفاً. هذا لا يعني أنه آمن: فالواقعة غير موجودة بعد في المواقع الجديدة.",
+   "لا توجد بلاغات في {n} أرشيف. هذا لا يعني أنه آمن: فالواقعة غير موجودة بعد في المواقع الجديدة."
+  ],
+  "No reports. Press CHECK to open it in the sandbox.": [
+   "لا توجد بلاغات. اضغط على CHECK لفتحه في البيئة المعزولة (sandbox)."
+  ],
+  "NO REPORTS": [
+   "لا توجد بلاغات"
+  ],
+  "{n} archive checked. Press CHECK to see it in the sandbox": [
+   "تم فحص أرشيف {n}. اضغط على CHECK لمشاهدته في البيئة المعزولة",
+   "تم فحص أرشيف {n}. اضغط على CHECK لمشاهدته في البيئة المعزولة",
+   "تم فحص أرشيفين {n}. اضغط على CHECK لمشاهدته في البيئة المعزولة",
+   "تم فحص {n} أرشيفات. اضغط على CHECK لمشاهدته في البيئة المعزولة",
+   "تم فحص {n} أرشيفاً. اضغط على CHECK لمشاهدته في البيئة المعزولة",
+   "تم فحص {n} أرشيف. اضغط على CHECK لمشاهدته في البيئة المعزولة"
+  ],
+  "No reports.": [
+   "لا توجد بلاغات."
+  ],
+  "Consulted: {x}": [
+   "تمت استشارة: {x}"
+  ],
+  "none": [
+   "لا يوجد"
+  ],
+  "Looking for a photo already taken by urlscan.io…": [
+   "جاري البحث عن صورة التقطها urlscan.io مسبقاً…"
+  ],
+  "Nobody has taken a photo of this page yet.": [
+   "لم يلتقط أحد صورة لهذه الصفحة بعد."
+  ],
+  "Photo not available ({e}).": [
+   "الصورة غير متوفرة ({e})."
+  ],
+  "“Take a photo now” has urlscan.io open it (the scan is not public).": [
+   "زر «التقط صورة الآن» يجعل urlscan.io يفتحها (الفحص ليس عاماً)."
+  ],
+  "“Take a photo now” needs a free key of urlscan.io, in Settings → AI and keys.": [
+   "يتطلب زر «التقط صورة الآن» مفتاحاً مجانياً من urlscan.io، في الإعدادات → الذكاء الاصطناعي والمفاتيح."
+  ],
+  "Not exactly this page but another one of the same site, photographed now.": [
+   "ليست هذه الصفحة بالضبط بل صفحة أخرى من نفس الموقع، تم التقاط صورة لها الآن."
+  ],
+  "This page, photographed now.": [
+   "هذه الصفحة، تم التقاط صورة لها الآن."
+  ],
+  "This page, photographed on {giorno}.": [
+   "هذه الصفحة، تم التقاط صورة لها في {giorno}."
+  ],
+  "Not exactly this page but another one of the same site, photographed on {giorno}.": [
+   "ليست هذه الصفحة بالضبط بل صفحة أخرى من نفس الموقع، تم التقاط صورة لها في {giorno}."
+  ],
+  "urlscan.io judges it DANGEROUS.": [
+   "يحكم urlscan.io بأنها خطيرة."
+  ],
+  "judged dangerous": [
+   "مُحكَم بأنها خطيرة"
+  ],
+  "Asking urlscan.io to open the page (about half a minute)…": [
+   "جاري طلب فتح الصفحة من urlscan.io (حوالي نصف دقيقة)…"
+  ],
+  "Paste a link first.": [
+   "الرجاء لصق رابط أولاً."
+  ],
+  "The sandbox is being prepared: try again in a while.": [
+   "جاري إعداد البيئة المعزولة (sandbox): حاول مرة أخرى بعد قليل."
+  ],
+  "This link is reported as dangerous by {chi}. To open it anyway in the sandbox your authorization is needed.": [
+   "تم الإبلاغ عن هذا الرابط باعتباره خطيراً من قِبل {chi}. لفتحه على أي حال في البيئة المعزولة، يلزم إذنك."
+  ],
+  "Not opened: authorization canceled.": [
+   "لم يتم الفتح: تم إلغاء الإذن."
+  ],
+  "Reported link": [
+   "رابط مُبَلَّغ عنه"
+  ],
+  "This link is reported as dangerous by {chi}.\n\nOpen it anyway in the sandbox?": [
+   "تم الإبلاغ عن هذا الرابط باعتباره خطيراً من قِبل {chi}.\n\nهل تريد فتحه على أي حال في البيئة المعزولة؟"
+  ],
+  "Open in the sandbox": [
+   "فتح في البيئة المعزولة"
+  ],
+  "Not opened.": [
+   "لم يتم الفتح."
+  ],
+  "Starting the sandbox…": [
+   "جاري بدء البيئة المعزولة…"
+  ],
+  "OPENING…": [
+   "جاري الفتح…"
+  ],
+  "The link opens in the isolated browser": [
+   "يفتح الرابط في المتصفح المعزول"
+  ],
+  "Sandbox started. Mouse and keyboard work in the screen area.": [
+   "بدأت البيئة المعزولة. يعمل الماوس لوحة المفاتيح في مساحة الشاشة."
+  ],
+  "The site tried to download “{x}”: it stays in the sandbox.": [
+   "حاول الموقع تنزيل «{x}»: يبقى داخل البيئة المعزولة."
+  ],
+  "The sandbox had a problem.": [
+   "واجهت البيئة المعزولة مشكلة."
+  ],
+  "NOT OPENED": [
+   "لم يتم الفتح"
+  ],
+  "The sandbox did not start": [
+   "لم تبدأ البيئة المعزولة"
+  ],
+  "The browser in the sandbox closed.": [
+   "أُغلق المتصفح داخل البيئة المعزولة."
+  ],
+  "Path": [
+   "المسار"
+  ],
+  "It tried to reach your home network (blocked)": [
+   "حاول الوصول إلى شبكة منزلك (تم الحظر)"
+  ],
+  "Sites contacted: {n}": [
+   "المواقع التي تم الاتصال بها: {n}"
+  ],
+  "EXAMINING…": [
+   "جاري الفحص…"
+  ],
+  "Gemini is looking at the page": [
+   "Gemini يلقي نظرة على الصفحة"
+  ],
+  "NOT JUDGED": [
+   "لم يُصدر حكم"
+  ],
+  "page not opened": [
+   "لم تُفتح الصفحة"
+  ],
+  "Gemini was more optimistic, but the fixed rules of the app count more.": [
+   "كان Gemini أكثر تفاؤلاً، لكن قواعد التطبيق الثابتة هي الأهم."
+  ],
+  "Without the opinion of the AI: {errore}": [
+   "بدون رأي الذكاء الاصطناعي: {errore}"
+  ],
+  "It holds for what was seen now, it is not a guarantee. Do not give passwords or card details anyway.": [
+   "هذا صالح لما شوهد الآن، وليس ضماناً. لا تعطِ كلمات المرور أو بيانات البطاقة على أي حال."
+  ],
+  "Examination finished.": [
+   "انتهى الفحص."
+  ],
+  "Sandbox destroyed: nothing is left.": [
+   "تم تدمير البيئة المعزولة: لم يَبقَ شيء."
+  ],
+  "Sandbox destroyed: page, cookies and downloaded files are gone.": [
+   "تم تدمير البيئة المعزولة: اختفت الصفحة وملفات تعريف الارتباط والملفات المُنزَّلة."
+  ],
+  "Here you will see the page opened in the isolated browser.\nMouse and keyboard work; F11 for full screen.": [
+   "سترى هنا الصفحة المفتوحة في المتصفح المعزول.\nيعمل الماوس لوحة المفاتيح؛ F11 لملء الشاشة."
+  ],
+  "Preparing the sandbox for the first time (a few minutes, about 1 GB)": [
+   "جاري إعداد البيئة المعزولة لأول مرة (بضع دقائق، حوالي 1 جيجابايت)"
+  ],
+  "Updating the browser of the sandbox": [
+   "جاري تحديث متصفح البيئة المعزولة"
+  ],
+  "The sandbox is ready.": [
+   "البيئة المعزولة جاهزة."
+  ],
+  "The sandbox was not built.": [
+   "لم يتم بناء البيئة المعزولة."
+  ],
+  "Link Checker {VERSIONE} is up to date.": [
+   "رابط Link Checker {VERSIONE} مُحدَّث."
+  ],
+  "Updates": [
+   "التحديثات"
+  ],
+  "Link Checker {ultima} is available (here: {VERSIONE}).": [
+   "يتوفر Link Checker {ultima} (هنا: {VERSIONE})."
+  ],
+  "New version": [
+   "إصدار جديد"
+  ],
+  "Update": [
+   "تحديث"
+  ],
+  "Updating…": [
+   "جارٍ التحديث…"
+  ],
+  "Done. Close and reopen Link Checker to use the new version.": [
+   "تم. أغلق Link Checker وأعد فتحه لاستخدام الإصدار الجديد."
+  ],
+  "Link Checker is protected: your authorization is needed to open it.": [
+   "Link Checker محمي: يلزم إذنك لفتحه."
+  ],
+  "no Gemini key": [
+   "لا يوجد مفتاح Gemini"
+  ],
+  "Gemini is not reachable: {e}": [
+   "Gemini غير قابل للوصول: {e}"
+  ],
+  "no Gemini key: add it in Settings → AI and keys": [
+   "لا يوجد مفتاح Gemini: أضفه في الإعدادات → الذكاء الاصطناعي والمفاتيح"
+  ],
+  "key": [
+   "مفتاح"
+  ],
+  "reply not valid ({name})": [
+   "رد غير صالح ({name})"
+  ],
+  "Gemini did not reply. {ultimo}": [
+   "لم يرد Gemini. {ultimo}"
+  ],
+  "Accent": [
+   "اللون الرئيسي"
+  ],
+  "Background": [
+   "الخلفية"
+  ],
+  "Borders": [
+   "الحدود"
+  ],
+  "Fields": [
+   "الحقول"
+  ],
+  "Panels": [
+   "لوحات"
+  ],
+  "Primary": [
+   "أساسي"
+  ],
+  "Buttons": [
+   "الأزرار"
+  ],
+  "Danger": [
+   "خطر"
+  ],
+  "Doubtful": [
+   "مُشكوك فيه"
+  ],
+  "Faint text": [
+   "نص باهت"
+  ],
+  "Safe": [
+   "آمن"
+  ],
+  "Text": [
+   "النص"
+  ],
+  "Text on the primary color": [
+   "النص على اللون الرئيسي"
+  ],
+  "Add a key": [
+   "إضافة مفتاح"
+  ],
+  "Name to recognize it (optional)": [
+   "اسم للتعرف عليه (اختياري)"
+  ],
+  "Paste the key here": [
+   "الصق المفتاح هنا"
+  ],
+  "Service": [
+   "الخدمة"
+  ],
+  "Where to create it ↗": [
+   "أين يتم إنشاؤه ↗"
+  ],
+  "Add": [
+   "إضافة"
+  ],
+  "Link Checker · settings": [
+   "Link Checker · الإعدادات"
+  ],
+  "AI and keys": [
+   "الذكاء الاصطناعي والمفاتيح"
+  ],
+  "Appearance": [
+   "المظهر"
+  ],
+  "Protection": [
+   "الحماية"
+  ],
+  "Sandbox and version": [
+   "البيئة المعزولة والإصدار"
+  ],
+  "Color theme": [
+   "سمة الألوان"
+  ],
+  "+ New theme from this one": [
+   "+ سمة جديدة من هذه السمة"
+  ],
+  "Folder of the themes": [
+   "مجلد السمات"
+  ],
+  "The colors of a theme of yours are changed by pressing the small squares. Those of the app cannot be changed: create a new one.": [
+   "يتم تغيير ألوان سمتك الخاصة بالضغط على المربعات الصغيرة. لا يمكن تغيير ألوان التطبيق: أنشئ سمة جديدة."
+  ],
+  "Window": [
+   "النافذة"
+  ],
+  "Size of the text": [
+   "حجم النص"
+  ],
+  "Use the title bar of the system (from the next start)": [
+   "استخدام شريط عنوان النظام (من التشغيل القادم)"
+  ],
+  "Language": [
+   "اللغة"
+  ],
+  "More languages…": [
+   "المزيد من اللغات…"
+  ],
+  "Add a language with your own AI key, and look for corrected translations": [
+   "إضافة لغة باستخدام مفتاح الذكاء الاصطناعي الخاص بك، والبحث عن ترجمات صحيحة"
+  ],
+  "Valid from the next time you open the app.": [
+   "يسري اعتباراً من المرة القادمة التي تفتح فيها التطبيق."
+  ],
+  "Language of the system": [
+   "لغة النظام"
+  ],
+  "Languages": [
+   "اللغات"
+  ],
+  "Name of the theme:": [
+   "اسم السمة:"
+  ],
+  "New theme": [
+   "سمة جديدة"
+  ],
+  "Keys of the services": [
+   "مفاتيح الخدمات"
+  ],
+  "You can add more than one per service: they are used from top to bottom, and when one is used up the next one takes over. At least one Gemini key is needed; the others add checks and are optional.": [
+   "يمكنك إضافة أكثر من مفتاح لكل خدمة: تُستخدم من الأعلى إلى الأسفل، وعند نفاد أحدها ينتقل إلى التالي. يلزم مفتاح Gemini واحد على الأقل؛ وتضيف المفاتيح الأخرى عمليات تحقق وهي اختيارية."
+  ],
+  "Key": [
+   "مفتاح"
+  ],
+  "Name": [
+   "الاسم"
+  ],
+  "+ Add": [
+   "+ إضافة"
+  ],
+  "Use it earlier": [
+   "استخدمه مبكراً"
+  ],
+  "Remove": [
+   "إزالة"
+  ],
+  "Try": [
+   "تجربة"
+  ],
+  "Use it later": [
+   "استخدمه لاحقاً"
+  ],
+  "Gemini model": [
+   "نموذج Gemini"
+  ],
+  "↻ Full list": [
+   "↻ القائمة الكاملة"
+  ],
+  "Asking Gemini for the list of the models…": [
+   "جاري طلب قائمة النماذج من Gemini…"
+  ],
+  "{n} model available.": [
+   "لا يوجد نموذج متاح {n}.",
+   "نموذج واحد متاح {n}.",
+   "نموذجان متاحان {n}.",
+   "{n} نماذج متاحة.",
+   "{n} نموذجاً متاحة.",
+   "{n} نموذج متاح."
+  ],
+  "Saved in the keyring of the system.": [
+   "محفوظ في حافظة مفاتيح النظام."
+  ],
+  "Keyring not available: saved in a file that only your user can read.": [
+   "حافظة المفاتيح غير متوفرة: تم الحفظ في ملف لا يمكن قراءته إلا بواسطة مستخدم."
+  ],
+  "This key is already there.": [
+   "هذا المفتاح موجود مسبقاً."
+  ],
+  "Remove key": [
+   "إزالة المفتاح"
+  ],
+  "Remove “{x}” from Link Checker?": [
+   "هل تريد إزالة “{x}” من Link Checker؟"
+  ],
+  "Key removed.": [
+   "تمت إزالة المفتاح."
+  ],
+  "Trying “{x}”…": [
+   "جارٍ تجربة “{x}”…"
+  ],
+  "“{x}” does not work: {e}": [
+   "“{x}” لا يعمل: {e}"
+  ],
+  "“{x}” works.": [
+   "“{x}” يعمل."
+  ],
+  "When to ask for the authorization": [
+   "متى يتم طلب المصادقة"
+  ],
+  "To open Link Checker": [
+   "فتح Link Checker"
+  ],
+  "To open a link already reported as dangerous": [
+   "فتح رابط تم الإبلاغ عنه مسبقاً بأنه خطير"
+  ],
+  "With the security key ask for the PIN too, not only the touch": [
+   "باستخدام مفتاح الأمان، اطلب رقم PIN أيضاً وليس اللمس فقط"
+  ],
+  "Set password": [
+   "تعيين كلمة المرور"
+  ],
+  "Remove password": [
+   "إزالة كلمة المرور"
+  ],
+  "Security keys (YubiKey, Token2…)": [
+   "مفاتيح الأمان (YubiKey، Token2…)"
+  ],
+  "+ Register a key": [
+   "+ تسجيل مفتاح"
+  ],
+  "One of the two is enough, password or registered key. It is there against starts by mistake: it does not encrypt the data, and whoever has access to your files can remove it. If you lose password and keys, delete ~/.config/link-checker/impostazioni.json.": [
+   "يكفي أحد الأمرين، كلمة المرور أو المفتاح المسجل. وُضع هذا لمنع التشغيل عن طريق الخطأ: فهو لا يقوم بتشفير البيانات، ويمكن لمن يمكنه الوصول إلى ملفاتك إزالته. إذا فقدت كلمة المرور والمفاتيح، احذف ~/.config/link-checker/impostazioni.json."
+  ],
+  "To change the protection your authorization is needed.": [
+   "لتغيير الحماية، يلزم الحصول على إذنك."
+  ],
+  "No password": [
+   "بلا كلمة مرور"
+  ],
+  "Password set": [
+   "تم تعيين كلمة المرور"
+  ],
+  "Change password": [
+   "تغيير كلمة المرور"
+  ],
+  "Protection off: set a password or register a key.": [
+   "الحماية معطلة: قم بتعيين كلمة مرور أو تسجيل مفتاح."
+  ],
+  "Neither of the two boxes is ticked: the authorization is never asked for.": [
+   "لم يتم تحديد أي من المربعين: لا يُطلب الإذن أبداً."
+  ],
+  "New password (at least {MIN_PASSWORD} characters):": [
+   "كلمة المرور الجديدة ({MIN_PASSWORD} أحرف على الأقل):"
+  ],
+  "Write it again:": [
+   "اكتبها مرة أخرى:"
+  ],
+  "The two passwords are different.": [
+   "كلمتا المرور غير متطابقتين."
+  ],
+  "The tools of libfido2 are missing (package “libfido2” or “fido2-tools”).": [
+   "أدوات libfido2 غير موجودة (الحزمة “libfido2” أو “fido2-tools”)."
+  ],
+  "No key plugged in: plug it in and try again.": [
+   "لا يوجد مفتاح متصل: قم بتوصيله وحاول مرة أخرى."
+  ],
+  "Register a key": [
+   "تسجيل مفتاح"
+  ],
+  "Write the PIN if the key has one, then press its name and touch it when it blinks.": [
+   "اكتب رقم PIN إذا كان المفتاح يمتلك واحداً، ثم اضغط على اسمه ولمسه عندما يومض."
+  ],
+  "PIN of the key (empty if it has none)": [
+   "رقم PIN الخاص بالمفتاح (اتركه فارغاً إذا لم يكن له رقم)"
+  ],
+  "Name to give it, for example “YubiKey of the key ring”": [
+   "الاسم المراد تعيينه، مثل “YubiKey الخاص بسلسلة المفاتيح”"
+  ],
+  "Lists downloaded to the PC": [
+   "القوائم التي تم تنزيلها على الحاسوب"
+  ],
+  "The search happens here, without sending the link to anyone. They update by themselves.": [
+   "يتم البحث هنا، دون إرسال الرابط إلى أي شخص. وهي تُحدّث تلقائياً."
+  ],
+  "List": [
+   "القائمة"
+  ],
+  "Updated": [
+   "مُحدّث"
+  ],
+  "↻ Update now": [
+   "↻ التحديث الآن"
+  ],
+  "Consulted online at every check": [
+   "يتم استشارتها عبر الإنترنت عند كل عملية تحقق"
+  ],
+  "Safety filters: {filtri} (they receive only the name of the site). urlscan.io tells whether the page was already photographed; rdap.org tells since when the domain exists. VirusTotal, Google Safe Browsing and URLhaus only with a key.": [
+   "مرشحات الأمان: {filtri} (تستقبل اسم الموقع فقط). يخبرنا urlscan.io ما إذا تم تصوير الصفحة مسبقاً؛ ويخبرنا rdap.org منذ متى وهو موجود. VirusTotal و Google Safe Browsing و URLhaus فقط باستخدام مفتاح."
+  ],
+  "After pasting, check after": [
+   "بعد اللصق، تحقق بعد"
+  ],
+  "less than an hour ago": [
+   "أقل من ساعة مضت"
+  ],
+  "never": [
+   "أبداً"
+  ],
+  "{n} hour ago": [
+   "منذ 0 ساعة",
+   "منذ ساعة واحدة",
+   "منذ ساعتين",
+   "منذ {n} ساعات",
+   "منذ {n} ساعة",
+   "منذ {n} ساعة"
+  ],
+  "{n} day ago": [
+   "منذ 0 يوم",
+   "منذ يوم واحد",
+   "منذ يومين",
+   "منذ {n} أيام",
+   "منذ {n} يوماً",
+   "منذ {n} يوماً"
+  ],
+  "failed": [
+   "فشل"
+  ],
+  "Downloading the lists…": [
+   "جارٍ تنزيل القوائم…"
+  ],
+  "All updated.": [
+   "تم تحديث الكل."
+  ],
+  "{n} failed: the previous copy stays.": [
+   "فشل 0: تبقى النسخة السابقة.",
+   "فشل {n}: تبقى النسخة السابقة.",
+   "فشل {n}: تبقى النسخ السابقة.",
+   "فشل {n}: تبقى النسخ السابقة.",
+   "فشل {n}: تبقى النسخ السابقة.",
+   "فشل {n}: تبقى النسخ السابقة."
+  ],
+  "Sandbox": [
+   "البيئة المعزولة (Sandbox)"
+  ],
+  "Size of the screen (from the next opening)": [
+   "حجم الشاشة (بدءاً من الفتحة التالية)"
+  ],
+  "Rebuild the sandbox by itself every {GIORNI_VECCHIA} days, to have an up-to-date browser": [
+   "إعادة بناء البيئة المعزولة تلقائياً كل {GIORNI_VECCHIA} أيام، للحصول على متصفح محدث"
+  ],
+  "↻ Rebuild now": [
+   "↻ إعادة البناء الآن"
+  ],
+  "Version": [
+   "الإصدار"
+  ],
+  "Look for updates at every start (GitHub)": [
+   "البحث عن التحديثات عند كل بدء تشغيل (GitHub)"
+  ],
+  "↻ Look for updates now": [
+   "↻ البحث عن التحديثات الآن"
+  ],
+  "Built today.": [
+   "تم الإنشاء اليوم."
+  ],
+  "Built {n} day ago.": [
+   "تم الإنشاء قبل 0 يوم.",
+   "تم الإنشاء قبل يوم واحد.",
+   "تم الإنشاء قبل يومين.",
+   "تم الإنشاء قبل {n} أيام.",
+   "تم الإنشاء قبل {n} يوماً.",
+   "تم الإنشاء قبل {n} يوماً."
+  ],
+  "Not built yet.": [
+   "لم تُنشأ بعد."
+  ],
+  "First destroy the open sandbox.": [
+   "قم بتدمير البيئة المعزولة المفتوحة أولاً."
+  ],
+  "Rebuilding it from scratch: a few minutes…": [
+   "جارٍ إعادة بنائها من الصفر: بضع دقائق…"
+  ],
+  "Rebuilding the sandbox": [
+   "إعادة بناء البيئة المعزولة"
+  ],
+  "Get new and corrected translations from GitHub": [
+   "احصل على ترجمات جديدة ومصححة من GitHub"
+  ],
+  "Look for them now": [
+   "البحث عنها الآن"
+  ],
+  "Add a language": [
+   "إضافة لغة"
+  ],
+  "New language:": [
+   "لغة جديدة:"
+  ],
+  "Translated by:": [
+   "ترجمة:"
+  ],
+  "Forget the key": [
+   "نسيان المفتاح"
+  ],
+  "Get one": [
+   "احصل على واحد"
+  ],
+  "Your key:": [
+   "مفتاحك:"
+  ],
+  "Translate and add": [
+   "ترجمة وإضافة"
+  ],
+  "The texts of the app go to the service you choose, with your key: any cost is yours. The language stays on this computer.": [
+   "نصوص التطبيق تذهب إلى الخدمة التي تختارها، باستخدام مفتاحك: أي تكلفة تقع على عاتقك. لغة التطبيق تبقى على هذا الحاسوب."
+  ],
+  "Change the key…": [
+   "تغيير المفتاح…"
+  ],
+  "Enter the key…": [
+   "أدخل المفتاح…"
+  ],
+  "%1 (texts in English: %2)": [
+   "%1 (النصوص بالإنجليزية: %2)"
+  ],
+  "Complete": [
+   "إكمال"
+  ],
+  "Save to a file…": [
+   "الحفظ إلى ملف…"
+  ],
+  "The key is not valid.": [
+   "المفتاح غير صالح."
+  ],
+  "The service is overloaded: try again in a while.": [
+   "الخدمة مشغولة جداً: حاول مرة أخرى لاحقاً."
+  ],
+  "The credit is over.": [
+   "انتهى الرصيد."
+  ],
+  "The key is missing.": [
+   "المفتاح مفقود."
+  ],
+  "The limit of this key is reached: try again later.": [
+   "تم بلوغ الحد الأقصى لهذا المفتاح: حاول مرة أخرى لاحقاً."
+  ],
+  "It did not work: try again, or with another service.": [
+   "لم ينجح الأمر: حاول مرة أخرى، أو استخدم خدمة أخرى."
+  ],
+  "No answer: check the connection.": [
+   "لا توجد استجابة: تحقق من الاتصال."
+  ],
+  "Working…": [
+   "جاري العمل…"
+  ],
+  "Updated: %1": [
+   "المحدث: %1"
+  ],
+  "The translations are up to date.": [
+   "الترجمات محدثة."
+  ],
+  "%1 added. Texts still in English: %2.": [
+   "تمت إضافة %1. النصوص التي لا تزال بالإنجليزية: %2."
+  ],
+  "%1 is ready: choose it above.": [
+   "%1 جاهز: اختره أعلاه."
+  ],
+  "API key of %1:": [
+   "مفتاح API الخاص بـ %1:"
+  ],
+  "Key saved in the keyring.": [
+   "تم حفظ المفتاح في سلسلة المفاتيح."
+  ],
+  "There is no keyring: the key is in a file only you can read.": [
+   "لا توجد سلسلة مفاتيح: تم حفظ المفتاح في ملف لا يمكن لأحد سواك قراءته."
+  ],
+  "Where should the language be saved?": [
+   "أين تريد حفظ اللغة؟"
+  ],
+  "Language saved.": [
+   "تم حفظ اللغة."
+  ],
+  "podman is missing (package “podman”): it is needed for the sandbox": [
+   "podman مفقود (الحزمة “podman”): مطلوب للبيئة المعزولة"
+  ],
+  "the sandbox was not built:": [
+   "لم يتم بناء البيئة المعزولة:"
+  ],
+  "the safety filter of podman is missing (seccomp.json, package “containers-common”)": [
+   "مرشح الأمان الخاص بـ podman مفقود (seccomp.json، الحزمة “containers-common”)"
+  ],
+  "the sandbox did not start": [
+   "لم تبدأ البيئة المعزولة"
+  ],
+  "✕ leave full screen (F11)": [
+   "✕ الخروج من ملء الشاشة (F11)"
+  ],
+  "Red alert": [
+   "تنبيه أحمر"
+  ],
+  "Amber watch": [
+   "مراقبة كهرمانية"
+  ],
+  "Purple magma": [
+   "صهارة بنفسجية"
+  ],
+  "Classic neon": [
+   "نيون كلاسيكي"
+  ]
+ }
+}

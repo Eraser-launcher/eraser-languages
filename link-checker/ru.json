@@ -1,0 +1,1093 @@
+{
+ "language": "ru",
+ "revision": 3,
+ "texts": {
+  "Link Checker does not start: the Qt libraries for Python are missing ({e}). Install python-pyqt6.": [
+   "Link Checker не запускается: отсутствуют библиотеки Qt для Python ({e}). Установите python-pyqt6."
+  ],
+  "the password must have at least {MIN_PASSWORD} characters": [
+   "пароль должен содержать не менее {MIN_PASSWORD} символов"
+  ],
+  "time's up: the key was not touched": [
+   "время вышло: ключ не был нажат"
+  ],
+  "this key wants its PIN: write it and try again": [
+   "этому ключу требуется PIN-код: введите его и попробуйте снова"
+  ],
+  "wrong PIN (after too many attempts the key locks itself)": [
+   "неверный PIN-код (после слишком многих попыток ключ заблокируется)"
+  ],
+  "PIN locked: unplug the key and plug it in again, or it has to be reset": [
+   "PIN-код заблокирован: отсоедините и снова подключите ключ либо сбросьте его настройки"
+  ],
+  "this key is not among the registered ones": [
+   "этого ключа нет среди зарегистрированных"
+  ],
+  "the key was not touched in time": [
+   "ключ не был нажат вовремя"
+  ],
+  "no message": [
+   "нет сообщений"
+  ],
+  "the key did not reply: {x}": [
+   "ключ не ответил: {x}"
+  ],
+  "the reply of the key is not valid: {x}": [
+   "ответ ключа недействителен: {x}"
+  ],
+  "this key is not among the registered ones (no PIN was sent)": [
+   "этого ключа нет среди зарегистрированных (PIN-код не отправлялся)"
+  ],
+  "the PIN of the key is needed too": [
+   "также требуется PIN-код ключа"
+  ],
+  "the signature of the key is not valid": [
+   "подпись ключа недействительна"
+  ],
+  "the settings cannot be read ({e}).\nFix or delete the file:\n{f}": [
+   "не удается прочитать настройки ({e}).\nИсправьте или удалите файл:\n{f}"
+  ],
+  "Gemini (AI)": [
+   "Gemini (ИИ)"
+  ],
+  "port {porta} not allowed": [
+   "порт {porta} запрещен"
+  ],
+  "the site does not exist (unknown name)": [
+   "сайт не существует (неизвестное имя)"
+  ],
+  "address of the home network: blocked": [
+   "адрес домашней сети: заблокирован"
+  ],
+  "HaGeZi fake shops": [
+   "Фальшивые магазины HaGeZi"
+  ],
+  "List of short links": [
+   "Список коротких ссылок"
+  ],
+  "list too big": [
+   "список слишком большой"
+  ],
+  "list empty or unreadable": [
+   "список пуст или нечитаем"
+  ],
+  "this address is in the list": [
+   "этот адрес есть в списке"
+  ],
+  "the site {host} is in the list": [
+   "сайт {host} есть в списке"
+  ],
+  "unexpected DNS reply": [
+   "неожиданный ответ DNS"
+  ],
+  "its safety filter blocks {host}": [
+   "его фильтр безопасности блокирует {host}"
+  ],
+  "{x}: key refused or quota used up ({code})": [
+   "{x}: ключ отклонен или исчерпана квота ({code})"
+  ],
+  "key not valid": [
+   "недействительный ключ"
+  ],
+  "key refused or service not enabled": [
+   "ключ отклонен или служба не включена"
+  ],
+  "error {code}": [
+   "ошибка {code}"
+  ],
+  "quota used up for now": [
+   "пока квота исчерпана"
+  ],
+  "service not reachable ({e})": [
+   "служба недоступна ({e})"
+  ],
+  "an email address": [
+   "адрес электронной почты"
+  ],
+  "a phone number": [
+   "номер телефона"
+  ],
+  "a personal code": [
+   "личный код"
+  ],
+  "a long code, maybe personal": [
+   "длинный код, возможно, личный"
+  ],
+  "urlscan.io: unexpected reply": [
+   "urlscan.io: неожиданный ответ"
+  ],
+  "urlscan.io did not accept the link: {x}": [
+   "urlscan.io не принял ссылку: {x}"
+  ],
+  "a key of urlscan.io is needed (free): Settings → AI and keys": [
+   "требуется ключ urlscan.io (бесплатный): Настройки → ИИ и ключи"
+  ],
+  "urlscan.io is opening the page…": [
+   "urlscan.io открывает страницу…"
+  ],
+  "urlscan.io did not finish in time: try again in a while": [
+   "urlscan.io не успел завершить работу: повторите попытку чуть позже"
+  ],
+  "photo not available": [
+   "фото недоступно"
+  ],
+  "lists not downloaded yet": [
+   "списки еще не загружены"
+  ],
+  "{x}: no reply": [
+   "{x}: нет ответа"
+  ],
+  "SILLY BUT SAFE LINK": [
+   "ГЛУПАЯ, НО БЕЗОПАСНАЯ ССЫЛКА"
+  ],
+  "SPAM / CLICKBAIT": [
+   "СПАМ / КЛИКБЕЙТ"
+  ],
+  "DOUBTFUL: DON'T TRUST IT": [
+   "СОМНИТЕЛЬНО: НЕ ДОВЕРЯЙТЕ"
+  ],
+  "SUSPECTED SCAM": [
+   "ПОДОЗРЕНИЕ НА МОШЕННИЧЕСТВО"
+  ],
+  "SUSPECTED PHISHING": [
+   "ПОДОЗРЕНИЕ НА ФИШИНГ"
+  ],
+  "SUSPECTED VIRUS": [
+   "ПОДОЗРЕНИЕ НА ВИРУС"
+  ],
+  "reported by {chi}": [
+   "есть жалоба: {chi}"
+  ],
+  "it tried to download “{x}”": [
+   "была предпринята попытка скачать «{x}»"
+  ],
+  "the invitation to the Telegram bot “{bot}” hides behind {n} short link": [
+   "приглашение в бот Telegram «{bot}» скрывается за {n} короткой ссылкой",
+   "приглашение в бот Telegram «{bot}» скрывается за {n} короткие ссылки",
+   "приглашение в бот Telegram «{bot}» скрывается за {n} коротких ссылок"
+  ],
+  "the page did not open: nobody can say that it is safe": [
+   "страница не открылась: нельзя утверждать, что она безопасна"
+  ],
+  "the page could not be read": [
+   "не удалось прочитать страницу"
+  ],
+  "one antivirus reports it": [
+   "один антивирус сообщает об угрозе"
+  ],
+  "the domain was born {n} day ago": [
+   "домен создан {n} день назад",
+   "домен создан {n} дня назад",
+   "домен создан {n} дней назад"
+  ],
+  "the command {x} is missing": [
+   "отсутствует команда {x}"
+  ],
+  "GitHub did not reply in time": [
+   "GitHub не ответил вовремя"
+  ],
+  "GitHub is not reachable or access denied:": [
+   "GitHub недоступен или в доступе отказано:"
+  ],
+  "the releases of {REPO_ORG} cannot be read (you need the invitation and “gh auth login”)": [
+   "не удается прочитать релизы {REPO_ORG} (требуется приглашение и «gh auth login»)"
+  ],
+  "the update failed:": [
+   "не удалось обновить:"
+  ],
+  "Close": [
+   "Закрыть"
+  ],
+  "Maximize / restore": [
+   "Развернуть / восстановить"
+  ],
+  "Minimize": [
+   "Свернуть"
+  ],
+  "Paste a link to begin": [
+   "Вставьте ссылку, чтобы начать"
+  ],
+  "WAITING": [
+   "ОЖИДАНИЕ"
+  ],
+  "Link Checker · authorization": [
+   "Link Checker · авторизация"
+  ],
+  "Authorization": [
+   "Авторизация"
+  ],
+  "Password": [
+   "Пароль"
+  ],
+  "Unlock": [
+   "Разблокировать"
+  ],
+  "Security key": [
+   "Ключ безопасности"
+  ],
+  "PIN of the key": [
+   "PIN-код ключа"
+  ],
+  "Press the name of your key, then touch it when it blinks.": [
+   "Нажмите на имя вашего ключа, а затем коснитесь его, когда он замигает."
+  ],
+  "↻ Look for the keys": [
+   "↻ Найти ключи"
+  ],
+  "Cancel": [
+   "Отмена"
+  ],
+  "No key plugged in.": [
+   "Ключ не подключен."
+  ],
+  "Wrong password.": [
+   "Неверный пароль."
+  ],
+  "Touch the security key (it is blinking)…": [
+   "Коснитесь ключа безопасности (он мигает)…"
+  ],
+  "⚙ Settings": [
+   "⚙ Настройки"
+  ],
+  "Paste here the link, or the whole message you received": [
+   "Вставьте сюда ссылку или всё полученное сообщение"
+  ],
+  "Opens the link in the sandbox (Enter)": [
+   "Открывает ссылку в песочнице (Enter)"
+  ],
+  "1 · Without opening it": [
+   "1 · Без открытия"
+  ],
+  "2 · In the sandbox": [
+   "2 · В песочнице"
+  ],
+  "See on unshorten.it ↗": [
+   "Посмотреть на unshorten.it ↗"
+  ],
+  "Opens in your browser the page that explains where the link leads, not the link": [
+   "Открывает в браузере страницу, объясняющую, куда ведет ссылка, а не саму ссылку"
+  ],
+  "1 · Where it leads": [
+   "1 · Куда ведет"
+  ],
+  "Check on VirusTotal ↗": [
+   "Проверить на VirusTotal ↗"
+  ],
+  "Opens the VirusTotal report in your browser. If nobody has ever checked the link, VirusTotal analyzes it and the report is public": [
+   "Открывает отчет VirusTotal в вашем браузере. Если ссылку еще никто не проверял, VirusTotal проанализирует ее, и отчет станет публичным"
+  ],
+  "2 · Antivirus and archives": [
+   "2 · Антивирусы и архивы"
+  ],
+  "Take a photo now": [
+   "Сделать снимок сейчас"
+  ],
+  "urlscan.io opens the link in your place and takes a photo of it. The scan is never public": [
+   "urlscan.io открывает ссылку за вас и делает ее снимок. Сканирование никогда не публикуется"
+  ],
+  "See on urlscan.io ↗": [
+   "Посмотреть на urlscan.io ↗"
+  ],
+  "3 · What it looks like (urlscan.io)": [
+   "3 · Как это выглядит (urlscan.io)"
+  ],
+  "Previous page": [
+   "Предыдущая страница"
+  ],
+  "Reload the page": [
+   "Перезагрузить страницу"
+  ],
+  "F11 to enter and leave": [
+   "F11 для перехода в полноэкранный режим и выхода из него"
+  ],
+  "⛶ Full screen": [
+   "⛶ На весь экран"
+  ],
+  "Closes the isolated browser and deletes everything it contained": [
+   "Закрывает изолированный браузер и удаляет всё его содержимое"
+  ],
+  "Destroy sandbox": [
+   "Уничтожить песочницу"
+  ],
+  "Archives": [
+   "Архивы"
+  ],
+  "Network": [
+   "Сеть"
+  ],
+  "Why": [
+   "Почему"
+  ],
+  "Ask Gemini again": [
+   "Спросить Gemini снова"
+  ],
+  "Judges the page you see now in the sandbox": [
+   "Оценивает страницу, отображаемую сейчас в песочнице"
+  ],
+  "The photo of the page, taken by urlscan.io, appears here: the site is not opened from your PC.": [
+   "Здесь появляется снимок страницы, сделанный urlscan.io: сайт не открывается с вашего ПК."
+  ],
+  "See on bit.ly (+) ↗": [
+   "Посмотреть на bit.ly (+) ↗"
+  ],
+  "I see no link here.": [
+   "Здесь нет ссылок."
+  ],
+  "Found: {x}": [
+   "Найдено: {x}"
+  ],
+  "Checking where it leads and whether it is already reported…": [
+   "Проверка места назначения и наличия жалоб…"
+  ],
+  "CHECKING…": [
+   "ПРОВЕРКА…"
+  ],
+  "Searching the safety archives, without opening it": [
+   "Поиск по архивам безопасности без открытия"
+  ],
+  "Check failed: {e}": [
+   "Сбой проверки: {e}"
+  ],
+  "NOT CHECKED": [
+   "НЕ ПРОВЕРЕНО"
+  ],
+  "The archives did not reply: try again": [
+   "Архивы не ответили: попробуйте снова"
+  ],
+  "Arrives here": [
+   "Приводит сюда"
+  ],
+  "Goes through ({i})": [
+   "Проходит через ({i})"
+  ],
+  "Link received": [
+   "Ссылка получена"
+  ],
+  "The short link does not say where it leads: only the sandbox finds out.": [
+   "Короткая ссылка не сообщает пункт назначения: это выясняется только в песочнице."
+  ],
+  "It is not a short link: it is already the real address. It can still lead elsewhere.": [
+   "Это не короткая ссылка: это уже настоящий адрес. Он всё равно может перенаправлять в другое место."
+  ],
+  "{n} year": [
+   "{n} год",
+   "{n} года",
+   "{n} лет"
+  ],
+  "{n} day": [
+   "{n} день",
+   "{n} дня",
+   "{n} дней"
+  ],
+  "Age of the domain: {quanto}.": [
+   "Возраст домена: {quanto}."
+  ],
+  "Careful: the link seems to contain {d}.": [
+   "Внимание: похоже, ссылка содержит {d}."
+  ],
+  "REPORTED by: {chi}.": [
+   "ЕСТЬ ЖАЛОБА: {chi}."
+  ],
+  "This link is already reported as dangerous.": [
+   "Этот ссылка уже помечена как опасная."
+  ],
+  "Already reported by {chi}": [
+   "Уже есть жалоба: {chi}"
+  ],
+  "The archives did not reply.": [
+   "Архивы не ответили."
+  ],
+  "No archive replied: check the network.": [
+   "Ни один архив не ответил: проверьте сеть."
+  ],
+  "No archive replied": [
+   "Ни один архив не ответил"
+  ],
+  "VirusTotal checks by itself only if you add the key; meanwhile there is the button.": [
+   "VirusTotal проверяет самостоятельно только при добавлении ключа; а пока есть кнопка."
+  ],
+  "No reports in {n} archive. It does not mean that it is safe: new sites are not there yet.": [
+   "Жалоб нет в {n} архиве. Это не значит, что ссылка безопасна: новые сайты еще не добавлены.",
+   "Жалоб нет в {n} архивах. Это не значит, что ссылка безопасна: новые сайты еще не добавлены.",
+   "Жалоб нет в {n} архивах. Это не значит, что ссылка безопасна: новые сайты еще не добавлены."
+  ],
+  "No reports. Press CHECK to open it in the sandbox.": [
+   "Жалоб нет. Нажмите CHECK, чтобы открыть ссылку в песочнице."
+  ],
+  "NO REPORTS": [
+   "ЖАЛОБ НЕТ"
+  ],
+  "{n} archive checked. Press CHECK to see it in the sandbox": [
+   "Проверен {n} архив. Нажмите CHECK, чтобы посмотреть в песочнице",
+   "Проверено {n} архива. Нажмите CHECK, чтобы посмотреть в песочнице",
+   "Проверено {n} архивов. Нажмите CHECK, чтобы посмотреть в песочнице"
+  ],
+  "No reports.": [
+   "Жалоб нет."
+  ],
+  "Consulted: {x}": [
+   "Проверено: {x}"
+  ],
+  "none": [
+   "нет"
+  ],
+  "Looking for a photo already taken by urlscan.io…": [
+   "Ищем снимок, уже сделанный urlscan.io…"
+  ],
+  "Nobody has taken a photo of this page yet.": [
+   "Эту страницу еще никто не фотографировал."
+  ],
+  "Photo not available ({e}).": [
+   "Фото недоступно ({e})."
+  ],
+  "“Take a photo now” has urlscan.io open it (the scan is not public).": [
+   "«Сфотографировать сейчас» открывает страницу через urlscan.io (сканирование не публичное)."
+  ],
+  "“Take a photo now” needs a free key of urlscan.io, in Settings → AI and keys.": [
+   "Для функции «Сфотографировать сейчас» нужен бесплатный ключ urlscan.io, укажите его в разделе Настройки → ИИ и ключи."
+  ],
+  "Not exactly this page but another one of the same site, photographed now.": [
+   "Сфотографирована не сама эта страница, а другая с того же сайта."
+  ],
+  "This page, photographed now.": [
+   "Эта страница, сфотографированная только что."
+  ],
+  "This page, photographed on {giorno}.": [
+   "Эта страница, сфотографированная {giorno}."
+  ],
+  "Not exactly this page but another one of the same site, photographed on {giorno}.": [
+   "Сфотографирована не сама эта страница, а другая с того же сайта, дата снимка: {giorno}."
+  ],
+  "urlscan.io judges it DANGEROUS.": [
+   "urlscan.io считает ее ОПАСНОЙ."
+  ],
+  "judged dangerous": [
+   "признана опасной"
+  ],
+  "Asking urlscan.io to open the page (about half a minute)…": [
+   "Запрашиваем urlscan.io открыть страницу (около полминуты)…"
+  ],
+  "Paste a link first.": [
+   "Сначала вставьте ссылку."
+  ],
+  "The sandbox is being prepared: try again in a while.": [
+   "Песочница подготавливается: повторите попытку чуть позже."
+  ],
+  "This link is reported as dangerous by {chi}. To open it anyway in the sandbox your authorization is needed.": [
+   "Эта ссылка помечена как опасная пользователем {chi}. Для открытия в песочнице требуется ваше разрешение."
+  ],
+  "Not opened: authorization canceled.": [
+   "Не открыто: разрешение отменено."
+  ],
+  "Reported link": [
+   "Помеченная ссылка"
+  ],
+  "This link is reported as dangerous by {chi}.\n\nOpen it anyway in the sandbox?": [
+   "Эта ссылка помечена как опасная пользователем {chi}.\n\nВсе равно открыть в песочнице?"
+  ],
+  "Open in the sandbox": [
+   "Открыть в песочнице"
+  ],
+  "Not opened.": [
+   "Не открыто."
+  ],
+  "Starting the sandbox…": [
+   "Запуск песочницы…"
+  ],
+  "OPENING…": [
+   "ОТКРЫВАЕМ…"
+  ],
+  "The link opens in the isolated browser": [
+   "Ссылка открывается в изолированном браузере"
+  ],
+  "Sandbox started. Mouse and keyboard work in the screen area.": [
+   "Песочница запущена. Мышь и клавиатура работают в области экрана."
+  ],
+  "The site tried to download “{x}”: it stays in the sandbox.": [
+   "Сайт попытался скачать «{x}»: файл останется в песочнице."
+  ],
+  "The sandbox had a problem.": [
+   "В песочнице произошла ошибка."
+  ],
+  "NOT OPENED": [
+   "НЕ ОТКРЫТО"
+  ],
+  "The sandbox did not start": [
+   "Песочница не запустилась"
+  ],
+  "The browser in the sandbox closed.": [
+   "Браузер в песочнице закрылся."
+  ],
+  "Path": [
+   "Путь"
+  ],
+  "It tried to reach your home network (blocked)": [
+   "Попытка доступа к вашей домашней сети (заблокировано)"
+  ],
+  "Sites contacted: {n}": [
+   "Сайты, к которым было обращение: {n}"
+  ],
+  "EXAMINING…": [
+   "ПРОВЕРЯЕМ…"
+  ],
+  "Gemini is looking at the page": [
+   "Gemini изучает страницу"
+  ],
+  "NOT JUDGED": [
+   "НЕ ОЦЕНЕНО"
+  ],
+  "page not opened": [
+   "страница не открыта"
+  ],
+  "Gemini was more optimistic, but the fixed rules of the app count more.": [
+   "Gemini была более оптимистична, но фиксированные правила приложения важнее."
+  ],
+  "Without the opinion of the AI: {errore}": [
+   "Без мнения ИИ: {errore}"
+  ],
+  "It holds for what was seen now, it is not a guarantee. Do not give passwords or card details anyway.": [
+   "Результат актуален только для текущего момента и не дает гарантий. В любом случае не вводите пароли и данные банковских карт."
+  ],
+  "Examination finished.": [
+   "Проверка завершена."
+  ],
+  "Sandbox destroyed: nothing is left.": [
+   "Песочница уничтожена: ничего не осталось."
+  ],
+  "Sandbox destroyed: page, cookies and downloaded files are gone.": [
+   "Песочница уничтожена: страница, файлы cookie и скачанные файлы удалены."
+  ],
+  "Here you will see the page opened in the isolated browser.\nMouse and keyboard work; F11 for full screen.": [
+   "Здесь отображается страница, открытая в изолированном браузере.\nРаботают мышь и клавиатура; F11 — во весь экран."
+  ],
+  "Preparing the sandbox for the first time (a few minutes, about 1 GB)": [
+   "Первичная подготовка песочницы (займет пару минут, около 1 ГБ)"
+  ],
+  "Updating the browser of the sandbox": [
+   "Обновление браузера песочницы"
+  ],
+  "The sandbox is ready.": [
+   "Песочница готова."
+  ],
+  "The sandbox was not built.": [
+   "Не удалось создать песочницу."
+  ],
+  "Link Checker {VERSIONE} is up to date.": [
+   "Используется актуальная версия Link Checker {VERSIONE}."
+  ],
+  "Updates": [
+   "Обновления"
+  ],
+  "Link Checker {ultima} is available (here: {VERSIONE}).": [
+   "Доступна версия Link Checker {ultima} (у вас: {VERSIONE})."
+  ],
+  "New version": [
+   "Новая версия"
+  ],
+  "Update": [
+   "Обновить"
+  ],
+  "Updating…": [
+   "Обновление…"
+  ],
+  "Done. Close and reopen Link Checker to use the new version.": [
+   "Готово. Закройте и снова откройте Link Checker, чтобы использовать новую версию."
+  ],
+  "Link Checker is protected: your authorization is needed to open it.": [
+   "Link Checker защищен: для открытия требуется ваше разрешение."
+  ],
+  "no Gemini key": [
+   "нет ключа Gemini"
+  ],
+  "Gemini is not reachable: {e}": [
+   "Gemini недоступна: {e}"
+  ],
+  "no Gemini key: add it in Settings → AI and keys": [
+   "нет ключа Gemini: добавьте его в Настройки → ИИ и ключи"
+  ],
+  "key": [
+   "ключ"
+  ],
+  "reply not valid ({name})": [
+   "недопустимый ответ ({name})"
+  ],
+  "Gemini did not reply. {ultimo}": [
+   "Gemini не ответила. {ultimo}"
+  ],
+  "Accent": [
+   "Акцент"
+  ],
+  "Background": [
+   "Фон"
+  ],
+  "Borders": [
+   "Границы"
+  ],
+  "Fields": [
+   "Поля"
+  ],
+  "Panels": [
+   "Панели"
+  ],
+  "Primary": [
+   "Основной"
+  ],
+  "Buttons": [
+   "Кнопки"
+  ],
+  "Danger": [
+   "Опасно"
+  ],
+  "Doubtful": [
+   "Сомнение"
+  ],
+  "Faint text": [
+   "Блеклый текст"
+  ],
+  "Safe": [
+   "Безопасно"
+  ],
+  "Text": [
+   "Текст"
+  ],
+  "Text on the primary color": [
+   "Текст на основном цвете"
+  ],
+  "Add a key": [
+   "Добавить ключ"
+  ],
+  "Name to recognize it (optional)": [
+   "Понятное имя (необязательно)"
+  ],
+  "Paste the key here": [
+   "Вставьте ключ сюда"
+  ],
+  "Service": [
+   "Служба"
+  ],
+  "Where to create it ↗": [
+   "Где получить ключ ↗"
+  ],
+  "Add": [
+   "Добавить"
+  ],
+  "Link Checker · settings": [
+   "Link Checker · настройки"
+  ],
+  "AI and keys": [
+   "ИИ и ключи"
+  ],
+  "Appearance": [
+   "Внешний вид"
+  ],
+  "Protection": [
+   "Защита"
+  ],
+  "Sandbox and version": [
+   "Песочница и версия"
+  ],
+  "Color theme": [
+   "Цветовая тема"
+  ],
+  "+ New theme from this one": [
+   "+ Новая тема на основе этой"
+  ],
+  "Folder of the themes": [
+   "Папка тем"
+  ],
+  "The colors of a theme of yours are changed by pressing the small squares. Those of the app cannot be changed: create a new one.": [
+   "Цвета пользовательской темы можно изменить, нажав на квадратики. Цвета приложения изменить нельзя: создайте новую тему."
+  ],
+  "Window": [
+   "Окно"
+  ],
+  "Size of the text": [
+   "Размер текста"
+  ],
+  "Use the title bar of the system (from the next start)": [
+   "Использовать системную строку заголовка (при следующем запуске)"
+  ],
+  "Language": [
+   "Язык"
+  ],
+  "More languages…": [
+   "Другие языки…"
+  ],
+  "Add a language with your own AI key, and look for corrected translations": [
+   "Добавьте язык с собственным ключом ИИ и проверьте исправленные переводы"
+  ],
+  "Valid from the next time you open the app.": [
+   "Вступит в силу при следующем открытии приложения."
+  ],
+  "Language of the system": [
+   "Язык системы"
+  ],
+  "Languages": [
+   "Языки"
+  ],
+  "Name of the theme:": [
+   "Имя темы:"
+  ],
+  "New theme": [
+   "Новая тема"
+  ],
+  "Keys of the services": [
+   "Ключи служб"
+  ],
+  "You can add more than one per service: they are used from top to bottom, and when one is used up the next one takes over. At least one Gemini key is needed; the others add checks and are optional.": [
+   "Для одной службы можно добавить несколько ключей: они используются по очереди сверху вниз, и когда один исчерпан, задействуется следующий. Требуется хотя бы один ключ Gemini; остальные добавляют проверки и необязательны."
+  ],
+  "Key": [
+   "Ключ"
+  ],
+  "Name": [
+   "Имя"
+  ],
+  "+ Add": [
+   "+ Добавить"
+  ],
+  "Use it earlier": [
+   "Использовать раньше"
+  ],
+  "Remove": [
+   "Удалить"
+  ],
+  "Try": [
+   "Проверить"
+  ],
+  "Use it later": [
+   "Использовать позже"
+  ],
+  "Gemini model": [
+   "Модель Gemini"
+  ],
+  "↻ Full list": [
+   "↻ Полный список"
+  ],
+  "Asking Gemini for the list of the models…": [
+   "Запрашиваем у Gemini список моделей…"
+  ],
+  "{n} model available.": [
+   "Доступна {n} модель.",
+   "Доступно {n} модели.",
+   "Доступно {n} моделей."
+  ],
+  "Saved in the keyring of the system.": [
+   "Сохранено в системном хранилище ключей."
+  ],
+  "Keyring not available: saved in a file that only your user can read.": [
+   "Хранилище ключей недоступно: сохранено в файле, доступном только для чтения вашему пользователю."
+  ],
+  "This key is already there.": [
+   "Эта ключ уже существует."
+  ],
+  "Remove key": [
+   "Удалить ключ"
+  ],
+  "Remove “{x}” from Link Checker?": [
+   "Удалить «{x}» из Link Checker?"
+  ],
+  "Key removed.": [
+   "Ключ удален."
+  ],
+  "Trying “{x}”…": [
+   "Пробуем «{x}»…"
+  ],
+  "“{x}” does not work: {e}": [
+   "«{x}» не работает: {e}"
+  ],
+  "“{x}” works.": [
+   "«{x}» работает."
+  ],
+  "When to ask for the authorization": [
+   "Когда запрашивать авторизацию"
+  ],
+  "To open Link Checker": [
+   "Для открытия Link Checker"
+  ],
+  "To open a link already reported as dangerous": [
+   "Для открытия ссылки, уже отмеченной как опасная"
+  ],
+  "With the security key ask for the PIN too, not only the touch": [
+   "Для ключа безопасности запрашивать также PIN-код, а не только касание"
+  ],
+  "Set password": [
+   "Установить пароль"
+  ],
+  "Remove password": [
+   "Удалить пароль"
+  ],
+  "Security keys (YubiKey, Token2…)": [
+   "Ключи безопасности (YubiKey, Token2…)"
+  ],
+  "+ Register a key": [
+   "+ Зарегистрировать ключ"
+  ],
+  "One of the two is enough, password or registered key. It is there against starts by mistake: it does not encrypt the data, and whoever has access to your files can remove it. If you lose password and keys, delete ~/.config/link-checker/impostazioni.json.": [
+   "Достаточно чего-то одного: пароля или зарегистрированного ключа. Это защита от случайного запуска: данные не шифруются, и любой, у кого есть доступ к вашим файлам, может её убрать. Если вы потеряли пароль и ключи, удалите ~/.config/link-checker/impostazioni.json."
+  ],
+  "To change the protection your authorization is needed.": [
+   "Для изменения защиты требуется ваше разрешение."
+  ],
+  "No password": [
+   "Нет пароля"
+  ],
+  "Password set": [
+   "Пароль установлен"
+  ],
+  "Change password": [
+   "Изменить пароль"
+  ],
+  "Protection off: set a password or register a key.": [
+   "Защита выключена: установите пароль или зарегистрируйте ключ."
+  ],
+  "Neither of the two boxes is ticked: the authorization is never asked for.": [
+   "Ни один из флажков не установлен: авторизация никогда не запрашивается."
+  ],
+  "New password (at least {MIN_PASSWORD} characters):": [
+   "Новый пароль (не менее {MIN_PASSWORD} символов):"
+  ],
+  "Write it again:": [
+   "Повторите ввод:"
+  ],
+  "The two passwords are different.": [
+   "Введенные пароли не совпадают."
+  ],
+  "The tools of libfido2 are missing (package “libfido2” or “fido2-tools”).": [
+   "Отсутствуют инструменты libfido2 (пакет «libfido2» или «fido2-tools»)."
+  ],
+  "No key plugged in: plug it in and try again.": [
+   "Ключ не подключен: вставьте его и повторите попытку."
+  ],
+  "Register a key": [
+   "Зарегистрировать ключ"
+  ],
+  "Write the PIN if the key has one, then press its name and touch it when it blinks.": [
+   "Введите PIN-код, если он задан на ключе, затем нажмите на его название и коснитесь ключа, когда он замигает."
+  ],
+  "PIN of the key (empty if it has none)": [
+   "PIN-код ключа (оставьте пустым, если он отсутствует)"
+  ],
+  "Name to give it, for example “YubiKey of the key ring”": [
+   "Название, например «YubiKey с брелока»"
+  ],
+  "Lists downloaded to the PC": [
+   "Списки, загруженные на ПК"
+  ],
+  "The search happens here, without sending the link to anyone. They update by themselves.": [
+   "Поиск происходит здесь, никому не отправляя ссылку. Списки обновляются автоматически."
+  ],
+  "List": [
+   "Список"
+  ],
+  "Updated": [
+   "Обновлено"
+  ],
+  "↻ Update now": [
+   "↻ Обновить сейчас"
+  ],
+  "Consulted online at every check": [
+   "Проверяются в сети при каждой проверке"
+  ],
+  "Safety filters: {filtri} (they receive only the name of the site). urlscan.io tells whether the page was already photographed; rdap.org tells since when the domain exists. VirusTotal, Google Safe Browsing and URLhaus only with a key.": [
+   "Фильтры безопасности: {filtri} (получают только название сайта). urlscan.io проверяет, была ли страница уже сфотографирована; rdap.org сообщает, с какого времени существует домен. VirusTotal, Google Safe Browsing и URLhaus — только с ключом."
+  ],
+  "After pasting, check after": [
+   "После вставки проверять через"
+  ],
+  "less than an hour ago": [
+   "меньше часа назад"
+  ],
+  "never": [
+   "никогда"
+  ],
+  "{n} hour ago": [
+   "{n} час назад",
+   "{n} часа назад",
+   "{n} часов назад"
+  ],
+  "{n} day ago": [
+   "{n} день назад",
+   "{n} дня назад",
+   "{n} дней назад"
+  ],
+  "failed": [
+   "ошибка"
+  ],
+  "Downloading the lists…": [
+   "Загрузка списков…"
+  ],
+  "All updated.": [
+   "Все обновлены."
+  ],
+  "{n} failed: the previous copy stays.": [
+   "Ошибка: {n}; осталась прежняя копия.",
+   "Ошибок: {n}; остались прежние копии.",
+   "Ошибок: {n}; остались прежние копии."
+  ],
+  "Sandbox": [
+   "Песочница"
+  ],
+  "Size of the screen (from the next opening)": [
+   "Размер экрана (начиная со следующего открытия)"
+  ],
+  "Rebuild the sandbox by itself every {GIORNI_VECCHIA} days, to have an up-to-date browser": [
+   "Автоматически пересоздавать песочницу каждые {GIORNI_VECCHIA} дней для поддержания браузера в актуальном состоянии"
+  ],
+  "↻ Rebuild now": [
+   "↻ Пересоздать сейчас"
+  ],
+  "Version": [
+   "Версия"
+  ],
+  "Look for updates at every start (GitHub)": [
+   "Проверять наличие обновлений при каждом запуске (GitHub)"
+  ],
+  "↻ Look for updates now": [
+   "↻ Проверить обновления сейчас"
+  ],
+  "Built today.": [
+   "Собрано сегодня."
+  ],
+  "Built {n} day ago.": [
+   "Собрано {n} день назад.",
+   "Собрано {n} дня назад.",
+   "Собрано {n} дней назад."
+  ],
+  "Not built yet.": [
+   "Еще не собрано."
+  ],
+  "First destroy the open sandbox.": [
+   "Сначала удалите открытую песочницу."
+  ],
+  "Rebuilding it from scratch: a few minutes…": [
+   "Полное пересоздание: займет пару минут…"
+  ],
+  "Rebuilding the sandbox": [
+   "Пересоздание песочницы"
+  ],
+  "Get new and corrected translations from GitHub": [
+   "Получить новые и исправленные переводы с GitHub"
+  ],
+  "Look for them now": [
+   "Проверить сейчас"
+  ],
+  "Add a language": [
+   "Добавить язык"
+  ],
+  "New language:": [
+   "Новый язык:"
+  ],
+  "Translated by:": [
+   "Переводит:"
+  ],
+  "Forget the key": [
+   "Забыть ключ"
+  ],
+  "Get one": [
+   "Получить"
+  ],
+  "Your key:": [
+   "Ваш ключ:"
+  ],
+  "Translate and add": [
+   "Перевести и добавить"
+  ],
+  "The texts of the app go to the service you choose, with your key: any cost is yours. The language stays on this computer.": [
+   "Тексты приложения отправляются в выбранный вами сервис с вашим ключом: все расходы за ваш счёт. Язык остаётся на этом компьютере."
+  ],
+  "Change the key…": [
+   "Изменить ключ…"
+  ],
+  "Enter the key…": [
+   "Введите ключ…"
+  ],
+  "%1 (texts in English: %2)": [
+   "%1 (тексты на английском: %2)"
+  ],
+  "Complete": [
+   "Дополнить"
+  ],
+  "Save to a file…": [
+   "Сохранить в файл…"
+  ],
+  "The key is not valid.": [
+   "Ключ недействителен."
+  ],
+  "The service is overloaded: try again in a while.": [
+   "Служба перегружена: повторите попытку позже."
+  ],
+  "The credit is over.": [
+   "Кредит исчерпан."
+  ],
+  "The key is missing.": [
+   "Ключ отсутствует."
+  ],
+  "The limit of this key is reached: try again later.": [
+   "Достигнут лимит этого ключа: повторите попытку позже."
+  ],
+  "It did not work: try again, or with another service.": [
+   "Не удалось выполнить: повторите попытку или воспользуйтесь другой службой."
+  ],
+  "No answer: check the connection.": [
+   "Нет ответа: проверьте подключение."
+  ],
+  "Working…": [
+   "Выполняется…"
+  ],
+  "Updated: %1": [
+   "Обновлено: %1"
+  ],
+  "The translations are up to date.": [
+   "Переводы актуальны."
+  ],
+  "%1 added. Texts still in English: %2.": [
+   "Добавлено: %1. Текстов на английском: %2."
+  ],
+  "%1 is ready: choose it above.": [
+   "%1 готов: выберите его выше."
+  ],
+  "API key of %1:": [
+   "API-ключ для %1:"
+  ],
+  "Key saved in the keyring.": [
+   "Ключ сохранен в связке ключей."
+  ],
+  "There is no keyring: the key is in a file only you can read.": [
+   "Связки ключей нет: ключ хранится в файле, который можете прочитать только вы."
+  ],
+  "Where should the language be saved?": [
+   "Где следует сохранить язык?"
+  ],
+  "Language saved.": [
+   "Язык сохранен."
+  ],
+  "podman is missing (package “podman”): it is needed for the sandbox": [
+   "отсутствует podman (пакет «podman»): необходим для работы песочницы"
+  ],
+  "the sandbox was not built:": [
+   "не удалось собрать песочницу:"
+  ],
+  "the safety filter of podman is missing (seccomp.json, package “containers-common”)": [
+   "отсутствует фильтр безопасности podman (seccomp.json, пакет «containers-common»)"
+  ],
+  "the sandbox did not start": [
+   "песочница не запустилась"
+  ],
+  "✕ leave full screen (F11)": [
+   "✕ выйти из полноэкранного режима (F11)"
+  ],
+  "Red alert": [
+   "Красная тревога"
+  ],
+  "Amber watch": [
+   "Желтый дозор"
+  ],
+  "Purple magma": [
+   "Фиолетовая магма"
+  ],
+  "Classic neon": [
+   "Классический неон"
+  ]
+ }
+}
