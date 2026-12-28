@@ -1,0 +1,3240 @@
+{
+ "language": "de",
+ "revision": 6,
+ "texts": {
+  "Login page: {url}": [
+   "Anmeldeseite: {url}"
+  ],
+  "The browser is opening: sign in to {label} and then return here.": [
+   "Der Browser wird geöffnet: Melde dich bei {label} an und kehre dann hierher zurück."
+  ],
+  "Sign-in to {label}": [
+   "Anmeldung bei {label}"
+  ],
+  "If the browser did not open, visit: {url}": [
+   "Falls sich der Browser nicht geöffnet hat, rufe auf: {url}"
+  ],
+  "Login cancelled": [
+   "Anmeldung abgebrochen"
+  ],
+  "Files are in ~/Cloud/{name}": [
+   "Dateien befinden sich in ~/Cloud/{name}"
+  ],
+  "Mount it with: cloud-sync mount {name}": [
+   "Einbinden mit: cloud-sync mount {name}"
+  ],
+  "{label} connected as «{name}»": [
+   "{label} verbunden als „{name}“"
+  ],
+  "The embedded browser requires PyQt6 with QtWebEngine": [
+   "Der integrierte Browser erfordert PyQt6 mit QtWebEngine"
+  ],
+  "{label} email: ": [
+   "{label}-E-Mail: "
+  ],
+  "Password: ": [
+   "Passwort: "
+  ],
+  "2FA code (Press Enter if not active): ": [
+   "2FA-Code (Drücke die Eingabetaste, falls nicht aktiv): "
+  ],
+  "Specify the email with --user": [
+   "Gib die E-Mail mit --user an"
+  ],
+  "Agent active and started at login": [
+   "Agent aktiv und beim Anmelden gestartet"
+  ],
+  "Agent stopped. Without the agent, kept files are not updated and cache limits are not applied.": [
+   "Agent gestoppt. Ohne den Agenten werden behaltene Dateien nicht aktualisiert und Cache-Limits nicht angewendet."
+  ],
+  "Agent active": [
+   "Agent aktiv"
+  ],
+  "Agent inactive (cloud-sync agent enable)": [
+   "Agent inaktiv (cloud-sync agent enable)"
+  ],
+  "Unsupported file managers (currently): {names}": [
+   "Nicht unterstützte Dateiverwaltungen (derzeit): {names}"
+  ],
+  "No supported file managers found (currently: Dolphin and Thunar)": [
+   "Keine unterstützten Dateiverwaltungen gefunden (derzeit: Dolphin und Thunar)"
+  ],
+  "With the package, file manager entries are installed system-wide (/usr/share): they can only be removed by uninstalling the package.": [
+   "Mit dem Paket werden Dateiverwaltungs-Einträge systemweit installiert (/usr/share): Sie können nur durch Deinstallieren des Pakets entfernt werden."
+  ],
+  "{label}: menu entries removed": [
+   "{label}: Menüeinträge entfernt"
+  ],
+  "adds an account (browser login; Mega: email and password)": [
+   "fügt ein Konto hinzu (Browser-Anmeldung; Mega: E-Mail und Passwort)"
+  ],
+  "cloud type": [
+   "Cloud-Typ"
+  ],
+  "remote name (default: OneDrive, GoogleDrive, Dropbox…)": [
+   "Remote-Name (Standard: OneDrive, GoogleDrive, Dropbox…)"
+  ],
+  "Mega: account email (password and 2FA code are requested separately or read from stdin, one per line)": [
+   "Mega: Konto-E-Mail (Passwort und 2FA-Code werden separat abgefragt oder von stdin gelesen, einer pro Zeile)"
+  ],
+  "do not mount the new account immediately": [
+   "das neue Konto nicht sofort einbinden"
+  ],
+  "Google Drive: try rclone's shared client_id (deprecated)": [
+   "Google Drive: rclones geteilten client_id verwenden (veraltet)"
+  ],
+  "show result as a desktop notification": [
+   "Ergebnis als Desktop-Benachrichtigung anzeigen"
+  ],
+  "do not open the system browser: print the login page (used by the app window)": [
+   "Systembrowser nicht öffnen: Anmeldeseite ausgeben (wird vom App-Fenster verwendet)"
+  ],
+  "background agent (kept files, cache limits)": [
+   "Hintergrundagent (behaltene Dateien, Cache-Limits)"
+  ],
+  "action": [
+   "Aktion"
+  ],
+  "start the agent and enable it at login": [
+   "den Agenten starten und beim Anmelden aktivieren"
+  ],
+  "stop the agent": [
+   "den Agenten stoppen"
+  ],
+  "show whether the agent is active": [
+   "zeigen, ob der Agent aktiv ist"
+  ],
+  "file manager menu entries": [
+   "Dateiverwaltungs-Menüeinträge"
+  ],
+  "file manager (default: detected ones)": [
+   "Dateiverwaltung (Standard: erkannte)"
+  ],
+  "No changes since the last backup": [
+   "Keine Änderungen seit der letzten Sicherung"
+  ],
+  "Backup saved to {path}": [
+   "Sicherung gespeichert unter {path}"
+  ],
+  "Folder: {folder}": [
+   "Ordner: {folder}"
+  ],
+  "Automatic backup: {state}": [
+   "Automatische Sicherung: {state}"
+  ],
+  "no": [
+   "nein"
+  ],
+  "yes": [
+   "ja"
+  ],
+  "Backup password: {state}": [
+   "Sicherungspasswort: {state}"
+  ],
+  "not set": [
+   "nicht festgelegt"
+  ],
+  "Last backup: {when}": [
+   "Letzte Sicherung: {when}"
+  ],
+  "Last error: {text}": [
+   "Letzter Fehler: {text}"
+  ],
+  "Password saved ({where})": [
+   "Passwort gespeichert ({where})"
+  ],
+  "automatic encrypted backup of settings to the cloud": [
+   "automatische verschlüsselte Sicherung der Einstellungen in der Cloud"
+  ],
+  "save a backup to the cloud now": [
+   "jetzt eine Sicherung in der Cloud speichern"
+  ],
+  "cloud folder, e.g. MyDrive:Backup (default: the configured one)": [
+   "Cloud-Ordner, z. B. MyDrive:Backup (Standard: der konfigurierte)"
+  ],
+  "upload even if nothing has changed": [
+   "hochladen, auch wenn sich nichts geändert hat"
+  ],
+  "automatic backup status": [
+   "Status der automatischen Sicherung"
+  ],
+  "set the backup password (read from stdin) or remove it": [
+   "das Sicherungspasswort festlegen (von stdin gelesen) oder entfernen"
+  ],
+  "forget the saved password": [
+   "das gespeicherte Passwort vergessen"
+  ],
+  "Sidebar not updated: {error}": [
+   "Seitenleiste nicht aktualisiert: {error}"
+  ],
+  "File: {path}": [
+   "Datei: {path}"
+  ],
+  "(no custom value)": [
+   "(kein benutzerdefinierter Wert)"
+  ],
+  "Global settings (without --remote):": [
+   "Globale Einstellungen (ohne --remote):"
+  ],
+  "Settings per remote (with --remote, or default for all):": [
+   "Einstellungen pro Remote (mit --remote oder Standard für alle):"
+  ],
+  "all remotes": [
+   "alle Remotes"
+  ],
+  "{key} = {value} ({scope})": [
+   "{key} = {value} ({scope})"
+  ],
+  "Limit applied immediately to mounted accounts": [
+   "Limit sofort auf eingebundene Konten angewendet"
+  ],
+  "Changes take effect from the next mount (cloud-sync unmount and then mount)": [
+   "Änderungen werden ab dem nächsten Einbinden wirksam (cloud-sync unmount und dann mount)"
+  ],
+  "{key} reset to default value": [
+   "{key} auf Standardwert zurückgesetzt"
+  ],
+  "File password: ": [
+   "Dateipasswort: "
+  ],
+  "Repeat password: ": [
+   "Passwort wiederholen: "
+  ],
+  "The two passwords do not match": [
+   "Die beiden Passwörter stimmen nicht überein"
+  ],
+  "The backup password is not set": [
+   "Das Sicherungspasswort ist nicht festgelegt"
+  ],
+  "Exported {count} accounts and settings to {path}": [
+   "{count} Konten und Einstellungen nach {path} exportiert"
+  ],
+  "Warning: {text}": [
+   "Warnung: {text}"
+  ],
+  "The file contains account logins: keep it secure and do not forget the password.": [
+   "Die Datei enthält Konto-Anmeldungen: Bewahre sie sicher auf und vergiss das Passwort nicht."
+  ],
+  "rclone missing or too old: run cloud-sync rclone install": [
+   "rclone fehlt oder ist zu alt: Führe cloud-sync rclone install aus"
+  ],
+  "Imported accounts: {names}": [
+   "Importierte Konten: {names}"
+  ],
+  "none": [
+   "keine"
+  ],
+  "Already present, left as they were: {names}": [
+   "Bereits vorhanden, unverändert gelassen: {names}"
+  ],
+  "{name}: password required, to have a separate session on this PC:\n  cloud-sync login {type} --name {name} --user {user}": [
+   "{name}: Passwort erforderlich, um eine eigene Sitzung auf diesem PC zu haben:\n  cloud-sync login {type} --name {name} --user {user}"
+  ],
+  "«Always available» files: {count}, will be downloaded by the agent": [
+   "„Auf diesem Gerät behalten“-Dateien: {count}, werden vom Agenten heruntergeladen"
+  ],
+  "{name}: mounting failed, try cloud-sync mount {name}": [
+   "{name}: Einbinden fehlgeschlagen, versuche cloud-sync mount {name}"
+  ],
+  "show or modify settings": [
+   "Einstellungen anzeigen oder ändern"
+  ],
+  "show settings and allowed values": [
+   "Einstellungen und zulässige Werte anzeigen"
+  ],
+  "set a value": [
+   "einen Wert festlegen"
+  ],
+  "only for this remote": [
+   "nur für dieses Remote"
+  ],
+  "restore the default value": [
+   "den Standardwert wiederherstellen"
+  ],
+  "export accounts and settings to a password-encrypted file": [
+   "Konten und Einstellungen in eine passwortverschlüsselte Datei exportieren"
+  ],
+  "encrypt with the backup password": [
+   "mit dem Sicherungspasswort verschlüsseln"
+  ],
+  "import accounts and settings from an exported file": [
+   "Konten und Einstellungen aus einer exportierten Datei importieren"
+  ],
+  "also import «always available» files (download them)": [
+   "auch „Auf diesem Gerät behalten“-Dateien importieren (herunterladen)"
+  ],
+  "do not mount imported accounts immediately": [
+   "importierte Konten nicht sofort einbinden"
+  ],
+  "Specify the file: cloud-sync conflicts [file] --keep …": [
+   "Datei angeben: cloud-sync conflicts [file] --keep …"
+  ],
+  "Done: «{name}»": [
+   "Fertig: „{name}“"
+  ],
+  "The discarded version stays for {days} days in {path}": [
+   "Die verworfene Version bleibt {days} Tage lang in {path}"
+  ],
+  "The two versions are identical": [
+   "Die beiden Versionen sind identisch"
+  ],
+  "They are images: open them to compare": [
+   "Es sind Bilder: Öffne sie zum Vergleichen"
+  ],
+  "Open it to compare them": [
+   "Öffne sie, um sie zu vergleichen"
+  ],
+  "No conflicts to resolve": [
+   "Keine Konflikte zu lösen"
+  ],
+  "this PC: {mine}  ·  other device: {other}": [
+   "dieser PC: {mine}  ·  anderes Gerät: {other}"
+  ],
+  "files changed on two devices: list, differences, which one to keep": [
+   "auf zwei Geräten geänderte Dateien: Liste, Unterschiede, welche behalten werden soll"
+  ],
+  "show how the two versions differ": [
+   "zeigen, wie sich die beiden Versionen unterscheiden"
+  ],
+  "mine: this PC; other: the other device; both: keep both": [
+   "mine: dieser PC; other: das andere Gerät; both: beide behalten"
+  ],
+  "until resumed": [
+   "bis zur Fortsetzung"
+  ],
+  "until {time}": [
+   "bis {time}"
+  ],
+  "Sync paused {when}": [
+   "Synchronisierung pausiert {when}"
+  ],
+  "Synchronization resumed": [
+   "Synchronisierung fortgesetzt"
+  ],
+  "Synchronization started": [
+   "Synchronisierung gestartet"
+  ],
+  "journalctl not found": [
+   "journalctl nicht gefunden"
+  ],
+  "Remote not configured in rclone: {name}": [
+   "Remote nicht in rclone konfiguriert: {name}"
+  ],
+  "Account «{name}» removed": [
+   "Konto „{name}“ entfernt"
+  ],
+  "The files on the cloud were not touched.": [
+   "Die Dateien in der Cloud wurden nicht angetastet."
+  ],
+  "«{old}» is now named «{new}»": [
+   "„{old}“ heißt jetzt „{new}“"
+  ],
+  "Icon for «{name}» updated": [
+   "Symbol für „{name}“ aktualisiert"
+  ],
+  "Install PyQt6 with: {command}": [
+   "PyQt6 installieren mit: {command}"
+  ],
+  "The GUI requires PyQt6 ({error}).": [
+   "Die Benutzeroberfläche erfordert PyQt6 ({error})."
+  ],
+  "The tray starts at login": [
+   "Das Benachrichtigungsfeld startet beim Anmelden"
+  ],
+  "Tray does not start at login": [
+   "Benachrichtigungsfeld startet beim Anmelden nicht"
+  ],
+  "Automatic tray startup disabled": [
+   "Automatischer Start des Benachrichtigungsfelds deaktiviert"
+  ],
+  "The tray will start at login": [
+   "Das Benachrichtigungsfeld wird beim Anmelden gestartet"
+  ],
+  "rclone remote names": [
+   "rclone-Remote-Namen"
+  ],
+  "all mounted remotes": [
+   "alle eingebundenen Remotes"
+  ],
+  "pauses synchronization": [
+   "pausiert die Synchronisierung"
+  ],
+  "duration, e.g. 2h, 8h, 24h (default: until you resume)": [
+   "Dauer, z. B. 2h, 8h, 24h (Standard: bis du fortfährst)"
+  ],
+  "resumes synchronization": [
+   "setzt die Synchronisierung fort"
+  ],
+  "upload changes immediately and check the cloud": [
+   "Änderungen sofort hochladen und die Cloud überprüfen"
+  ],
+  "operation history": [
+   "Verlauf der Vorgänge"
+  ],
+  "removes an entry from the history, along with its repetitions (repeatable)": [
+   "entfernt einen Eintrag samt Wiederholungen aus dem Verlauf (wiederholbar)"
+  ],
+  "clear the history (does not touch files)": [
+   "Verlauf leeren (berührt keine Dateien)"
+  ],
+  "continuous status in JSON, one line per update": [
+   "kontinuierlicher Status im JSON-Format, eine Zeile pro Aktualisierung"
+  ],
+  "seconds between checks": [
+   "Sekunden zwischen Prüfungen"
+  ],
+  "agent and mount logs (journal)": [
+   "Protokolle von Agent und Mount (journal)"
+  ],
+  "only the mount for this remote": [
+   "nur der Mount für dieses Remote"
+  ],
+  "removes an account (files on the cloud remain)": [
+   "entfernt ein Konto (Dateien in der Cloud bleiben erhalten)"
+  ],
+  "even if there are changes not uploaded yet (they will be lost)": [
+   "selbst wenn es noch nicht hochgeladene Änderungen gibt (diese gehen verloren)"
+  ],
+  "renames an account (rclone, cache, settings, and pin)": [
+   "benennt ein Konto um (rclone, Cache, Einstellungen und PIN)"
+  ],
+  "current_name": [
+   "aktueller_Name"
+  ],
+  "new_name": [
+   "neuer_Name"
+  ],
+  "custom account icon (app only)": [
+   "benutzerdefiniertes Konto-Symbol (nur in der App)"
+  ],
+  "image": [
+   "Bild"
+  ],
+  "png, svg, jpg, ico, or webp": [
+   "png, svg, jpg, ico oder webp"
+  ],
+  "restore default icon": [
+   "Standard-Symbol wiederherstellen"
+  ],
+  "opens the cloud website": [
+   "öffnet die Cloud-Website"
+  ],
+  "opens the Cloud-sync window": [
+   "öffnet das Cloud-sync-Fenster"
+  ],
+  "starts the tray icon": [
+   "startet das Benachrichtigungssymbol"
+  ],
+  "starts the tray at login (on/off/status)": [
+   "startet das Benachrichtigungssymbol bei der Anmeldung (on/off/status)"
+  ],
+  "Online-only": [
+   "Nur online"
+  ],
+  "Partially on this device": [
+   "Teilweise auf diesem Gerät"
+  ],
+  "Available on this device": [
+   "Auf diesem Gerät verfügbar"
+  ],
+  "Pending changes": [
+   "Ausstehende Änderungen"
+  ],
+  "Always available on this device": [
+   "Auf diesem Gerät immer verfügbar"
+  ],
+  "Download starts immediately.": [
+   "Der Download beginnt sofort."
+  ],
+  "The agent is not running: start it with «cloud-sync agent enable».": [
+   "Der Agent wird nicht ausgeführt: Starte ihn mit «cloud-sync agent enable»."
+  ],
+  "Always keep on this device: {names}": [
+   "Immer auf diesem Gerät behalten: {names}"
+  ],
+  "No longer kept locally: {names}": [
+   "Nicht mehr lokal behalten: {names}"
+  ],
+  "The local copy remains until space is needed.": [
+   "Die lokale Kopie bleibt erhalten, bis Speicherplatz benötigt wird."
+  ],
+  "No changes": [
+   "Keine Änderungen"
+  ],
+  "No items kept locally": [
+   "Keine Elemente lokal behalten"
+  ],
+  "error: {error}": [
+   "Fehler: {error}"
+  ],
+  "pending": [
+   "ausstehend"
+  ],
+  "synced": [
+   "synchronisiert"
+  ],
+  "file": [
+   "Datei"
+  ],
+  "folder": [
+   "Ordner"
+  ],
+  "{count} file skipped because it is open or has changes to upload": [
+   "{count} Datei übersprungen, da sie geöffnet ist oder Änderungen zum Hochladen vorliegen",
+   "{count} Dateien übersprungen, da sie geöffnet sind oder Änderungen zum Hochladen vorliegen"
+  ],
+  "Space freed: {size}": [
+   "Freigegebener Speicherplatz: {size}"
+  ],
+  "{names} stays available online.": [
+   "{names} bleibt online verfügbar.",
+   "{names} bleiben online verfügbar."
+  ],
+  "Folder updated from the cloud": [
+   "Ordner aus der Cloud aktualisiert"
+  ],
+  "Press F5 in Dolphin to see the changes.": [
+   "Drücke in Dolphin F5, um die Änderungen zu sehen."
+  ],
+  "{label} (folder «{dir}»)": [
+   "{label} (Ordner «{dir}»)"
+  ],
+  "{size} local": [
+   "{size} lokal"
+  ],
+  "Available on this device: {names}": [
+   "Auf diesem Gerät verfügbar: {names}"
+  ],
+  "Can be removed automatically if space is needed.": [
+   "Kann automatisch entfernt werden, wenn Speicherplatz benötigt wird."
+  ],
+  "«Always keep on this device»": [
+   "Immer auf diesem Gerät behalten"
+  ],
+  "path": [
+   "Pfad"
+  ],
+  "toggle: keep or release": [
+   "Umschalten: behalten oder freigeben"
+  ],
+  "release (cache is kept)": [
+   "freigeben (Cache wird behalten)"
+  ],
+  "removes «Always keep» without deleting the cache": [
+   "«Immer behalten» entfernen, ohne den Cache zu löschen"
+  ],
+  "list items kept locally": [
+   "lokal behaltene Elemente auflisten"
+  ],
+  "«Free up space»: removes the local copy": [
+   "Speicherplatz freigeben: lokale Kopie entfernen"
+  ],
+  "rereads a folder from the cloud": [
+   "einen Ordner aus der Cloud erneut einlesen"
+  ],
+  "lists a cloud folder with the status of each item": [
+   "einen Cloud-Ordner mit dem Status jedes Elements auflisten"
+  ],
+  "download now, without «Always keep»": [
+   "jetzt herunterladen, ohne «Immer behalten»"
+  ],
+  "status of cloud files and folders": [
+   "Status von Cloud-Dateien und -Ordnern"
+  ],
+  "JSON output format": [
+   "JSON-Ausgabeformat"
+  ],
+  "On-demand files for all rclone remotes.": [
+   "On-Demand-Dateien für alle rclone-Remotes."
+  ],
+  "command": [
+   "Befehl"
+  ],
+  "Specify one or more remotes, or use --all": [
+   "Gib ein oder mehrere Remotes an oder verwende --all"
+  ],
+  "Remotes not configured in rclone: {names}": [
+   "Nicht in rclone konfigurierte Remotes: {names}"
+  ],
+  "mounted": [
+   "gemountet"
+  ],
+  "starting": [
+   "startet"
+  ],
+  "error": [
+   "Fehler"
+  ],
+  "not mounted": [
+   "nicht gemountet"
+  ],
+  "polling {poll} · cache max {size} · autostart: {auto}": [
+   "Abfrage {poll} · Cache max {size} · Autostart: {auto}"
+  ],
+  "in the cloud: {space}": [
+   "in der Cloud: {space}"
+  ],
+  "excluded from --all commands": [
+   "von --all-Befehlen ausgeschlossen"
+  ],
+  "in cache {size} ({files} files) · uploads: {active} active, {queued} queued": [
+   "im Cache {size} ({files} Dateien) · Uploads: {active} aktiv, {queued} in der Warteschlange"
+  ],
+  "No remote configured in rclone. Configure one with: rclone config": [
+   "Kein Remote in rclone konfiguriert. Konfiguriere eines mit: rclone config"
+  ],
+  "{name}: already mounted": [
+   "{name}: bereits gemountet"
+  ],
+  "{name}: mounted at {path}": [
+   "{name}: gemountet unter {path}"
+  ],
+  "{name}: mount failed": [
+   "{name}: Mount fehlgeschlagen"
+  ],
+  "{name}: not mounted": [
+   "{name}: nicht gemountet"
+  ],
+  "{name}: unmounted": [
+   "{name}: ungemountet"
+  ],
+  "{count} pending uploads will resume at the next mount": [
+   "{count} ausstehende Uploads werden beim nächsten Mount fortgesetzt"
+  ],
+  "{name}: stop failed: {error}": [
+   "{name}: Stopp fehlgeschlagen: {error}"
+  ],
+  "{name}: will be mounted automatically at login": [
+   "{name}: wird bei der Anmeldung automatisch gemountet"
+  ],
+  "{name}: autostart disabled": [
+   "{name}: Autostart deaktiviert"
+  ],
+  "cloud-sync: {error}": [
+   "cloud-sync: {error}"
+  ],
+  "cloud-sync: the trash folder {name} already exists in the cloud: empty it and delete it from the browser to prevent it from filling up": [
+   "cloud-sync: Der Papierkorb-Ordner {name} existiert bereits in der Cloud: Leere ihn und lösche ihn aus dem Browser, um zu verhindern, dass er vollläuft"
+  ],
+  "all enabled remotes": [
+   "alle aktivierten Remotes"
+  ],
+  "list rclone remotes and their settings": [
+   "rclone-Remotes und deren Einstellungen auflisten"
+  ],
+  "status of mounts, cache, and uploads": [
+   "Status von Mounts, Cache und Uploads"
+  ],
+  "limit to specified remotes": [
+   "auf angegebene Remotes beschränken"
+  ],
+  "mount remotes (systemd service)": [
+   "Remotes mounten (systemd-Dienst)"
+  ],
+  "unmount remotes": [
+   "Remotes unmounten"
+  ],
+  "enable or disable mount at login": [
+   "Mount bei Anmeldung aktivieren oder deaktivieren"
+  ],
+  "on or off": [
+   "ein oder aus"
+  ],
+  "Colored": [
+   "Farbig"
+  ],
+  "White (for dark panels)": [
+   "Weiß (für dunkle Panels)"
+  ],
+  "Is 80% full": [
+   "Ist zu 80 % voll"
+  ],
+  "Is 90% full": [
+   "Ist zu 90 % voll"
+  ],
+  "Is 95% full": [
+   "Ist zu 95 % voll"
+  ],
+  "Never": [
+   "Nie"
+  ],
+  "Language": [
+   "Sprache"
+  ],
+  "Start Cloud-sync in the tray on login": [
+   "Cloud-sync bei der Anmeldung im Benachrichtigungsbereich starten"
+  ],
+  "When closing the window, Cloud-sync remains in the tray": [
+   "Beim Schließen des Fensters verbleibt Cloud-sync im Benachrichtigungsbereich"
+  ],
+  "Check for updates on Cloud-sync startup": [
+   "Beim Start von Cloud-sync nach Updates suchen"
+  ],
+  "Show cloud folder in file manager sidebar": [
+   "Cloud-Ordner in der Seitenleiste des Dateimanagers anzeigen"
+  ],
+  "File previews with cloud thumbnails (OneDrive)": [
+   "Dateivorschaubilder mit Cloud-Miniaturansichten (OneDrive)"
+  ],
+  "Suggest archiving folders with many small files": [
+   "Vorschlagen, Ordner mit vielen kleinen Dateien zu archivieren"
+  ],
+  "Show pauses and resumptions in panel history": [
+   "Pausen und Fortsetzungen im Panel-Verlauf anzeigen"
+  ],
+  "Warn when a cloud account": [
+   "Warnen, wenn ein Cloud-Konto"
+  ],
+  "Tray icons": [
+   "Benachrichtigungssymbole"
+  ],
+  "Unknown option: {name}": [
+   "Unbekannte Option: {name}"
+  ],
+  "Invalid boolean value: {value} (use true or false)": [
+   "Ungültiger boolescher Wert: {value} (verwende true oder false)"
+  ],
+  "simple settings in JSON, for Eraser Launcher": [
+   "einfache Einstellungen im JSON-Format für Eraser Launcher"
+  ],
+  "key=value": [
+   "key=value"
+  ],
+  "Cloud-sync: operation failed": [
+   "Cloud-sync: Vorgang fehlgeschlagen"
+  ],
+  "rclone not found": [
+   "rclone nicht gefunden"
+  ],
+  "installed by Cloud-sync": [
+   "von Cloud-sync installiert"
+  ],
+  "system": [
+   "System"
+  ],
+  "rclone {version} — {path} ({origin})": [
+   "rclone {version} — {path} ({origin})"
+  ],
+  "Version too old: at least {minimum} is required": [
+   "Version zu alt: mindestens {minimum} ist erforderlich"
+  ],
+  "Invalid version: {version}": [
+   "Ungültige Version: {version}"
+  ],
+  "The minimum supported version is {minimum}": [
+   "Die minimal unterstützte Version ist {minimum}"
+  ],
+  "Downloading rclone": [
+   "rclone wird heruntergeladen"
+  ],
+  "rclone {version} is already installed: {path}": [
+   "rclone {version} ist bereits installiert: {path}"
+  ],
+  "rclone {version} installed in {path}": [
+   "rclone {version} installiert in {path}"
+  ],
+  "Release signature verified with gpg": [
+   "Release-Signatur mit gpg verifiziert"
+  ],
+  "Warning: gpg not available, only SHA256 hash verified": [
+   "Warnung: gpg nicht verfügbar, nur SHA256-Prüfsumme verifiziert"
+  ],
+  "with your distribution package manager": [
+   "mit der Paketverwaltung deiner Distribution"
+  ],
+  "  {label}: install it manually ({where})": [
+   "  {label}: manuell installieren ({where})"
+  ],
+  "All necessary dependencies are present.": [
+   "Alle erforderlichen Abhängigkeiten sind vorhanden."
+  ],
+  "To install: {packages}": [
+   "Zu installieren: {packages}"
+  ],
+  "To install them: cloud-sync deps --install": [
+   "Zu ihrer Installation: cloud-sync deps --install"
+  ],
+  "No terminal to ask for confirmation: run the commands above, or use --yes.": [
+   "Kein Terminal vorhanden, um nach Bestätigung zu fragen: Führe die obigen Befehle aus oder verwende --yes."
+  ],
+  "Install them now? Administrator password (sudo) is required. [Y/n] ": [
+   "Jetzt installieren? Administrator-Passwort (sudo) ist erforderlich. [J/n] "
+  ],
+  "No packages installed. Cloud-sync will work without the parts that require them.": [
+   "Keine Pakete installiert. Cloud-sync funktioniert ohne die Teile, die diese benötigen."
+  ],
+  "Package installation failed (code {code})": [
+   "Paketinstallation fehlgeschlagen (Code {code})"
+  ],
+  "AppIndicator extension enabled: log out and back in to your session to see the tray icon.": [
+   "AppIndicator-Erweiterung aktiviert: Melde dich von deiner Sitzung ab und wieder an, um das Symbol im Infobereich zu sehen."
+  ],
+  "Dependencies installed.": [
+   "Abhängigkeiten installiert."
+  ],
+  "Cloud-sync is already installed as a package: use that (command cloud-sync install) or remove the package before installing from the repository.": [
+   "Cloud-sync ist bereits als Paket installiert: Verwende dieses (Befehl cloud-sync install) oder entferne das Paket, bevor du es aus dem Repository installierst."
+  ],
+  "Command installed: {path}": [
+   "Befehl installiert: {path}"
+  ],
+  "systemd services installed, agent started": [
+   "systemd-Dienste installiert, Agent gestartet"
+  ],
+  "Agent enabled for this user": [
+   "Agent für diesen Benutzer aktiviert"
+  ],
+  "Final check with: cloud-sync doctor": [
+   "Abschließende Überprüfung mit: cloud-sync doctor"
+  ],
+  "--prefix must be an absolute path": [
+   "--prefix muss ein absoluter Pfad sein"
+  ],
+  "There are changes not yet uploaded to the cloud: with --purge they would be lost.\nWait for them to finish (cloud-sync status) or use --force.\n{files}": [
+   "Es gibt Änderungen, die noch nicht in die Cloud hochgeladen wurden: Mit --purge würden sie verloren gehen.\nWarte, bis sie abgeschlossen sind (cloud-sync status), oder verwende --force.\n{files}"
+  ],
+  "Side panel: {error}": [
+   "Seitenleiste: {error}"
+  ],
+  "Removed: {path}": [
+   "Entfernt: {path}"
+  ],
+  "Nothing to remove": [
+   "Nichts zu entfernen"
+  ],
+  "Settings and cache NOT deleted: there are changes to upload. Remount the cloud to upload them, then repeat --purge.": [
+   "Einstellungen und Cache NICHT gelöscht: Es gibt Änderungen hochzuladen. Hänge die Cloud erneut ein, um sie hochzuladen, und wiederhole dann --purge."
+  ],
+  "Program files are removed by the package manager (e.g. pacman -R cloud-sync, apt remove cloud-sync).": [
+   "Programmdateien werden von der Paketverwaltung entfernt (z. B. pacman -R cloud-sync, apt remove cloud-sync)."
+  ],
+  "Cloud-sync {latest} available (installed: {installed}).": [
+   "Cloud-sync {latest} verfügbar (installiert: {installed})."
+  ],
+  "To install it: cloud-sync update": [
+   "Zu seiner Installation: cloud-sync update"
+  ],
+  "Installed from source: update with git pull and ./install.sh.": [
+   "Aus Quellcode installiert: Aktualisiere mit git pull und ./install.sh."
+  ],
+  "Cloud-sync is up to date ({installed}).": [
+   "Cloud-sync ist aktuell ({installed})."
+  ],
+  "Install Cloud-sync {latest} (currently {installed})? Administrator password is required. [Y/n] ": [
+   "Cloud-sync {latest} installieren (aktuell {installed})? Administrator-Passwort ist erforderlich. [J/n] "
+  ],
+  "No updates installed.": [
+   "Keine Updates installiert."
+  ],
+  "Updated to Cloud-sync {latest}. Restart the tray with «cloud-sync tray».": [
+   "Auf Cloud-sync {latest} aktualisiert. Starte den Infobereich mit «cloud-sync tray» neu."
+  ],
+  "checks the environment and suggests what to fix": [
+   "überprüft die Umgebung und schlägt Korrekturen vor"
+  ],
+  "system dependencies needed here (and install them)": [
+   "hier erforderliche Systemabhängigkeiten (und diese installieren)"
+  ],
+  "install missing ones (with sudo)": [
+   "fehlende installieren (mit sudo)"
+  ],
+  "without asking for confirmation": [
+   "ohne nach Bestätigung zu fragen"
+  ],
+  "installs command, services and, if needed, rclone": [
+   "installiert Befehl, Dienste und falls nötig rclone"
+  ],
+  "do not check or install rclone": [
+   "rclone nicht überprüfen oder installieren"
+  ],
+  "for packages: writes system files under --destdir without activating anything": [
+   "für Pakete: schreibt Systemdateien unter --destdir, ohne etwas zu aktivieren"
+  ],
+  "with --system: root directory to write to (e.g. $pkgdir)": [
+   "mit --system: Zielverzeichnis zum Schreiben (z. B. $pkgdir)"
+  ],
+  "with --system: prefix (default /usr)": [
+   "mit --system: Präfix (Standard: /usr)"
+  ],
+  "stops mounts and removes installed items (rclone.conf and cloud intact)": [
+   "stoppt Einhängepunkte und entfernt installierte Elemente (rclone.conf und Cloud intakt)"
+  ],
+  "also removes settings, state, cache and rclone downloaded by Cloud-sync": [
+   "entfernt auch Einstellungen, Status, Cache und das von Cloud-sync heruntergeladene rclone"
+  ],
+  "with --purge: even if there are changes to upload": [
+   "mit --purge: auch dann, wenn es Änderungen hochzuladen gibt"
+  ],
+  "rclone binary management": [
+   "Verwaltung der rclone-Binärdatei"
+  ],
+  "shows which rclone is being used": [
+   "zeigt an, welches rclone verwendet wird"
+  ],
+  "downloads and installs rclone in ~/.local/bin": [
+   "lädt rclone herunter und installiert es in ~/.local/bin"
+  ],
+  "version to install (default: the latest)": [
+   "zu installierende Version (Standard: die neueste)"
+  ],
+  "install even if a suitable rclone already exists": [
+   "installieren, selbst wenn bereits ein geeignetes rclone existiert"
+  ],
+  "shows the Cloud-sync version": [
+   "zeigt die Cloud-sync-Version an"
+  ],
+  "checks and installs the latest Cloud-sync version (from GitHub)": [
+   "überprüft und installiert die neueste Cloud-sync-Version (von GitHub)"
+  ],
+  "check only, without installing": [
+   "nur prüfen, ohne zu installieren"
+  ],
+  "install without asking for confirmation": [
+   "installieren, ohne nach Bestätigung zu fragen"
+  ],
+  "asks for password with the system window (pkexec) instead of the terminal": [
+   "fragt über das Systemfenster (pkexec) nach dem Passwort anstelle des Terminals"
+  ],
+  "Cloud previews require PyQt6 (cloud-sync deps --install)": [
+   "Cloud-Vorschauen erfordern PyQt6 (cloud-sync deps --install)"
+  ],
+  "Folders: {folders} · new previews: {written} · already ready: {current} · missing on server: {missing}": [
+   "Ordner: {folders} · neue Vorschauen: {written} · bereits bereit: {current} · auf dem Server fehlend: {missing}"
+  ],
+  "prepare previews for the file manager using cloud thumbnails (OneDrive)": [
+   "bereitet Vorschaubilder für die Dateiverwaltung mithilfe von Cloud-Miniaturansichten vor (OneDrive)"
+  ],
+  "include subfolders": [
+   "Unterordner einschließen"
+  ],
+  "no output if everything is successful": [
+   "keine Ausgabe bei Erfolg"
+  ],
+  "running": [
+   "läuft gerade"
+  ],
+  "verifying": [
+   "wird überprüft"
+  ],
+  "paused": [
+   "pausiert"
+  ],
+  "completed": [
+   "abgeschlossen"
+  ],
+  "to be completed": [
+   "abzuschließen"
+  ],
+  "cancelled": [
+   "abgebrochen"
+  ],
+  "resolved": [
+   "gelöst"
+  ],
+  "The selection window requires PyQt6: specify the destination with --to": [
+   "Das Auswahffenster erfordert PyQt6: Gib das Ziel mit --to an"
+  ],
+  "{files} small files (average {average}): one by one it would take about {slow}, as a single archive about {fast}. Use --archive.": [
+   "{files} kleine Dateien (Durchschnitt {average}): einzeln würde es etwa {slow} dauern, als einzelnes Archiv etwa {fast}. Verwende --archive."
+  ],
+  "Specify where to upload with --to CLOUD[:FOLDER], or use --choose": [
+   "Gib mit --to CLOUD[:ORDNER] an, wohin hochgeladen werden soll, oder verwende --choose"
+  ],
+  "{remote}:{dest}\n{files} files ({size}) in sources, {new} to upload": [
+   "{remote}:{dest}\n{files} Dateien ({size}) in Quellen, {new} hochzuladen"
+  ],
+  "Creating archive…": [
+   "Archiv wird erstellt…"
+  ],
+  "Upload started in {remote}": [
+   "Hochladen in {remote} gestartet"
+  ],
+  "{files} files ({size}) → {dest}\nContinues even if you close the app. Status: cloud-sync uploads": [
+   "{files} Dateien ({size}) → {dest}\nWird auch fortgesetzt, wenn du die App schließt. Status: cloud-sync uploads"
+  ],
+  "Upload {id} not found or still in progress": [
+   "Upload {id} nicht gefunden oder läuft noch"
+  ],
+  "No problems recorded": [
+   "Keine Probleme aufgezeichnet"
+  ],
+  "No uploads": [
+   "Keine Uploads"
+  ],
+  "{count} file to check: cloud-sync uploads --problems {id}": [
+   "{count} Datei zu überprüfen: cloud-sync uploads --problems {id}",
+   "{count} Dateien zu überprüfen: cloud-sync uploads --problems {id}"
+  ],
+  "Archive extracted": [
+   "Archiv entpackt"
+  ],
+  "upload files and folders directly to the cloud, bypassing the cache": [
+   "lädt Dateien und Ordner direkt in die Cloud hoch, unter Umgehung des Caches"
+  ],
+  "local files or folders": [
+   "lokale Dateien oder Ordner"
+  ],
+  "CLOUD[:FOLDER]": [
+   "CLOUD[:ORDNER]"
+  ],
+  "destination; without «:FOLDER», the cloud upload_folder is used (default: root)": [
+   "Ziel; ohne «:ORDNER» wird der upload_folder der Cloud verwendet (Standard: Stammverzeichnis)"
+  ],
+  "open a window to select cloud and folder": [
+   "öffnet ein Fenster zur Auswahl von Cloud und Ordner"
+  ],
+  "show how many files would be uploaded without uploading": [
+   "zeigt an, wie viele Dateien hochgeladen würden, ohne hochzuladen"
+  ],
+  "compress each folder into a single archive before uploading: much faster if it contains many small files": [
+   "komprimiert jeden Ordner vor dem Upload in ein einziges Archiv: viel schneller, wenn er viele kleine Dateien enthält"
+  ],
+  "check locally if archiving is beneficial, without uploading or touching the cloud": [
+   "überprüft lokal, ob eine Archivierung vorteilhaft ist, ohne hochzuladen oder die Cloud zu berühren"
+  ],
+  "download and extract an archive uploaded with --archive": [
+   "lädt ein mit --archive hochgeladenes Archiv herunter und entpackt es"
+  ],
+  "CLOUD:PATH": [
+   "CLOUD:PFAD"
+  ],
+  "archive on the cloud, e.g. OneDrive:Backup/icons.tar.zst": [
+   "Archiv in der Cloud, z. B. OneDrive:Backup/icons.tar.zst"
+  ],
+  "FOLDER": [
+   "ORDNER"
+  ],
+  "where to extract (default: the current folder)": [
+   "Ziel für das Entpacken (Standard: der aktuelle Ordner)"
+  ],
+  "list and status of direct uploads": [
+   "Liste und Status direkter Uploads"
+  ],
+  "cancel an ongoing upload": [
+   "einen laufenden Upload abbrechen"
+  ],
+  "pause an upload: status and progress are kept, resume with --resume": [
+   "einen Upload anhalten: Status und Fortschritt werden beibehalten, Fortsetzung mit --resume"
+  ],
+  "resume a paused upload from where it left off": [
+   "einen angehaltenen Upload an der Stelle fortsetzen, an der er unterbrochen wurde"
+  ],
+  "restart an upload: already existing files are skipped": [
+   "einen Upload neu starten: bereits vorhandene Dateien werden übersprungen"
+  ],
+  "mark a failed or canceled upload as resolved: removes the warning without restarting it": [
+   "einen fehlgeschlagenen oder abgebrochenen Upload als gelöst markieren: entfernt die Warnung, ohne ihn neu zu starten"
+  ],
+  "list missing or modified files after verification": [
+   "fehlende oder geänderte Dateien nach der Überprüfung auflisten"
+  ],
+  "remove a completed upload from history (does not touch files)": [
+   "einen abgeschlossenen Upload aus dem Verlauf entfernen (berührt keine Dateien)"
+  ],
+  "remove completed ones from the list": [
+   "abgeschlossene aus der Liste entfernen"
+  ],
+  "how many to show (default 20)": [
+   "anzu_igende Anzahl (Standard: 20)"
+  ],
+  "Uploaded and opened in Office Web": [
+   "Hochgeladen und in Office Web geöffnet"
+  ],
+  "{name} → {dest}": [
+   "{name} → {dest}"
+  ],
+  "Office Web: opens documents in the browser": [
+   "Office Web: öffnet Dokumente im Browser"
+  ],
+  "opens a cloud file in the web editor": [
+   "öffnet eine Cloud-Datei im Web-Editor"
+  ],
+  "uploads a local file to the office_upload folder and opens it": [
+   "lädt eine lokale Datei in den Ordner office_upload hoch und öffnet sie"
+  ],
+  "There are changes not yet uploaded to the cloud: removing the account would cause them to be lost.\nWait for them to finish (cloud-sync status) or use --force.\n{files}": [
+   "Es gibt Änderungen, die noch nicht in die Cloud hochgeladen wurden: Das Entfernen des Kontos würde dazu führen, dass sie verloren gehen.\nWarte, bis sie abgeschlossen sind (cloud-sync status), oder verwende --force.\n{files}"
+  ],
+  "Invalid name: «{name}». Use letters, numbers, spaces, and the characters _ - . + @ (cannot start with «-» or space, cannot end with a space).": [
+   "Ungültiger Name: «{name}». Verwende Buchstaben, Zahlen, Leerzeichen und die Zeichen _ - . + @ (darf nicht mit «-» oder Leerzeichen beginnen, darf nicht mit einem Leerzeichen enden)."
+  ],
+  "Website not known for remotes of type {type}": [
+   "Website für Remotes vom Typ {type} nicht bekannt"
+  ],
+  "Cannot unmount {path}: close open files and try again": [
+   "{path} kann nicht ausgehängt werden: Schließe offene Dateien und versuche es erneut"
+  ],
+  "unmounted": [
+   "ausgehängt"
+  ],
+  "rclone config delete failed": [
+   "rclone config delete fehlgeschlagen"
+  ],
+  "removed from rclone": [
+   "aus rclone entfernt"
+  ],
+  "local cache cleared": [
+   "lokaler Cache geleert"
+  ],
+  "rclone.conf is encrypted: rename the remote with «rclone config»": [
+   "rclone.conf ist verschlüsselt: Benenne das Remote mit «rclone config» um"
+  ],
+  "Section [{name}] not found in rclone.conf": [
+   "Abschnitt [{name}] in rclone.conf nicht gefunden"
+  ],
+  "A remote named {name} already exists": [
+   "Ein Remote namens {name} existiert bereits"
+  ],
+  "renamed in rclone": [
+   "in rclone umbenannt"
+  ],
+  "settings, PIN, and history updated": [
+   "Einstellungen, PIN und Verlauf aktualisiert"
+  ],
+  "remounted in {path}": [
+   "in {path} neu eingehängt"
+  ],
+  "Invalid image: {path} (formats: png, svg, jpg, ico, webp)": [
+   "Ungültiges Bild: {path} (Formate: png, svg, jpg, ico, webp)"
+  ],
+  "%s: item %s not found: %s": [
+   "%s: Element %s nicht gefunden: %s"
+  ],
+  "agent started": [
+   "Agent gestartet"
+  ],
+  "%s: unexpected error": [
+   "%s: unerwarteter Fehler"
+  ],
+  "agent stopped": [
+   "Agent gestoppt"
+  ],
+  "%s: unexpected error, restarting in %d s": [
+   "%s: unerwarteter Fehler, Neustart in %d s"
+  ],
+  "no changes": [
+   "keine Änderungen"
+  ],
+  "settings backup: %s": [
+   "Einstellungsbackup: %s"
+  ],
+  "settings backup failed: %s": [
+   "Einstellungsbackup fehlgeschlagen: %s"
+  ],
+  "settings backup": [
+   "Einstellungsbackup"
+  ],
+  "invalid config.toml, using previous version: %s": [
+   "Ungültige config.toml, verwende vorherige Version: %s"
+  ],
+  "Stays always available": [
+   "Bleibt immer verfügbar"
+  ],
+  "«{old}» is now «{new}» and is still kept": [
+   "„{old}“ ist jetzt „{new}“ und wird weiterhin behalten"
+  ],
+  "%s: kept %s (%d files downloaded)": [
+   "%s: %s behalten (%d Dateien heruntergeladen)"
+  ],
+  "available on this device": [
+   "auf diesem Gerät verfügbar"
+  ],
+  "«{name}» is stored locally": [
+   "„{name}“ ist lokal gespeichert"
+  ],
+  "%s: removed %d files no longer present in the cloud from cache": [
+   "%s: %d nicht mehr in der Cloud vorhandene Dateien aus dem Cache entfernt"
+  ],
+  "%s: freed %d files (%d bytes) to respect cache limits": [
+   "%s: %d Dateien (%d Bytes) freigegeben, um die Cache-Grenzen einzuhalten"
+  ],
+  "Cache for {remote} exceeds the limit": [
+   "Cache für {remote} überschreitet das Limit"
+  ],
+  "Kept files take up more than {limit}. Increase cache_max_size or remove some «Always keep».": [
+   "Behaltene Dateien belegen mehr als {limit}. Erhöhe cache_max_size oder entferne einige „Immer auf diesem Gerät behalten“-Markierungen."
+  ],
+  "%s: delta not available: %s": [
+   "%s: Delta nicht verfügbar: %s"
+  ],
+  "%s: remote deletion in «%s», folder updated": [
+   "%s: Remotelöschung in „%s“, Ordner aktualisiert"
+  ],
+  "%s: refresh of %s failed: %s": [
+   "%s: Aktualisierung von %s fehlgeschlagen: %s"
+  ],
+  "cloud previews not available: PyQt6 is missing": [
+   "Cloud-Vorschauen nicht verfügbar: PyQt6 fehlt"
+  ],
+  "cloud previews: inotify not available: %s": [
+   "Cloud-Vorschauen: inotify nicht verfügbar: %s"
+  ],
+  "cloud previews: %s": [
+   "Cloud-Vorschauen: %s"
+  ],
+  "cloud previews: interrupted after %d s (%s)": [
+   "Cloud-Vorschauen: nach %d s unterbrochen (%s)"
+  ],
+  "cloud previews: %d new in %d folders": [
+   "Cloud-Vorschauen: %d neu in %d Ordnern"
+  ],
+  "%s: conflicts: %s": [
+   "%s: Konflikte: %s"
+  ],
+  "%s: conflicts: unexpected error": [
+   "%s: Konflikte: unerwarteter Fehler"
+  ],
+  "%s: «%s» changed elsewhere too, the other version is in «%s»": [
+   "%s: „%s“ wurde ebenfalls anderswo geändert, die andere Version befindet sich in „%s“"
+  ],
+  "Modified on another device as well": [
+   "Auch auf einem anderen Gerät geändert"
+  ],
+  "«{name}» is this PC version. The other device version is in «{copy}».": [
+   "„{name}“ ist die Version dieses PCs. Die Version des anderen Geräts befindet sich in „{copy}“."
+  ],
+  "%s: space: %s": [
+   "%s: Speicherplatz: %s"
+  ],
+  "Space running low on {remote}": [
+   "Speicherplatz auf {remote} wird knapp"
+  ],
+  "Files on-demand for OneDrive, Google Drive, and other rclone clouds": [
+   "Dateien bei Bedarf für OneDrive, Google Drive und andere rclone-Clouds"
+  ],
+  "Cloud-sync tray icon": [
+   "Cloud-sync-Taskleistensymbol"
+  ],
+  "Cloud-sync: backup password": [
+   "Cloud-sync: Sicherungspasswort"
+  ],
+  "Choose the backup cloud folder": [
+   "Wähle den Cloud-Ordner für Sicherungen aus"
+  ],
+  "Set the backup password first": [
+   "Lege zuerst das Sicherungspasswort fest"
+  ],
+  "rclone failed to upload the file": [
+   "rclone konnte die Datei nicht hochladen"
+  ],
+  "gpg (gnupg package) is required to encrypt and decrypt the file": [
+   "gpg (Paket gnupg) wird zum Ver- und Entschlüsseln der Datei benötigt"
+  ],
+  "Incorrect password, or the file is corrupted": [
+   "Falsches Passwort oder die Datei ist beschädigt"
+  ],
+  "gpg failed: {error}": [
+   "gpg fehlgeschlagen: {error}"
+  ],
+  "File not found: {path}": [
+   "Datei nicht gefunden: {path}"
+  ],
+  "{name} ({label}): after importing, use it only on the new PC. {label} accepts each login only once: it will stop working on this PC and a new login will be required.": [
+   "{name} ({label}): Verwende sie nach dem Importieren nur auf dem neuen PC. {label} akzeptiert jede Anmeldung nur einmal: Sie funktioniert auf diesem PC nicht mehr und eine neue Anmeldung ist erforderlich."
+  ],
+  "The password must be at least {count} characters long": [
+   "Das Passwort muss mindestens {count} Zeichen lang sein"
+  ],
+  "The file is not a Cloud-sync export": [
+   "Die Datei ist kein Cloud-sync-Export"
+  ],
+  "Export in an unsupported format (version {version}): please update Cloud-sync": [
+   "Export in einem nicht unterstützten Format (Version {version}): Bitte aktualisiere Cloud-sync"
+  ],
+  "Invalid value in rclone.conf (newline)": [
+   "Ungültiger Wert in rclone.conf (Zeilenumbruch)"
+  ],
+  "rclone.conf is encrypted: importing accounts requires removing the encryption (rclone config encryption remove) and adding it back afterwards": [
+   "rclone.conf ist verschlüsselt: Das Importieren von Konten erfordert das Entfernen der Verschlüsselung (rclone config encryption remove) und das anschließende erneute Hinzufügen"
+  ],
+  "{name}: missing login data, skipped": [
+   "{name}: Anmeldedaten fehlen, übersprungen"
+  ],
+  "{name}: invalid icon, skipped": [
+   "{name}: ungültiges Symbol, übersprungen"
+  ],
+  "{name} ({label}): use it only on this PC; a new login will be required on the original PC.": [
+   "{name} ({label}): Verwende sie nur auf diesem PC; auf dem Ursprungs-PC ist eine neue Anmeldung erforderlich."
+  ],
+  "{key} = {value}: the folder does not exist on this PC and cannot be created, keeping the default value": [
+   "{key} = {value}: Der Ordner existiert auf diesem PC nicht und kann nicht erstellt werden, Standardwert wird beibehalten"
+  ],
+  "Setting {key} ignored: {error}": [
+   "Einstellung {key} ignoriert: {error}"
+  ],
+  "«{name}» is not among the conflicts to resolve": [
+   "„{name}“ gehört nicht zu den zu lösenden Konflikten"
+  ],
+  "There is no disk space available to set aside the discarded version": [
+   "Es ist kein Speicherplatz verfügbar, um die verworfene Version aufzubewahren"
+  ],
+  "«{name}» has just changed: please try again": [
+   "„{name}“ hat sich gerade geändert: Bitte versuche es noch einmal"
+  ],
+  "«{name}» was not written correctly: both versions remain where they are": [
+   "„{name}“ wurde nicht korrekt geschrieben: Beide Versionen bleiben, wo sie sind"
+  ],
+  "Invalid duration: {value} (examples: 15s, 10m, 720h)": [
+   "Ungültige Dauer: {value} (Beispiele: 15s, 10m, 720h)"
+  ],
+  "Invalid size: {value} (examples: 10G, 512M, off)": [
+   "Ungültige Größe: {value} (Beispiele: 10G, 512M, off)"
+  ],
+  "Invalid bandwidth limit: {value} (examples: off, 2M, 2M:off = upload only at 2 MB/s)": [
+   "Ungültiges Bandbreitenlimit: {value} (Beispiele: off, 2M, 2M:off = nur Upload mit 2 MB/s)"
+  ],
+  "Invalid value: {value} (allowed: {choices})": [
+   "Ungültiger Wert: {value} (zulässig: {choices})"
+  ],
+  "folder containing the mount points": [
+   "Ordner, der die Einhängepunkte enthält"
+  ],
+  "rclone cache folder (empty = app default)": [
+   "rclone-Cache-Ordner (leer = App-Standard)"
+  ],
+  "how often the agent checks stored files and cache limits": [
+   "wie oft der Agent gespeicherte Dateien und Cache-Grenzen überprüft"
+  ],
+  "remote folder for «Upload and open in Office Web», e.g., OneDrive:Documents": [
+   "Remote-Ordner für „Hochladen und in Office Web öffnen“, z. B. OneDrive:Dokumente"
+  ],
+  "cloud folder for automatic settings backup, e.g., OneDrive:Backup": [
+   "Cloud-Ordner für automatische Einstellungssicherung, z. B. OneDrive:Backup"
+  ],
+  "save an encrypted copy of the settings to the cloud every day": [
+   "jeden Tag eine verschlüsselte Kopie der Einstellungen in der Cloud speichern"
+  ],
+  "personal Google client_id for Google Drive login": [
+   "persönliche Google client_id für die Google Drive-Anmeldung"
+  ],
+  "personal Google client secret": [
+   "persönlicher Google client secret"
+  ],
+  "tray icons: color or white": [
+   "Taskleistensymbole: color oder white"
+  ],
+  "show pauses and resumes in the panel history": [
+   "Pausen und Fortsetzungen im Verlauf des Panels anzeigen"
+  ],
+  "suggest archiving folders with many small files before uploading them": [
+   "vorschlagen, Ordner mit vielen kleinen Dateien vor dem Hochladen zu archivieren"
+  ],
+  "in the login window, do not load fingerprinting scripts that break security keys (Dropbox)": [
+   "im Anmeldefenster keine Fingerprinting-Skripts laden, die Sicherheitsschlüssel beschädigen (Dropbox)"
+  ],
+  "cloud folder entry in the file managers sidebar": [
+   "Cloud-Ordner-Eintrag in der Seitenleiste der Dateimanager"
+  ],
+  "previews in the file manager using ready-made thumbnails from the cloud, without downloading files (OneDrive)": [
+   "Vorschauen im Dateimanager mit fertigen Miniaturansichten aus der Cloud, ohne Dateien herunterzuladen (OneDrive)"
+  ],
+  "warn when an account is full beyond this percentage: 80, 90, or 95 (0 = never)": [
+   "warnen, wenn ein Konto über diesen Prozentsatz hinaus voll ist: 80, 90 oder 95 (0 = nie)"
+  ],
+  "closing the window keeps Cloud-sync in the tray": [
+   "das Schließen des Fensters lässt Cloud-sync in der Taskleiste"
+  ],
+  "language of the program: it, de, fr… (empty = language of the system)": [
+   "Sprache des Programms: it, de, fr… (leer = Systemsprache)"
+  ],
+  "download corrected translations from GitHub by itself": [
+   "korrigierte Übersetzungen selbstständig von GitHub herunterladen"
+  ],
+  "when starting the tray, check for a new version on GitHub and offer to install it": [
+   "beim Start der Taskleiste nach einer neuen Version auf GitHub suchen und die Installation anbieten"
+  ],
+  "included in --all commands": [
+   "in --all-Befehlen enthalten"
+  ],
+  "mount point (empty = [mount_root]/[remote])": [
+   "Einhängepunkt (leer = [mount_root]/[remote])"
+  ],
+  "remote subfolder to mount (empty = entire cloud)": [
+   "einzhängender Remote-Unterordner (leer = gesamte Cloud)"
+  ],
+  "remote modification polling interval": [
+   "Abfrageintervall für Remote-Änderungen"
+  ],
+  "folder cache duration": [
+   "Ordner-Cache-Dauer"
+  ],
+  "maximum cache size for this remote": [
+   "maximale Cache-Größe für dieses Remote"
+  ],
+  "time since last access after which a file leaves the cache": [
+   "Zeit seit dem letzten Zugriff, nach der eine Datei den Cache verlässt"
+  ],
+  "minimum free space to leave on disk": [
+   "minimaler freier Speicherplatz, der auf der Festplatte verbleiben soll"
+  ],
+  "wait time after close before uploading a file": [
+   "Wartezeit nach dem Schließen vor dem Hochladen einer Datei"
+  ],
+  "bandwidth limit, upload:download (e.g. 2M:off; off = none)": [
+   "Bandbreitenlimit, Upload:Download (z. B. 2M:off; off = keins)"
+  ],
+  "destination folder for «Upload to…» (empty = cloud root)": [
+   "Zielordner für „Hochladen nach…“ (leer = Cloud-Stammverzeichnis)"
+  ],
+  "Unknown setting: {key}": [
+   "Unbekannte Einstellung: {key}"
+  ],
+  "poll_interval must be less than dir_cache_time": [
+   "poll_interval muss kleiner sein als dir_cache_time"
+  ],
+  "Error in {path}: {error}": [
+   "Fehler in {path}: {error}"
+  ],
+  "# Cloud-sync configuration. Can be edited manually or with: cloud-sync config set": [
+   "# Cloud-sync-Konfiguration. Kann manuell oder mit folgendem Befehl bearbeitet werden: cloud-sync config set"
+  ],
+  "conflict": [
+   "Konflikt"
+  ],
+  "%s: «%s» uploaded without checking for conflicts: the cloud is not responding for this file": [
+   "%s: „%s“ hochgeladen, ohne auf Konflikte zu prüfen: Die Cloud antwortet für diese Datei nicht"
+  ],
+  "«{rel}»: copy not found on the cloud": [
+   "„{rel}“: Kopie in der Cloud nicht gefunden"
+  ],
+  "FUSE 3": [
+   "FUSE 3"
+  ],
+  "required to mount clouds": [
+   "wird zum Einhängen von Clouds benötigt"
+  ],
+  "required to export and import configuration": [
+   "wird zum Exportieren und Importieren der Konfiguration benötigt"
+  ],
+  "window and tray icon": [
+   "Fenster und Taskleistensymbol"
+  ],
+  "Qt SVG plugin": [
+   "Qt-SVG-Plugin"
+  ],
+  "tray icons": [
+   "Taskleistensymbole"
+  ],
+  "GNOME AppIndicator extension": [
+   "GNOME-AppIndicator-Erweiterung"
+  ],
+  "GNOME does not have a tray without an extension": [
+   "GNOME hat ohne Erweiterung keine Taskleiste"
+  ],
+  "{fm} integration (menus, status icons)": [
+   "{fm}-Integration (Menüs, Statussymbole)"
+  ],
+  "Repository installation present alongside the package": [
+   "Repository-Installation zusammen mit dem Paket vorhanden"
+  ],
+  "Remove it with ./install.sh --uninstall from the cloned repository": [
+   "Entferne sie mit ./install.sh --uninstall aus dem geklonten Repository"
+  ],
+  "Package not yet activated for this user": [
+   "Paket für diesen Benutzer noch nicht aktiviert"
+  ],
+  "Run: cloud-sync install": [
+   "Führe aus: cloud-sync install"
+  ],
+  "Installed as a package ({format})": [
+   "Als Paket installiert ({format})"
+  ],
+  "Keep only the package: ./install.sh --uninstall": [
+   "Nur das Paket behalten: ./install.sh --uninstall"
+  ],
+  "Installed from repository (current user only)": [
+   "Aus Repository installiert (nur aktueller Benutzer)"
+  ],
+  "Python {version}": [
+   "Python {version}"
+  ],
+  "Python {version} is too old": [
+   "Python {version} ist zu alt"
+  ],
+  "Python {minimum} or newer is required": [
+   "Python {minimum} oder neuer ist erforderlich"
+  ],
+  "Unrecognized distribution: {name}": [
+   "Unbekannte Distribution: {name}"
+  ],
+  "System packages will need to be installed manually": [
+   "Systempakete müssen manuell installiert werden"
+  ],
+  "family: {family}": [
+   "Familie: {family}"
+  ],
+  "FUSE 3 available": [
+   "FUSE 3 verfügbar"
+  ],
+  "Install FUSE 3": [
+   "FUSE 3 installieren"
+  ],
+  "Install FUSE 3: {command}": [
+   "FUSE 3 installieren: {command}"
+  ],
+  "FUSE 3 not available (required for mounting)": [
+   "FUSE 3 nicht verfügbar (wird zum Einhängen benötigt)"
+  ],
+  "Background services require systemd": [
+   "Hintergrunddienste erfordern systemd"
+  ],
+  "systemd not found": [
+   "systemd nicht gefunden"
+  ],
+  "systemd --user is unreachable": [
+   "systemd --user ist nicht erreichbar"
+  ],
+  "status: {state}": [
+   "Status: {state}"
+  ],
+  "systemd --user active": [
+   "systemd --user aktiv"
+  ],
+  "systemd --user not active": [
+   "systemd --user nicht aktiv"
+  ],
+  "Run: cloud-sync rclone install": [
+   "Führe aus: cloud-sync rclone install"
+  ],
+  "rclone is not responding": [
+   "rclone antwortet nicht"
+  ],
+  "rclone {version} is too old (minimum {minimum})": [
+   "rclone {version} ist zu alt (Minimum: {minimum})"
+  ],
+  "rclone {version}": [
+   "rclone {version}"
+  ],
+  "Unable to read rclone remotes": [
+   "rclone-Remotes konnten nicht gelesen werden"
+  ],
+  "No remotes configured in rclone": [
+   "Keine Remotes in rclone konfiguriert"
+  ],
+  "Add an account from the window (Accounts page → Add) or run: cloud-sync login onedrive": [
+   "Füge ein Konto über das Fenster hinzu (Tab Konten → Hinzufügen) oder führe aus: cloud-sync login onedrive"
+  ],
+  "{count} remotes configured": [
+   "{count} Remotes konfiguriert"
+  ],
+  "With OneDrive, rclone {version} or newer is recommended": [
+   "Für OneDrive wird rclone {version} oder neuer empfohlen"
+  ],
+  "In previous versions, a network error could disrupt remote change detection until remounted (rclone issue #10009)": [
+   "In vorherigen Versionen konnte ein Netzwerkfehler die Erkennung von Remote-Änderungen bis zum erneuten Einbinden (Remount) stören (rclone-Issue #10009)"
+  ],
+  "Update as soon as available: cloud-sync rclone install --force": [
+   "Aktualisiere so bald wie möglich: cloud-sync rclone install --force"
+  ],
+  "Agent not active": [
+   "Agent nicht aktiv"
+  ],
+  "without the agent, kept files do not update and cache limits do not apply": [
+   "ohne den Agenten werden behaltene Dateien nicht aktualisiert und Cache-Limits gelten nicht"
+  ],
+  "Start it with: cloud-sync agent enable": [
+   "Starte ihn mit: cloud-sync agent enable"
+  ],
+  "{remote}: a trash folder exists in the cloud": [
+   "{remote}: Im Cloud-Speicher existiert ein Papierkorb"
+  ],
+  "Empty and delete it from the cloud website, then unmount and remount the remote": [
+   "Leere und lösche ihn auf der Cloud-Website, hänge das Remote dann aus und wieder ein"
+  ],
+  "No graphical session detected": [
+   "Keine grafische Sitzung erkannt"
+  ],
+  "Suitable for CLI-only use": [
+   "Nur für die Nutzung über die CLI geeignet"
+  ],
+  "No supported file manager found": [
+   "Kein unterstützter Dateimanager gefunden"
+  ],
+  "File manager: {names}": [
+   "Dateimanager: {names}"
+  ],
+  "Install PyQt6 for the window and tray: cloud-sync deps --install": [
+   "Installiere PyQt6 für Fenster und Taskleiste: cloud-sync deps --install"
+  ],
+  "PyQt6 not installed: no window or tray available": [
+   "PyQt6 nicht installiert: weder Fenster noch Taskleiste verfügbar"
+  ],
+  "the CLI and Dolphin integration still work": [
+   "CLI und Dolphin-Integration funktionieren weiterhin"
+  ],
+  "PyQt6 available for window and tray": [
+   "PyQt6 für Fenster und Taskleiste verfügbar"
+  ],
+  "login uses the system browser (integrated login window unavailable)": [
+   "Anmeldung verwendet den Systembrowser (integriertes Anmeldefenster nicht verfügbar)"
+  ],
+  "Optional, to sign in within the app window: PyQt6 WebEngine package (Arch: python-pyqt6-webengine)": [
+   "Optional, um dich im App-Fenster anzumelden: PyQt6 WebEngine-Paket (Arch: python-pyqt6-webengine)"
+  ],
+  "integrated login window available (not for Google Drive)": [
+   "integriertes Anmeldefenster verfügbar (nicht für Google Drive)"
+  ],
+  "Tray not verified (no graphical session)": [
+   "Taskleiste nicht überprüft (keine grafische Sitzung)"
+  ],
+  "Unable to verify system tray": [
+   "System-Taskleiste konnte nicht überprüft werden"
+  ],
+  "System tray available": [
+   "System-Taskleiste verfügbar"
+  ],
+  "AppIndicator extension installed: log out and back in to your session for GNOME to load it": [
+   "AppIndicator-Erweiterung installiert: Melde dich von deiner Sitzung ab und wieder an, damit GNOME sie lädt"
+  ],
+  "GNOME requires the AppIndicator extension: cloud-sync deps --install": [
+   "GNOME benötigt die AppIndicator-Erweiterung: cloud-sync deps --install"
+  ],
+  "No compatible tray in session": [
+   "Keine kompatible Taskleiste in der Sitzung"
+  ],
+  "{dir} is in your PATH": [
+   "{dir} ist in deinem PATH"
+  ],
+  "{dir} will be in your PATH starting from your next login": [
+   "{dir} wird ab deiner nächsten Anmeldung in deinem PATH sein"
+  ],
+  "Log out and back in to your session (until then: {dir}/cloud-sync)": [
+   "Melde dich von deiner Sitzung ab und wieder an (bis dahin: {dir}/cloud-sync)"
+  ],
+  "{dir} is not in your PATH": [
+   "{dir} ist nicht in deinem PATH"
+  ],
+  "Add it to your PATH to use the cloud-sync command from any terminal": [
+   "Füge es deinem PATH hinzu, um den Befehl cloud-sync von jedem Terminal aus zu verwenden"
+  ],
+  "{path} is not located in a mounted cloud": [
+   "{path} befindet sich nicht in einem eingebundenen Cloud-Speicher"
+  ],
+  "Mount for {remote} unreachable: {error}": [
+   "Einbindung für {remote} nicht erreichbar: {error}"
+  ],
+  "already kept because it is inside «{dir}»": [
+   "bereits behalten, da es sich in «{dir}» befindet"
+  ],
+  "is part of the kept folder «{dir}»: remove «Always keep on this device» from it": [
+   "ist Teil des behaltenen Ordners «{dir}»: Entferne «Immer auf diesem Gerät behalten» dafür"
+  ],
+  "is part of the kept folder «{dir}»: turn off «Always keep on this device» for that folder first": [
+   "ist Teil des behaltenen Ordners «{dir}»: Deaktiviere zuerst «Immer auf diesem Gerät behalten» für diesen Ordner"
+  ],
+  "{path} does not exist": [
+   "{path} existiert nicht"
+  ],
+  "not found: it may have been moved or renamed": [
+   "nicht gefunden: Möglicherweise wurde es verschoben oder umbenannt"
+  ],
+  "{path} is not a folder": [
+   "{path} ist kein Ordner"
+  ],
+  "{path} already exists and was not created by Cloud-sync": [
+   "{path} existiert bereits und wurde nicht von Cloud-sync erstellt"
+  ],
+  "Google Drive requires a personal Google client_id (the shared rclone one is being retired in 2026). Create it once by following docs/GOOGLE_DRIVE.md, then:\n  cloud-sync config set google_client_id [ID]\n  cloud-sync config set google_client_secret [SECRET]": [
+   "Google Drive erfordert eine persönliche Google client_id (die geteilte rclone-ID wird 2026 eingestellt). Erstelle sie einmalig gemäß docs/GOOGLE_DRIVE.md und führe dann aus:\n  cloud-sync config set google_client_id [ID]\n  cloud-sync config set google_client_secret [SECRET]"
+  ],
+  "OneDrive rejected all account drives ({count}). This is a known issue with some recent Microsoft accounts (rclone issue #8695).\nLast error: {error}": [
+   "OneDrive hat alle Kontodrives abgelehnt ({count}). Dies ist ein bekanntes Problem bei einigen neueren Microsoft-Konten (rclone-Issue #8695).\nLetzter Fehler: {error}"
+  ],
+  "{label} requires email and password": [
+   "{label} erfordert E-Mail und Passwort"
+  ],
+  "rclone configuration interrupted: too many questions": [
+   "rclone-Konfiguration unterbrochen: zu viele Fragen"
+  ],
+  "rclone obscure failed": [
+   "rclone obscure fehlgeschlagen"
+  ],
+  "Sign-in to {label} failed: incorrect email or password, or missing or expired 2FA code.\nrclone: {error}": [
+   "Anmeldung bei {label} fehlgeschlagen: Falsche E-Mail oder falsches Passwort, oder fehlender bzw. abgelaufener 2FA-Code.\nrclone: {error}"
+  ],
+  "{label} did not return a session: please try again": [
+   "{label} hat keine Sitzung zurückgegeben: Bitte versuche es erneut"
+  ],
+  "Timeout: rclone did not respond": [
+   "Zeitüberschreitung: rclone hat nicht geantwortet"
+  ],
+  "rclone config failed": [
+   "rclone-Konfiguration fehlgeschlagen"
+  ],
+  "Timeout: browser login was not completed": [
+   "Zeitüberschreitung: Browser-Anmeldung wurde nicht abgeschlossen"
+  ],
+  "Unexpected response from rclone config": [
+   "Unerwartete Antwort von rclone config"
+  ],
+  "Could not find the rclone configuration file": [
+   "Die rclone-Konfigurationsdatei konnte nicht gefunden werden"
+  ],
+  "Unusable mount point: {path} ({error})": [
+   "Unbrauchbarer Einhängepunkt: {path} ({error})"
+  ],
+  "{path} is already mounted": [
+   "{path} ist bereits eingebunden"
+  ],
+  "Mount point {path} is not empty": [
+   "Einhängepunkt {path} ist nicht leer"
+  ],
+  "rclone is missing or too old": [
+   "rclone fehlt oder ist zu alt"
+  ],
+  "Office Web is not available for {type} remotes": [
+   "Office Web ist für Remotes vom Typ {type} nicht verfügbar"
+  ],
+  "The upload of «{name}» is not finished yet: please try again shortly": [
+   "Der Upload von «{name}» ist noch nicht abgeschlossen: Bitte versuche es in Kürze noch einmal"
+  ],
+  "xdg-open not found: open {url} manually": [
+   "xdg-open nicht gefunden: Öffne {url} manuell"
+  ],
+  "«{name}» is not in the cloud: use «Upload and open in Office Web»": [
+   "«{name}» ist nicht in der Cloud: Verwende «Hochladen und in Office Web öffnen»"
+  ],
+  "office_upload must be in the form remote:folder": [
+   "office_upload muss das Format remote:ordner haben"
+  ],
+  "No OneDrive remote configured for «Upload and open»": [
+   "Kein OneDrive-Remote für «Hochladen und öffnen» konfiguriert"
+  ],
+  "Could not read folders of {remote}": [
+   "Ordner von {remote} konnten nicht gelesen werden"
+  ],
+  "upload failed": [
+   "Upload fehlgeschlagen"
+  ],
+  "{path} is not a file": [
+   "{path} ist keine Datei"
+  ],
+  "%s: «%s» is now «%s», remains kept": [
+   "%s: «%s» ist jetzt «%s», bleibt behalten"
+  ],
+  "refresh of «%s»: %s": [
+   "Aktualisierung von «%s»: %s"
+  ],
+  "%s: ID of «%s» not available: %s": [
+   "%s: ID von «%s» nicht verfügbar: %s"
+  ],
+  "%s: search for «%s»: %s": [
+   "%s: Suche nach «%s»: %s"
+  ],
+  "rc unreachable on {path}: {error}": [
+   "rc auf {path} nicht erreichbar: {error}"
+  ],
+  "rc {method}: {error}": [
+   "rc {method}: {error}"
+  ],
+  "Unsupported architecture: {arch}": [
+   "Nicht unterstützte Architektur: {arch}"
+  ],
+  "The SHA256SUMS file is not in the expected format": [
+   "Die Datei SHA256SUMS hat nicht das erwartete Format"
+  ],
+  "Could not read the latest rclone version": [
+   "Die neueste rclone-Version konnte nicht gelesen werden"
+  ],
+  "{name} is not listed in SHA256SUMS": [
+   "{name} ist nicht in SHA256SUMS aufgeführt"
+  ],
+  "Incorrect SHA256 hash for {name}: expected {expected}, got {actual}": [
+   "Falscher SHA256-Hash für {name}: erwartet {expected}, erhalten {actual}"
+  ],
+  "The installed binary does not respond as expected: {path}": [
+   "Das installierte Binary antwortet nicht wie erwartet: {path}"
+  ],
+  "Download failed from {url}: {error}": [
+   "Download von {url} fehlgeschlagen: {error}"
+  ],
+  "Signature verification failed: {error}": [
+   "Signaturprüfung fehlgeschlagen: {error}"
+  ],
+  "SHA256SUMS signature is invalid: installation cancelled": [
+   "SHA256SUMS-Signatur ist ungültig: Installation abgebrochen"
+  ],
+  "Invalid rclone archive: {error}": [
+   "Ungültiges rclone-Archiv: {error}"
+  ],
+  "rclone listremotes failed": [
+   "rclone listremotes fehlgeschlagen"
+  ],
+  "Cloud-sync is installed from source (git clone): update it with git pull and ./install.sh.": [
+   "Cloud-sync ist aus dem Quellcode installiert (git clone): Aktualisiere es mit git pull und ./install.sh."
+  ],
+  "The repository is not public and the «gh» (GitHub CLI) command is missing to read it.": [
+   "Das Repository ist nicht öffentlich und der Befehl «gh» (GitHub CLI) fehlt, um es zu lesen."
+  ],
+  "GitHub responded with error {code}": [
+   "GitHub hat mit Fehler {code} geantwortet"
+  ],
+  "Failed to contact GitHub: {error}": [
+   "Verbindung zu GitHub fehlgeschlagen: {error}"
+  ],
+  "Failed to read the latest version from GitHub (gh): {error}": [
+   "Neueste Version konnte nicht von GitHub (gh) gelesen werden: {error}"
+  ],
+  "Download failed: {error}": [
+   "Download fehlgeschlagen: {error}"
+  ],
+  "Missing file {name} in Release": [
+   "Fehlende Datei {name} im Release"
+  ],
+  "Package for this system not found in Release {version}": [
+   "Paket für dieses System in Release {version} nicht gefunden"
+  ],
+  "{name} is not in SHA256SUMS: cancelling": [
+   "{name} ist nicht in SHA256SUMS: Breche ab"
+  ],
+  "Incorrect package hash: cancelling update": [
+   "Falscher Paket-Hash: Aktualisierung wird abgebrochen"
+  ],
+  "pkexec or sudo is required to install the update": [
+   "pkexec oder sudo ist erforderlich, um das Update zu installieren"
+  ],
+  "password not entered": [
+   "Passwort nicht eingegeben"
+  ],
+  "Installation failed or cancelled (code {code}): {reason}": [
+   "Installation fehlgeschlagen oder abgebrochen (Code {code}): {reason}"
+  ],
+  "{used} used": [
+   "{used} belegt"
+  ],
+  "{free} free of {total} ({percent}% used)": [
+   "{free} frei von {total} ({percent}% belegt)"
+  ],
+  "The cloud trash contains {size}: empty it to free up space.": [
+   "Der Cloud-Papierkorb enthält {size}: Leere ihn, um Speicherplatz freizugeben."
+  ],
+  "cannot write {temp}": [
+   "kann {temp} nicht schreiben"
+  ],
+  "{path}: not inside an rclone mount": [
+   "{path}: nicht in einem rclone-Mount"
+  ],
+  "{remote}: cloud previews are only available for OneDrive": [
+   "{remote}: Cloud-Vorschaubilder sind nur für OneDrive verfügbar"
+  ],
+  "systemctl not found": [
+   "systemctl nicht gefunden"
+  ],
+  "systemctl {args}: timed out": [
+   "systemctl {args}: Zeitüberschreitung"
+  ],
+  "systemctl {args} failed": [
+   "systemctl {args} fehlgeschlagen"
+  ],
+  "Invalid destination folder": [
+   "Ungültiger Zielordner"
+  ],
+  "The destination folder cannot contain «..»": [
+   "Der Zielordner darf keine «..» enthalten"
+  ],
+  "Specify the destination cloud, e.g. --to MyOneDrive:Archive": [
+   "Gib den Ziel-Cloud-Speicher an, z. B. --to MeinOneDrive:Archiv"
+  ],
+  "«{path}» does not exist": [
+   "«{path}» existiert nicht"
+  ],
+  "«{name}» is already in the cloud: no need to upload it": [
+   "«{name}» ist bereits in der Cloud: muss nicht hochgeladen werden"
+  ],
+  "Cannot upload the entire disk": [
+   "Das gesamte Laufwerk kann nicht hochgeladen werden"
+  ],
+  "Specify at least one file or folder": [
+   "Gib mindestens eine Datei oder einen Ordner an"
+  ],
+  "Two items are named «{name}»: one would replace the other. Upload them separately.": [
+   "Zwei Elemente heißen «{name}»: eines würde das andere ersetzen. Lade sie separat hoch."
+  ],
+  "{n} seconds": [
+   "{n} Sekunden"
+  ],
+  "{n} minutes": [
+   "{n} Minuten"
+  ],
+  "{n} hours": [
+   "{n} Stunden"
+  ],
+  "The «tar» program is required for archiving": [
+   "Das Programm «tar» wird zum Archivieren benötigt"
+  ],
+  "Archive not created": [
+   "Archiv nicht erstellt"
+  ],
+  "Specify the archive as CLOUD:path/archive.tar.zst": [
+   "Gib das Archiv als CLOUD:pfad/archiv.tar.zst an"
+  ],
+  "The «tar» program is required for extraction": [
+   "Das Programm «tar» wird zum Entpacken benötigt"
+  ],
+  "Failed to download archive": [
+   "Herunterladen des Archivs fehlgeschlagen"
+  ],
+  "Failed to extract archive": [
+   "Entpacken des Archivs fehlgeschlagen"
+  ],
+  "systemd-run not found": [
+   "systemd-run nicht gefunden"
+  ],
+  "Failed to start upload": [
+   "Starten des Uploads fehlgeschlagen"
+  ],
+  "Upload {id} not found": [
+   "Upload {id} nicht gefunden"
+  ],
+  "Upload {id} is still in progress": [
+   "Upload {id} läuft noch"
+  ],
+  "Upload {id} has no issues to mark as resolved": [
+   "Upload {id} hat keine als gelöst zu markierenden Probleme"
+  ],
+  "Marked as resolved": [
+   "Als gelöst markiert"
+  ],
+  "Upload {id} is not in progress": [
+   "Upload {id} läuft nicht"
+  ],
+  "Paused": [
+   "Pausiert"
+  ],
+  "Upload {id} is not paused": [
+   "Upload {id} ist nicht pausiert"
+  ],
+  "Upload {id} is still stopping: try again in a moment": [
+   "Upload {id} wird immer noch angehalten: Versuche es gleich noch einmal"
+  ],
+  "Upload {id} is already completed": [
+   "Upload {id} ist bereits abgeschlossen"
+  ],
+  "Cancelled": [
+   "Abgebrochen"
+  ],
+  "Interrupted: run again, already uploaded files will be skipped": [
+   "Unterbrochen: Starte ihn erneut, bereits hochgeladene Dateien werden übersprungen"
+  ],
+  "«{name}» no longer exists": [
+   "«{name}» existiert nicht mehr"
+  ],
+  "different": [
+   "anders"
+  ],
+  "missing": [
+   "fehlt"
+  ],
+  "{count} file to check": [
+   "{count} Datei zu prüfen",
+   "{count} Dateien zu prüfen"
+  ],
+  "Errors during copy: see service log": [
+   "Fehler beim Kopieren: Siehe Dienstprotokoll"
+  ],
+  "Files copied, but verification failed: see service log": [
+   "Dateien kopiert, aber die Überprüfung ist fehlgeschlagen: Siehe Dienstprotokoll"
+  ],
+  "Upload incomplete": [
+   "Upload unvollständig"
+  ],
+  "{message}. Run it again to retry only what is missing.": [
+   "{message}. Starte ihn erneut, um nur die fehlenden Teile zu wiederholen."
+  ],
+  "Verified": [
+   "Verifiziert"
+  ],
+  "Upload complete": [
+   "Upload abgeschlossen"
+  ],
+  "{count} file ({size}) uploaded to {remote} and verified": [
+   "{count} Datei ({size}) zu {remote} hochgeladen und überprüft"
+  ],
+  "rclone failed to check the destination": [
+   "rclone konnte das Ziel nicht überprüfen"
+  ],
+  "VFS cache not active": [
+   "VFS-Cache nicht aktiv"
+  ],
+  "Sign in to {label}": [
+   "Bei {label} anmelden"
+  ],
+  "The name the account appears under in Cloud-sync and in the ~/Cloud folder": [
+   "Der Name, unter dem das Konto in Cloud-sync und im Ordner ~/Cloud angezeigt wird"
+  ],
+  "Account name": [
+   "Kontoname"
+  ],
+  "only if you enabled two-step verification": [
+   "nur wenn du die Bestätigung in zwei Schritten aktiviert hast"
+  ],
+  "Email": [
+   "E-Mail"
+  ],
+  "Password": [
+   "Passwort"
+  ],
+  "2FA code": [
+   "2FA-Code"
+  ],
+  "The password is only used for the first sign-in and is not saved: rclone keeps a session for {label}. If you close it from the website, add the account again.": [
+   "Das Passwort wird nur für die erste Anmeldung verwendet und nicht gespeichert: rclone behält eine Sitzung für {label} bei. Wenn du sie über die Website schließt, füge das Konto erneut hinzu."
+  ],
+  "Click «Sign in»: the browser will open, sign in to {label} and come back here.\nCloud-sync never sees your password.": [
+   "Klicke auf «Anmelden»: Der Browser öffnet sich, melde dich bei {label} an und kehre hierher zurück.\nCloud-sync sieht dein Passwort niemals."
+  ],
+  "Sign in": [
+   "Anmelden"
+  ],
+  "Signing in…": [
+   "Anmeldung läuft…"
+  ],
+  "The sign-in window will open: sign in and then come back here.": [
+   "Das Anmeldefenster wird geöffnet: Melde dich an und kehre dann hierher zurück."
+  ],
+  "The browser will open: sign in and then come back here.": [
+   "Der Browser wird geöffnet: Melde dich an und kehre dann hierher zurück."
+  ],
+  "The browser did not open? <a href=\"{url}\">Open the sign-in page</a>": [
+   "Der Browser hat sich nicht geöffnet? <a href=\"{url}\">Anmeldeseite öffnen</a>"
+  ],
+  "Window closed. <a href=\"{url}\">Open the sign-in page in the browser</a>": [
+   "Fenster geschlossen. <a href=\"{url}\">Anmeldeseite im Browser öffnen</a>"
+  ],
+  "Try again": [
+   "Erneut versuchen"
+  ],
+  "Mount point": [
+   "Einhängepunkt"
+  ],
+  "empty = ~/Cloud/[name]": [
+   "leer = ~/Cloud/[Name]"
+  ],
+  "Cloud subfolder to mount": [
+   "Einzuhängender Cloud-Unterordner"
+  ],
+  "empty = entire cloud": [
+   "leer = gesamte Cloud"
+  ],
+  "Remote changes check": [
+   "Prüfung auf Remote-Änderungen"
+  ],
+  "e.g. 15s": [
+   "z. B. 15s"
+  ],
+  "Maximum cache space": [
+   "Maximaler Speicherplatz für Cache"
+  ],
+  "e.g. 10G": [
+   "z. B. 10G"
+  ],
+  "Remove from cache after": [
+   "Aus dem Cache entfernen nach"
+  ],
+  "e.g. 720h (30 days without use)": [
+   "z. B. 720h (30 Tage ohne Nutzung)"
+  ],
+  "Bandwidth limit": [
+   "Bandbreitenlimit"
+  ],
+  "e.g. 2M:off (upload:download)": [
+   "z. B. 2M:off (Upload:Download)"
+  ],
+  "empty = cloud root": [
+   "leer = Cloud-Stammverzeichnis"
+  ],
+  "«Upload to …» folder": [
+   "Ordner für «Hochladen nach …»"
+  ],
+  "{name} settings": [
+   "Einstellungen für {name}"
+  ],
+  "Renaming unmounts and remounts the account with the new name; cache, «always keep on this device» files, and settings remain.": [
+   "Das Umbenennen trennt das Konto und verbindet es mit dem neuen Namen erneut; Cache, als «Immer auf diesem Gerät behalten» markierte Dateien und Einstellungen bleiben erhalten."
+  ],
+  "Name": [
+   "Name"
+  ],
+  "Choose…": [
+   "Auswählen…"
+  ],
+  "Default": [
+   "Standard"
+  ],
+  "Icon (app only)": [
+   "Symbol (nur App)"
+  ],
+  "Mount at login": [
+   "Beim Anmelden einhängen"
+  ],
+  "Include in «all» commands": [
+   "In «Alle»-Befehle einbeziehen"
+  ],
+  "Changes apply from the next mount.": [
+   "Änderungen werden ab dem nächsten Einhängen wirksam."
+  ],
+  "Choose an icon": [
+   "Wähle ein Symbol"
+  ],
+  "Images (*.png *.svg *.jpg *.jpeg *.ico *.webp)": [
+   "Bilder (*.png *.svg *.jpg *.jpeg *.ico *.webp)"
+  ],
+  "Invalid setting": [
+   "Ungültige Einstellung"
+  ],
+  "Add": [
+   "Hinzufügen"
+  ],
+  "Remove": [
+   "Entfernen"
+  ],
+  "Configure": [
+   "Konfigurieren"
+  ],
+  "Accounts": [
+   "Konten"
+  ],
+  "{percent}% full of {total}": [
+   "{percent}% voll von {total}"
+  ],
+  "Cloud storage: {space}": [
+   "Cloud-Speicher: {space}"
+  ],
+  "No accounts. Add one with «Add».": [
+   "Keine Konten. Füge eines mit «Hinzufügen» hinzu."
+  ],
+  "{name} is not mounted. Click «Mount» to view files.": [
+   "{name} ist nicht eingehängt. Klicke auf «Einhängen», um Dateien anzuzeigen."
+  ],
+  "Mount": [
+   "Einhängen"
+  ],
+  "Unmount": [
+   "Aushängen"
+  ],
+  "Remove the account?": [
+   "Konto entfernen?"
+  ],
+  "«{name}» will be unmounted and disconnected from this computer. The local cache and the «Always keep on this device» status will be cleared.\n\nFiles on the cloud are not touched.": [
+   "«{name}» wird ausgehängt und von diesem Computer getrennt. Der lokale Cache und der Status «Immer auf diesem Gerät behalten» werden gelöscht.\n\nDateien in der Cloud sind davon nicht betroffen."
+  ],
+  "Changes not uploaded yet": [
+   "Änderungen noch nicht hochgeladen"
+  ],
+  "«{name}» was not removed: these files are not yet on the cloud.\n\n{files}\n\nRemoving it now will cause changes to be LOST. Remove anyway?": [
+   "«{name}» wurde nicht entfernt: Diese Dateien befinden sich noch nicht in der Cloud.\n\n{files}\n\nWenn du es jetzt entfernst, gehen Änderungen VERLOREN. Trotzdem entfernen?"
+  ],
+  "Operation failed: check the Services page": [
+   "Vorgang fehlgeschlagen: Siehe Seite Dienste"
+  ],
+  "2 hours": [
+   "2 Stunden"
+  ],
+  "24 hours": [
+   "24 Stunden"
+  ],
+  "8 hours": [
+   "8 Stunden"
+  ],
+  "Until resumed": [
+   "Bis zum Fortsetzen"
+  ],
+  "Settings": [
+   "Einstellungen"
+  ],
+  "Conflicts…": [
+   "Konflikte…"
+  ],
+  "Sync now": [
+   "Jetzt synchronisieren"
+  ],
+  "Pause synchronization": [
+   "Synchronisierung anhalten"
+  ],
+  "Resume synchronization": [
+   "Synchronisierung fortsetzen"
+  ],
+  "Exit": [
+   "Beenden"
+  ],
+  "Update available": [
+   "Aktualisierung verfügbar"
+  ],
+  "Cloud-sync {latest} is available (installed: {installed}).": [
+   "Cloud-sync {latest} ist verfügbar (installiert: {installed})."
+  ],
+  "Update now? The system will ask for your administrator password, then Cloud-sync will restart.": [
+   "Jetzt aktualisieren? Das System fragt nach deinem Administrator-Passwort, danach wird Cloud-sync neu gestartet."
+  ],
+  "Update": [
+   "Aktualisieren"
+  ],
+  "Cancel": [
+   "Abbrechen"
+  ],
+  "Cloud-sync is installed from source: update it with git pull and ./install.sh.": [
+   "Cloud-sync ist aus dem Quellcode installiert: Aktualisiere es mit git pull und ./install.sh."
+  ],
+  "{count} transfers in progress": [
+   "{count} Übertragungen laufen"
+  ],
+  "{count} direct uploads in progress": [
+   "{count} direkte Uploads laufen"
+  ],
+  "Tray not available: on GNOME install the «AppIndicator and KStatusNotifierItem Support» extension.": [
+   "Tray nicht verfügbar: Installiere unter GNOME die Erweiterung «AppIndicator and KStatusNotifierItem Support»."
+  ],
+  "Cloud-sync cannot start its commands: close and reopen the app.\n{error}": [
+   "Cloud-sync kann seine Befehle nicht starten: Schließe die App und öffne sie erneut.\n{error}"
+  ],
+  "Command failed: cloud-sync {args}": [
+   "Befehl fehlgeschlagen: cloud-sync {args}"
+  ],
+  "newer": [
+   "neuer"
+  ],
+  "Open": [
+   "Öffnen"
+  ],
+  "Keep this one": [
+   "Diese behalten"
+  ],
+  "Comparing both versions…": [
+   "Beide Versionen werden verglichen…"
+  ],
+  "Preview not available": [
+   "Vorschau nicht verfügbar"
+  ],
+  "Files changed on two devices": [
+   "Auf zwei Geräten geänderte Dateien"
+  ],
+  "The other device": [
+   "Das andere Gerät"
+  ],
+  "This PC": [
+   "Dieser PC"
+  ],
+  "The version you discard will stay on this PC for 30 days.": [
+   "Die von dir verworfene Version bleibt 30 Tage lang auf diesem PC."
+  ],
+  "Keep both": [
+   "Beide behalten"
+  ],
+  "The files will remain as they are, with their two names": [
+   "Die Dateien bleiben unverändert mit ihren beiden Namen erhalten"
+  ],
+  "Close": [
+   "Schließen"
+  ],
+  "No conflicts to resolve.": [
+   "Keine Konflikte zu lösen."
+  ],
+  "Preview not available: open both to compare them": [
+   "Vorschau nicht verfügbar: Öffne beide zum Vergleichen"
+  ],
+  "Just a moment…": [
+   "Einen Moment…"
+  ],
+  "Done: kept this PC version of «{name}».": [
+   "Fertig: Die PC-Version von «{name}» wurde beibehalten."
+  ],
+  "Done: kept the other device version of «{name}».": [
+   "Fertig: Die Version des anderen Geräts von «{name}» wurde beibehalten."
+  ],
+  "Kept both versions of «{name}».": [
+   "Beide Versionen von «{name}» wurden beibehalten."
+  ],
+  "The other is for 30 days in {path}": [
+   "Die andere befindet sich für 30 Tage in {path}"
+  ],
+  "Unexpected error": [
+   "Unerwarteter Fehler"
+  ],
+  "Something went wrong, but the program stays open.": [
+   "Etwas ist schiefgelaufen, aber das Programm bleibt geöffnet."
+  ],
+  "Refreshes open folders from the cloud": [
+   "Aktualisiert geöffnete Ordner aus der Cloud"
+  ],
+  "Open in file manager": [
+   "Im Dateimanager öffnen"
+  ],
+  "Availability": [
+   "Verfügbarkeit"
+  ],
+  "Modified": [
+   "Geändert"
+  ],
+  "Size": [
+   "Größe"
+  ],
+  "Status": [
+   "Status"
+  ],
+  "Select an account": [
+   "Wähle ein Konto"
+  ],
+  "{label} (folder)": [
+   "{label} (Ordner)"
+  ],
+  "{size} on this device": [
+   "{size} auf diesem Gerät"
+  ],
+  "Download folder?": [
+   "Ordner herunterladen?"
+  ],
+  "All contents of the folder will be downloaded. This may take up a lot of space.": [
+   "Alle Inhalte des Ordners werden heruntergeladen. Dies kann viel Speicherplatz beanspruchen."
+  ],
+  "Downloading…": [
+   "Wird heruntergeladen…"
+  ],
+  "Open containing folder": [
+   "Übergeordneten Ordner öffnen"
+  ],
+  "Open in Office Web": [
+   "In Office Web öffnen"
+  ],
+  "Available": [
+   "Verfügbar"
+  ],
+  "Always available": [
+   "Immer auf diesem Gerät behalten"
+  ],
+  "Online-only: does not take up space, downloads when you open it.\nAvailable: is on this device; can be removed automatically if space is needed.\nAlways available: always stays on this device and updates when it changes on the cloud.": [
+   "Nur online: beansprucht keinen Speicherplatz, wird beim Öffnen heruntergeladen.\nAuf diesem Gerät: befindet sich auf diesem Gerät; kann automatisch entfernt werden, wenn Speicherplatz benötigt wird.\nImmer auf diesem Gerät: verbleibt immer auf diesem Gerät und wird aktualisiert, wenn es in der Cloud geändert wird."
+  ],
+  "Uploaded": [
+   "Hochgeladen"
+  ],
+  "Downloaded": [
+   "Heruntergeladen"
+  ],
+  "Deleted from another device": [
+   "Von einem anderen Gerät gelöscht"
+  ],
+  "Other device version: the file had changed here too": [
+   "Version eines anderen Geräts: Die Datei wurde auch hier geändert"
+  ],
+  "Now on this device": [
+   "Jetzt auf diesem Gerät"
+  ],
+  "Moved or renamed: stays always available": [
+   "Verschoben oder umbenannt: Bleibt immer auf diesem Gerät"
+  ],
+  "No longer always available": [
+   "Nicht mehr immer auf diesem Gerät"
+  ],
+  "Space freed": [
+   "Speicherplatz freigegeben"
+  ],
+  "Synchronization paused": [
+   "Synchronisierung angehalten"
+  ],
+  "Error": [
+   "Fehler"
+  ],
+  "Files updated": [
+   "Dateien aktualisiert"
+  ],
+  "Synchronizing…": [
+   "Synchronisierung läuft…"
+  ],
+  "Attention: there is a problem": [
+   "Achtung: Es gibt ein Problem"
+  ],
+  "Valid from the next time you open the program.": [
+   "Gültig ab dem nächsten Öffnen des Programms."
+  ],
+  "Restart now": [
+   "Jetzt neu starten"
+  ],
+  "The language was not saved:\n{e}": [
+   "Die Sprache wurde nicht gespeichert:\n{e}"
+  ],
+  "fingerprinting script not loaded: {name}": [
+   "Fingerprinting-Skript nicht geladen: {name}"
+  ],
+  "loaded {url} ok={ok}": [
+   "{url} geladen ok={ok}"
+  ],
+  "WebAuthn requested by {relyingPartyId} state={name}": [
+   "WebAuthn angefordert von {relyingPartyId} Status={name}"
+  ],
+  "WebAuthn state={name}": [
+   "WebAuthn Status={name}"
+  ],
+  "Sign in to cloud — Cloud-sync": [
+   "Bei Cloud anmelden — Cloud-sync"
+  ],
+  "secondary window opened": [
+   "Sekundäres Fenster geöffnet"
+  ],
+  "Check that the address is your provider's before signing in": [
+   "Überprüfe vor der Anmeldung, ob die Adresse zu deinem Anbieter gehört"
+  ],
+  "Open in browser": [
+   "Im Browser öffnen"
+  ],
+  "Continue sign-in in the system browser instead of this window": [
+   "Anmeldung im Systembrowser anstelle dieses Fensters fortsetzen"
+  ],
+  "--- new login window ---": [
+   "--- neues Anmeldefenster ---"
+  ],
+  "Invalid address: rclone sign-in page is required": [
+   "Ungültige Adresse: Die Anmeldeseite von rclone ist erforderlich"
+  ],
+  "just now": [
+   "Gerade eben"
+  ],
+  "{n} min ago": [
+   "Vor {n} Min."
+  ],
+  "{n} h ago": [
+   "Vor {n} Std."
+  ],
+  "Show in folder": [
+   "Im Ordner anzeigen"
+  ],
+  "Copy path": [
+   "Pfad kopieren"
+  ],
+  "Remove from history (files are not touched)": [
+   "Aus Verlauf entfernen (Dateien bleiben unverändert)"
+  ],
+  "Error: {detail}": [
+   "Fehler: {detail}"
+  ],
+  "Something in «{name}»": [
+   "Etwas in „{name}“"
+  ],
+  "Compare the two versions…": [
+   "Die beiden Versionen vergleichen…"
+  ],
+  "Download": [
+   "Herunterladen"
+  ],
+  "Upload": [
+   "Hochladen"
+  ],
+  "Upload: {name}": [
+   "Hochladen: {name}"
+  ],
+  "Paused · %p% · {size}": [
+   "Angehalten · %p% · {size}"
+  ],
+  "Verifying…": [
+   "Wird überprüft…"
+  ],
+  "Waiting…": [
+   "Wird gewartet…"
+  ],
+  "Resume": [
+   "Fortsetzen"
+  ],
+  "Resumes from where it left off: already uploaded files are skipped": [
+   "Setzt an der letzten Stelle fort: Bereits hochgeladene Dateien werden übersprungen"
+  ],
+  "Pause": [
+   "Pausieren"
+  ],
+  "Suspends the upload keeping state and progress": [
+   "Hält den Upload unter Beibehaltung von Status und Fortschritten an"
+  ],
+  "Cancel?": [
+   "Abbrechen?"
+  ],
+  "Yes, cancel": [
+   "Ja, abbrechen"
+  ],
+  "No": [
+   "Nein"
+  ],
+  "Completed and verified · {size} · {when}": [
+   "Abgeschlossen und überprüft · {size} · {when}"
+  ],
+  "Not completed": [
+   "Nicht abgeschlossen"
+  ],
+  "Relaunch: already uploaded files are skipped": [
+   "Erneut starten: Bereits hochgeladene Dateien werden übersprungen"
+  ],
+  "Mark resolved": [
+   "Als gelöst markieren"
+  ],
+  "Removes the warning without relaunching: for files intentionally left out": [
+   "Entfernt die Warnung ohne erneuten Start: für absichtlich ausgelassene Dateien"
+  ],
+  "Cloud web site": [
+   "Cloud-Website"
+  ],
+  "Pause / resume synchronization": [
+   "Synchronisierung anhalten / fortsetzen"
+  ],
+  "Open cloud folder": [
+   "Cloud-Ordner öffnen"
+  ],
+  "{n} to synchronize": [
+   "{n} zu synchronisieren"
+  ],
+  "↑ {size} to upload": [
+   "↑ {size} hochzuladen"
+  ],
+  "↓ {size} to download": [
+   "↓ {size} herunterzuladen"
+  ],
+  "No recent activity": [
+   "Keine kürzliche Aktivität"
+  ],
+  "Clear history": [
+   "Verlauf löschen"
+  ],
+  "Pause {name}": [
+   "{name} anhalten"
+  ],
+  "Resume {name}": [
+   "{name} fortsetzen"
+  ],
+  "active": [
+   "aktiv"
+  ],
+  "in error": [
+   "fehlerhaft"
+  ],
+  "stopped": [
+   "angehalten"
+  ],
+  "stopping": [
+   "wird angehalten"
+  ],
+  "Cloud-sync logs": [
+   "Cloud-sync-Protokolle"
+  ],
+  "Agent and all mounts": [
+   "Agent und alle Einbindungen"
+  ],
+  "Mount of {name}": [
+   "Einbindung von {name}"
+  ],
+  "Agent": [
+   "Agent"
+  ],
+  "Keeps «always available» files up to date, applies cache limits, records history, and tracks deletions made by other devices.": [
+   "Hält „immer auf diesem Gerät“-Dateien aktuell, wendet Cache-Grenzen an, zeichnet den Verlauf auf und verfolgt von anderen Geräten vorgenommene Löschvorgänge."
+  ],
+  "Start": [
+   "Starten"
+  ],
+  "Stop": [
+   "Stoppen"
+  ],
+  "Cloud mounts": [
+   "Cloud-Einbindungen"
+  ],
+  "Service": [
+   "Dienst"
+  ],
+  "Start at login": [
+   "Bei Anmeldung starten"
+  ],
+  "Mount all": [
+   "Alle einhängen"
+  ],
+  "Unmount all": [
+   "Alle aushängen"
+  ],
+  "rclone and diagnostics": [
+   "rclone und Diagnose"
+  ],
+  "Install the latest version of rclone": [
+   "Neueste Version von rclone installieren"
+  ],
+  "rclone updated": [
+   "rclone aktualisiert"
+  ],
+  "Check environment": [
+   "Umgebung überprüfen"
+  ],
+  "Show log": [
+   "Protokoll anzeigen"
+  ],
+  "Status: active": [
+   "Status: aktiv"
+  ],
+  "Status: stopped": [
+   "Status: angehalten"
+  ],
+  "rclone {version} ({origin})": [
+   "rclone {version} ({origin})"
+  ],
+  "Synchronization (for all clouds)": [
+   "Synchronisierung (für alle Clouds)"
+  ],
+  "Check for remote changes every": [
+   "Auf Remote-Änderungen prüfen alle"
+  ],
+  "e.g., 15s: lower = changes seen sooner, more cloud requests": [
+   "z. B. 15s: niedriger = Änderungen früher sichtbar, mehr Cloud-Anfragen"
+  ],
+  "Delay before uploading a saved file": [
+   "Verzögerung vor dem Hochladen einer gespeicherten Datei"
+  ],
+  "e.g., 5s": [
+   "z. B. 5s"
+  ],
+  "Bandwidth limit (upload:download)": [
+   "Bandbreitenlimit (Upload:Download)"
+  ],
+  "e.g., 2M:off = upload at most 2 MB/s, free download; off = no limit": [
+   "z. B. 2M:off = maximal 2 MB/s hochladen, kostenloser Download; off = kein Limit"
+  ],
+  "Folder cache duration": [
+   "Ordner-Cache-Dauer"
+  ],
+  "e.g., 10m: must be greater than the change check interval": [
+   "z. B. 10m: muss größer sein als das Änderungsprüfungsintervall"
+  ],
+  "80, 90, or 95; 0 = never": [
+   "80, 90 oder 95; 0 = nie"
+  ],
+  "Warn if an account is full beyond (%)": [
+   "Warnen, wenn ein Konto über (%) hinaus voll ist"
+  ],
+  "Check «always available» files every": [
+   "„Immer auf diesem Gerät“-Dateien prüfen alle"
+  ],
+  "e.g., 30s": [
+   "z. B. 30s"
+  ],
+  "Space on this device (for each cloud)": [
+   "Speicherplatz auf diesem Gerät (für jede Cloud)"
+  ],
+  "e.g., 10G; «always available» files are never removed": [
+   "z. B. 10G; „immer auf diesem Gerät“-Dateien werden nie entfernt"
+  ],
+  "Remove unused files after": [
+   "Nicht verwendete Dateien entfernen nach"
+  ],
+  "e.g., 720h = 30 days": [
+   "z. B. 720h = 30 Tage"
+  ],
+  "Minimum free disk space": [
+   "Minimaler freier Festplattenspeicher"
+  ],
+  "e.g., 5G: below this threshold rclone frees the cache": [
+   "z. B. 5G: Unterhalb dieses Schwellenwerts gibt rclone den Cache frei"
+  ],
+  "Folders": [
+   "Ordner"
+  ],
+  "Cloud folder": [
+   "Cloud-Ordner"
+  ],
+  "each cloud has its subfolder here, e.g., ~/Cloud": [
+   "jede Cloud hat hier ihren Unterordner, z. B. ~/Cloud"
+  ],
+  "Cache folder": [
+   "Cache-Ordner"
+  ],
+  "empty = ~/.cache/cloud-sync/rclone": [
+   "leer = ~/.cache/cloud-sync/rclone"
+  ],
+  "Cloud-sync configuration (*.cloudsync)": [
+   "Cloud-sync-Konfiguration (*.cloudsync)"
+  ],
+  "Export configuration": [
+   "Konfiguration exportieren"
+  ],
+  "Import configuration": [
+   "Konfiguration importieren"
+  ],
+  "Also import \"always available\" files (they will be downloaded immediately)": [
+   "Auch „immer auf diesem Gerät“-Dateien importieren (sie werden sofort heruntergeladen)"
+  ],
+  "File password": [
+   "Dateipasswort"
+  ],
+  "Repeat password": [
+   "Passwort wiederholen"
+  ],
+  "The file will contain the logins for all accounts: anyone who opens it gains access to your clouds. It is encrypted with this password (at least {count} characters): without it, it cannot be recovered.": [
+   "Die Datei enthält die Anmeldedaten für alle Konten: Wer sie öffnet, erhält Zugriff auf deine Clouds. Sie ist mit diesem Passwort verschlüsselt (mindestens {count} Zeichen): Ohne dieses kann sie nicht wiederhergestellt werden."
+  ],
+  "Accounts with a name already present on this PC are skipped. The others are mounted and started at login, already connected.": [
+   "Konten mit einem Namen, der bereits auf diesem PC vorhanden ist, werden übersprungen. Die anderen werden eingebunden und bei der Anmeldung gestartet, bereits verbunden."
+  ],
+  "Use backup password": [
+   "Sicherungspasswort verwenden"
+  ],
+  "Enter the password": [
+   "Gib das Passwort ein"
+  ],
+  "Backup password": [
+   "Sicherungspasswort"
+  ],
+  "Encrypts copies in the cloud, which contain the logins for all your accounts. It stays on this PC and is not asked for again. It is needed to restore on another PC: write it down in a safe place, if you lose it the backups cannot be recovered. At least {count} characters.": [
+   "Verschlüsselt Kopien in der Cloud, die die Anmeldedaten für alle deine Konten enthalten. Sie verbleibt auf diesem PC und wird nicht erneut abgefragt. Sie wird benötigt, um sie auf einem anderen PC wiederherzustellen: Notiere sie an einem sicheren Ort, denn wenn du sie verlierst, können die Backups nicht wiederhergestellt werden. Mindestens {count} Zeichen."
+  ],
+  "Folder for «Upload and open in Office Web»": [
+   "Ordner für „Hochladen und in Office Web öffnen“"
+  ],
+  "A single entry, containing a folder for each cloud. Dolphin, Thunar, Nautilus, Nemo, Caja, PCManFM, and COSMIC Files.": [
+   "Ein einzelner Eintrag mit einem Ordner für jede Cloud. Dolphin, Thunar, Nautilus, Nemo, Caja, PCManFM und COSMIC Files."
+  ],
+  "Suggest archiving folders with many small files before uploading them": [
+   "Vorschlagen, Ordner mit vielen kleinen Dateien vor dem Hochladen zu archivieren"
+  ],
+  "Many tiny files upload slowly (2-3 per second). If you disable this suggestion, the upload remains the standard one.": [
+   "Viele winzige Dateien lassen sich nur langsam hochladen (2–3 pro Sekunde). Wenn du diesen Vorschlag deaktivierst, bleibt der Upload beim Standard."
+  ],
+  "File previews in the file manager using cloud thumbnails (OneDrive)": [
+   "Dateivorschauen im Dateimanager mit Cloud-Miniaturansichten (OneDrive)"
+  ],
+  "When you open a folder, Cloud-sync downloads the thumbnails already prepared on the server, not the files. It works with Dolphin and file managers that read them from ~/.cache/thumbnails.": [
+   "Wenn du einen Ordner öffnest, lädt Cloud-sync die bereits auf dem Server vorbereiteten Miniaturansichten herunter, nicht die Dateien. Dies funktioniert mit Dolphin und Dateimanagern, die sie aus ~/.cache/thumbnails lesen."
+  ],
+  "Appearance and startup": [
+   "Aussehen und Start"
+  ],
+  "Colored icons": [
+   "Farbige Symbole"
+  ],
+  "White icons (for dark panels)": [
+   "Weiße Symbole (für dunkle Leisten)"
+  ],
+  "Language…": [
+   "Sprache…"
+  ],
+  "Transfer to another PC": [
+   "Auf anderen PC übertragen"
+  ],
+  "Export accounts (with logins), settings, and icons to a password-encrypted file. Import it on another PC to find your clouds ready and connected.": [
+   "Exportiere Konten (inklusive Anmeldedaten), Einstellungen und Symbole in eine passwortverschlüsselte Datei. Importiere sie auf einem anderen PC, damit deine Clouds sofort bereit und verbunden sind."
+  ],
+  "Export…": [
+   "Exportieren…"
+  ],
+  "Import…": [
+   "Importieren…"
+  ],
+  "Save": [
+   "Speichern"
+  ],
+  "Discard changes": [
+   "Änderungen verwerfen"
+  ],
+  "Polling and cache settings apply from the next mount.": [
+   "Polling- und Cache-Einstellungen gelten ab dem nächsten Einhängen."
+  ],
+  "Updates": [
+   "Aktualisierungen"
+  ],
+  "Installed version: {version}": [
+   "Installierte Version: {version}"
+  ],
+  "Check for updates": [
+   "Nach Aktualisierungen suchen"
+  ],
+  "Install and restart": [
+   "Installieren und neu starten"
+  ],
+  "Downloads the package from GitHub, checks its hash, and installs it: the system will ask for your administrator password": [
+   "Lädt das Paket von GitHub herunter, überprüft dessen Prüfsumme und installiert es: Das System fragt nach deinem Administrator-Passwort"
+  ],
+  "What's new": [
+   "Neuigkeiten"
+  ],
+  "Checking on GitHub…": [
+   "Suche auf GitHub…"
+  ],
+  "Check failed: {error}": [
+   "Überprüfung fehlgeschlagen: {error}"
+  ],
+  "Cloud-sync is up to date (version {version}).": [
+   "Cloud-sync ist auf dem neuesten Stand (Version {version})."
+  ],
+  "Version {latest} available (installed: {installed}).": [
+   "Version {latest} verfügbar (installiert: {installed})."
+  ],
+  "Install {version} and restart": [
+   "{version} installieren und neustarten"
+  ],
+  "Downloading and installing… the system will ask for your administrator password.": [
+   "Wird heruntergeladen und installiert… das System fragt nach deinem Administrator-Passwort."
+  ],
+  "Update failed: {error}": [
+   "Aktualisierung fehlgeschlagen: {error}"
+  ],
+  "No updates to install.": [
+   "Keine Aktualisierungen zu installieren."
+  ],
+  "Updated to {version}: Cloud-sync is restarting…": [
+   "Aktualisiert auf {version}: Cloud-sync wird neu gestartet…"
+  ],
+  "Browse…": [
+   "Durchsuchen…"
+  ],
+  "Choose folder": [
+   "Ordner auswählen"
+  ],
+  "OneDrive account where local files to be opened in Office Web will be uploaded": [
+   "OneDrive-Konto, in das lokale Dateien hochgeladen werden, die in Office Web geöffnet werden sollen"
+  ],
+  "folder, e.g. Documents/Office": [
+   "Ordner, z. B. Dokumente/Office"
+  ],
+  "Automatic cloud copy (encrypted)": [
+   "Automatische Cloud-Kopie (verschlüsselt)"
+  ],
+  "Account where settings copies will be saved": [
+   "Konto, in dem Einstellungskopien gespeichert werden"
+  ],
+  "folder, e.g. Backup/Cloud-sync": [
+   "Ordner, z. B. Backup/Cloud-sync"
+  ],
+  "Automatically save a copy every day": [
+   "Ttäglich automatisch eine Kopie speichern"
+  ],
+  "Backup password…": [
+   "Backup-Passwort…"
+  ],
+  "Save now": [
+   "Jetzt speichern"
+  ],
+  "Change backup password…": [
+   "Backup-Passwort ändern…"
+  ],
+  "Set backup password…": [
+   "Backup-Passwort festlegen…"
+  ],
+  "Set the backup password first: it is used to encrypt the copies.": [
+   "Leg zuerst das Backup-Passwort fest: Es wird zum Verschlüsseln der Kopien verwendet."
+  ],
+  "Keeping the last {count} copies of this PC.": [
+   "Die letzten {count} Kopien dieses PCs behalten."
+  ],
+  "Last backup: {when}.": [
+   "Letztes Backup: {when}."
+  ],
+  "Last attempt failed: {text}": [
+   "Letzter Versuch fehlgeschlagen: {text}"
+  ],
+  "Password not saved": [
+   "Passwort nicht gespeichert"
+  ],
+  "Saving a copy…": [
+   "Kopie wird gespeichert…"
+  ],
+  "Copy failed": [
+   "Kopie fehlgeschlagen"
+  ],
+  "Exporting…": [
+   "Exportiere…"
+  ],
+  "Export failed": [
+   "Export fehlgeschlagen"
+  ],
+  "Exported {count} accounts to:\n{path}\n\nKeep it safe: it contains the logins.": [
+   "{count} Konto exportiert nach:\n{path}\n\nBewahre es sicher auf: Es enthält die Anmeldedaten."
+  ],
+  "Configuration exported": [
+   "Konfiguration exportiert"
+  ],
+  "All files (*)": [
+   "Alle Dateien (*)"
+  ],
+  "Importing and mounting accounts…": [
+   "Konten werden importiert und eingehängt…"
+  ],
+  "Import failed": [
+   "Import fehlgeschlagen"
+  ],
+  "Not mounted (try from «Accounts»): {names}": [
+   "Nicht eingehängt (versuche es unter „Konten“): {names}"
+  ],
+  "«Always available» files: {count}": [
+   "Dateien unter „Immer auf diesem Gerät behalten“: {count}"
+  ],
+  "To be connected with the password (one session per PC): {names}": [
+   "Mit dem Passwort zu verbinden (eine Sitzung pro PC): {names}"
+  ],
+  "Configuration imported": [
+   "Konfiguration importiert"
+  ],
+  "Automatic (first OneDrive, Cloud-sync folder)": [
+   "Automatisch (erster OneDrive, Ordner Cloud-sync)"
+  ],
+  "None (copy disabled)": [
+   "Keine (Kopie deaktiviert)"
+  ],
+  "Settings saved": [
+   "Einstellungen gespeichert"
+  ],
+  "{count} item: {names}": [
+   "{count} Element: {names}",
+   "{count} Elemente: {names}"
+  ],
+  "Upload to cloud": [
+   "In die Cloud hochladen"
+  ],
+  "{summary}\n\nFiles go directly to the cloud, without copying to this disk. You can close the window: the upload continues and is verified when finished.": [
+   "{summary}\n\nDateien gehen direkt in die Cloud, ohne Kopie auf diesem Datenträger. Du kannst das Fenster schließen: Der Upload wird fortgesetzt und nach Abschluss überprüft."
+  ],
+  "New folder…": [
+   "Neuer Ordner…"
+  ],
+  "Cloud": [
+   "Cloud"
+  ],
+  "Folder": [
+   "Ordner"
+  ],
+  "Unable to read the list of clouds": [
+   "Liste der Clouds konnte nicht gelesen werden"
+  ],
+  "No cloud configured: add one from the Accounts tab": [
+   "Keine Cloud konfiguriert: Füge eine im Tab „Konten“ hinzu"
+  ],
+  "Cloud root": [
+   "Cloud-Stammverzeichnis"
+  ],
+  "Loading…": [
+   "Wird geladen…"
+  ],
+  "Unable to read folders": [
+   "Ordner konnten nicht gelesen werden"
+  ],
+  "Folder name:": [
+   "Ordnername:"
+  ],
+  "New folder": [
+   "Neuer Ordner"
+  ],
+  "The name cannot contain «/»": [
+   "Der Name darf kein „/“ enthalten"
+  ],
+  "Many small files": [
+   "Viele kleine Dateien"
+  ],
+  "There are {files} very small files (average {average} bytes).": [
+   "Es gibt {files} sehr kleine Dateien (im Durchschnitt {average} Byte)."
+  ],
+  "Uploading them one by one would take about {slow}: clouds are slow with tiny files. As a single archive (.tar.zst) about {fast}. To get the files back, just run «cloud-sync extract».": [
+   "Das Hochladen einzelner Dateien würde etwa {slow} dauern – Clouds sind bei winzigen Dateien langsam. Als einzelnes Archiv (.tar.zst) etwa {fast}. Um die Dateien wiederherzustellen, nutze einfach „cloud-sync extract“."
+  ],
+  "Archive and upload": [
+   "Archivieren und hochladen"
+  ],
+  "Upload normally": [
+   "Normal hochladen"
+  ],
+  "Do not ask me again": [
+   "Nicht mehr nachfragen"
+  ],
+  "You can re-enable it from settings": [
+   "Du kannst dies in den Einstellungen wieder aktivieren"
+  ],
+  "Upload not started": [
+   "Upload nicht gestartet"
+  ],
+  "Create a PIN for the security key (at least {n} characters).": [
+   "Erstelle eine PIN für den Sicherheitsschlüssel (mindestens {n} Zeichen)."
+  ],
+  "The key PIN must be changed: choose a new one (at least {n} characters).": [
+   "Die Schlüssel-PIN muss geändert werden: Wähle eine neue (mindestens {n} Zeichen)."
+  ],
+  "Enter the security key PIN.": [
+   "Gib die PIN des Sicherheitsschlüssels ein."
+  ],
+  "Incorrect PIN. {n} attempt left.": [
+   "Falsche PIN. Noch {n} Versuch übrig.",
+   "Falsche PIN. Noch {n} Versuche übrig."
+  ],
+  "Incorrect PIN.": [
+   "Falsche PIN."
+  ],
+  "The PIN is too short (minimum {n} characters).": [
+   "Die PIN ist zu kurz (mindestens {n} Zeichen)."
+  ],
+  "The PIN contains disallowed characters.": [
+   "Die PIN enthält unzulässige Zeichen."
+  ],
+  "The new PIN must be different from the current one.": [
+   "Die neue PIN muss sich von der aktuellen unterscheiden."
+  ],
+  "The built-in verification of the key is locked: PIN required.": [
+   "Die integrierte Überprüfung des Schlüssels ist gesperrt: PIN erforderlich."
+  ],
+  "Timeout: the key was not touched in time.": [
+   "Zeitüberschreitung: Der Schlüssel wurde nicht rechtzeitig berührt."
+  ],
+  "This key is not registered for the account. Try another key.": [
+   "Dieser Schlüssel ist für dieses Konto nicht registriert. Versuche es mit einem anderen Schlüssel."
+  ],
+  "This key is already registered for the account.": [
+   "Dieser Schlüssel ist bereits für dieses Konto registriert."
+  ],
+  "Too many incorrect PINs: unplug and replug the key, then try again.": [
+   "Zu viele falsche PINs: Ziehe den Schlüssel ab und stecke ihn wieder ein, versuche es dann erneut."
+  ],
+  "The key PIN is locked: it must be reset (wipe the key).": [
+   "Die Schlüssel-PIN ist gesperrt: Sie muss zurückgesetzt werden (Schlüssel zurücksetzen)."
+  ],
+  "The key was unplugged during PIN entry.": [
+   "Der Schlüssel wurde während der PIN-Eingabe abgezogen."
+  ],
+  "This key cannot store the requested credentials.": [
+   "Dieser Schlüssel kann die angeforderten Anmeldedaten nicht speichern."
+  ],
+  "This key does not support the required verification (PIN or fingerprint).": [
+   "Dieser Schlüssel unterstützt die erforderliche Überprüfung (PIN oder Fingerabdruck) nicht."
+  ],
+  "The key memory is full.": [
+   "Der Speicher des Schlüssels ist voll."
+  ],
+  "Access with the key denied.": [
+   "Zugriff mit dem Schlüssel verweigert."
+  ],
+  "Security key sign-in failed.": [
+   "Anmeldung mit Sicherheitsschlüssel fehlgeschlagen."
+  ],
+  "Security key": [
+   "Sicherheitsschlüssel"
+  ],
+  "Sign in to {site}": [
+   "Bei {site} anmelden"
+  ],
+  "Insert the security key into the USB port or bring it close to the reader.": [
+   "Stecke den Sicherheitsschlüssel in den USB-Anschluss oder halte ihn nahe an das Lesegerät."
+  ],
+  "Touch the security key (usually the button or golden disc).": [
+   "Berühre den Sicherheitsschlüssel (normalerweise die Taste oder die goldene Scheibe)."
+  ],
+  "Choose the account to use with the key:": [
+   "Wähle das Konto aus, das mit dem Schlüssel verwendet werden soll:"
+  ],
+  "Continue": [
+   "Fortsetzen"
+  ],
+  "No response? If the key is blinking, touch it. If nothing happens, use «Open in browser» in the sign-in window: the system browser handles the key completely.": [
+   "Keine Antwort? Wenn der Schlüssel blinkt, berühre ihn. Wenn nichts passiert, nutze „Im Browser öffnen“ im Anmeldefenster: Der Systembrowser verwaltet den Schlüssel vollständig."
+  ],
+  "If it does not work, use «Open in browser» and sign in there.": [
+   "Falls das nicht funktioniert, verwende „Im Browser öffnen“ und melde dich dort an."
+  ],
+  "Services": [
+   "Dienste"
+  ],
+  "Version {version}": [
+   "Version {version}"
+  ],
+  "Cloud-sync {version}": [
+   "Cloud-sync {version}"
+  ],
+  "Do you like Cloud-sync? Buy me a 1UP!": [
+   "Gefällt dir Cloud-sync? Gib mir einen 1UP aus!"
+  ],
+  "Support me ☕": [
+   "Unterstütze mich ☕"
+  ],
+  "Language of the system": [
+   "Systemsprache"
+  ],
+  "Get new and corrected translations from GitHub": [
+   "Neue und korrigierte Übersetzungen von GitHub abrufen"
+  ],
+  "Look for them now": [
+   "Jetzt suchen"
+  ],
+  "Add a language": [
+   "Sprache hinzufügen"
+  ],
+  "New language:": [
+   "Neue Sprache:"
+  ],
+  "Translated by:": [
+   "Übersetzt von:"
+  ],
+  "Forget the key": [
+   "Schlüssel vergessen"
+  ],
+  "Get one": [
+   "Schlüssel besorgen"
+  ],
+  "Your key:": [
+   "Dein Schlüssel:"
+  ],
+  "Translate and add": [
+   "Übersetzen und hinzufügen"
+  ],
+  "The texts of the app go to the service you choose, with your key: any cost is yours. The language stays on this computer.": [
+   "Die Texte der App gehen mit deinem Schlüssel an den von dir gewählten Dienst; etwaige Kosten trägst du. Die Sprache bleibt auf diesem Computer."
+  ],
+  "Change the key…": [
+   "Schlüssel ändern…"
+  ],
+  "Enter the key…": [
+   "Schlüssel eingeben…"
+  ],
+  "%1 (texts in English: %2)": [
+   "%1 (Englische Texte: %2)"
+  ],
+  "Complete": [
+   "Vervollständigen"
+  ],
+  "Save to a file…": [
+   "In Datei speichern…"
+  ],
+  "The key is not valid.": [
+   "Der Schlüssel ist ungültig."
+  ],
+  "The service is overloaded: try again in a while.": [
+   "Der Dienst ist überlastet: Versuche es später noch einmal."
+  ],
+  "The credit is over.": [
+   "Das Guthaben ist aufgebraucht."
+  ],
+  "The key is missing.": [
+   "Der Schlüssel fehlt."
+  ],
+  "The limit of this key is reached: try again later.": [
+   "Das Limit dieses Schlüssels ist erreicht: Versuche es später noch einmal."
+  ],
+  "It did not work: try again, or with another service.": [
+   "Es hat nicht funktioniert: Versuche es noch einmal oder mit einem anderen Dienst."
+  ],
+  "No answer: check the connection.": [
+   "Keine Antwort: Überprüfe die Verbindung."
+  ],
+  "Working…": [
+   "Wird ausgeführt…"
+  ],
+  "Updated: %1": [
+   "Aktualisiert: %1"
+  ],
+  "The translations are up to date.": [
+   "Die Übersetzungen sind auf dem neuesten Stand."
+  ],
+  "%1 added. Texts still in English: %2.": [
+   "%1 hinzugefügt. Texte noch auf Englisch: %2."
+  ],
+  "%1 is ready: choose it above.": [
+   "%1 ist bereit: Wähle es oben aus."
+  ],
+  "API key of %1:": [
+   "API-Schlüssel von %1:"
+  ],
+  "Key saved in the keyring.": [
+   "Schlüssel im Schlüsselbund gespeichert."
+  ],
+  "There is no keyring: the key is in a file only you can read.": [
+   "Es gibt keinen Schlüsselbund: Der Schlüssel befindet sich in einer Datei, die nur du lesen kannst."
+  ],
+  "Where should the language be saved?": [
+   "Wo soll die Sprache gespeichert werden?"
+  ],
+  "Language saved.": [
+   "Sprache gespeichert."
+  ],
+  "Upload to cloud…": [
+   "In die Cloud hochladen…"
+  ],
+  "Upload to {remote}": [
+   "In {remote} hochladen"
+  ],
+  "menu items installed («Cloud-sync» submenu)": [
+   "installierte Menüeinträge (Untermenü „Cloud-sync“)"
+  ],
+  "menu items installed (with the «Cloud-sync:» prefix)": [
+   "installierte Menüeinträge (mit dem Präfix „Cloud-sync:“)"
+  ],
+  "Always keep (toggle)": [
+   "Immer behalten (umschalten)"
+  ],
+  "Free up space": [
+   "Speicher freigeben"
+  ],
+  "Refresh from cloud": [
+   "Aus Cloud aktualisieren"
+  ],
+  "Show status": [
+   "Status anzeigen"
+  ],
+  "Upload and open in Office Web": [
+   "Hochladen und in Office Web öffnen"
+  ],
+  "{path}: invalid COSMIC Files actions": [
+   "{path}: ungültige Aktionen für COSMIC Files"
+  ],
+  "Always keep on this device (toggle)": [
+   "Immer auf diesem Gerät behalten (umschalten)"
+  ],
+  "menu items installed («Cloud-sync» submenu, only inside cloud folders)": [
+   "installierte Menüeinträge (Untermenü „Cloud-sync“, nur innerhalb von Cloud-Ordnern)"
+  ],
+  "Always keep on this device": [
+   "Immer auf diesem Gerät behalten"
+  ],
+  "Cloud-sync": [
+   "Cloud-sync"
+  ],
+  "menu items installed (appear only inside cloud folders)": [
+   "installierte Menüeinträge (erscheinen nur innerhalb von Cloud-Ordnern)"
+  ],
+  "menu items installed («Cloud-sync» submenu, only inside cloud folders; reopen PCManFM-Qt to see them)": [
+   "installierte Menüeinträge (Untermenü „Cloud-sync“, nur innerhalb von Cloud-Ordnern; starte PCManFM-Qt neu, um sie zu sehen)"
+  ],
+  "{path} is not readable ({error}): fix or move it and try again": [
+   "{path} ist nicht lesbar ({error}): Behebe das Problem oder verschiebe die Datei und versuche es erneut"
+  ],
+  "{path} is not a Thunar actions file": [
+   "{path} ist keine Thunar-Aktionsdatei"
+  ],
+  "{places}: removed {path}": [
+   "{places}: {path} entfernt"
+  ],
+  "{places}: added {path}": [
+   "{places}: {path} hinzugefügt"
+  ],
+  "{file}: invalid COSMIC favorites": [
+   "{file}: Ungültige COSMIC-Favoriten"
+  ],
+  "{path}: invalid KDE places file": [
+   "{path}: Ungültige KDE-Ortsdatei"
+  ],
+  "rclone failed": [
+   "rclone fehlgeschlagen"
+  ],
+  "Folder ID not available": [
+   "Ordner-ID nicht verfügbar"
+  ],
+  "file not found on Google Drive": [
+   "Datei auf Google Drive nicht gefunden"
+  ],
+  "missing drive_id for {remote}": [
+   "drive_id für {remote} fehlt"
+  ],
+  "token expired: rclone has not renewed it yet": [
+   "Token abgelaufen: rclone hat es noch nicht erneuert"
+  ],
+  "Graph unreachable: {exc}": [
+   "Graph nicht erreichbar: {exc}"
+  ],
+  "webUrl not available for this item": [
+   "webUrl für dieses Element nicht verfügbar"
+  ],
+  "OneDrive delta to be reinitialized for %s": [
+   "OneDrive-Delta für %s muss neu initialisiert werden"
+  ],
+  "folder %s cannot be resolved: %s": [
+   "Ordner %s kann nicht aufgelöst werden: %s"
+  ],
+  "remote {remote!r} not found in rclone.conf": [
+   "Remote {remote!r} in rclone.conf nicht gefunden"
+  ],
+  "missing token for {remote!r}": [
+   "Token für {remote!r} fehlt"
+  ]
+ }
+}

@@ -1,0 +1,3234 @@
+{
+ "language": "ja",
+ "revision": 7,
+ "texts": {
+  "Login page: {url}": [
+   "ログインページ: {url}"
+  ],
+  "The browser is opening: sign in to {label} and then return here.": [
+   "ブラウザが開いています：{label}にサインインしてからここに戻ってください。"
+  ],
+  "Sign-in to {label}": [
+   "{label}へのサインイン"
+  ],
+  "If the browser did not open, visit: {url}": [
+   "ブラウザが自動で開かない場合はこちらにアクセスしてください: {url}"
+  ],
+  "Login cancelled": [
+   "ログインがキャンセルされました"
+  ],
+  "Files are in ~/Cloud/{name}": [
+   "ファイルは ~/Cloud/{name} にあります"
+  ],
+  "Mount it with: cloud-sync mount {name}": [
+   "マウントするには: cloud-sync mount {name}"
+  ],
+  "{label} connected as «{name}»": [
+   "{label} が「{name}」として接続されました"
+  ],
+  "The embedded browser requires PyQt6 with QtWebEngine": [
+   "内蔵ブラウザには QtWebEngine 付きの PyQt6 が必要です"
+  ],
+  "{label} email: ": [
+   "{label} のメールアドレス: "
+  ],
+  "Password: ": [
+   "パスワード: "
+  ],
+  "2FA code (Press Enter if not active): ": [
+   "2FAコード（有効でない場合はEnterを押してください）: "
+  ],
+  "Specify the email with --user": [
+   "--user でメールアドレスを指定してください"
+  ],
+  "Agent active and started at login": [
+   "エージェントは有効で、ログイン時に起動します"
+  ],
+  "Agent stopped. Without the agent, kept files are not updated and cache limits are not applied.": [
+   "エージェントが停止しました。エージェントがないと、保持されたファイルは更新されず、キャッシュ制限も適用されません。"
+  ],
+  "Agent active": [
+   "エージェント有効"
+  ],
+  "Agent inactive (cloud-sync agent enable)": [
+   "エージェント無効 (cloud-sync agent enable)"
+  ],
+  "Unsupported file managers (currently): {names}": [
+   "現在サポートされていないファイルマネージャー: {names}"
+  ],
+  "No supported file managers found (currently: Dolphin and Thunar)": [
+   "サポートされているファイルマネージャーが見つかりません（現在: Dolphin および Thunar）"
+  ],
+  "With the package, file manager entries are installed system-wide (/usr/share): they can only be removed by uninstalling the package.": [
+   "パッケージを使用する場合、ファイルマネージャーのエントリはシステム全体（/usr/share）にインストールされるため、パッケージのアンインストールでのみ削除できます。"
+  ],
+  "{label}: menu entries removed": [
+   "{label}: メニューエントリが削除されました"
+  ],
+  "adds an account (browser login; Mega: email and password)": [
+   "アカウントを追加します（ブラウザログイン、Megaはメールとパスワード）"
+  ],
+  "cloud type": [
+   "クラウドの種類"
+  ],
+  "remote name (default: OneDrive, GoogleDrive, Dropbox…)": [
+   "リモート名（デフォルト: OneDrive, GoogleDrive, Dropbox…）"
+  ],
+  "Mega: account email (password and 2FA code are requested separately or read from stdin, one per line)": [
+   "Mega: アカウントのメールアドレス（パスワードと2FAコードは個別に要求されるか、標準入力から1行ずつ読み込まれます）"
+  ],
+  "do not mount the new account immediately": [
+   "新しいアカウントをすぐにマウントしない"
+  ],
+  "Google Drive: try rclone's shared client_id (deprecated)": [
+   "Google Drive: rcloneの共有client_idを試す（非推奨）"
+  ],
+  "show result as a desktop notification": [
+   "結果をデスクトップ通知として表示する"
+  ],
+  "do not open the system browser: print the login page (used by the app window)": [
+   "システムブラウザを開かず、ログインページを表示する（アプリウィンドウで使用）"
+  ],
+  "background agent (kept files, cache limits)": [
+   "バックグラウンドエージェント（保持されたファイル、キャッシュ制限）"
+  ],
+  "action": [
+   "アクション"
+  ],
+  "start the agent and enable it at login": [
+   "エージェントを開始し、ログイン時に有効にする"
+  ],
+  "stop the agent": [
+   "エージェントを停止する"
+  ],
+  "show whether the agent is active": [
+   "エージェントが有効かどうかを表示する"
+  ],
+  "file manager menu entries": [
+   "ファイルマネージャーのメニューエントリ"
+  ],
+  "file manager (default: detected ones)": [
+   "ファイルマネージャー（デフォルト: 検出されたもの）"
+  ],
+  "No changes since the last backup": [
+   "最後のバックアップ以降の変更はありません"
+  ],
+  "Backup saved to {path}": [
+   "バックアップの保存先: {path}"
+  ],
+  "Folder: {folder}": [
+   "フォルダー: {folder}"
+  ],
+  "Automatic backup: {state}": [
+   "自動バックアップ: {state}"
+  ],
+  "no": [
+   "いいえ"
+  ],
+  "yes": [
+   "はい"
+  ],
+  "Backup password: {state}": [
+   "バックアップのパスワード: {state}"
+  ],
+  "not set": [
+   "未設定"
+  ],
+  "Last backup: {when}": [
+   "最後のバックアップ: {when}"
+  ],
+  "Last error: {text}": [
+   "最後のエラー: {text}"
+  ],
+  "Password saved ({where})": [
+   "パスワードが保存されました（{where}）"
+  ],
+  "automatic encrypted backup of settings to the cloud": [
+   "設定のクラウドへの自動暗号化バックアップ"
+  ],
+  "save a backup to the cloud now": [
+   "今すぐクラウドにバックアップを保存する"
+  ],
+  "cloud folder, e.g. MyDrive:Backup (default: the configured one)": [
+   "クラウドフォルダー（例: MyDrive:Backup、デフォルト: 設定済みのもの）"
+  ],
+  "upload even if nothing has changed": [
+   "変更がない場合でもアップロードする"
+  ],
+  "automatic backup status": [
+   "自動バックアップの状態"
+  ],
+  "set the backup password (read from stdin) or remove it": [
+   "バックアップのパスワードを設定する（標準入力から読み込み）または削除する"
+  ],
+  "forget the saved password": [
+   "保存されたパスワードを削除する"
+  ],
+  "Sidebar not updated: {error}": [
+   "サイドバーが更新されました: {error}"
+  ],
+  "File: {path}": [
+   "ファイル: {path}"
+  ],
+  "(no custom value)": [
+   "（カスタム値なし）"
+  ],
+  "Global settings (without --remote):": [
+   "グローバル設定（--remoteなし）:"
+  ],
+  "Settings per remote (with --remote, or default for all):": [
+   "リモートごとの設定（--remote指定、またはすべてに対するデフォルト）:"
+  ],
+  "all remotes": [
+   "すべてのリモート"
+  ],
+  "{key} = {value} ({scope})": [
+   "{key} = {value} ({scope})"
+  ],
+  "Limit applied immediately to mounted accounts": [
+   "制限はマウントされたアカウントにすぐに適用されます"
+  ],
+  "Changes take effect from the next mount (cloud-sync unmount and then mount)": [
+   "変更は次回のマウントから有効になります（cloud-sync unmount の後 mount）"
+  ],
+  "{key} reset to default value": [
+   "{key} がデフォルト値にリセットされました"
+  ],
+  "File password: ": [
+   "ファイルのパスワード: "
+  ],
+  "Repeat password: ": [
+   "パスワードを再入力: "
+  ],
+  "The two passwords do not match": [
+   "パスワードが一致しません"
+  ],
+  "The backup password is not set": [
+   "バックアップのパスワードが設定されていません"
+  ],
+  "Exported {count} accounts and settings to {path}": [
+   "{count} 個のアカウントと設定を {path} にエクスポートしました"
+  ],
+  "Warning: {text}": [
+   "警告: {text}"
+  ],
+  "The file contains account logins: keep it secure and do not forget the password.": [
+   "このファイルにはアカウントのログイン情報が含まれています。安全に保管し、パスワードを忘れないようにしてください。"
+  ],
+  "rclone missing or too old: run cloud-sync rclone install": [
+   "rcloneが見つからないか古すぎます: cloud-sync rclone install を実行してください"
+  ],
+  "Imported accounts: {names}": [
+   "インポートされたアカウント: {names}"
+  ],
+  "none": [
+   "なし"
+  ],
+  "Already present, left as they were: {names}": [
+   "すでに存在するため変更されなかったもの: {names}"
+  ],
+  "{name}: password required, to have a separate session on this PC:\n  cloud-sync login {type} --name {name} --user {user}": [
+   "{name}: このPCで独自のセッションを使用するにはパスワードが必要です:\n  cloud-sync login {type} --name {name} --user {user}"
+  ],
+  "«Always available» files: {count}, will be downloaded by the agent": [
+   "「このデバイス上で常に保持する」ファイル: {count}個、エージェントによってダウンロードされます"
+  ],
+  "{name}: mounting failed, try cloud-sync mount {name}": [
+   "{name}: マウントに失敗しました。cloud-sync mount {name} を試してください"
+  ],
+  "show or modify settings": [
+   "設定を表示または変更する"
+  ],
+  "show settings and allowed values": [
+   "設定と許可される値を表示する"
+  ],
+  "set a value": [
+   "値を設定する"
+  ],
+  "only for this remote": [
+   "このリモートのみ"
+  ],
+  "restore the default value": [
+   "デフォルト値を復元する"
+  ],
+  "export accounts and settings to a password-encrypted file": [
+   "アカウントと設定をパスワード暗号化ファイルにエクスポートする"
+  ],
+  "encrypt with the backup password": [
+   "バックアップのパスワードで暗号化する"
+  ],
+  "import accounts and settings from an exported file": [
+   "エクスポートされたファイルからアカウントと設定をインポートする"
+  ],
+  "also import «always available» files (download them)": [
+   "「このデバイス上で常に保持する」ファイルもインポートする（ダウンロードする）"
+  ],
+  "do not mount imported accounts immediately": [
+   "インポートしたアカウントをすぐにマウントしない"
+  ],
+  "Specify the file: cloud-sync conflicts [file] --keep …": [
+   "ファイルを指定してください: cloud-sync conflicts [file] --keep …"
+  ],
+  "Done: «{name}»": [
+   "完了: 「{name}」"
+  ],
+  "The discarded version stays for {days} days in {path}": [
+   "破棄されたバージョンは {path} に {days} 日間保持されます"
+  ],
+  "The two versions are identical": [
+   "2つのバージョンは同一です"
+  ],
+  "They are images: open them to compare": [
+   "画像です。比較するために開いてください"
+  ],
+  "Open it to compare them": [
+   "比較するために開いてください"
+  ],
+  "No conflicts to resolve": [
+   "解決する競合はありません"
+  ],
+  "this PC: {mine}  ·  other device: {other}": [
+   "このPC: {mine}  ·  他のデバイス: {other}"
+  ],
+  "files changed on two devices: list, differences, which one to keep": [
+   "2台のデバイスで変更されたファイル: 一覧、差異、保持するファイルの選択"
+  ],
+  "show how the two versions differ": [
+   "2つのバージョンの違いを表示する"
+  ],
+  "mine: this PC; other: the other device; both: keep both": [
+   "mine: このPC; other: 他のデバイス; both: 両方を保持"
+  ],
+  "until resumed": [
+   "再開するまで"
+  ],
+  "until {time}": [
+   "{time} まで"
+  ],
+  "Sync paused {when}": [
+   "同期は一時停止されました ({when})"
+  ],
+  "Synchronization resumed": [
+   "同期が再開されました"
+  ],
+  "Synchronization started": [
+   "同期が開始されました"
+  ],
+  "journalctl not found": [
+   "journalctl が見つかりません"
+  ],
+  "Remote not configured in rclone: {name}": [
+   "rcloneに設定されていないリモート: {name}"
+  ],
+  "Account «{name}» removed": [
+   "アカウント「{name}」が削除されました"
+  ],
+  "The files on the cloud were not touched.": [
+   "クラウド上のファイルは変更されませんでした。"
+  ],
+  "«{old}» is now named «{new}»": [
+   "「{old}」の名前が「{new}」に変更されました"
+  ],
+  "Icon for «{name}» updated": [
+   "「{name}」のアイコンが更新されました"
+  ],
+  "Install PyQt6 with: {command}": [
+   "PyQt6をインストール: {command}"
+  ],
+  "The GUI requires PyQt6 ({error}).": [
+   "GUIには PyQt6 が必要です ({error})。"
+  ],
+  "The tray starts at login": [
+   "トレイはログイン時に起動します"
+  ],
+  "Tray does not start at login": [
+   "トレイはログイン時に起動しません"
+  ],
+  "Automatic tray startup disabled": [
+   "トレイの自動起動が無効になりました"
+  ],
+  "The tray will start at login": [
+   "トレイはログイン時に起動します"
+  ],
+  "rclone remote names": [
+   "rcloneのリモート名"
+  ],
+  "all mounted remotes": [
+   "マウントされているすべてのリモート"
+  ],
+  "pauses synchronization": [
+   "同期を一時停止します"
+  ],
+  "duration, e.g. 2h, 8h, 24h (default: until you resume)": [
+   "期間（例: 2h, 8h, 24h、デフォルト: 再開するまで）"
+  ],
+  "resumes synchronization": [
+   "同期を再開します"
+  ],
+  "upload changes immediately and check the cloud": [
+   "変更をすぐにアップロードし、クラウドを確認します"
+  ],
+  "operation history": [
+   "操作履歴"
+  ],
+  "removes an entry from the history, along with its repetitions (repeatable)": [
+   "履歴からエントリとそれに関連する繰り返しを削除します（繰り返し可能）"
+  ],
+  "clear the history (does not touch files)": [
+   "履歴をクリアします（ファイルには触れません）"
+  ],
+  "continuous status in JSON, one line per update": [
+   "JSON形式の連続したステータス（1回の更新につき1行）"
+  ],
+  "seconds between checks": [
+   "チェックの間隔（秒）"
+  ],
+  "agent and mount logs (journal)": [
+   "エージェントとマウントのログ（ジャーナル）"
+  ],
+  "only the mount for this remote": [
+   "このリモートのマウントのみ"
+  ],
+  "removes an account (files on the cloud remain)": [
+   "アカウントを削除します（クラウド上のファイルは残ります）"
+  ],
+  "even if there are changes not uploaded yet (they will be lost)": [
+   "まだアップロードされていない変更がある場合でも（失われます）"
+  ],
+  "renames an account (rclone, cache, settings, and pin)": [
+   "アカウント名を変更します（rclone、キャッシュ、設定、PIN）"
+  ],
+  "current_name": [
+   "現在の名前"
+  ],
+  "new_name": [
+   "新しい名前"
+  ],
+  "custom account icon (app only)": [
+   "カスタムアカウントアイコン（アプリのみ）"
+  ],
+  "image": [
+   "画像"
+  ],
+  "png, svg, jpg, ico, or webp": [
+   "png、svg、jpg、ico、またはwebp"
+  ],
+  "restore default icon": [
+   "デフォルトのアイコンに戻す"
+  ],
+  "opens the cloud website": [
+   "クラウドのウェブサイトを開く"
+  ],
+  "opens the Cloud-sync window": [
+   "Cloud-sync ウィンドウを開く"
+  ],
+  "starts the tray icon": [
+   "トレイアイコンを開始する"
+  ],
+  "starts the tray at login (on/off/status)": [
+   "ログイン時にトレイを開始する（on/off/status）"
+  ],
+  "Online-only": [
+   "オンラインのみ"
+  ],
+  "Partially on this device": [
+   "このデバイス上に一部あり"
+  ],
+  "Available on this device": [
+   "このデバイス上で利用可能"
+  ],
+  "Pending changes": [
+   "保留中の変更"
+  ],
+  "Always available on this device": [
+   "このデバイス上で常に保持する"
+  ],
+  "Download starts immediately.": [
+   "ダウンロードがすぐに始まります。"
+  ],
+  "The agent is not running: start it with «cloud-sync agent enable».": [
+   "エージェントが実行されていません。「cloud-sync agent enable」で開始してください。"
+  ],
+  "Always keep on this device: {names}": [
+   "常にこのデバイスに保持する: {names}"
+  ],
+  "No longer kept locally: {names}": [
+   "ローカルでの保持を解除しました: {names}"
+  ],
+  "The local copy remains until space is needed.": [
+   "スペースが必要になるまでローカルコピーは保持されます。"
+  ],
+  "No changes": [
+   "変更なし"
+  ],
+  "No items kept locally": [
+   "ローカルに保持されているアイテムはありません"
+  ],
+  "error: {error}": [
+   "エラー: {error}"
+  ],
+  "pending": [
+   "保留中"
+  ],
+  "synced": [
+   "同期済み"
+  ],
+  "file": [
+   "ファイル"
+  ],
+  "folder": [
+   "フォルダー"
+  ],
+  "{count} file skipped because it is open or has changes to upload": [
+   "{count} 件のファイルが開いているか、アップロードする変更があるためスキップされました"
+  ],
+  "Space freed: {size}": [
+   "解放されたスペース: {size}"
+  ],
+  "{names} stays available online.": [
+   "{names} はオンラインで利用可能なままになります。"
+  ],
+  "Folder updated from the cloud": [
+   "クラウドからフォルダーを更新しました"
+  ],
+  "Press F5 in Dolphin to see the changes.": [
+   "変更を確認するには、Dolphin で F5 キーを押してください。"
+  ],
+  "{label} (folder «{dir}»)": [
+   "{label}（フォルダー「{dir}」）"
+  ],
+  "{size} local": [
+   "{size}（ローカル）"
+  ],
+  "Available on this device: {names}": [
+   "このデバイス上で利用可能: {names}"
+  ],
+  "Can be removed automatically if space is needed.": [
+   "スペースが必要な場合は自動的に削除できます。"
+  ],
+  "«Always keep on this device»": [
+   "常にこのデバイスに保持する"
+  ],
+  "path": [
+   "パス"
+  ],
+  "toggle: keep or release": [
+   "切り替え: 保持または解放"
+  ],
+  "release (cache is kept)": [
+   "解放（キャッシュは保持されます）"
+  ],
+  "removes «Always keep» without deleting the cache": [
+   "キャッシュを削除せずに「常に保持する」を解除する"
+  ],
+  "list items kept locally": [
+   "ローカルに保持されているアイテムの一覧を表示する"
+  ],
+  "«Free up space»: removes the local copy": [
+   "空き領域を増やす: ローカルコピーを削除します"
+  ],
+  "rereads a folder from the cloud": [
+   "クラウドからフォルダーを再読み込みする"
+  ],
+  "lists a cloud folder with the status of each item": [
+   "各アイテムの状態とともにクラウドフォルダーの一覧を表示する"
+  ],
+  "download now, without «Always keep»": [
+   "「常に保持する」を使用せずに今すぐダウンロードする"
+  ],
+  "status of cloud files and folders": [
+   "クラウドのファイルとフォルダーの状態"
+  ],
+  "JSON output format": [
+   "JSON 出力形式"
+  ],
+  "On-demand files for all rclone remotes.": [
+   "すべての rclone リモート用のオンデマンドファイル。"
+  ],
+  "command": [
+   "コマンド"
+  ],
+  "Specify one or more remotes, or use --all": [
+   "1つ以上のリモートを指定するか、--all を使用してください"
+  ],
+  "Remotes not configured in rclone: {names}": [
+   "rclone に設定されていないリモート: {names}"
+  ],
+  "mounted": [
+   "マウント済み"
+  ],
+  "starting": [
+   "起動中"
+  ],
+  "error": [
+   "エラー"
+  ],
+  "not mounted": [
+   "未マウント"
+  ],
+  "polling {poll} · cache max {size} · autostart: {auto}": [
+   "ポーリング {poll} · キャッシュ最大 {size} · 自動起動: {auto}"
+  ],
+  "in the cloud: {space}": [
+   "クラウド上: {space}"
+  ],
+  "excluded from --all commands": [
+   "--all コマンドから除外されます"
+  ],
+  "in cache {size} ({files} files) · uploads: {active} active, {queued} queued": [
+   "キャッシュ {size}（{files} ファイル）· アップロード: アクティブ {active}、キュー内 {queued}"
+  ],
+  "No remote configured in rclone. Configure one with: rclone config": [
+   "rclone にリモートが設定されていません。次で設定してください: rclone config"
+  ],
+  "{name}: already mounted": [
+   "{name}: すでにマウントされています"
+  ],
+  "{name}: mounted at {path}": [
+   "{name}: {path} にマウントされました"
+  ],
+  "{name}: mount failed": [
+   "{name}: マウントに失敗しました"
+  ],
+  "{name}: not mounted": [
+   "{name}: 未マウント"
+  ],
+  "{name}: unmounted": [
+   "{name}: アンマウントされました"
+  ],
+  "{count} pending uploads will resume at the next mount": [
+   "{count} 件の保留中のアップロードは、次回のマウント時に再開されます"
+  ],
+  "{name}: stop failed: {error}": [
+   "{name}: 停止に失敗しました: {error}"
+  ],
+  "{name}: will be mounted automatically at login": [
+   "{name}: ログイン時に自動的にマウントされます"
+  ],
+  "{name}: autostart disabled": [
+   "{name}: 自動起動が無効になっています"
+  ],
+  "cloud-sync: {error}": [
+   "cloud-sync: {error}"
+  ],
+  "cloud-sync: the trash folder {name} already exists in the cloud: empty it and delete it from the browser to prevent it from filling up": [
+   "cloud-sync: ゴミ箱フォルダー {name} がすでにクラウドに存在します。いっぱいになるのを防ぐために、空にしてブラウザーから削除してください"
+  ],
+  "all enabled remotes": [
+   "有効なすべてのリモート"
+  ],
+  "list rclone remotes and their settings": [
+   "rclone リモートとその設定の一覧を表示する"
+  ],
+  "status of mounts, cache, and uploads": [
+   "マウント、キャッシュ、アップロードの状態"
+  ],
+  "limit to specified remotes": [
+   "指定したリモートに制限する"
+  ],
+  "mount remotes (systemd service)": [
+   "リモートをマウントする（systemd サービス）"
+  ],
+  "unmount remotes": [
+   "リモートをアンマウントする"
+  ],
+  "enable or disable mount at login": [
+   "ログイン時のマウントを有効または無効にする"
+  ],
+  "on or off": [
+   "on または off"
+  ],
+  "Colored": [
+   "カラー"
+  ],
+  "White (for dark panels)": [
+   "白（ダークパネル用）"
+  ],
+  "Is 80% full": [
+   "80% 使用済み"
+  ],
+  "Is 90% full": [
+   "90% 使用済み"
+  ],
+  "Is 95% full": [
+   "95% 使用済み"
+  ],
+  "Never": [
+   "しない"
+  ],
+  "Language": [
+   "言語"
+  ],
+  "Start Cloud-sync in the tray on login": [
+   "ログイン時にトレイで Cloud-sync を起動する"
+  ],
+  "When closing the window, Cloud-sync remains in the tray": [
+   "ウィンドウを閉じても、Cloud-sync はトレイに残ります"
+  ],
+  "Check for updates on Cloud-sync startup": [
+   "Cloud-sync の起動時にアップデートを確認する"
+  ],
+  "Show cloud folder in file manager sidebar": [
+   "ファイルマネージャーのサイドバーにクラウドフォルダーを表示する"
+  ],
+  "File previews with cloud thumbnails (OneDrive)": [
+   "クラウドのサムネイルを使用したファイルのプレビュー（OneDrive）"
+  ],
+  "Suggest archiving folders with many small files": [
+   "多数の小さなファイルがあるフォルダーのアーカイブを提案する"
+  ],
+  "Show pauses and resumptions in panel history": [
+   "パネルの履歴に一時停止と再開を表示する"
+  ],
+  "Warn when a cloud account": [
+   "クラウドのアカウントの状態を警告する"
+  ],
+  "Tray icons": [
+   "トレイアイコン"
+  ],
+  "Unknown option: {name}": [
+   "不明なオプション: {name}"
+  ],
+  "Invalid boolean value: {value} (use true or false)": [
+   "無効なブール値: {value}（true または false を使用してください）"
+  ],
+  "simple settings in JSON, for Eraser Launcher": [
+   "Eraser Launcher 用の JSON による簡単な設定"
+  ],
+  "key=value": [
+   "key=value"
+  ],
+  "Cloud-sync: operation failed": [
+   "Cloud-sync: 操作に失敗しました"
+  ],
+  "rclone not found": [
+   "rclone が見つかりません"
+  ],
+  "installed by Cloud-sync": [
+   "Cloud-sync によってインストールされました"
+  ],
+  "system": [
+   "システム"
+  ],
+  "rclone {version} — {path} ({origin})": [
+   "rclone {version} — {path}（{origin}）"
+  ],
+  "Version too old: at least {minimum} is required": [
+   "バージョンが古すぎます: 最低 {minimum} が必要です"
+  ],
+  "Invalid version: {version}": [
+   "無効なバージョン: {version}"
+  ],
+  "The minimum supported version is {minimum}": [
+   "サポートされている最低バージョンは {minimum} です"
+  ],
+  "Downloading rclone": [
+   "rclone をダウンロード中"
+  ],
+  "rclone {version} is already installed: {path}": [
+   "rclone {version} はすでにインストールされています: {path}"
+  ],
+  "rclone {version} installed in {path}": [
+   "rclone {version} が {path} にインストールされました"
+  ],
+  "Release signature verified with gpg": [
+   "gpg でリリース署名が検証されました"
+  ],
+  "Warning: gpg not available, only SHA256 hash verified": [
+   "警告: gpg が利用できないため、SHA256 ハッシュのみが検証されました"
+  ],
+  "with your distribution package manager": [
+   "ディストリビューションのパッケージマネージャーを使用"
+  ],
+  "  {label}: install it manually ({where})": [
+   "  {label}: 手動でインストールしてください（{where}）"
+  ],
+  "All necessary dependencies are present.": [
+   "必要な依存関係がすべて揃っています。"
+  ],
+  "To install: {packages}": [
+   "インストールするパッケージ: {packages}"
+  ],
+  "To install them: cloud-sync deps --install": [
+   "インストールコマンド: cloud-sync deps --install"
+  ],
+  "No terminal to ask for confirmation: run the commands above, or use --yes.": [
+   "確認を行うための端末がありません。上記のコマンドを実行するか、--yesを使用してください。"
+  ],
+  "Install them now? Administrator password (sudo) is required. [Y/n] ": [
+   "今すぐインストールしますか？ 管理者パスワード（sudo）が必要です。 [Y/n] "
+  ],
+  "No packages installed. Cloud-sync will work without the parts that require them.": [
+   "パッケージはインストールされませんでした。Cloud-syncは、それらを必要としない機能で動作します。"
+  ],
+  "Package installation failed (code {code})": [
+   "パッケージのインストールに失敗しました（コード {code}）"
+  ],
+  "AppIndicator extension enabled: log out and back in to your session to see the tray icon.": [
+   "AppIndicator拡張機能が有効になりました。セッションから一度ログアウトして再度ログインすると、トレイアイコンが表示されます。"
+  ],
+  "Dependencies installed.": [
+   "依存関係がインストールされました。"
+  ],
+  "Cloud-sync is already installed as a package: use that (command cloud-sync install) or remove the package before installing from the repository.": [
+   "Cloud-syncはすでにパッケージとしてインストールされています。そちらを使用するか（cloud-sync installコマンド）、リポジトリからインストールする前に既存のパッケージを削除してください。"
+  ],
+  "Command installed: {path}": [
+   "インストールされたコマンド: {path}"
+  ],
+  "systemd services installed, agent started": [
+   "systemdサービスがインストールされ、エージェントが起動しました"
+  ],
+  "Agent enabled for this user": [
+   "このユーザーに対してエージェントが有効化されました"
+  ],
+  "Final check with: cloud-sync doctor": [
+   "最終確認コマンド: cloud-sync doctor"
+  ],
+  "--prefix must be an absolute path": [
+   "--prefixには絶対パスを指定する必要があります"
+  ],
+  "There are changes not yet uploaded to the cloud: with --purge they would be lost.\nWait for them to finish (cloud-sync status) or use --force.\n{files}": [
+   "クラウドにまだアップロードされていない変更があります。--purgeを実行するとこれらの変更が失われます。\n同期が完了するのを待つ（cloud-sync status）か、--forceを使用してください。\n{files}"
+  ],
+  "Side panel: {error}": [
+   "サイドパネル: {error}"
+  ],
+  "Removed: {path}": [
+   "削除されました: {path}"
+  ],
+  "Nothing to remove": [
+   "削除する項目はありません"
+  ],
+  "Settings and cache NOT deleted: there are changes to upload. Remount the cloud to upload them, then repeat --purge.": [
+   "設定とキャッシュは削除されませんでした。アップロードする変更があります。クラウドを再度マウントして変更をアップロードしてから、--purgeをやり直してください。"
+  ],
+  "Program files are removed by the package manager (e.g. pacman -R cloud-sync, apt remove cloud-sync).": [
+   "プログラムファイルはパッケージマネージャー（例: pacman -R cloud-sync、apt remove cloud-sync）によって削除されます。"
+  ],
+  "Cloud-sync {latest} available (installed: {installed}).": [
+   "Cloud-sync {latest}利用可能です（インストール済み: {installed}）。"
+  ],
+  "To install it: cloud-sync update": [
+   "インストールコマンド: cloud-sync update"
+  ],
+  "Installed from source: update with git pull and ./install.sh.": [
+   "ソースからインストールされています。git pullと./install.shで更新してください。"
+  ],
+  "Cloud-sync is up to date ({installed}).": [
+   "Cloud-syncは最新バージョンです（{installed}）。"
+  ],
+  "Install Cloud-sync {latest} (currently {installed})? Administrator password is required. [Y/n] ": [
+   "Cloud-sync {latest}をインストールしますか（現在 {installed}）？ 管理者パスワードが必要です。 [Y/n] "
+  ],
+  "No updates installed.": [
+   "アップデートはインストールされませんでした。"
+  ],
+  "Updated to Cloud-sync {latest}. Restart the tray with «cloud-sync tray».": [
+   "Cloud-sync {latest}に更新されました。「cloud-sync tray」でトレイを再起動してください。"
+  ],
+  "checks the environment and suggests what to fix": [
+   "環境をチェックし、修正すべき点を提案します"
+  ],
+  "system dependencies needed here (and install them)": [
+   "ここで必要なシステム依存関係（およびそのインストール）"
+  ],
+  "install missing ones (with sudo)": [
+   "不足している依存関係をインストールする（sudoを使用）"
+  ],
+  "without asking for confirmation": [
+   "確認プロンプトを表示しない"
+  ],
+  "installs command, services and, if needed, rclone": [
+   "コマンド、サービス、および必要に応じてrcloneをインストールします"
+  ],
+  "do not check or install rclone": [
+   "rcloneの確認やインストールを行わない"
+  ],
+  "for packages: writes system files under --destdir without activating anything": [
+   "パッケージ用: 何も有効化せずに、--destdirの下にシステムファイルを書き込みます"
+  ],
+  "with --system: root directory to write to (e.g. $pkgdir)": [
+   "--system用: 書き込み先のルートディレクトリ（例: $pkgdir）"
+  ],
+  "with --system: prefix (default /usr)": [
+   "--system用: プレフィックス（デフォルト /usr）"
+  ],
+  "stops mounts and removes installed items (rclone.conf and cloud intact)": [
+   "マウントを停止し、インストールされた項目を削除します（rclone.confとクラウドはそのまま保持されます）"
+  ],
+  "also removes settings, state, cache and rclone downloaded by Cloud-sync": [
+   "設定、状態、キャッシュ、およびCloud-syncによってダウンロードされたrcloneも削除します"
+  ],
+  "with --purge: even if there are changes to upload": [
+   "--purge用: アップロードする変更がある場合でも実行します"
+  ],
+  "rclone binary management": [
+   "rcloneバイナリの管理"
+  ],
+  "shows which rclone is being used": [
+   "使用されているrcloneを表示する"
+  ],
+  "downloads and installs rclone in ~/.local/bin": [
+   "~/.local/binにrcloneをダウンロードしてインストールする"
+  ],
+  "version to install (default: the latest)": [
+   "インストールするバージョン（デフォルト: 最新）"
+  ],
+  "install even if a suitable rclone already exists": [
+   "適切なrcloneがすでに存在する場合でもインストールする"
+  ],
+  "shows the Cloud-sync version": [
+   "Cloud-syncのバージョンを表示する"
+  ],
+  "checks and installs the latest Cloud-sync version (from GitHub)": [
+   "Cloud-syncの最新バージョンを確認してインストールする（GitHubから）"
+  ],
+  "check only, without installing": [
+   "インストールせずに確認のみ"
+  ],
+  "install without asking for confirmation": [
+   "確認プロンプトを表示せずにインストールする"
+  ],
+  "asks for password with the system window (pkexec) instead of the terminal": [
+   "端末ではなくシステムウィンドウ（pkexec）でパスワードを要求する"
+  ],
+  "Cloud previews require PyQt6 (cloud-sync deps --install)": [
+   "クラウドプレビューにはPyQt6が必要です（cloud-sync deps --install）"
+  ],
+  "Folders: {folders} · new previews: {written} · already ready: {current} · missing on server: {missing}": [
+   "フォルダー: {folders} · 新しいプレビュー: {written} · すでに準備済み: {current} · サーバー上に存在しない: {missing}"
+  ],
+  "prepare previews for the file manager using cloud thumbnails (OneDrive)": [
+   "クラウドのサムネイルを使用してファイルマネージャー用のプレビューを準備する（OneDrive）"
+  ],
+  "include subfolders": [
+   "サブフォルダも含める"
+  ],
+  "no output if everything is successful": [
+   "すべて正常に完了した場合は何も出力しない"
+  ],
+  "running": [
+   "実行中"
+  ],
+  "verifying": [
+   "検証中"
+  ],
+  "paused": [
+   "一時停止中"
+  ],
+  "completed": [
+   "完了しました"
+  ],
+  "to be completed": [
+   "未完了"
+  ],
+  "cancelled": [
+   "キャンセル済み"
+  ],
+  "resolved": [
+   "解決済み"
+  ],
+  "The selection window requires PyQt6: specify the destination with --to": [
+   "選択ウィンドウにはPyQt6が必要です。--toで宛先を指定してください"
+  ],
+  "{files} small files (average {average}): one by one it would take about {slow}, as a single archive about {fast}. Use --archive.": [
+   "{files}個の小さなファイル（平均 {average}）: 1つずつ処理すると約 {slow} かかりますが、単一のアーカイブにまとめると約 {fast} です。--archiveを使用してください。"
+  ],
+  "Specify where to upload with --to CLOUD[:FOLDER], or use --choose": [
+   "--to CLOUD[:FOLDER]を使用してアップロード先を指定するか、--chooseを使用してください"
+  ],
+  "{remote}:{dest}\n{files} files ({size}) in sources, {new} to upload": [
+   "{remote}:{dest}\nソース内の {files} 個のファイル（{size}）、アップロード対象 {new} 個"
+  ],
+  "Creating archive…": [
+   "アーカイブを作成中…"
+  ],
+  "Upload started in {remote}": [
+   "{remote} でアップロードを開始しました"
+  ],
+  "{files} files ({size}) → {dest}\nContinues even if you close the app. Status: cloud-sync uploads": [
+   "{files} 個のファイル（{size}） → {dest}\nアプリを閉じても処理は継続されます。状態確認: cloud-sync uploads"
+  ],
+  "Upload {id} not found or still in progress": [
+   "アップロード {id} が見つからないか、まだ進行中です"
+  ],
+  "No problems recorded": [
+   "記録された問題はありません"
+  ],
+  "No uploads": [
+   "アップロードはありません"
+  ],
+  "{count} file to check: cloud-sync uploads --problems {id}": [
+   "確認するファイル: {count}個。cloud-sync uploads --problems {id}"
+  ],
+  "Archive extracted": [
+   "アーカイブが展開されました"
+  ],
+  "upload files and folders directly to the cloud, bypassing the cache": [
+   "キャッシュを経由せず、ファイルとフォルダーを直接クラウドにアップロードする"
+  ],
+  "local files or folders": [
+   "ローカルのファイルまたはフォルダー"
+  ],
+  "CLOUD[:FOLDER]": [
+   "CLOUD[:FOLDER]"
+  ],
+  "destination; without «:FOLDER», the cloud upload_folder is used (default: root)": [
+   "宛先。「:FOLDER」を指定しない場合は、クラウドの upload_folder が使用されます（デフォルト: ルート）"
+  ],
+  "open a window to select cloud and folder": [
+   "クラウドとフォルダーを選択するウィンドウを開く"
+  ],
+  "show how many files would be uploaded without uploading": [
+   "実際にアップロードを行わずに、アップロードされるファイルの数を表示する"
+  ],
+  "compress each folder into a single archive before uploading: much faster if it contains many small files": [
+   "アップロード前に各フォルダーを単一のアーカイブに圧縮する: 小さなファイルが多数ある場合に大幅に高速化されます"
+  ],
+  "check locally if archiving is beneficial, without uploading or touching the cloud": [
+   "クラウドに触れたりアップロードしたりせず、ローカルでアーカイブ化が効果的かどうかを確認する"
+  ],
+  "download and extract an archive uploaded with --archive": [
+   "--archiveでアップロードされたアーカイブをダウンロードして展開する"
+  ],
+  "CLOUD:PATH": [
+   "CLOUD:PATH"
+  ],
+  "archive on the cloud, e.g. OneDrive:Backup/icons.tar.zst": [
+   "クラウド上のアーカイブ（例: OneDrive:Backup/icons.tar.zst）"
+  ],
+  "FOLDER": [
+   "フォルダ"
+  ],
+  "where to extract (default: the current folder)": [
+   "展開先（デフォルト: 現在のフォルダー）"
+  ],
+  "list and status of direct uploads": [
+   "直接アップロードの一覧と状態"
+  ],
+  "cancel an ongoing upload": [
+   "進行中のアップロードをキャンセルする"
+  ],
+  "pause an upload: status and progress are kept, resume with --resume": [
+   "アップロードを一時停止する: 状態と進捗は保持され、--resumeで再開できます"
+  ],
+  "resume a paused upload from where it left off": [
+   "一時停止したアップロードを中断した地点から再開する"
+  ],
+  "restart an upload: already existing files are skipped": [
+   "アップロードを再実行する: すでに存在するファイルはスキップされます"
+  ],
+  "mark a failed or canceled upload as resolved: removes the warning without restarting it": [
+   "失敗またはキャンセルされたアップロードを解決済みとしてマークする: 再起動せずに警告を削除します"
+  ],
+  "list missing or modified files after verification": [
+   "検証後に見つからないファイルや変更されたファイルを一覧表示する"
+  ],
+  "remove a completed upload from history (does not touch files)": [
+   "完了したアップロードを履歴から削除する（ファイルには触れません）"
+  ],
+  "remove completed ones from the list": [
+   "完了した項目をリストから削除する"
+  ],
+  "how many to show (default 20)": [
+   "表示する最大数（デフォルト 20）"
+  ],
+  "Uploaded and opened in Office Web": [
+   "アップロードされ、Office Webで開かれました"
+  ],
+  "{name} → {dest}": [
+   "{name} → {dest}"
+  ],
+  "Office Web: opens documents in the browser": [
+   "Office Web: ブラウザーでドキュメントを開きます"
+  ],
+  "opens a cloud file in the web editor": [
+   "クラウドファイルをウェブエディターで開く"
+  ],
+  "uploads a local file to the office_upload folder and opens it": [
+   "ローカルファイルを office_upload フォルダーにアップロードして開く"
+  ],
+  "There are changes not yet uploaded to the cloud: removing the account would cause them to be lost.\nWait for them to finish (cloud-sync status) or use --force.\n{files}": [
+   "クラウドにまだアップロードされていない変更があります。アカウントを削除するとこれらの変更が失われます。\n同期が完了するのを待つ（cloud-sync status）か、--forceを使用してください。\n{files}"
+  ],
+  "Invalid name: «{name}». Use letters, numbers, spaces, and the characters _ - . + @ (cannot start with «-» or space, cannot end with a space).": [
+   "無効な名前: «{name}»。文字、数字、スペース、および文字 _ - . + @ を使用してください（先頭に «-» やスペースは使用できません。末尾にスペースは使用できません）。"
+  ],
+  "Website not known for remotes of type {type}": [
+   "タイプ {type} のリモートのウェブサイトが不明です"
+  ],
+  "Cannot unmount {path}: close open files and try again": [
+   "{path} をアンモントできません: 開いているファイルを閉じてからもう一度お試しください"
+  ],
+  "unmounted": [
+   "アンマウント済み"
+  ],
+  "rclone config delete failed": [
+   "rclone config delete に失敗しました"
+  ],
+  "removed from rclone": [
+   "rcloneから削除されました"
+  ],
+  "local cache cleared": [
+   "ローカルキャッシュがクリアされました"
+  ],
+  "rclone.conf is encrypted: rename the remote with «rclone config»": [
+   "rclone.confが暗号化されています: «rclone config»でリモート名を変更してください"
+  ],
+  "Section [{name}] not found in rclone.conf": [
+   "セクション [{name}] が rclone.conf 内に見つかりません"
+  ],
+  "A remote named {name} already exists": [
+   "{name} という名前のリモートはすでに存在します"
+  ],
+  "renamed in rclone": [
+   "rcloneで名前が変更されました"
+  ],
+  "settings, PIN, and history updated": [
+   "設定、PIN、履歴が更新されました"
+  ],
+  "remounted in {path}": [
+   "{path} に再度マウントされました"
+  ],
+  "Invalid image: {path} (formats: png, svg, jpg, ico, webp)": [
+   "無効な画像: {path}（形式: png、svg、jpg、ico、webp）"
+  ],
+  "%s: item %s not found: %s": [
+   "%s: 項目 %s が見つかりません: %s"
+  ],
+  "agent started": [
+   "エージェントが起動しました"
+  ],
+  "%s: unexpected error": [
+   "%s: 予期せぬエラー"
+  ],
+  "agent stopped": [
+   "エージェントが停止しました"
+  ],
+  "%s: unexpected error, restarting in %d s": [
+   "%s: 予期せぬエラーが発生しました。%d 秒後に再起動します"
+  ],
+  "no changes": [
+   "変更なし"
+  ],
+  "settings backup: %s": [
+   "設定のバックアップ: %s"
+  ],
+  "settings backup failed: %s": [
+   "設定のバックアップに失敗しました: %s"
+  ],
+  "settings backup": [
+   "設定のバックアップ"
+  ],
+  "invalid config.toml, using previous version: %s": [
+   "無効な config.toml です。前のバージョンを使用します: %s"
+  ],
+  "Stays always available": [
+   "常に利用可能に保つ"
+  ],
+  "«{old}» is now «{new}» and is still kept": [
+   "「{old}」は「{new}」になり、引き続き保持されます"
+  ],
+  "%s: kept %s (%d files downloaded)": [
+   "%s: %s を保持しました (%d 個のファイルをダウンロード)"
+  ],
+  "available on this device": [
+   "このデバイスで利用可能"
+  ],
+  "«{name}» is stored locally": [
+   "「{name}」はローカルに保存されています"
+  ],
+  "%s: removed %d files no longer present in the cloud from cache": [
+   "%s: クラウドに存在しなくなった %d 個のファイルをキャッシュから削除しました"
+  ],
+  "%s: freed %d files (%d bytes) to respect cache limits": [
+   "%s: キャッシュの制限に従うため、%d 個のファイル (%d バイト) の空き容量を確保しました"
+  ],
+  "Cache for {remote} exceeds the limit": [
+   "{remote} のキャッシュが制限を超えています"
+  ],
+  "Kept files take up more than {limit}. Increase cache_max_size or remove some «Always keep».": [
+   "保持されたファイルが {limit} を超えています。cache_max_size を増やすか、一部の「常にこのデバイスに保持する」を解除してください。"
+  ],
+  "%s: delta not available: %s": [
+   "%s: デルタを利用できません: %s"
+  ],
+  "%s: remote deletion in «%s», folder updated": [
+   "%s: 「%s」でのリモート削除、フォルダーを更新しました"
+  ],
+  "%s: refresh of %s failed: %s": [
+   "%s: %s の更新に失敗しました: %s"
+  ],
+  "cloud previews not available: PyQt6 is missing": [
+   "クラウドプレビューを利用できません: PyQt6 がありません"
+  ],
+  "cloud previews: inotify not available: %s": [
+   "クラウドプレビュー: inotify を利用できません: %s"
+  ],
+  "cloud previews: %s": [
+   "クラウドプレビュー: %s"
+  ],
+  "cloud previews: interrupted after %d s (%s)": [
+   "クラウドプレビュー: %d 秒後に中断されました (%s)"
+  ],
+  "cloud previews: %d new in %d folders": [
+   "クラウドプレビュー: %d 個のフォルダーに %d 件の新着"
+  ],
+  "%s: conflicts: %s": [
+   "%s: 競合: %s"
+  ],
+  "%s: conflicts: unexpected error": [
+   "%s: 競合: 予期しないエラー"
+  ],
+  "%s: «%s» changed elsewhere too, the other version is in «%s»": [
+   "%s: 「%s」も他の場所で変更されました。もう一方のバージョンは「%s」にあります"
+  ],
+  "Modified on another device as well": [
+   "他のデバイスでも変更されています"
+  ],
+  "«{name}» is this PC version. The other device version is in «{copy}».": [
+   "「{name}」はこの PC のバージョンです。他のデバイスのバージョンは「{copy}」にあります。"
+  ],
+  "%s: space: %s": [
+   "%s: 容量: %s"
+  ],
+  "Space running low on {remote}": [
+   "{remote} の空き容量が少なくなっています"
+  ],
+  "Files on-demand for OneDrive, Google Drive, and other rclone clouds": [
+   "OneDrive、Google Drive、その他の rclone クラウド向けのファイル オンデマンド"
+  ],
+  "Cloud-sync tray icon": [
+   "Cloud-sync トレイアイコン"
+  ],
+  "Cloud-sync: backup password": [
+   "Cloud-sync: バックアップパスワード"
+  ],
+  "Choose the backup cloud folder": [
+   "バックアップ用クラウドフォルダーを選択"
+  ],
+  "Set the backup password first": [
+   "最初にバックアップパスワードを設定してください"
+  ],
+  "rclone failed to upload the file": [
+   "rclone によるファイルのアップロードに失敗しました"
+  ],
+  "gpg (gnupg package) is required to encrypt and decrypt the file": [
+   "ファイルの暗号化と復号には gpg (gnupg パッケージ) が必要です"
+  ],
+  "Incorrect password, or the file is corrupted": [
+   "パスワードが間違っているか、ファイルが破損しています"
+  ],
+  "gpg failed: {error}": [
+   "gpg が失敗しました: {error}"
+  ],
+  "File not found: {path}": [
+   "ファイルが見つかりません: {path}"
+  ],
+  "{name} ({label}): after importing, use it only on the new PC. {label} accepts each login only once: it will stop working on this PC and a new login will be required.": [
+   "{name} ({label}): インポート後は、新しい PC でのみ使用してください。{label} は各ログインを 1 度しか受け付けないため、この PC では動作しなくなり、新しいログインが必要になります。"
+  ],
+  "The password must be at least {count} characters long": [
+   "パスワードは {count} 文字以上である必要があります"
+  ],
+  "The file is not a Cloud-sync export": [
+   "ファイルは Cloud-sync のエクスポートではありません"
+  ],
+  "Export in an unsupported format (version {version}): please update Cloud-sync": [
+   "サポートされていない形式のエクスポート (バージョン {version}): Cloud-sync を更新してください"
+  ],
+  "Invalid value in rclone.conf (newline)": [
+   "rclone.conf の値が無効です (改行)"
+  ],
+  "rclone.conf is encrypted: importing accounts requires removing the encryption (rclone config encryption remove) and adding it back afterwards": [
+   "rclone.conf が暗号化されています: アカウントをインポートするには、暗号化を解除し (rclone config encryption remove)、後で再度追加する必要があります"
+  ],
+  "{name}: missing login data, skipped": [
+   "{name}: ログインデータがありません。スキップしました"
+  ],
+  "{name}: invalid icon, skipped": [
+   "{name}: アイコンが無効です。スキップしました"
+  ],
+  "{name} ({label}): use it only on this PC; a new login will be required on the original PC.": [
+   "{name} ({label}): この PC でのみ使用してください。元の PC で新しいログインが必要になります。"
+  ],
+  "{key} = {value}: the folder does not exist on this PC and cannot be created, keeping the default value": [
+   "{key} = {value}: フォルダーはこの PC に存在せず作成できないため、デフォルト値を維持します"
+  ],
+  "Setting {key} ignored: {error}": [
+   "設定 {key} は無視されました: {error}"
+  ],
+  "«{name}» is not among the conflicts to resolve": [
+   "「{name}」は解決する競合の中にありません"
+  ],
+  "There is no disk space available to set aside the discarded version": [
+   "破棄されたバージョンを退避するためのディスク空き容量がありません"
+  ],
+  "«{name}» has just changed: please try again": [
+   "「{name}」が変更されたばかりです。もう一度やり直してください"
+  ],
+  "«{name}» was not written correctly: both versions remain where they are": [
+   "「{name}」が正しく書き込まれませんでした: 両方のバージョンがそのまま残ります"
+  ],
+  "Invalid duration: {value} (examples: 15s, 10m, 720h)": [
+   "無効な期間: {value} (例: 15s、10m、720h)"
+  ],
+  "Invalid size: {value} (examples: 10G, 512M, off)": [
+   "無効なサイズ: {value} (例: 10G、512M、off)"
+  ],
+  "Invalid bandwidth limit: {value} (examples: off, 2M, 2M:off = upload only at 2 MB/s)": [
+   "無効な帯域幅制限: {value} (例: off、2M、2M:off = 2 MB/s でアップロードのみ)"
+  ],
+  "Invalid value: {value} (allowed: {choices})": [
+   "無効な値: {value} (許可されている値: {choices})"
+  ],
+  "folder containing the mount points": [
+   "マウントポイントを含むフォルダー"
+  ],
+  "rclone cache folder (empty = app default)": [
+   "rclone キャッシュフォルダー (空 = アプリのデフォルト)"
+  ],
+  "how often the agent checks stored files and cache limits": [
+   "エージェントが保存されたファイルとキャッシュの制限を確認する頻度"
+  ],
+  "remote folder for «Upload and open in Office Web», e.g., OneDrive:Documents": [
+   "「アップロードして Office Web で開く」用のリモートフォルダー (例: OneDrive:Documents)"
+  ],
+  "cloud folder for automatic settings backup, e.g., OneDrive:Backup": [
+   "設定の自動バックアップ用のクラウドフォルダー (例: OneDrive:Backup)"
+  ],
+  "save an encrypted copy of the settings to the cloud every day": [
+   "毎日、設定の暗号化されたコピーをクラウドに保存する"
+  ],
+  "personal Google client_id for Google Drive login": [
+   "Google Drive ログイン用の個人の Google client_id"
+  ],
+  "personal Google client secret": [
+   "個人の Google client secret"
+  ],
+  "tray icons: color or white": [
+   "トレイアイコン: カラーまたは白"
+  ],
+  "show pauses and resumes in the panel history": [
+   "パネルの履歴に一時停止と再開を表示する"
+  ],
+  "suggest archiving folders with many small files before uploading them": [
+   "アップロードする前に、多数の小さなファイルを含むフォルダーのアーカイブを提案する"
+  ],
+  "in the login window, do not load fingerprinting scripts that break security keys (Dropbox)": [
+   "ログインウィンドウで、セキュリティキーを破損するフィンガープリンティングスクリプトを読み込まない (Dropbox)"
+  ],
+  "cloud folder entry in the file managers sidebar": [
+   "ファイルマネージャーのサイドバーにあるクラウドフォルダーのエントリ"
+  ],
+  "previews in the file manager using ready-made thumbnails from the cloud, without downloading files (OneDrive)": [
+   "ファイルをダウンロードせず、クラウド上の既存のサムネイルを使用したファイルマネージャーでのプレビュー (OneDrive)"
+  ],
+  "warn when an account is full beyond this percentage: 80, 90, or 95 (0 = never)": [
+   "アカウントがこのパーセンテージを超えていっぱいになったときに警告する: 80、90、または 95 (0 = なし)"
+  ],
+  "closing the window keeps Cloud-sync in the tray": [
+   "ウィンドウを閉じても Cloud-sync がトレイに残る"
+  ],
+  "language of the program: it, de, fr… (empty = language of the system)": [
+   "プログラムの言語: it、de、fr… (空 = システムの言語)"
+  ],
+  "download corrected translations from GitHub by itself": [
+   "GitHub から修正された翻訳を自動的にダウンロードする"
+  ],
+  "when starting the tray, check for a new version on GitHub and offer to install it": [
+   "トレイの起動時に GitHub で新しいバージョンを確認し、インストールを提案する"
+  ],
+  "included in --all commands": [
+   "--all コマンドに含まれる"
+  ],
+  "mount point (empty = [mount_root]/[remote])": [
+   "マウントポイント (空 = [mount_root]/[remote])"
+  ],
+  "remote subfolder to mount (empty = entire cloud)": [
+   "マウントするリモートサブフォルダー (空 = クラウド全体)"
+  ],
+  "remote modification polling interval": [
+   "リモート変更のポーリング間隔"
+  ],
+  "folder cache duration": [
+   "フォルダーキャッシュの有効期間"
+  ],
+  "maximum cache size for this remote": [
+   "このリモートの最大キャッシュサイズ"
+  ],
+  "time since last access after which a file leaves the cache": [
+   "最後にアクセスしてからの経過時間。これを超えるとファイルがキャッシュから削除されます"
+  ],
+  "minimum free space to leave on disk": [
+   "ディスクに残す最小空き容量"
+  ],
+  "wait time after close before uploading a file": [
+   "ファイルを閉じてからアップロードするまでの待機時間"
+  ],
+  "bandwidth limit, upload:download (e.g. 2M:off; off = none)": [
+   "帯域幅制限、アップロード:ダウンロード (例: 2M:off; off = なし)"
+  ],
+  "destination folder for «Upload to…» (empty = cloud root)": [
+   "「…にアップロード」の宛先フォルダー (空 = クラウドのルート)"
+  ],
+  "Unknown setting: {key}": [
+   "不明な設定: {key}"
+  ],
+  "poll_interval must be less than dir_cache_time": [
+   "poll_interval は dir_cache_time より小さくする必要があります"
+  ],
+  "Error in {path}: {error}": [
+   "{path} でエラーが発生しました: {error}"
+  ],
+  "# Cloud-sync configuration. Can be edited manually or with: cloud-sync config set": [
+   "# Cloud-sync の設定。手動または次で編集できます: cloud-sync config set"
+  ],
+  "conflict": [
+   "競合"
+  ],
+  "%s: «%s» uploaded without checking for conflicts: the cloud is not responding for this file": [
+   "%s: 競合を確認せずに「%s」がアップロードされました: クラウドがこのファイルに応答していません"
+  ],
+  "«{rel}»: copy not found on the cloud": [
+   "「{rel}」: クラウドにコピーが見つかりません"
+  ],
+  "FUSE 3": [
+   "FUSE 3"
+  ],
+  "required to mount clouds": [
+   "クラウドのマウントに必要です"
+  ],
+  "required to export and import configuration": [
+   "設定のエクスポートとインポートに必要です"
+  ],
+  "window and tray icon": [
+   "ウィンドウとトレイアイコン"
+  ],
+  "Qt SVG plugin": [
+   "Qt SVG プラグイン"
+  ],
+  "tray icons": [
+   "トレイアイコン"
+  ],
+  "GNOME AppIndicator extension": [
+   "GNOME AppIndicator 拡張機能"
+  ],
+  "GNOME does not have a tray without an extension": [
+   "GNOME には拡張機能なしのトレイがありません"
+  ],
+  "{fm} integration (menus, status icons)": [
+   "{fm} 統合 (メニュー、ステータスアイコン)"
+  ],
+  "Repository installation present alongside the package": [
+   "パッケージと一緒にリポジトリのインストールが存在します"
+  ],
+  "Remove it with ./install.sh --uninstall from the cloned repository": [
+   "クローンしたリポジトリから ./install.sh --uninstall で削除してください"
+  ],
+  "Package not yet activated for this user": [
+   "このユーザーに対してパッケージがまだ有効化されていません"
+  ],
+  "Run: cloud-sync install": [
+   "実行: cloud-sync install"
+  ],
+  "Installed as a package ({format})": [
+   "パッケージとしてインストール済み ({format})"
+  ],
+  "Keep only the package: ./install.sh --uninstall": [
+   "パッケージのみを保持: ./install.sh --uninstall"
+  ],
+  "Installed from repository (current user only)": [
+   "リポジトリからインストール済み (現在のユーザーのみ)"
+  ],
+  "Python {version}": [
+   "Python {version}"
+  ],
+  "Python {version} is too old": [
+   "Python {version} は古すぎます"
+  ],
+  "Python {minimum} or newer is required": [
+   "Python {minimum} 以降が必要です"
+  ],
+  "Unrecognized distribution: {name}": [
+   "認識されないディストリビューション: {name}"
+  ],
+  "System packages will need to be installed manually": [
+   "システムパッケージを手動でインストールする必要があります"
+  ],
+  "family: {family}": [
+   "ファミリー: {family}"
+  ],
+  "FUSE 3 available": [
+   "FUSE 3 が利用可能です"
+  ],
+  "Install FUSE 3": [
+   "FUSE 3 をインストール"
+  ],
+  "Install FUSE 3: {command}": [
+   "FUSE 3 をインストール: {command}"
+  ],
+  "FUSE 3 not available (required for mounting)": [
+   "FUSE 3 が利用できません (マウントに必要です)"
+  ],
+  "Background services require systemd": [
+   "バックグラウンドサービスには systemd が必要です"
+  ],
+  "systemd not found": [
+   "systemd が見つかりません"
+  ],
+  "systemd --user is unreachable": [
+   "systemd --user にアクセスできません"
+  ],
+  "status: {state}": [
+   "ステータス: {state}"
+  ],
+  "systemd --user active": [
+   "systemd --user アクティブ"
+  ],
+  "systemd --user not active": [
+   "systemd --user 非アクティブ"
+  ],
+  "Run: cloud-sync rclone install": [
+   "実行: cloud-sync rclone install"
+  ],
+  "rclone is not responding": [
+   "rclone が応答していません"
+  ],
+  "rclone {version} is too old (minimum {minimum})": [
+   "rclone {version} が古すぎます (最小バージョン: {minimum})"
+  ],
+  "rclone {version}": [
+   "rclone {version}"
+  ],
+  "Unable to read rclone remotes": [
+   "rclone リモートを読み込めません"
+  ],
+  "No remotes configured in rclone": [
+   "rclone にリモートが設定されていません"
+  ],
+  "Add an account from the window (Accounts page → Add) or run: cloud-sync login onedrive": [
+   "ウィンドウ（「アカウント」ページ → 「追加」）からアカウントを追加するか、次を実行してください: cloud-sync login onedrive"
+  ],
+  "{count} remotes configured": [
+   "{count} 個のリモートが設定されています"
+  ],
+  "With OneDrive, rclone {version} or newer is recommended": [
+   "OneDrive の場合、rclone {version} 以降の使用をお勧めします"
+  ],
+  "In previous versions, a network error could disrupt remote change detection until remounted (rclone issue #10009)": [
+   "以前のバージョンでは、ネットワークエラーが発生すると、再マウントするまでリモートの変更検知が停止することがありました (rclone issue #10009)"
+  ],
+  "Update as soon as available: cloud-sync rclone install --force": [
+   "利用可能になり次第アップデートしてください: cloud-sync rclone install --force"
+  ],
+  "Agent not active": [
+   "エージェントがアクティブではありません"
+  ],
+  "without the agent, kept files do not update and cache limits do not apply": [
+   "エージェントがないと、常にこのデバイス上に保持するファイルが更新されず、キャッシュの制限も適用されません"
+  ],
+  "Start it with: cloud-sync agent enable": [
+   "起動コマンド: cloud-sync agent enable"
+  ],
+  "{remote}: a trash folder exists in the cloud": [
+   "{remote}: クラウド内にごみ箱フォルダが存在します"
+  ],
+  "Empty and delete it from the cloud website, then unmount and remount the remote": [
+   "クラウドのウェブサイトからごみ箱を空にして削除した後、リモートのアンマウントと再マウントを行ってください"
+  ],
+  "No graphical session detected": [
+   "グラフィカルセッションが検出されません"
+  ],
+  "Suitable for CLI-only use": [
+   "CLI専用の使用に適しています"
+  ],
+  "No supported file manager found": [
+   "サポートされているファイルマネージャーが見つかりません"
+  ],
+  "File manager: {names}": [
+   "ファイルマネージャー: {names}"
+  ],
+  "Install PyQt6 for the window and tray: cloud-sync deps --install": [
+   "ウィンドウとトレイ用の PyQt6 をインストール: cloud-sync deps --install"
+  ],
+  "PyQt6 not installed: no window or tray available": [
+   "PyQt6 がインストールされていません: ウィンドウやトレイを利用できません"
+  ],
+  "the CLI and Dolphin integration still work": [
+   "CLI と Dolphin の統合は引き続き機能します"
+  ],
+  "PyQt6 available for window and tray": [
+   "ウィンドウとトレイ用の PyQt6 が利用可能です"
+  ],
+  "login uses the system browser (integrated login window unavailable)": [
+   "ログインにはシステムブラウザを使用します（統合ログインウィンドウは利用できません）"
+  ],
+  "Optional, to sign in within the app window: PyQt6 WebEngine package (Arch: python-pyqt6-webengine)": [
+   "オプション（アプリウィンドウ内でサインインする場合）: PyQt6 WebEngine パッケージ (Arch: python-pyqt6-webengine)"
+  ],
+  "integrated login window available (not for Google Drive)": [
+   "統合ログインウィンドウが利用可能です（Google Drive を除く）"
+  ],
+  "Tray not verified (no graphical session)": [
+   "トレイを確認できません（グラフィカルセッションがありません）"
+  ],
+  "Unable to verify system tray": [
+   "システムトレイを確認できません"
+  ],
+  "System tray available": [
+   "システムトレイが利用可能です"
+  ],
+  "AppIndicator extension installed: log out and back in to your session for GNOME to load it": [
+   "AppIndicator 拡張機能がインストールされました: GNOME で読み込むにはセッションからログアウトして再度ログインしてください"
+  ],
+  "GNOME requires the AppIndicator extension: cloud-sync deps --install": [
+   "GNOME には AppIndicator 拡張機能が必要です: cloud-sync deps --install"
+  ],
+  "No compatible tray in session": [
+   "セッション内に互換性のあるトレイが見つかりません"
+  ],
+  "{dir} is in your PATH": [
+   "{dir} は PATH に含まれています"
+  ],
+  "{dir} will be in your PATH starting from your next login": [
+   "{dir} は次回のログイン以降、PATH に追加されます"
+  ],
+  "Log out and back in to your session (until then: {dir}/cloud-sync)": [
+   "セッションからログアウトして再度ログインしてください（それまでは {dir}/cloud-sync を使用してください）"
+  ],
+  "{dir} is not in your PATH": [
+   "{dir} は PATH に含まれていません"
+  ],
+  "Add it to your PATH to use the cloud-sync command from any terminal": [
+   "どの端末からでも cloud-sync コマンドを使用できるようにするには、PATH に追加してください"
+  ],
+  "{path} is not located in a mounted cloud": [
+   "{path} はマウントされたクラウド内にありません"
+  ],
+  "Mount for {remote} unreachable: {error}": [
+   "{remote} のマウントに到達できません: {error}"
+  ],
+  "already kept because it is inside «{dir}»": [
+   "「{dir}」内にあるため、すでに保持されています"
+  ],
+  "is part of the kept folder «{dir}»: remove «Always keep on this device» from it": [
+   "保持されているフォルダ「{dir}」の一部です。そこから「常にこのデバイス上に保持する」を解除してください"
+  ],
+  "is part of the kept folder «{dir}»: turn off «Always keep on this device» for that folder first": [
+   "保持されているフォルダ「{dir}」の一部です。まずそのフォルダの「常にこのデバイス上に保持する」をオフにしてください"
+  ],
+  "{path} does not exist": [
+   "{path} が存在しません"
+  ],
+  "not found: it may have been moved or renamed": [
+   "見つかりません: 移動または名前が変更された可能性があります"
+  ],
+  "{path} is not a folder": [
+   "{path} はフォルダではありません"
+  ],
+  "{path} already exists and was not created by Cloud-sync": [
+   "{path} はすでに存在しており、Cloud-sync によって作成されたものではありません"
+  ],
+  "Google Drive requires a personal Google client_id (the shared rclone one is being retired in 2026). Create it once by following docs/GOOGLE_DRIVE.md, then:\n  cloud-sync config set google_client_id [ID]\n  cloud-sync config set google_client_secret [SECRET]": [
+   "Google Drive には個人の Google client_id が必要です（共有の rclone client_id は 2026 年に廃止予定です）。docs/GOOGLE_DRIVE.md を参照して一度作成してから、次を実行してください:\n  cloud-sync config set google_client_id [ID]\n  cloud-sync config set google_client_secret [SECRET]"
+  ],
+  "OneDrive rejected all account drives ({count}). This is a known issue with some recent Microsoft accounts (rclone issue #8695).\nLast error: {error}": [
+   "OneDrive がアカウントのすべてのドライブを拒否しました ({count})。これは最近の一部の Microsoft アカウントにおける既知の問題です (rclone issue #8695)。\n最後のエラー: {error}"
+  ],
+  "{label} requires email and password": [
+   "{label} にはメールアドレスとパスワードが必要です"
+  ],
+  "rclone configuration interrupted: too many questions": [
+   "rclone の設定が中断されました: 質問が多すぎます"
+  ],
+  "rclone obscure failed": [
+   "rclone obscure が失敗しました"
+  ],
+  "Sign-in to {label} failed: incorrect email or password, or missing or expired 2FA code.\nrclone: {error}": [
+   "{label} へのサインインに失敗しました: メールアドレスまたはパスワードが間違っているか、2段階認証コードが欠落しているか期限切れです。\nrclone: {error}"
+  ],
+  "{label} did not return a session: please try again": [
+   "{label} がセッションを返しませんでした: もう一度お試しください"
+  ],
+  "Timeout: rclone did not respond": [
+   "タイムアウト: rclone が応答しませんでした"
+  ],
+  "rclone config failed": [
+   "rclone の設定に失敗しました"
+  ],
+  "Timeout: browser login was not completed": [
+   "タイムアウト: ブラウザでのログインが完了しませんでした"
+  ],
+  "Unexpected response from rclone config": [
+   "rclone config から予期しない応答がありました"
+  ],
+  "Could not find the rclone configuration file": [
+   "rclone 設定ファイルが見つかりませんでした"
+  ],
+  "Unusable mount point: {path} ({error})": [
+   "使用できないマウントポイント: {path} ({error})"
+  ],
+  "{path} is already mounted": [
+   "{path} はすでにマウントされています"
+  ],
+  "Mount point {path} is not empty": [
+   "マウントポイント {path} が空ではありません"
+  ],
+  "rclone is missing or too old": [
+   "rclone が見つからないか、バージョンが古すぎます"
+  ],
+  "Office Web is not available for {type} remotes": [
+   "Office Web は {type} リモートでは利用できません"
+  ],
+  "The upload of «{name}» is not finished yet: please try again shortly": [
+   "「{name}」のアップロードがまだ完了していません: まもなくもう一度お試しください"
+  ],
+  "xdg-open not found: open {url} manually": [
+   "xdg-open が見つかりません: 手動で {url} を開いてください"
+  ],
+  "«{name}» is not in the cloud: use «Upload and open in Office Web»": [
+   "「{name}」はクラウドにありません: 「アップロードして Office Web で開く」を使用してください"
+  ],
+  "office_upload must be in the form remote:folder": [
+   "office_upload は remote:folder の形式である必要があります"
+  ],
+  "No OneDrive remote configured for «Upload and open»": [
+   "「アップロードして開く」用に設定された OneDrive リモートがありません"
+  ],
+  "Could not read folders of {remote}": [
+   "{remote} のフォルダを読み込めませんでした"
+  ],
+  "upload failed": [
+   "アップロードに失敗しました"
+  ],
+  "{path} is not a file": [
+   "{path} はファイルではありません"
+  ],
+  "%s: «%s» is now «%s», remains kept": [
+   "%s: 「%s」は「%s」になりましたが、引き続き保持されます"
+  ],
+  "refresh of «%s»: %s": [
+   "「%s」の更新: %s"
+  ],
+  "%s: ID of «%s» not available: %s": [
+   "%s: 「%s」の ID を利用できません: %s"
+  ],
+  "%s: search for «%s»: %s": [
+   "%s: 「%s」の検索: %s"
+  ],
+  "rc unreachable on {path}: {error}": [
+   "{path} 上で rc に到達できません: {error}"
+  ],
+  "rc {method}: {error}": [
+   "rc {method}: {error}"
+  ],
+  "Unsupported architecture: {arch}": [
+   "サポートされていないアーキテクチャ: {arch}"
+  ],
+  "The SHA256SUMS file is not in the expected format": [
+   "SHA256SUMS ファイルが予期される形式ではありません"
+  ],
+  "Could not read the latest rclone version": [
+   "最新の rclone バージョンを読み込めませんでした"
+  ],
+  "{name} is not listed in SHA256SUMS": [
+   "{name} が SHA256SUMS にリストされていません"
+  ],
+  "Incorrect SHA256 hash for {name}: expected {expected}, got {actual}": [
+   "{name} の SHA256 ハッシュが正しくありません: 期待値 {expected}、実際値 {actual}"
+  ],
+  "The installed binary does not respond as expected: {path}": [
+   "インストールされたバイナリが期待どおりに応答しません: {path}"
+  ],
+  "Download failed from {url}: {error}": [
+   "{url} からのダウンロードに失敗しました: {error}"
+  ],
+  "Signature verification failed: {error}": [
+   "署名の検証に失敗しました: {error}"
+  ],
+  "SHA256SUMS signature is invalid: installation cancelled": [
+   "SHA256SUMS の署名が無効です: インストールをキャンセルしました"
+  ],
+  "Invalid rclone archive: {error}": [
+   "無効な rclone アーカイブ: {error}"
+  ],
+  "rclone listremotes failed": [
+   "rclone listremotes が失敗しました"
+  ],
+  "Cloud-sync is installed from source (git clone): update it with git pull and ./install.sh.": [
+   "Cloud-sync はソース (git clone) からインストールされています。git pull と ./install.sh でアップデートしてください。"
+  ],
+  "The repository is not public and the «gh» (GitHub CLI) command is missing to read it.": [
+   "リポジトリが公開されておらず、読み込むための「gh」(GitHub CLI) コマンドが見つかりません。"
+  ],
+  "GitHub responded with error {code}": [
+   "GitHub がエラー {code} で応答しました"
+  ],
+  "Failed to contact GitHub: {error}": [
+   "GitHub との通信に失敗しました: {error}"
+  ],
+  "Failed to read the latest version from GitHub (gh): {error}": [
+   "GitHub (gh) から最新バージョンを読み込めませんでした: {error}"
+  ],
+  "Download failed: {error}": [
+   "ダウンロードに失敗しました: {error}"
+  ],
+  "Missing file {name} in Release": [
+   "Release にファイル {name} がありません"
+  ],
+  "Package for this system not found in Release {version}": [
+   "Release {version} 内にお使いのシステム用のパッケージが見つかりません"
+  ],
+  "{name} is not in SHA256SUMS: cancelling": [
+   "{name} が SHA256SUMS にありません: キャンセルしています"
+  ],
+  "Incorrect package hash: cancelling update": [
+   "パッケージのハッシュが正しくありません: アップデートをキャンセルします"
+  ],
+  "pkexec or sudo is required to install the update": [
+   "アップデートをインストールするには pkexec または sudo が必要です"
+  ],
+  "password not entered": [
+   "パスワードが入力されませんでした"
+  ],
+  "Installation failed or cancelled (code {code}): {reason}": [
+   "インストールの失敗またはキャンセル (コード {code}): {reason}"
+  ],
+  "{used} used": [
+   "{used} 使用中"
+  ],
+  "{free} free of {total} ({percent}% used)": [
+   "{total} 中 {free} 空き ({percent}% 使用中)"
+  ],
+  "The cloud trash contains {size}: empty it to free up space.": [
+   "クラウドのごみ箱に {size} があります。スペースを空けるには空にしてください。"
+  ],
+  "cannot write {temp}": [
+   "{temp} に書き込めません"
+  ],
+  "{path}: not inside an rclone mount": [
+   "{path}: rclone マウント内ではありません"
+  ],
+  "{remote}: cloud previews are only available for OneDrive": [
+   "{remote}: クラウドプレビューは OneDrive でのみ利用可能です"
+  ],
+  "systemctl not found": [
+   "systemctl が見つかりません"
+  ],
+  "systemctl {args}: timed out": [
+   "systemctl {args}: タイムアウトしました"
+  ],
+  "systemctl {args} failed": [
+   "systemctl {args} が失敗しました"
+  ],
+  "Invalid destination folder": [
+   "無効な宛先フォルダ"
+  ],
+  "The destination folder cannot contain «..»": [
+   "宛先フォルダに「..」を含めることはできません"
+  ],
+  "Specify the destination cloud, e.g. --to MyOneDrive:Archive": [
+   "宛先クラウドを指定してください（例: --to MyOneDrive:Archive）"
+  ],
+  "«{path}» does not exist": [
+   "「{path}」が存在しません"
+  ],
+  "«{name}» is already in the cloud: no need to upload it": [
+   "「{name}」はすでにクラウドにあります: アップロードする必要はありません"
+  ],
+  "Cannot upload the entire disk": [
+   "ディスク全体をアップロードすることはできません"
+  ],
+  "Specify at least one file or folder": [
+   "1つ以上のファイルまたはフォルダを指定してください"
+  ],
+  "Two items are named «{name}»: one would replace the other. Upload them separately.": [
+   "「{name}」という名前のアイテムが2つあります: 一方が他方を上書きしてしまいます。個別にアップロードしてください。"
+  ],
+  "{n} seconds": [
+   "{n} 秒"
+  ],
+  "{n} minutes": [
+   "{n}分"
+  ],
+  "{n} hours": [
+   "{n}時間"
+  ],
+  "The «tar» program is required for archiving": [
+   "アーカイブの作成には「tar」プログラムが必要です"
+  ],
+  "Archive not created": [
+   "アーカイブを作成できませんでした"
+  ],
+  "Specify the archive as CLOUD:path/archive.tar.zst": [
+   "アーカイブを CLOUD:path/archive.tar.zst のように指定してください"
+  ],
+  "The «tar» program is required for extraction": [
+   "抽出には「tar」プログラムが必要です"
+  ],
+  "Failed to download archive": [
+   "アーカイブのダウンロードに失敗しました"
+  ],
+  "Failed to extract archive": [
+   "アーカイブの抽出に失敗しました"
+  ],
+  "systemd-run not found": [
+   "systemd-run が見つかりません"
+  ],
+  "Failed to start upload": [
+   "アップロードの開始に失敗しました"
+  ],
+  "Upload {id} not found": [
+   "アップロード {id} が見つかりません"
+  ],
+  "Upload {id} is still in progress": [
+   "アップロード {id} はまだ進行中です"
+  ],
+  "Upload {id} has no issues to mark as resolved": [
+   "アップロード {id} には解決済みにする問題がありません"
+  ],
+  "Marked as resolved": [
+   "解決済みとしてマークしました"
+  ],
+  "Upload {id} is not in progress": [
+   "アップロード {id} は進行中ではありません"
+  ],
+  "Paused": [
+   "一時停止中"
+  ],
+  "Upload {id} is not paused": [
+   "アップロード {id} は一時停止されていません"
+  ],
+  "Upload {id} is still stopping: try again in a moment": [
+   "アップロード {id} はまだ停止中です。しばらくしてからもう一度お試しください"
+  ],
+  "Upload {id} is already completed": [
+   "アップロード {id} はすでに完了しています"
+  ],
+  "Cancelled": [
+   "キャンセル済み"
+  ],
+  "Interrupted: run again, already uploaded files will be skipped": [
+   "中断されました：もう一度実行すると、すでにアップロードされたファイルはスキップされます"
+  ],
+  "«{name}» no longer exists": [
+   "「{name}」はもう存在しません"
+  ],
+  "different": [
+   "異なる"
+  ],
+  "missing": [
+   "不足"
+  ],
+  "{count} file to check": [
+   "{count} 個のファイルを確認中"
+  ],
+  "Errors during copy: see service log": [
+   "コピー中にエラーが発生しました：サービスログを確認してください"
+  ],
+  "Files copied, but verification failed: see service log": [
+   "ファイルはコピーされましたが、検証に失敗しました：サービスログを確認してください"
+  ],
+  "Upload incomplete": [
+   "アップロードが完了していません"
+  ],
+  "{message}. Run it again to retry only what is missing.": [
+   "{message}。不足している部分のみを再試行するには、もう一度実行してください。"
+  ],
+  "Verified": [
+   "確認済み"
+  ],
+  "Upload complete": [
+   "アップロード完了"
+  ],
+  "{count} file ({size}) uploaded to {remote} and verified": [
+   "{count} 個のファイル（{size}）が {remote} にアップロードされ、検証されました"
+  ],
+  "rclone failed to check the destination": [
+   "rclone が宛先の確認に失敗しました"
+  ],
+  "VFS cache not active": [
+   "VFS キャッシュが有効ではありません"
+  ],
+  "Sign in to {label}": [
+   "{label} にサインイン"
+  ],
+  "The name the account appears under in Cloud-sync and in the ~/Cloud folder": [
+   "Cloud-sync および ~/Cloud フォルダー内でアカウントが表示される名前"
+  ],
+  "Account name": [
+   "アカウント名"
+  ],
+  "only if you enabled two-step verification": [
+   "2段階認証を有効にしている場合のみ"
+  ],
+  "Email": [
+   "メール"
+  ],
+  "Password": [
+   "パスワード"
+  ],
+  "2FA code": [
+   "2FA コード"
+  ],
+  "The password is only used for the first sign-in and is not saved: rclone keeps a session for {label}. If you close it from the website, add the account again.": [
+   "パスワードは初回サインインにのみ使用され、保存されません。rclone は {label} のセッションを維持します。ウェブサイトからセッションを閉じた場合は、アカウントをもう一度追加してください。"
+  ],
+  "Click «Sign in»: the browser will open, sign in to {label} and come back here.\nCloud-sync never sees your password.": [
+   "「サインイン」をクリックします。ブラウザが開くので、{label} にサインインしてここに戻ります。\nCloud-sync がパスワードを見ることはありません。"
+  ],
+  "Sign in": [
+   "サインイン"
+  ],
+  "Signing in…": [
+   "サインイン中…"
+  ],
+  "The sign-in window will open: sign in and then come back here.": [
+   "サインインウィンドウが開きます：サインインしてからここに戻ってください。"
+  ],
+  "The browser will open: sign in and then come back here.": [
+   "ブラウザが開きます：サインインしてからここに戻ってください。"
+  ],
+  "The browser did not open? <a href=\"{url}\">Open the sign-in page</a>": [
+   "ブラウザが開きませんでしたか？ <a href=\"{url}\">サインインページを開く</a>"
+  ],
+  "Window closed. <a href=\"{url}\">Open the sign-in page in the browser</a>": [
+   "ウィンドウが閉じました。 <a href=\"{url}\">ブラウザでサインインページを開く</a>"
+  ],
+  "Try again": [
+   "もう一度試す"
+  ],
+  "Mount point": [
+   "マウントポイント"
+  ],
+  "empty = ~/Cloud/[name]": [
+   "空欄 = ~/Cloud/[name]"
+  ],
+  "Cloud subfolder to mount": [
+   "マウントするクラウドのサブフォルダー"
+  ],
+  "empty = entire cloud": [
+   "空欄 = クラウド全体"
+  ],
+  "Remote changes check": [
+   "リモート変更の確認"
+  ],
+  "e.g. 15s": [
+   "例：15s"
+  ],
+  "Maximum cache space": [
+   "最大キャッシュ容量"
+  ],
+  "e.g. 10G": [
+   "例：10G"
+  ],
+  "Remove from cache after": [
+   "キャッシュから削除するまでの期間"
+  ],
+  "e.g. 720h (30 days without use)": [
+   "例：720h（30日間使用しない）"
+  ],
+  "Bandwidth limit": [
+   "帯域幅の制限"
+  ],
+  "e.g. 2M:off (upload:download)": [
+   "例：2M:off（アップロード：ダウンロード）"
+  ],
+  "empty = cloud root": [
+   "空欄 = クラウドのルート"
+  ],
+  "«Upload to …» folder": [
+   "「…にアップロード」フォルダー"
+  ],
+  "{name} settings": [
+   "{name} の設定"
+  ],
+  "Renaming unmounts and remounts the account with the new name; cache, «always keep on this device» files, and settings remain.": [
+   "名前を変更すると、アカウントのアンマウントと新しい名前での再マウントが行われます。キャッシュ、「このデバイスに常に保持する」ファイル、および設定は保持されます。"
+  ],
+  "Name": [
+   "名前"
+  ],
+  "Choose…": [
+   "選択…"
+  ],
+  "Default": [
+   "デフォルト"
+  ],
+  "Icon (app only)": [
+   "アイコン（アプリのみ）"
+  ],
+  "Mount at login": [
+   "ログイン時にマウント"
+  ],
+  "Include in «all» commands": [
+   "「すべて」コマンドに含める"
+  ],
+  "Changes apply from the next mount.": [
+   "変更は次回のマウントから適用されます。"
+  ],
+  "Choose an icon": [
+   "アイコンを選択"
+  ],
+  "Images (*.png *.svg *.jpg *.jpeg *.ico *.webp)": [
+   "画像（*.png *.svg *.jpg *.jpeg *.ico *.webp）"
+  ],
+  "Invalid setting": [
+   "無効な設定"
+  ],
+  "Add": [
+   "追加"
+  ],
+  "Remove": [
+   "削除"
+  ],
+  "Configure": [
+   "設定"
+  ],
+  "Accounts": [
+   "アカウント"
+  ],
+  "{percent}% full of {total}": [
+   "{total} 中 {percent}% が使用中"
+  ],
+  "Cloud storage: {space}": [
+   "クラウドストレージ：{space}"
+  ],
+  "No accounts. Add one with «Add».": [
+   "アカウントがありません。「追加」から追加してください。"
+  ],
+  "{name} is not mounted. Click «Mount» to view files.": [
+   "{name} がマウントされていません。「マウント」をクリックしてファイルを表示してください。"
+  ],
+  "Mount": [
+   "マウント"
+  ],
+  "Unmount": [
+   "アンマウント"
+  ],
+  "Remove the account?": [
+   "アカウントを削除しますか？"
+  ],
+  "«{name}» will be unmounted and disconnected from this computer. The local cache and the «Always keep on this device» status will be cleared.\n\nFiles on the cloud are not touched.": [
+   "「{name}」がアンマウントされ、このコンピューターから切断されます。ローカルキャッシュと「このデバイスに常に保持する」の状態がクリアされます。\n\nクラウド上のファイルは変更されません。"
+  ],
+  "Changes not uploaded yet": [
+   "まだアップロードされていない変更があります"
+  ],
+  "«{name}» was not removed: these files are not yet on the cloud.\n\n{files}\n\nRemoving it now will cause changes to be LOST. Remove anyway?": [
+   "「{name}」は削除されませんでした：これらのファイルはまだクラウド上にありません。\n\n{files}\n\n今すぐ削除すると、変更内容が失われます。本当に削除しますか？"
+  ],
+  "Operation failed: check the Services page": [
+   "操作に失敗しました：[サービス] ページを確認してください"
+  ],
+  "2 hours": [
+   "2 時間"
+  ],
+  "24 hours": [
+   "24 時間"
+  ],
+  "8 hours": [
+   "8 時間"
+  ],
+  "Until resumed": [
+   "再開するまで"
+  ],
+  "Settings": [
+   "設定"
+  ],
+  "Conflicts…": [
+   "競合…"
+  ],
+  "Sync now": [
+   "今すぐ同期"
+  ],
+  "Pause synchronization": [
+   "同期を一時停止"
+  ],
+  "Resume synchronization": [
+   "同期を再開"
+  ],
+  "Exit": [
+   "終了"
+  ],
+  "Update available": [
+   "アップデートがあります"
+  ],
+  "Cloud-sync {latest} is available (installed: {installed}).": [
+   "Cloud-sync {latest} が利用可能です（インストール済み：{installed}）。"
+  ],
+  "Update now? The system will ask for your administrator password, then Cloud-sync will restart.": [
+   "今すぐアップデートしますか？ システムが管理者パスワードを要求し、その後 Cloud-sync が再起動します。"
+  ],
+  "Update": [
+   "アップデート"
+  ],
+  "Cancel": [
+   "キャンセル"
+  ],
+  "Cloud-sync is installed from source: update it with git pull and ./install.sh.": [
+   "Cloud-sync はソースからインストールされています：git pull と ./install.sh でアップデートしてください。"
+  ],
+  "{count} transfers in progress": [
+   "{count} 件の転送が進行中"
+  ],
+  "{count} direct uploads in progress": [
+   "{count} 件の直接アップロードが進行中"
+  ],
+  "Tray not available: on GNOME install the «AppIndicator and KStatusNotifierItem Support» extension.": [
+   "トレイを利用できません：GNOME では「AppIndicator and KStatusNotifierItem Support」拡張機能をインストールしてください。"
+  ],
+  "Cloud-sync cannot start its commands: close and reopen the app.\n{error}": [
+   "Cloud-sync がコマンドを開始できません：アプリを閉じてから再度開いてください。\n{error}"
+  ],
+  "Command failed: cloud-sync {args}": [
+   "コマンドに失敗しました：cloud-sync {args}"
+  ],
+  "newer": [
+   "新しい"
+  ],
+  "Open": [
+   "開く"
+  ],
+  "Keep this one": [
+   "これを保持"
+  ],
+  "Comparing both versions…": [
+   "両方のバージョンを比較中…"
+  ],
+  "Preview not available": [
+   "プレビューを利用できません"
+  ],
+  "Files changed on two devices": [
+   "2台のデバイスでファイルが変更されました"
+  ],
+  "The other device": [
+   "もう一方のデバイス"
+  ],
+  "This PC": [
+   "この PC"
+  ],
+  "The version you discard will stay on this PC for 30 days.": [
+   "破棄するバージョンはこの PC に 30 日間保存されます。"
+  ],
+  "Keep both": [
+   "両方残す"
+  ],
+  "The files will remain as they are, with their two names": [
+   "ファイルは2つの名前のまま変更されません"
+  ],
+  "Close": [
+   "閉じる"
+  ],
+  "No conflicts to resolve.": [
+   "解決すべき競合はありません。"
+  ],
+  "Preview not available: open both to compare them": [
+   "プレビューを利用できません：両方を開いて比較してください"
+  ],
+  "Just a moment…": [
+   "少々お待ちください…"
+  ],
+  "Done: kept this PC version of «{name}».": [
+   "完了：「{name}」のこの PC のバージョンを保持しました。"
+  ],
+  "Done: kept the other device version of «{name}».": [
+   "完了：「{name}」のもう一方のデバイスのバージョンを保持しました。"
+  ],
+  "Kept both versions of «{name}».": [
+   "「{name}」の両方のバージョンを保持しました。"
+  ],
+  "The other is for 30 days in {path}": [
+   "もう一方は 30 日間 {path} にあります"
+  ],
+  "Unexpected error": [
+   "予期しないエラー"
+  ],
+  "Something went wrong, but the program stays open.": [
+   "問題が発生しましたが、プログラムは開いたままになります。"
+  ],
+  "Refreshes open folders from the cloud": [
+   "クラウドから開いているフォルダーを再読み込みします"
+  ],
+  "Open in file manager": [
+   "ファイルマネージャーで開く"
+  ],
+  "Availability": [
+   "可用性"
+  ],
+  "Modified": [
+   "更新日時"
+  ],
+  "Size": [
+   "サイズ"
+  ],
+  "Status": [
+   "ステータス"
+  ],
+  "Select an account": [
+   "アカウントを選択"
+  ],
+  "{label} (folder)": [
+   "{label}（フォルダー）"
+  ],
+  "{size} on this device": [
+   "このデバイス上のサイズ：{size}"
+  ],
+  "Download folder?": [
+   "フォルダをダウンロードしますか？"
+  ],
+  "All contents of the folder will be downloaded. This may take up a lot of space.": [
+   "フォルダ内のすべてのコンテンツがダウンロードされます。多くの容量を消費する可能性があります。"
+  ],
+  "Downloading…": [
+   "ダウンロード中…"
+  ],
+  "Open containing folder": [
+   "含まれているフォルダを開く"
+  ],
+  "Open in Office Web": [
+   "Office Web で開く"
+  ],
+  "Available": [
+   "利用可能"
+  ],
+  "Always available": [
+   "常に保持する"
+  ],
+  "Online-only: does not take up space, downloads when you open it.\nAvailable: is on this device; can be removed automatically if space is needed.\nAlways available: always stays on this device and updates when it changes on the cloud.": [
+   "オンラインのみ: 容量を消費せず、開いたときにダウンロードされます。\nこのデバイス上に保持: このデバイス上にあります。必要に応じてスペースを自動的に空けることができます。\n常にこのデバイス上に保持: 常にこのデバイス上に保持され、クラウド上の変更に合わせて更新されます。"
+  ],
+  "Uploaded": [
+   "アップロード済み"
+  ],
+  "Downloaded": [
+   "ダウンロード済み"
+  ],
+  "Deleted from another device": [
+   "別のデバイスから削除されました"
+  ],
+  "Other device version: the file had changed here too": [
+   "他のデバイスのバージョン: このファイルはここでも変更されていました"
+  ],
+  "Now on this device": [
+   "このデバイス上に置かれました"
+  ],
+  "Moved or renamed: stays always available": [
+   "移動または名前変更されました: 常に保持されます"
+  ],
+  "No longer always available": [
+   "常に保持されなくなりました"
+  ],
+  "Space freed": [
+   "空き容量を増やしました"
+  ],
+  "Synchronization paused": [
+   "同期の一時停止"
+  ],
+  "Error": [
+   "エラー"
+  ],
+  "Files updated": [
+   "ファイルが更新されました"
+  ],
+  "Synchronizing…": [
+   "同期中…"
+  ],
+  "Attention: there is a problem": [
+   "注意: 問題が発生しました"
+  ],
+  "Valid from the next time you open the program.": [
+   "プログラムを次回起動したときから有効になります。"
+  ],
+  "Restart now": [
+   "今すぐ再起動"
+  ],
+  "The language was not saved:\n{e}": [
+   "言語が保存されませんでした:\n{e}"
+  ],
+  "fingerprinting script not loaded: {name}": [
+   "フィンガープリントスクリプトが読み込まれませんでした: {name}"
+  ],
+  "loaded {url} ok={ok}": [
+   "{url} を読み込みました ok={ok}"
+  ],
+  "WebAuthn requested by {relyingPartyId} state={name}": [
+   "{relyingPartyId} から WebAuthn が要求されました 状態={name}"
+  ],
+  "WebAuthn state={name}": [
+   "WebAuthn 状態={name}"
+  ],
+  "Sign in to cloud — Cloud-sync": [
+   "クラウドにサインイン — Cloud-sync"
+  ],
+  "secondary window opened": [
+   "セカンダリウィンドウが開きました"
+  ],
+  "Check that the address is your provider's before signing in": [
+   "サインインする前に、アドレスがプロバイダーのものであることを確認してください"
+  ],
+  "Open in browser": [
+   "ブラウザーで開く"
+  ],
+  "Continue sign-in in the system browser instead of this window": [
+   "このウィンドウではなく、システムのブラウザーでサインインを続行します"
+  ],
+  "--- new login window ---": [
+   "--- 新しいログインウィンドウ ---"
+  ],
+  "Invalid address: rclone sign-in page is required": [
+   "無効なアドレス: rclone のサインインページが必要です"
+  ],
+  "just now": [
+   "たった今"
+  ],
+  "{n} min ago": [
+   "{n} 分前"
+  ],
+  "{n} h ago": [
+   "{n} 時間前"
+  ],
+  "Show in folder": [
+   "フォルダに表示"
+  ],
+  "Copy path": [
+   "パスをコピー"
+  ],
+  "Remove from history (files are not touched)": [
+   "履歴から削除 (ファイルは変更されません)"
+  ],
+  "Error: {detail}": [
+   "エラー: {detail}"
+  ],
+  "Something in «{name}»": [
+   "「{name}」内の何か"
+  ],
+  "Compare the two versions…": [
+   "2つのバージョンを比較…"
+  ],
+  "Download": [
+   "ダウンロード"
+  ],
+  "Upload": [
+   "アップロード"
+  ],
+  "Upload: {name}": [
+   "アップロード: {name}"
+  ],
+  "Paused · %p% · {size}": [
+   "一時停止中 · %p% · {size}"
+  ],
+  "Verifying…": [
+   "検証中…"
+  ],
+  "Waiting…": [
+   "待機中…"
+  ],
+  "Resume": [
+   "再開"
+  ],
+  "Resumes from where it left off: already uploaded files are skipped": [
+   "中断したところから再開します: すでにアップロードされたファイルはスキップされます"
+  ],
+  "Pause": [
+   "一時停止"
+  ],
+  "Suspends the upload keeping state and progress": [
+   "状態と進行状況を維持したままアップロードを中断します"
+  ],
+  "Cancel?": [
+   "キャンセルしますか？"
+  ],
+  "Yes, cancel": [
+   "はい、キャンセルします"
+  ],
+  "No": [
+   "いいえ"
+  ],
+  "Completed and verified · {size} · {when}": [
+   "完了して検証済み · {size} · {when}"
+  ],
+  "Not completed": [
+   "未完了"
+  ],
+  "Relaunch: already uploaded files are skipped": [
+   "再実行: すでにアップロードされたファイルはスキップされます"
+  ],
+  "Mark resolved": [
+   "解決済みとしてマーク"
+  ],
+  "Removes the warning without relaunching: for files intentionally left out": [
+   "再実行せずに警告を削除します: 意図的に除外したファイル用"
+  ],
+  "Cloud web site": [
+   "クラウドのウェブサイト"
+  ],
+  "Pause / resume synchronization": [
+   "同期の一時停止 / 再開"
+  ],
+  "Open cloud folder": [
+   "クラウドフォルダを開く"
+  ],
+  "{n} to synchronize": [
+   "{n} 個の同期待ち"
+  ],
+  "↑ {size} to upload": [
+   "↑ アップロード待ち {size}"
+  ],
+  "↓ {size} to download": [
+   "↓ ダウンロード待ち {size}"
+  ],
+  "No recent activity": [
+   "最近のアクティビティはありません"
+  ],
+  "Clear history": [
+   "履歴をクリア"
+  ],
+  "Pause {name}": [
+   "{name} を一時停止"
+  ],
+  "Resume {name}": [
+   "{name} を再開"
+  ],
+  "active": [
+   "アクティブ"
+  ],
+  "in error": [
+   "エラー発生中"
+  ],
+  "stopped": [
+   "停止しました"
+  ],
+  "stopping": [
+   "停止中"
+  ],
+  "Cloud-sync logs": [
+   "Cloud-sync ログ"
+  ],
+  "Agent and all mounts": [
+   "エージェントとすべてのマウント"
+  ],
+  "Mount of {name}": [
+   "{name} のマウント"
+  ],
+  "Agent": [
+   "エージェント"
+  ],
+  "Keeps «always available» files up to date, applies cache limits, records history, and tracks deletions made by other devices.": [
+   "「常にこのデバイス上に保持」ファイルを最新の状態に保ち、キャッシュ制限を適用し、履歴を記録し、他のデバイスによる削除を追跡します。"
+  ],
+  "Start": [
+   "開始"
+  ],
+  "Stop": [
+   "停止"
+  ],
+  "Cloud mounts": [
+   "クラウドマウント"
+  ],
+  "Service": [
+   "サービス"
+  ],
+  "Start at login": [
+   "ログイン時に開始"
+  ],
+  "Mount all": [
+   "すべてマウント"
+  ],
+  "Unmount all": [
+   "すべてアンマウント"
+  ],
+  "rclone and diagnostics": [
+   "rclone と診断"
+  ],
+  "Install the latest version of rclone": [
+   "最新バージョンの rclone をインストール"
+  ],
+  "rclone updated": [
+   "rclone が更新されました"
+  ],
+  "Check environment": [
+   "環境を確認"
+  ],
+  "Show log": [
+   "ログを表示"
+  ],
+  "Status: active": [
+   "ステータス: アクティブ"
+  ],
+  "Status: stopped": [
+   "ステータス: 停止中"
+  ],
+  "rclone {version} ({origin})": [
+   "rclone {version} ({origin})"
+  ],
+  "Synchronization (for all clouds)": [
+   "同期 (すべてのクラウド用)"
+  ],
+  "Check for remote changes every": [
+   "リモートの変更を確認する間隔"
+  ],
+  "e.g., 15s: lower = changes seen sooner, more cloud requests": [
+   "例: 15s: 短いほど変更を早く検知しますが、クラウドへのリクエストが増えます"
+  ],
+  "Delay before uploading a saved file": [
+   "保存したファイルをアップロードする前の遅延"
+  ],
+  "e.g., 5s": [
+   "例: 5s"
+  ],
+  "Bandwidth limit (upload:download)": [
+   "帯域幅制限 (アップロード:ダウンロード)"
+  ],
+  "e.g., 2M:off = upload at most 2 MB/s, free download; off = no limit": [
+   "例: 2M:off = アップロード最大 2 MB/s、ダウンロード無制限; off = 制限なし"
+  ],
+  "Folder cache duration": [
+   "フォルダキャッシュの有効期間"
+  ],
+  "e.g., 10m: must be greater than the change check interval": [
+   "例: 10m: 変更確認間隔よりも長くする必要があります"
+  ],
+  "80, 90, or 95; 0 = never": [
+   "80、90、または 95; 0 = なし"
+  ],
+  "Warn if an account is full beyond (%)": [
+   "アカウントの容量が次の割合を超えていっぱいになったら警告する (%)"
+  ],
+  "Check «always available» files every": [
+   "「常にこのデバイス上に保持」ファイルを確認する間隔"
+  ],
+  "e.g., 30s": [
+   "例: 30s"
+  ],
+  "Space on this device (for each cloud)": [
+   "このデバイス上の空き容量 (クラウドごと)"
+  ],
+  "e.g., 10G; «always available» files are never removed": [
+   "例: 10G; 「常にこのデバイス上に保持」ファイルは削除されません"
+  ],
+  "Remove unused files after": [
+   "未使用のファイルを削除するまでの時間"
+  ],
+  "e.g., 720h = 30 days": [
+   "例: 720h = 30 日"
+  ],
+  "Minimum free disk space": [
+   "最小ディスク空き容量"
+  ],
+  "e.g., 5G: below this threshold rclone frees the cache": [
+   "例: 5G: このしきい値を下回ると rclone はキャッシュを解放します"
+  ],
+  "Folders": [
+   "フォルダ"
+  ],
+  "Cloud folder": [
+   "クラウドフォルダ"
+  ],
+  "each cloud has its subfolder here, e.g., ~/Cloud": [
+   "各クラウドのサブフォルダがここに作成されます。例: ~/Cloud"
+  ],
+  "Cache folder": [
+   "キャッシュフォルダ"
+  ],
+  "empty = ~/.cache/cloud-sync/rclone": [
+   "空欄 = ~/.cache/cloud-sync/rclone"
+  ],
+  "Cloud-sync configuration (*.cloudsync)": [
+   "Cloud-sync 設定 (*.cloudsync)"
+  ],
+  "Export configuration": [
+   "設定のエクスポート"
+  ],
+  "Import configuration": [
+   "設定のインポート"
+  ],
+  "Also import \"always available\" files (they will be downloaded immediately)": [
+   "「常にこのデバイス上に保持」ファイルもインポートする (すぐにダウンロードされます)"
+  ],
+  "File password": [
+   "ファイルパスワード"
+  ],
+  "Repeat password": [
+   "パスワードの再入力"
+  ],
+  "The file will contain the logins for all accounts: anyone who opens it gains access to your clouds. It is encrypted with this password (at least {count} characters): without it, it cannot be recovered.": [
+   "ファイルにはすべてのアカウントのログイン情報が含まれます。ファイルを開くと、クラウドにアクセスできるようになります。このパスワードで暗号化されます (少なくとも {count} 文字): パスワードがないと復元できません。"
+  ],
+  "Accounts with a name already present on this PC are skipped. The others are mounted and started at login, already connected.": [
+   "この PC にすでに存在する名前のアカウントはスキップされます。それ以外のアカウントはマウントされ、ログイン時に接続された状態で開始されます。"
+  ],
+  "Use backup password": [
+   "バックアップパスワードを使用"
+  ],
+  "Enter the password": [
+   "パスワードを入力"
+  ],
+  "Backup password": [
+   "バックアップパスワード"
+  ],
+  "Encrypts copies in the cloud, which contain the logins for all your accounts. It stays on this PC and is not asked for again. It is needed to restore on another PC: write it down in a safe place, if you lose it the backups cannot be recovered. At least {count} characters.": [
+   "すべてのアカウントのログイン情報が含まれる、クラウド上のコピーを暗号化します。このPC内に保持され、再度尋ねられることはありません。別のPCで復元するために必要です：安全な場所に書き留めておいてください。紛失した場合、バックアップを復元することはできません。少なくとも {count} 文字。"
+  ],
+  "Folder for «Upload and open in Office Web»": [
+   "「Office Web でアップロードして開く」用のフォルダ"
+  ],
+  "A single entry, containing a folder for each cloud. Dolphin, Thunar, Nautilus, Nemo, Caja, PCManFM, and COSMIC Files.": [
+   "クラウドごとに1つのフォルダを含む、単一のエントリ。Dolphin、Thunar、Nautilus、Nem、Caja、PCManFM、COSMIC Filesに対応。"
+  ],
+  "Suggest archiving folders with many small files before uploading them": [
+   "小さなファイルが多いフォルダは、アップロードする前にアーカイブすることを提案する"
+  ],
+  "Many tiny files upload slowly (2-3 per second). If you disable this suggestion, the upload remains the standard one.": [
+   "多数の小さなファイルのアップロードは低速です（1秒あたり2〜3ファイル）。この提案を無効にすると、通常のアップロードが行われます。"
+  ],
+  "File previews in the file manager using cloud thumbnails (OneDrive)": [
+   "クラウドのサムネイルを使用したファイルマネージャーでのファイルプレビュー（OneDrive）"
+  ],
+  "When you open a folder, Cloud-sync downloads the thumbnails already prepared on the server, not the files. It works with Dolphin and file managers that read them from ~/.cache/thumbnails.": [
+   "フォルダを開くと、Cloud-syncはファイルではなく、サーバー上で事前に準備されたサムネイルをダウンロードします。Dolphinや、~/.cache/thumbnails からサムネイルを読み込むファイルマネージャーで動作します。"
+  ],
+  "Appearance and startup": [
+   "外観と起動"
+  ],
+  "Colored icons": [
+   "カラーアイコン"
+  ],
+  "White icons (for dark panels)": [
+   "白アイコン（ダークパネル用）"
+  ],
+  "Language…": [
+   "言語…"
+  ],
+  "Transfer to another PC": [
+   "別のPCへ転送"
+  ],
+  "Export accounts (with logins), settings, and icons to a password-encrypted file. Import it on another PC to find your clouds ready and connected.": [
+   "アカウント（ログイン情報含む）、設定、アイコンをパスワードで暗号化されたファイルにエクスポートします。別のPCでインポートすると、クラウドがすぐに接続された状態で準備されます。"
+  ],
+  "Export…": [
+   "書き出し…"
+  ],
+  "Import…": [
+   "インポート…"
+  ],
+  "Save": [
+   "保存"
+  ],
+  "Discard changes": [
+   "変更を破棄"
+  ],
+  "Polling and cache settings apply from the next mount.": [
+   "ポーリングおよびキャッシュの設定は、次回のマウントから適用されます。"
+  ],
+  "Updates": [
+   "アップデート"
+  ],
+  "Installed version: {version}": [
+   "インストール済みのバージョン: {version}"
+  ],
+  "Check for updates": [
+   "アップデートを確認"
+  ],
+  "Install and restart": [
+   "インストールして再起動"
+  ],
+  "Downloads the package from GitHub, checks its hash, and installs it: the system will ask for your administrator password": [
+   "GitHubからパッケージをダウンロードし、ハッシュを検証してインストールします。システムが管理者パスワードを要求します"
+  ],
+  "What's new": [
+   "新機能"
+  ],
+  "Checking on GitHub…": [
+   "GitHubを確認中…"
+  ],
+  "Check failed: {error}": [
+   "確認に失敗しました：{error}"
+  ],
+  "Cloud-sync is up to date (version {version}).": [
+   "Cloud-syncは最新です（バージョン {version}）。"
+  ],
+  "Version {latest} available (installed: {installed}).": [
+   "バージョン {latest} が利用可能です（インストール済み：{installed}）。"
+  ],
+  "Install {version} and restart": [
+   "{version} をインストールして再起動"
+  ],
+  "Downloading and installing… the system will ask for your administrator password.": [
+   "ダウンロードおよびインストール中…システムが管理者パスワードを要求します。"
+  ],
+  "Update failed: {error}": [
+   "アップデートに失敗しました：{error}"
+  ],
+  "No updates to install.": [
+   "インストールするアップデートはありません。"
+  ],
+  "Updated to {version}: Cloud-sync is restarting…": [
+   "{version} にアップデートしました：Cloud-syncを再起動しています…"
+  ],
+  "Browse…": [
+   "参照…"
+  ],
+  "Choose folder": [
+   "フォルダを選択"
+  ],
+  "OneDrive account where local files to be opened in Office Web will be uploaded": [
+   "Office Webで開くためのローカルファイルをアップロードするOneDriveアカウント"
+  ],
+  "folder, e.g. Documents/Office": [
+   "フォルダ（例：Documents/Office）"
+  ],
+  "Automatic cloud copy (encrypted)": [
+   "自動クラウドコピー（暗号化）"
+  ],
+  "Account where settings copies will be saved": [
+   "設定のコピーが保存されるアカウント"
+  ],
+  "folder, e.g. Backup/Cloud-sync": [
+   "フォルダ（例：Backup/Cloud-sync）"
+  ],
+  "Automatically save a copy every day": [
+   "毎日自動的にコピーを保存する"
+  ],
+  "Backup password…": [
+   "バックアップパスワード…"
+  ],
+  "Save now": [
+   "今すぐ保存"
+  ],
+  "Change backup password…": [
+   "バックアップパスワードを変更…"
+  ],
+  "Set backup password…": [
+   "バックアップパスワードを設定…"
+  ],
+  "Set the backup password first: it is used to encrypt the copies.": [
+   "最初にバックアップパスワードを設定してください：コピーの暗号化に使用されます。"
+  ],
+  "Keeping the last {count} copies of this PC.": [
+   "このPCの最新の {count} 個のコピーを保持しています。"
+  ],
+  "Last backup: {when}.": [
+   "最後のバックアップ：{when}。"
+  ],
+  "Last attempt failed: {text}": [
+   "最後の試行に失敗しました：{text}"
+  ],
+  "Password not saved": [
+   "パスワードが保存されていません"
+  ],
+  "Saving a copy…": [
+   "コピーを保存中…"
+  ],
+  "Copy failed": [
+   "コピーに失敗しました"
+  ],
+  "Exporting…": [
+   "エクスポート中…"
+  ],
+  "Export failed": [
+   "エクスポートに失敗しました"
+  ],
+  "Exported {count} accounts to:\n{path}\n\nKeep it safe: it contains the logins.": [
+   "{count} 個のアカウントを以下にエクスポートしました：\n{path}\n\n安全に保管してください。ログイン情報が含まれています。"
+  ],
+  "Configuration exported": [
+   "設定をエクスポートしました"
+  ],
+  "All files (*)": [
+   "すべてのファイル (*)"
+  ],
+  "Importing and mounting accounts…": [
+   "アカウントをインポートしてマウント中…"
+  ],
+  "Import failed": [
+   "インポートに失敗しました"
+  ],
+  "Not mounted (try from «Accounts»): {names}": [
+   "未マウント（「アカウント」から試してください）：{names}"
+  ],
+  "«Always available» files: {count}": [
+   "「常にこのデバイスに保持する」ファイル：{count}"
+  ],
+  "To be connected with the password (one session per PC): {names}": [
+   "パスワードでの接続が必要（PCごとに1セッション）：{names}"
+  ],
+  "Configuration imported": [
+   "設定をインポートしました"
+  ],
+  "Automatic (first OneDrive, Cloud-sync folder)": [
+   "自動（最初のOneDrive、Cloud-syncフォルダ）"
+  ],
+  "None (copy disabled)": [
+   "なし（コピー無効）"
+  ],
+  "Settings saved": [
+   "設定を保存しました"
+  ],
+  "{count} item: {names}": [
+   "{count} 項目：{names}"
+  ],
+  "Upload to cloud": [
+   "クラウドにアップロード"
+  ],
+  "{summary}\n\nFiles go directly to the cloud, without copying to this disk. You can close the window: the upload continues and is verified when finished.": [
+   "{summary}\n\nファイルはこのディスクにコピーされず、直接クラウドに送信されます。ウインドウを閉じてもアップロードは継続され、完了時に検証されます。"
+  ],
+  "New folder…": [
+   "新しいフォルダ…"
+  ],
+  "Cloud": [
+   "クラウド"
+  ],
+  "Folder": [
+   "フォルダー"
+  ],
+  "Unable to read the list of clouds": [
+   "クラウドの一覧を読み込めません"
+  ],
+  "No cloud configured: add one from the Accounts tab": [
+   "クラウドが設定されていません：「アカウント」タブから追加してください"
+  ],
+  "Cloud root": [
+   "クラウドのルート"
+  ],
+  "Loading…": [
+   "読み込み中…"
+  ],
+  "Unable to read folders": [
+   "フォルダを読み込めません"
+  ],
+  "Folder name:": [
+   "フォルダ名："
+  ],
+  "New folder": [
+   "新しいフォルダ"
+  ],
+  "The name cannot contain «/»": [
+   "名前に「/」を含めることはできません"
+  ],
+  "Many small files": [
+   "多数の小さなファイル"
+  ],
+  "There are {files} very small files (average {average} bytes).": [
+   "非常に小さなファイルが {files} 個あります（平均 {average} バイト）。"
+  ],
+  "Uploading them one by one would take about {slow}: clouds are slow with tiny files. As a single archive (.tar.zst) about {fast}. To get the files back, just run «cloud-sync extract».": [
+   "1つずつアップロードすると約 {slow} かかります（クラウドは小さなファイルの処理が遅いため）。単一のアーカイブ（.tar.zst）の場合は約 {fast} です。ファイルを元に戻すには、「cloud-sync extract」を実行するだけです。"
+  ],
+  "Archive and upload": [
+   "アーカイブしてアップロード"
+  ],
+  "Upload normally": [
+   "通常通りアップロード"
+  ],
+  "Do not ask me again": [
+   "今後表示しない"
+  ],
+  "You can re-enable it from settings": [
+   "設定から再度有効にできます"
+  ],
+  "Upload not started": [
+   "アップロードが開始されませんでした"
+  ],
+  "Create a PIN for the security key (at least {n} characters).": [
+   "セキュリティキーのPINを作成してください（少なくとも {n} 文字）。"
+  ],
+  "The key PIN must be changed: choose a new one (at least {n} characters).": [
+   "キーのPINを変更する必要があります：新しいものを選択してください（少なくとも {n} 文字）。"
+  ],
+  "Enter the security key PIN.": [
+   "セキュリティキーのPINを入力してください。"
+  ],
+  "Incorrect PIN. {n} attempt left.": [
+   "間違ったPINです。残り {n} 回の試行。"
+  ],
+  "Incorrect PIN.": [
+   "間違ったPINです。"
+  ],
+  "The PIN is too short (minimum {n} characters).": [
+   "PINが短すぎます（最低 {n} 文字）。"
+  ],
+  "The PIN contains disallowed characters.": [
+   "PINに使用できない文字が含まれています。"
+  ],
+  "The new PIN must be different from the current one.": [
+   "新しいPINは現在のものとは異なる必要があります。"
+  ],
+  "The built-in verification of the key is locked: PIN required.": [
+   "キーの内蔵検証がロックされています：PINが必要です。"
+  ],
+  "Timeout: the key was not touched in time.": [
+   "タイムアウト：制限時間内にキーがタッチされませんでした。"
+  ],
+  "This key is not registered for the account. Try another key.": [
+   "このキーはこのアカウントに登録されていません。別のキーをお試しください。"
+  ],
+  "This key is already registered for the account.": [
+   "このキーはこのアカウントにすでに登録されています。"
+  ],
+  "Too many incorrect PINs: unplug and replug the key, then try again.": [
+   "間違ったPINの入力回数が多すぎます：キーを取り外して再度接続し、やり直してください。"
+  ],
+  "The key PIN is locked: it must be reset (wipe the key).": [
+   "キーのPINがロックされています：リセットする必要があります（キーを初期化してください）。"
+  ],
+  "The key was unplugged during PIN entry.": [
+   "PINの入力中にキーが取り外されました。"
+  ],
+  "This key cannot store the requested credentials.": [
+   "このキーには要求された資格情報を保存できません。"
+  ],
+  "This key does not support the required verification (PIN or fingerprint).": [
+   "このキーは必要な検証（PINまたは指紋）をサポートしていません。"
+  ],
+  "The key memory is full.": [
+   "キーのメモリがいっぱいです。"
+  ],
+  "Access with the key denied.": [
+   "キーによるアクセスが拒否されました。"
+  ],
+  "Security key sign-in failed.": [
+   "セキュリティキーでのサインインに失敗しました。"
+  ],
+  "Security key": [
+   "セキュリティキー"
+  ],
+  "Sign in to {site}": [
+   "{site} にサインイン"
+  ],
+  "Insert the security key into the USB port or bring it close to the reader.": [
+   "USBポートにセキュリティキーを挿入するか、リーダーに近づけてください。"
+  ],
+  "Touch the security key (usually the button or golden disc).": [
+   "セキュリティキーにタッチしてください（通常はボタンまたはゴールドのディスクです）。"
+  ],
+  "Choose the account to use with the key:": [
+   "キーで使用するアカウントを選択してください："
+  ],
+  "Continue": [
+   "再開"
+  ],
+  "No response? If the key is blinking, touch it. If nothing happens, use «Open in browser» in the sign-in window: the system browser handles the key completely.": [
+   "応答がありませんか？キーが点滅している場合はタッチしてください。何も起きない場合は、サインインウインドウの「ブラウザで開く」を使用してください：システムのブラウザがキーを完全に処理します。"
+  ],
+  "If it does not work, use «Open in browser» and sign in there.": [
+   "動作しない場合は、「ブラウザで開く」を使用してそちらでサインインしてください。"
+  ],
+  "Services": [
+   "サービス"
+  ],
+  "Version {version}": [
+   "バージョン {version}"
+  ],
+  "Cloud-sync {version}": [
+   "Cloud-sync {version}"
+  ],
+  "Do you like Cloud-sync? Buy me a 1UP!": [
+   "Cloud-syncはお気に入りですか？1UPを奢ってください！"
+  ],
+  "Support me ☕": [
+   "応援する ☕"
+  ],
+  "Language of the system": [
+   "システムの言語"
+  ],
+  "Get new and corrected translations from GitHub": [
+   "GitHubから新しい修正された翻訳を取得する"
+  ],
+  "Look for them now": [
+   "今すぐ確認する"
+  ],
+  "Add a language": [
+   "言語を追加"
+  ],
+  "New language:": [
+   "新しい言語:"
+  ],
+  "Translated by:": [
+   "翻訳者:"
+  ],
+  "Forget the key": [
+   "キーを忘れる"
+  ],
+  "Get one": [
+   "取得する"
+  ],
+  "Your key:": [
+   "あなたのキー:"
+  ],
+  "Translate and add": [
+   "翻訳して追加"
+  ],
+  "The texts of the app go to the service you choose, with your key: any cost is yours. The language stays on this computer.": [
+   "アプリのテキストは、お使いのキーを使用して選択したサービスに送信されます。費用は自己負担となります。言語はこのコンピューター上に保持されます。"
+  ],
+  "Change the key…": [
+   "キーを変更…"
+  ],
+  "Enter the key…": [
+   "キーを入力…"
+  ],
+  "%1 (texts in English: %2)": [
+   "%1 (英語テキスト: %2)"
+  ],
+  "Complete": [
+   "残りを翻訳"
+  ],
+  "Save to a file…": [
+   "ファイルに保存…"
+  ],
+  "The key is not valid.": [
+   "キーが無効です。"
+  ],
+  "The service is overloaded: try again in a while.": [
+   "サービスが混雑しています。しばらくしてからもう一度お試しください。"
+  ],
+  "The credit is over.": [
+   "クレジットが終了しました。"
+  ],
+  "The key is missing.": [
+   "キーがありません。"
+  ],
+  "The limit of this key is reached: try again later.": [
+   "このキーの制限に達しました。後で再度お試しください。"
+  ],
+  "It did not work: try again, or with another service.": [
+   "機能しませんでした。もう一度試すか、別のサービスを使用してください。"
+  ],
+  "No answer: check the connection.": [
+   "応答がありません。接続を確認してください。"
+  ],
+  "Working…": [
+   "処理中…"
+  ],
+  "Updated: %1": [
+   "更新日: %1"
+  ],
+  "The translations are up to date.": [
+   "翻訳は最新の状態です。"
+  ],
+  "%1 added. Texts still in English: %2.": [
+   "%1 が追加されました。まだ英語のテキスト: %2。"
+  ],
+  "%1 is ready: choose it above.": [
+   "%1 の準備ができました: 上から選択してください。"
+  ],
+  "API key of %1:": [
+   "%1 のAPIキー:"
+  ],
+  "Key saved in the keyring.": [
+   "キーがキーリングに保存されました。"
+  ],
+  "There is no keyring: the key is in a file only you can read.": [
+   "キーリングがありません。キーはあなただけが読み取れるファイルに保存されます。"
+  ],
+  "Where should the language be saved?": [
+   "言語をどこに保存しますか？"
+  ],
+  "Language saved.": [
+   "言語が保存されました。"
+  ],
+  "Upload to cloud…": [
+   "クラウドにアップロード…"
+  ],
+  "Upload to {remote}": [
+   "{remote} にアップロード"
+  ],
+  "menu items installed («Cloud-sync» submenu)": [
+   "インストールされたメニュー項目（「Cloud-sync」サブメニュー）"
+  ],
+  "menu items installed (with the «Cloud-sync:» prefix)": [
+   "インストールされたメニュー項目（「Cloud-sync:」接頭辞付き）"
+  ],
+  "Always keep (toggle)": [
+   "常に保持（切り替え）"
+  ],
+  "Free up space": [
+   "空き領域を増やす"
+  ],
+  "Refresh from cloud": [
+   "クラウドから更新"
+  ],
+  "Show status": [
+   "状態を表示"
+  ],
+  "Upload and open in Office Web": [
+   "Office Web でアップロードして開く"
+  ],
+  "{path}: invalid COSMIC Files actions": [
+   "{path}：無効なCOSMIC Filesのアクション"
+  ],
+  "Always keep on this device (toggle)": [
+   "常にこのデバイスに保持する（切り替え）"
+  ],
+  "menu items installed («Cloud-sync» submenu, only inside cloud folders)": [
+   "インストールされたメニュー項目（「Cloud-sync」サブメニュー、クラウドフォルダ内のみ）"
+  ],
+  "Always keep on this device": [
+   "常にこのデバイスに保持する"
+  ],
+  "Cloud-sync": [
+   "Cloud-sync"
+  ],
+  "menu items installed (appear only inside cloud folders)": [
+   "インストールされたメニュー項目（クラウドフォルダ内のみ表示されます）"
+  ],
+  "menu items installed («Cloud-sync» submenu, only inside cloud folders; reopen PCManFM-Qt to see them)": [
+   "インストールされたメニュー項目（「Cloud-sync」サブメニュー、クラウドフォルダ内のみ。表示するにはPCManFM-Qtを再起動してください）"
+  ],
+  "{path} is not readable ({error}): fix or move it and try again": [
+   "{path} を読み込めません ({error}): 修正または移動して、もう一度やり直してください"
+  ],
+  "{path} is not a Thunar actions file": [
+   "{path} は Thunar アクションファイルではありません"
+  ],
+  "{places}: removed {path}": [
+   "{places}: {path} を削除しました"
+  ],
+  "{places}: added {path}": [
+   "{places}: {path} を追加しました"
+  ],
+  "{file}: invalid COSMIC favorites": [
+   "{file}: COSMIC のお気に入りが無効です"
+  ],
+  "{path}: invalid KDE places file": [
+   "{path}: 無効な KDE の場所ファイルです"
+  ],
+  "rclone failed": [
+   "rclone が失敗しました"
+  ],
+  "Folder ID not available": [
+   "フォルダ ID が利用できません"
+  ],
+  "file not found on Google Drive": [
+   "Google Drive にファイルが見つかりません"
+  ],
+  "missing drive_id for {remote}": [
+   "{remote} の drive_id がありません"
+  ],
+  "token expired: rclone has not renewed it yet": [
+   "トークンの有効期限が切れています: rclone はまだ更新していません"
+  ],
+  "Graph unreachable: {exc}": [
+   "Graph に接続できません: {exc}"
+  ],
+  "webUrl not available for this item": [
+   "このアイテムの webUrl は利用できません"
+  ],
+  "OneDrive delta to be reinitialized for %s": [
+   "%s の OneDrive デルタを再初期化する必要があります"
+  ],
+  "folder %s cannot be resolved: %s": [
+   "フォルダ %s を解決できません: %s"
+  ],
+  "remote {remote!r} not found in rclone.conf": [
+   "リモート {remote!r} が rclone.conf に見つかりません"
+  ],
+  "missing token for {remote!r}": [
+   "{remote!r} のトークンがありません"
+  ]
+ }
+}

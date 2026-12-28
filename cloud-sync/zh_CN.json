@@ -1,0 +1,3234 @@
+{
+ "language": "zh_CN",
+ "revision": 8,
+ "texts": {
+  "Login page: {url}": [
+   "登录页面：{url}"
+  ],
+  "The browser is opening: sign in to {label} and then return here.": [
+   "正在打开浏览器：登录 {label}，然后回到此处。"
+  ],
+  "Sign-in to {label}": [
+   "登录到 {label}"
+  ],
+  "If the browser did not open, visit: {url}": [
+   "如果浏览器未自动打开，请访问：{url}"
+  ],
+  "Login cancelled": [
+   "已取消登录"
+  ],
+  "Files are in ~/Cloud/{name}": [
+   "文件位于 ~/Cloud/{name}"
+  ],
+  "Mount it with: cloud-sync mount {name}": [
+   "使用以下命令挂载：cloud-sync mount {name}"
+  ],
+  "{label} connected as «{name}»": [
+   "{label} 已连接，账户为“{name}”"
+  ],
+  "The embedded browser requires PyQt6 with QtWebEngine": [
+   "内嵌浏览器需要安装带有 QtWebEngine 的 PyQt6"
+  ],
+  "{label} email: ": [
+   "{label} 电子邮件："
+  ],
+  "Password: ": [
+   "密码："
+  ],
+  "2FA code (Press Enter if not active): ": [
+   "两步验证码（如未启用直接按回车）："
+  ],
+  "Specify the email with --user": [
+   "请使用 --user 指定电子邮件"
+  ],
+  "Agent active and started at login": [
+   "后台服务已激活并在登录时启动"
+  ],
+  "Agent stopped. Without the agent, kept files are not updated and cache limits are not applied.": [
+   "后台服务已停止。没有后台服务时，常驻文件将无法更新，缓存限制也将失效。"
+  ],
+  "Agent active": [
+   "后台服务运行中"
+  ],
+  "Agent inactive (cloud-sync agent enable)": [
+   "后台服务未运行（可执行 cloud-sync agent enable）"
+  ],
+  "Unsupported file managers (currently): {names}": [
+   "暂不支持的文件管理器：{names}"
+  ],
+  "No supported file managers found (currently: Dolphin and Thunar)": [
+   "未找到受支持的文件管理器（当前支持：Dolphin 和 Thunar）"
+  ],
+  "With the package, file manager entries are installed system-wide (/usr/share): they can only be removed by uninstalling the package.": [
+   "通过软件包安装时，文件管理器菜单项将安装到全系统（/usr/share）：只能通过卸载软件包来移除。"
+  ],
+  "{label}: menu entries removed": [
+   "{label}：菜单项已移除"
+  ],
+  "adds an account (browser login; Mega: email and password)": [
+   "添加账户（通过浏览器登录；Mega 使用邮箱和密码）"
+  ],
+  "cloud type": [
+   "云盘类型"
+  ],
+  "remote name (default: OneDrive, GoogleDrive, Dropbox…)": [
+   "远程名称（默认：OneDrive、GoogleDrive、Dropbox…）"
+  ],
+  "Mega: account email (password and 2FA code are requested separately or read from stdin, one per line)": [
+   "Mega：账户邮箱（密码和两步验证码将单独请求或从标准输入读取，每行一个）"
+  ],
+  "do not mount the new account immediately": [
+   "不要立即挂载新账户"
+  ],
+  "Google Drive: try rclone's shared client_id (deprecated)": [
+   "Google Drive：尝试使用 rclone 的共享 client_id（已弃用）"
+  ],
+  "show result as a desktop notification": [
+   "以桌面通知形式显示结果"
+  ],
+  "do not open the system browser: print the login page (used by the app window)": [
+   "不打开系统浏览器：仅打印登录页面（供应用窗口使用）"
+  ],
+  "background agent (kept files, cache limits)": [
+   "后台服务（常驻文件、缓存限制）"
+  ],
+  "action": [
+   "操作"
+  ],
+  "start the agent and enable it at login": [
+   "启动后台服务并在登录时自动启动"
+  ],
+  "stop the agent": [
+   "停止后台服务"
+  ],
+  "show whether the agent is active": [
+   "显示后台服务是否处于活动状态"
+  ],
+  "file manager menu entries": [
+   "文件管理器菜单项"
+  ],
+  "file manager (default: detected ones)": [
+   "文件管理器（默认：自动检测）"
+  ],
+  "No changes since the last backup": [
+   "自上次备份以来无更改"
+  ],
+  "Backup saved to {path}": [
+   "备份已保存至 {path}"
+  ],
+  "Folder: {folder}": [
+   "文件夹：{folder}"
+  ],
+  "Automatic backup: {state}": [
+   "自动备份：{state}"
+  ],
+  "no": [
+   "否"
+  ],
+  "yes": [
+   "是"
+  ],
+  "Backup password: {state}": [
+   "备份密码：{state}"
+  ],
+  "not set": [
+   "未设置"
+  ],
+  "Last backup: {when}": [
+   "上次备份：{when}"
+  ],
+  "Last error: {text}": [
+   "最后错误：{text}"
+  ],
+  "Password saved ({where})": [
+   "密码已保存（{where}）"
+  ],
+  "automatic encrypted backup of settings to the cloud": [
+   "自动将设置加密备份到云端"
+  ],
+  "save a backup to the cloud now": [
+   "立即保存备份到云端"
+  ],
+  "cloud folder, e.g. MyDrive:Backup (default: the configured one)": [
+   "云端文件夹，例如 MyDrive:Backup（默认：已配置的文件夹）"
+  ],
+  "upload even if nothing has changed": [
+   "即使没有更改也进行上传"
+  ],
+  "automatic backup status": [
+   "自动备份状态"
+  ],
+  "set the backup password (read from stdin) or remove it": [
+   "设置备份密码（从标准输入读取）或将其移除"
+  ],
+  "forget the saved password": [
+   "忘记已保存的密码"
+  ],
+  "Sidebar not updated: {error}": [
+   "侧边栏未更新：{error}"
+  ],
+  "File: {path}": [
+   "文件：{path}"
+  ],
+  "(no custom value)": [
+   "（无自定义值）"
+  ],
+  "Global settings (without --remote):": [
+   "全局设置（不含 --remote）："
+  ],
+  "Settings per remote (with --remote, or default for all):": [
+   "每个远程的设置（使用 --remote，或全部的默认设置）："
+  ],
+  "all remotes": [
+   "所有远程"
+  ],
+  "{key} = {value} ({scope})": [
+   "{key} = {value} ({scope})"
+  ],
+  "Limit applied immediately to mounted accounts": [
+   "限制已立即应用于已挂载的账户"
+  ],
+  "Changes take effect from the next mount (cloud-sync unmount and then mount)": [
+   "更改将在下次挂载时生效（先执行 cloud-sync unmount，再执行 mount）"
+  ],
+  "{key} reset to default value": [
+   "{key} 已重置为默认值"
+  ],
+  "File password: ": [
+   "文件密码："
+  ],
+  "Repeat password: ": [
+   "重复密码："
+  ],
+  "The two passwords do not match": [
+   "两次输入的密码不一致"
+  ],
+  "The backup password is not set": [
+   "未设置备份密码"
+  ],
+  "Exported {count} accounts and settings to {path}": [
+   "已将 {count} 个账户和设置导出至 {path}"
+  ],
+  "Warning: {text}": [
+   "警告：{text}"
+  ],
+  "The file contains account logins: keep it secure and do not forget the password.": [
+   "此文件包含账户登录信息：请妥善保管，切勿忘记密码。"
+  ],
+  "rclone missing or too old: run cloud-sync rclone install": [
+   "rclone 缺失或版本过旧：请运行 cloud-sync rclone install"
+  ],
+  "Imported accounts: {names}": [
+   "导入的账户：{names}"
+  ],
+  "none": [
+   "无"
+  ],
+  "Already present, left as they were: {names}": [
+   "已存在，保持不变：{names}"
+  ],
+  "{name}: password required, to have a separate session on this PC:\n  cloud-sync login {type} --name {name} --user {user}": [
+   "{name}：需要密码以便在此 PC 上拥有独立的会话：\n  cloud-sync login {type} --name {name} --user {user}"
+  ],
+  "«Always available» files: {count}, will be downloaded by the agent": [
+   "“始终在此设备上保留”的文件：{count} 个，将由后台服务下载"
+  ],
+  "{name}: mounting failed, try cloud-sync mount {name}": [
+   "{name}：挂载失败，请尝试 cloud-sync mount {name}"
+  ],
+  "show or modify settings": [
+   "显示或修改设置"
+  ],
+  "show settings and allowed values": [
+   "显示设置和允许的值"
+  ],
+  "set a value": [
+   "设置一个值"
+  ],
+  "only for this remote": [
+   "仅针对此远程"
+  ],
+  "restore the default value": [
+   "恢复默认值"
+  ],
+  "export accounts and settings to a password-encrypted file": [
+   "将账户和设置导出到密码加密的文件中"
+  ],
+  "encrypt with the backup password": [
+   "使用备份密码加密"
+  ],
+  "import accounts and settings from an exported file": [
+   "从导出的文件中导入账户和设置"
+  ],
+  "also import «always available» files (download them)": [
+   "同时导入“始终在此设备上保留”的文件（并下载它们）"
+  ],
+  "do not mount imported accounts immediately": [
+   "不要立即挂载导入的账户"
+  ],
+  "Specify the file: cloud-sync conflicts [file] --keep …": [
+   "指定文件：cloud-sync conflicts [file] --keep …"
+  ],
+  "Done: «{name}»": [
+   "完成：“{name}”"
+  ],
+  "The discarded version stays for {days} days in {path}": [
+   "放弃的版本将在 {path} 中保留 {days} 天"
+  ],
+  "The two versions are identical": [
+   "两个版本完全相同"
+  ],
+  "They are images: open them to compare": [
+   "它们是图片：打开它们以进行比较"
+  ],
+  "Open it to compare them": [
+   "打开它们以进行比较"
+  ],
+  "No conflicts to resolve": [
+   "没有需要解决的冲突"
+  ],
+  "this PC: {mine}  ·  other device: {other}": [
+   "此 PC：{mine}  ·  其他设备：{other}"
+  ],
+  "files changed on two devices: list, differences, which one to keep": [
+   "在两个设备上都发生更改的文件：列表、差异、保留哪一个"
+  ],
+  "show how the two versions differ": [
+   "显示两个版本的不同之处"
+  ],
+  "mine: this PC; other: the other device; both: keep both": [
+   "mine：此 PC；other：其他设备；both：两者都保留"
+  ],
+  "until resumed": [
+   "直到恢复"
+  ],
+  "until {time}": [
+   "直到 {time}"
+  ],
+  "Sync paused {when}": [
+   "同步已于 {when} 暂停"
+  ],
+  "Synchronization resumed": [
+   "同步已恢复"
+  ],
+  "Synchronization started": [
+   "同步已开始"
+  ],
+  "journalctl not found": [
+   "未找到 journalctl"
+  ],
+  "Remote not configured in rclone: {name}": [
+   "rclone 中未配置该远程：{name}"
+  ],
+  "Account «{name}» removed": [
+   "账户“{name}”已移除"
+  ],
+  "The files on the cloud were not touched.": [
+   "云端的文件未被修改。"
+  ],
+  "«{old}» is now named «{new}»": [
+   "“{old}”现已重命名为“{new}”"
+  ],
+  "Icon for «{name}» updated": [
+   "“{name}”的图标已更新"
+  ],
+  "Install PyQt6 with: {command}": [
+   "使用以下命令安装 PyQt6：{command}"
+  ],
+  "The GUI requires PyQt6 ({error}).": [
+   "图形界面需要 PyQt6（{error}）。"
+  ],
+  "The tray starts at login": [
+   "系统托盘随登录启动"
+  ],
+  "Tray does not start at login": [
+   "系统托盘不随登录启动"
+  ],
+  "Automatic tray startup disabled": [
+   "已禁用系统托盘自动启动"
+  ],
+  "The tray will start at login": [
+   "系统托盘将在登录时启动"
+  ],
+  "rclone remote names": [
+   "rclone 远程名称"
+  ],
+  "all mounted remotes": [
+   "所有已挂载的远程"
+  ],
+  "pauses synchronization": [
+   "暂停同步"
+  ],
+  "duration, e.g. 2h, 8h, 24h (default: until you resume)": [
+   "持续时间，例如 2h、8h、24h（默认：直到手动恢复）"
+  ],
+  "resumes synchronization": [
+   "恢复同步"
+  ],
+  "upload changes immediately and check the cloud": [
+   "立即上传更改并检查云端"
+  ],
+  "operation history": [
+   "操作历史记录"
+  ],
+  "removes an entry from the history, along with its repetitions (repeatable)": [
+   "从历史记录中移除一个条目及其重复项（可重复）"
+  ],
+  "clear the history (does not touch files)": [
+   "清空历史记录（不触碰文件）"
+  ],
+  "continuous status in JSON, one line per update": [
+   "以 JSON 格式输出持续状态，每次更新一行"
+  ],
+  "seconds between checks": [
+   "检查之间的秒数"
+  ],
+  "agent and mount logs (journal)": [
+   "后台服务与挂载日志（journal）"
+  ],
+  "only the mount for this remote": [
+   "仅此云盘的挂载"
+  ],
+  "removes an account (files on the cloud remain)": [
+   "移除账户（云端文件保留）"
+  ],
+  "even if there are changes not uploaded yet (they will be lost)": [
+   "即使有尚未上传的更改（这些更改将会丢失）"
+  ],
+  "renames an account (rclone, cache, settings, and pin)": [
+   "重命名账户（rclone、缓存、设置和 pin）"
+  ],
+  "current_name": [
+   "current_name"
+  ],
+  "new_name": [
+   "new_name"
+  ],
+  "custom account icon (app only)": [
+   "自定义账户图标（仅限应用内）"
+  ],
+  "image": [
+   "图像"
+  ],
+  "png, svg, jpg, ico, or webp": [
+   "png、svg、jpg、ico 或 webp"
+  ],
+  "restore default icon": [
+   "恢复默认图标"
+  ],
+  "opens the cloud website": [
+   "打开云盘网站"
+  ],
+  "opens the Cloud-sync window": [
+   "打开 Cloud-sync 窗口"
+  ],
+  "starts the tray icon": [
+   "启动托盘图标"
+  ],
+  "starts the tray at login (on/off/status)": [
+   "starts the tray at login (on/off/status)"
+  ],
+  "Online-only": [
+   "仅在线"
+  ],
+  "Partially on this device": [
+   "在此设备上部分可用"
+  ],
+  "Available on this device": [
+   "在此设备上可用"
+  ],
+  "Pending changes": [
+   "挂起更改"
+  ],
+  "Always available on this device": [
+   "始终在此设备上可用"
+  ],
+  "Download starts immediately.": [
+   "立即开始下载。"
+  ],
+  "The agent is not running: start it with «cloud-sync agent enable».": [
+   "后台服务未运行：请使用 «cloud-sync agent enable» 启动它。"
+  ],
+  "Always keep on this device: {names}": [
+   "始终在此设备上保留：{names}"
+  ],
+  "No longer kept locally: {names}": [
+   "不再在本地保留：{names}"
+  ],
+  "The local copy remains until space is needed.": [
+   "本地副本将保留，直到需要空间为止。"
+  ],
+  "No changes": [
+   "无更改"
+  ],
+  "No items kept locally": [
+   "没有在本地保留的项目"
+  ],
+  "error: {error}": [
+   "错误：{error}"
+  ],
+  "pending": [
+   "等待中"
+  ],
+  "synced": [
+   "已同步"
+  ],
+  "file": [
+   "文件"
+  ],
+  "folder": [
+   "文件夹"
+  ],
+  "{count} file skipped because it is open or has changes to upload": [
+   "跳过 {count} 个文件，因为它们处于打开状态或有待上传的更改"
+  ],
+  "Space freed: {size}": [
+   "已释放空间：{size}"
+  ],
+  "{names} stays available online.": [
+   "{names} 保持在线可用。"
+  ],
+  "Folder updated from the cloud": [
+   "已从云端更新文件夹"
+  ],
+  "Press F5 in Dolphin to see the changes.": [
+   "在 Dolphin 中按 F5 以查看更改。"
+  ],
+  "{label} (folder «{dir}»)": [
+   "{label}（文件夹 «{dir}»）"
+  ],
+  "{size} local": [
+   "本地 {size}"
+  ],
+  "Available on this device: {names}": [
+   "在此设备上可用：{names}"
+  ],
+  "Can be removed automatically if space is needed.": [
+   "如果需要空间，可以自动移除。"
+  ],
+  "«Always keep on this device»": [
+   "«始终在此设备上保留»"
+  ],
+  "path": [
+   "路径"
+  ],
+  "toggle: keep or release": [
+   "切换：保留或释放"
+  ],
+  "release (cache is kept)": [
+   "释放（保留缓存）"
+  ],
+  "removes «Always keep» without deleting the cache": [
+   "移除 «始终保留» 但不删除缓存"
+  ],
+  "list items kept locally": [
+   "列出本地保留的项目"
+  ],
+  "«Free up space»: removes the local copy": [
+   "«释放空间»：移除本地副本"
+  ],
+  "rereads a folder from the cloud": [
+   "从云端重新读取文件夹"
+  ],
+  "lists a cloud folder with the status of each item": [
+   "列出云端文件夹及每个项目的状态"
+  ],
+  "download now, without «Always keep»": [
+   "立即下载，不设 «始终保留»"
+  ],
+  "status of cloud files and folders": [
+   "云端文件和文件夹的状态"
+  ],
+  "JSON output format": [
+   "JSON 输出格式"
+  ],
+  "On-demand files for all rclone remotes.": [
+   "适用于所有 rclone 云盘的按需加载文件。"
+  ],
+  "command": [
+   "命令"
+  ],
+  "Specify one or more remotes, or use --all": [
+   "指定一个或多个云盘，或使用 --all"
+  ],
+  "Remotes not configured in rclone: {names}": [
+   "未在 rclone 中配置的云盘：{names}"
+  ],
+  "mounted": [
+   "已挂载"
+  ],
+  "starting": [
+   "正在启动"
+  ],
+  "error": [
+   "错误"
+  ],
+  "not mounted": [
+   "未挂载"
+  ],
+  "polling {poll} · cache max {size} · autostart: {auto}": [
+   "轮询 {poll} · 缓存上限 {size} · 自动启动：{auto}"
+  ],
+  "in the cloud: {space}": [
+   "云端：{space}"
+  ],
+  "excluded from --all commands": [
+   "从 --all 命令中排除"
+  ],
+  "in cache {size} ({files} files) · uploads: {active} active, {queued} queued": [
+   "缓存中 {size}（{files} 个文件）· 上传：{active} 个进行中，{queued} 个排队中"
+  ],
+  "No remote configured in rclone. Configure one with: rclone config": [
+   "rclone 中未配置云盘。请使用以下命令配置一个：rclone config"
+  ],
+  "{name}: already mounted": [
+   "{name}：已挂载"
+  ],
+  "{name}: mounted at {path}": [
+   "{name}：已挂载到 {path}"
+  ],
+  "{name}: mount failed": [
+   "{name}：挂载失败"
+  ],
+  "{name}: not mounted": [
+   "{name}：未挂载"
+  ],
+  "{name}: unmounted": [
+   "{name}：已卸载"
+  ],
+  "{count} pending uploads will resume at the next mount": [
+   "{count} 个挂起上传将在下次挂载时恢复"
+  ],
+  "{name}: stop failed: {error}": [
+   "{name}：停止失败：{error}"
+  ],
+  "{name}: will be mounted automatically at login": [
+   "{name}：将在登录时自动挂载"
+  ],
+  "{name}: autostart disabled": [
+   "{name}：自动启动已禁用"
+  ],
+  "cloud-sync: {error}": [
+   "cloud-sync：{error}"
+  ],
+  "cloud-sync: the trash folder {name} already exists in the cloud: empty it and delete it from the browser to prevent it from filling up": [
+   "cloud-sync：云端已存在回收站文件夹 {name}：请清空并从浏览器中将其删除，以免其占满空间"
+  ],
+  "all enabled remotes": [
+   "所有启用的云盘"
+  ],
+  "list rclone remotes and their settings": [
+   "列出 rclone 云盘及其设置"
+  ],
+  "status of mounts, cache, and uploads": [
+   "挂载、缓存和上传的状态"
+  ],
+  "limit to specified remotes": [
+   "限制为指定的云盘"
+  ],
+  "mount remotes (systemd service)": [
+   "挂载云盘（systemd 服务）"
+  ],
+  "unmount remotes": [
+   "卸载云盘"
+  ],
+  "enable or disable mount at login": [
+   "启用或禁用登录时挂载"
+  ],
+  "on or off": [
+   "开启或关闭"
+  ],
+  "Colored": [
+   "彩色"
+  ],
+  "White (for dark panels)": [
+   "白色（用于深色面板）"
+  ],
+  "Is 80% full": [
+   "已满 80%"
+  ],
+  "Is 90% full": [
+   "已满 90%"
+  ],
+  "Is 95% full": [
+   "已满 95%"
+  ],
+  "Never": [
+   "从不"
+  ],
+  "Language": [
+   "语言"
+  ],
+  "Start Cloud-sync in the tray on login": [
+   "登录时在托盘中启动 Cloud-sync"
+  ],
+  "When closing the window, Cloud-sync remains in the tray": [
+   "关闭窗口时，Cloud-sync 留在托盘中"
+  ],
+  "Check for updates on Cloud-sync startup": [
+   "启动 Cloud-sync 时检查更新"
+  ],
+  "Show cloud folder in file manager sidebar": [
+   "在文件管理器侧边栏中显示云盘文件夹"
+  ],
+  "File previews with cloud thumbnails (OneDrive)": [
+   "带云端缩略图的文件预览（OneDrive）"
+  ],
+  "Suggest archiving folders with many small files": [
+   "建议归档包含大量小文件的文件夹"
+  ],
+  "Show pauses and resumptions in panel history": [
+   "在面板历史记录中显示暂停和恢复"
+  ],
+  "Warn when a cloud account": [
+   "当云端账户...时发出警告"
+  ],
+  "Tray icons": [
+   "托盘图标"
+  ],
+  "Unknown option: {name}": [
+   "未知选项：{name}"
+  ],
+  "Invalid boolean value: {value} (use true or false)": [
+   "无效的布尔值：{value}（请使用 true 或 false）"
+  ],
+  "simple settings in JSON, for Eraser Launcher": [
+   "JSON 格式的简单设置，用于 Eraser Launcher"
+  ],
+  "key=value": [
+   "键=值"
+  ],
+  "Cloud-sync: operation failed": [
+   "Cloud-sync：操作失败"
+  ],
+  "rclone not found": [
+   "未找到 rclone"
+  ],
+  "installed by Cloud-sync": [
+   "由 Cloud-sync 安装"
+  ],
+  "system": [
+   "系统"
+  ],
+  "rclone {version} — {path} ({origin})": [
+   "rclone {version} — {path} ({origin})"
+  ],
+  "Version too old: at least {minimum} is required": [
+   "版本过旧：至少需要 {minimum}"
+  ],
+  "Invalid version: {version}": [
+   "无效的版本：{version}"
+  ],
+  "The minimum supported version is {minimum}": [
+   "支持的最低版本为 {minimum}"
+  ],
+  "Downloading rclone": [
+   "正在下载 rclone"
+  ],
+  "rclone {version} is already installed: {path}": [
+   "rclone {version} 已安装：{path}"
+  ],
+  "rclone {version} installed in {path}": [
+   "rclone {version} 已安装到 {path}"
+  ],
+  "Release signature verified with gpg": [
+   "已使用 gpg 验证发布签名"
+  ],
+  "Warning: gpg not available, only SHA256 hash verified": [
+   "警告：gpg 不可用，仅验证了 SHA256 哈希"
+  ],
+  "with your distribution package manager": [
+   "使用你的发行版包管理器"
+  ],
+  "  {label}: install it manually ({where})": [
+   "  {label}：请手动安装（{where}）"
+  ],
+  "All necessary dependencies are present.": [
+   "所有必要的依赖项都已存在。"
+  ],
+  "To install: {packages}": [
+   "要安装：{packages}"
+  ],
+  "To install them: cloud-sync deps --install": [
+   "要安装它们：cloud-sync deps --install"
+  ],
+  "No terminal to ask for confirmation: run the commands above, or use --yes.": [
+   "没有用于请求确认的终端：请运行上面的命令，或者使用 --yes。"
+  ],
+  "Install them now? Administrator password (sudo) is required. [Y/n] ": [
+   "现在安装它们吗？需要管理员密码 (sudo)。[Y/n] "
+  ],
+  "No packages installed. Cloud-sync will work without the parts that require them.": [
+   "未安装任何软件包。Cloud-sync 将在没有需要它们的组件的情况下运行。"
+  ],
+  "Package installation failed (code {code})": [
+   "软件包安装失败（代码 {code}）"
+  ],
+  "AppIndicator extension enabled: log out and back in to your session to see the tray icon.": [
+   "已启用 AppIndicator 扩展：请注销并重新登录会话以查看托盘图标。"
+  ],
+  "Dependencies installed.": [
+   "依赖项已安装。"
+  ],
+  "Cloud-sync is already installed as a package: use that (command cloud-sync install) or remove the package before installing from the repository.": [
+   "Cloud-sync 已经作为软件包安装：请使用它（命令 cloud-sync install），或者在从仓库安装之前移除该软件包。"
+  ],
+  "Command installed: {path}": [
+   "已安装命令：{path}"
+  ],
+  "systemd services installed, agent started": [
+   "systemd 服务已安装，代理已启动"
+  ],
+  "Agent enabled for this user": [
+   "已为此用户启用代理"
+  ],
+  "Final check with: cloud-sync doctor": [
+   "通过以下方式进行最终检查：cloud-sync doctor"
+  ],
+  "--prefix must be an absolute path": [
+   "--prefix 必须是绝对路径"
+  ],
+  "There are changes not yet uploaded to the cloud: with --purge they would be lost.\nWait for them to finish (cloud-sync status) or use --force.\n{files}": [
+   "还有更改尚未上传到云端：使用 --purge 会丢失这些更改。\n请等待它们完成 (cloud-sync status) 或使用 --force。\n{files}"
+  ],
+  "Side panel: {error}": [
+   "侧边面板：{error}"
+  ],
+  "Removed: {path}": [
+   "已移除：{path}"
+  ],
+  "Nothing to remove": [
+   "无需移除"
+  ],
+  "Settings and cache NOT deleted: there are changes to upload. Remount the cloud to upload them, then repeat --purge.": [
+   "设置和缓存未被删除：还有更改需要上传。请重新挂载云盘以进行上传，然后重复 --purge。"
+  ],
+  "Program files are removed by the package manager (e.g. pacman -R cloud-sync, apt remove cloud-sync).": [
+   "程序文件由软件包管理器移除（例如 pacman -R cloud-sync, apt remove cloud-sync）。"
+  ],
+  "Cloud-sync {latest} available (installed: {installed}).": [
+   "Cloud-sync {latest} 可用（已安装：{installed}）。"
+  ],
+  "To install it: cloud-sync update": [
+   "要进行安装：cloud-sync update"
+  ],
+  "Installed from source: update with git pull and ./install.sh.": [
+   "从源码安装：请使用 git pull 和 ./install.sh 更新。"
+  ],
+  "Cloud-sync is up to date ({installed}).": [
+   "Cloud-sync 已是最新版本（{installed}）。"
+  ],
+  "Install Cloud-sync {latest} (currently {installed})? Administrator password is required. [Y/n] ": [
+   "是否安装 Cloud-sync {latest}（当前为 {installed}）？需要管理员密码。[Y/n] "
+  ],
+  "No updates installed.": [
+   "未安装更新。"
+  ],
+  "Updated to Cloud-sync {latest}. Restart the tray with «cloud-sync tray».": [
+   "已更新至 Cloud-sync {latest}。请使用 «cloud-sync tray» 重启托盘。"
+  ],
+  "checks the environment and suggests what to fix": [
+   "检查环境并建议修复方案"
+  ],
+  "system dependencies needed here (and install them)": [
+   "此处需要的系统依赖项（并安装它们）"
+  ],
+  "install missing ones (with sudo)": [
+   "安装缺失的依赖项（使用 sudo）"
+  ],
+  "without asking for confirmation": [
+   "无需请求确认"
+  ],
+  "installs command, services and, if needed, rclone": [
+   "安装命令、服务以及（如果需要）rclone"
+  ],
+  "do not check or install rclone": [
+   "不检查或安装 rclone"
+  ],
+  "for packages: writes system files under --destdir without activating anything": [
+   "对于软件包：将系统文件写入 --destdir 下而不激活任何内容"
+  ],
+  "with --system: root directory to write to (e.g. $pkgdir)": [
+   "配合 --system 使用：写入的目标根目录（例如 $pkgdir）"
+  ],
+  "with --system: prefix (default /usr)": [
+   "配合 --system 使用：前缀（默认 /usr）"
+  ],
+  "stops mounts and removes installed items (rclone.conf and cloud intact)": [
+   "停止挂载并移除已安装的项目（rclone.conf 和云端数据保持完整）"
+  ],
+  "also removes settings, state, cache and rclone downloaded by Cloud-sync": [
+   "同时移除设置、状态、缓存以及由 Cloud-sync 下载的 rclone"
+  ],
+  "with --purge: even if there are changes to upload": [
+   "配合 --purge 使用：即使有待上传的更改"
+  ],
+  "rclone binary management": [
+   "rclone 二进制文件管理"
+  ],
+  "shows which rclone is being used": [
+   "显示正在使用的 rclone"
+  ],
+  "downloads and installs rclone in ~/.local/bin": [
+   "下载并在 ~/.local/bin 中安装 rclone"
+  ],
+  "version to install (default: the latest)": [
+   "要安装的版本（默认：最新版本）"
+  ],
+  "install even if a suitable rclone already exists": [
+   "即使已存在合适的 rclone 也进行安装"
+  ],
+  "shows the Cloud-sync version": [
+   "显示 Cloud-sync 版本"
+  ],
+  "checks and installs the latest Cloud-sync version (from GitHub)": [
+   "检查并安装最新的 Cloud-sync 版本（来自 GitHub）"
+  ],
+  "check only, without installing": [
+   "仅检查，不安装"
+  ],
+  "install without asking for confirmation": [
+   "直接安装而不请求确认"
+  ],
+  "asks for password with the system window (pkexec) instead of the terminal": [
+   "使用系统窗口 (pkexec) 而不是终端来请求密码"
+  ],
+  "Cloud previews require PyQt6 (cloud-sync deps --install)": [
+   "云端预览需要 PyQt6 (cloud-sync deps --install)"
+  ],
+  "Folders: {folders} · new previews: {written} · already ready: {current} · missing on server: {missing}": [
+   "文件夹：{folders} · 新预览：{written} · 已就绪：{current} · 服务器上缺失：{missing}"
+  ],
+  "prepare previews for the file manager using cloud thumbnails (OneDrive)": [
+   "使用云端缩略图为文件管理器准备预览（OneDrive）"
+  ],
+  "include subfolders": [
+   "包含子文件夹"
+  ],
+  "no output if everything is successful": [
+   "如果一切成功则无输出"
+  ],
+  "running": [
+   "正在运行"
+  ],
+  "verifying": [
+   "正在验证"
+  ],
+  "paused": [
+   "已暂停"
+  ],
+  "completed": [
+   "已完成"
+  ],
+  "to be completed": [
+   "待完成"
+  ],
+  "cancelled": [
+   "已取消"
+  ],
+  "resolved": [
+   "已解决"
+  ],
+  "The selection window requires PyQt6: specify the destination with --to": [
+   "选择窗口需要 PyQt6：请使用 --to 指定目标"
+  ],
+  "{files} small files (average {average}): one by one it would take about {slow}, as a single archive about {fast}. Use --archive.": [
+   "{files} 个小文件（平均 {average}）：逐个上传大约需要 {slow}，作为一个整体压缩包大约需要 {fast}。请使用 --archive。"
+  ],
+  "Specify where to upload with --to CLOUD[:FOLDER], or use --choose": [
+   "使用 --to CLOUD[:FOLDER] 指定上传位置，或者使用 --choose"
+  ],
+  "{remote}:{dest}\n{files} files ({size}) in sources, {new} to upload": [
+   "{remote}:{dest}\n源中有 {files} 个文件（大小 {size}），{new} 个待上传"
+  ],
+  "Creating archive…": [
+   "正在创建压缩包…"
+  ],
+  "Upload started in {remote}": [
+   "已在 {remote} 中开始上传"
+  ],
+  "{files} files ({size}) → {dest}\nContinues even if you close the app. Status: cloud-sync uploads": [
+   "{files} 个文件 ({size}) → {dest}\n关闭应用后将继续上传。状态：cloud-sync uploads"
+  ],
+  "Upload {id} not found or still in progress": [
+   "未找到上传 {id} 或仍在进行中"
+  ],
+  "No problems recorded": [
+   "未记录到问题"
+  ],
+  "No uploads": [
+   "没有上传"
+  ],
+  "{count} file to check: cloud-sync uploads --problems {id}": [
+   "有 {count} 个文件需要检查：cloud-sync uploads --problems {id}"
+  ],
+  "Archive extracted": [
+   "压缩包已解压"
+  ],
+  "upload files and folders directly to the cloud, bypassing the cache": [
+   "直接将文件和文件夹上传到云端，绕过缓存"
+  ],
+  "local files or folders": [
+   "本地文件或文件夹"
+  ],
+  "CLOUD[:FOLDER]": [
+   "CLOUD[:FOLDER]"
+  ],
+  "destination; without «:FOLDER», the cloud upload_folder is used (default: root)": [
+   "目标；如果不指定 «:FOLDER»，则使用云端的 upload_folder（默认：根目录）"
+  ],
+  "open a window to select cloud and folder": [
+   "打开窗口以选择云端和文件夹"
+  ],
+  "show how many files would be uploaded without uploading": [
+   "显示将上传多少文件而不实际上传"
+  ],
+  "compress each folder into a single archive before uploading: much faster if it contains many small files": [
+   "在上传前将每个文件夹压缩为单个压缩包：如果包含许多小文件，速度会快得多"
+  ],
+  "check locally if archiving is beneficial, without uploading or touching the cloud": [
+   "在本地检查归档是否有益，而不上传或触碰云端"
+  ],
+  "download and extract an archive uploaded with --archive": [
+   "下载并解压使用 --archive 上传的压缩包"
+  ],
+  "CLOUD:PATH": [
+   "CLOUD:PATH"
+  ],
+  "archive on the cloud, e.g. OneDrive:Backup/icons.tar.zst": [
+   "云端上的压缩包，例如 OneDrive:Backup/icons.tar.zst"
+  ],
+  "FOLDER": [
+   "文件夹"
+  ],
+  "where to extract (default: the current folder)": [
+   "解压位置（默认：当前文件夹）"
+  ],
+  "list and status of direct uploads": [
+   "直接上传的列表和状态"
+  ],
+  "cancel an ongoing upload": [
+   "取消正在进行的上传"
+  ],
+  "pause an upload: status and progress are kept, resume with --resume": [
+   "暂停上传：保留状态和进度，使用 --resume 恢复"
+  ],
+  "resume a paused upload from where it left off": [
+   "从中断处恢复已暂停的上传"
+  ],
+  "restart an upload: already existing files are skipped": [
+   "重新启动上传：跳过已存在的文件"
+  ],
+  "mark a failed or canceled upload as resolved: removes the warning without restarting it": [
+   "将失败或取消的上传标记为已解决：移除警告而不重新启动它"
+  ],
+  "list missing or modified files after verification": [
+   "验证后列出缺失或修改的文件"
+  ],
+  "remove a completed upload from history (does not touch files)": [
+   "从历史记录中移除已完成的上传（不触碰文件）"
+  ],
+  "remove completed ones from the list": [
+   "从列表中移除已完成的上传"
+  ],
+  "how many to show (default 20)": [
+   "显示多少条（默认 20）"
+  ],
+  "Uploaded and opened in Office Web": [
+   "已上传并在 Office Web 中打开"
+  ],
+  "{name} → {dest}": [
+   "{name} → {dest}"
+  ],
+  "Office Web: opens documents in the browser": [
+   "Office Web：在浏览器中打开文档"
+  ],
+  "opens a cloud file in the web editor": [
+   "在网页编辑器中打开云端文件"
+  ],
+  "uploads a local file to the office_upload folder and opens it": [
+   "将本地文件上传到 office_upload 文件夹并打开它"
+  ],
+  "There are changes not yet uploaded to the cloud: removing the account would cause them to be lost.\nWait for them to finish (cloud-sync status) or use --force.\n{files}": [
+   "还有更改尚未上传到云端：移除账户会导致这些更改丢失。\n请等待它们完成 (cloud-sync status) 或使用 --force。\n{files}"
+  ],
+  "Invalid name: «{name}». Use letters, numbers, spaces, and the characters _ - . + @ (cannot start with «-» or space, cannot end with a space).": [
+   "无效的名称：«{name}»。请使用字母、数字、空格以及字符 _ - . + @（不能以 «-» 或空格开头，不能以空格结尾）。"
+  ],
+  "Website not known for remotes of type {type}": [
+   "未知 {type} 类型远程端点的网站"
+  ],
+  "Cannot unmount {path}: close open files and try again": [
+   "无法卸载 {path}：请关闭打开的文件然后重试"
+  ],
+  "unmounted": [
+   "已卸载"
+  ],
+  "rclone config delete failed": [
+   "rclone config delete 失败"
+  ],
+  "removed from rclone": [
+   "已从 rclone 中移除"
+  ],
+  "local cache cleared": [
+   "本地缓存已清除"
+  ],
+  "rclone.conf is encrypted: rename the remote with «rclone config»": [
+   "rclone.conf 已加密：请使用 «rclone config» 重命名远程端点"
+  ],
+  "Section [{name}] not found in rclone.conf": [
+   "在 rclone.conf 中未找到节 [{name}]"
+  ],
+  "A remote named {name} already exists": [
+   "名为 {name} 的远程端点已存在"
+  ],
+  "renamed in rclone": [
+   "已在 rclone 中重命名"
+  ],
+  "settings, PIN, and history updated": [
+   "设置、PIN 码和历史记录已更新"
+  ],
+  "remounted in {path}": [
+   "已重新挂载到 {path}"
+  ],
+  "Invalid image: {path} (formats: png, svg, jpg, ico, webp)": [
+   "无效的图像：{path}（格式：png, svg, jpg, ico, webp）"
+  ],
+  "%s: item %s not found: %s": [
+   "%s：未找到项目 %s：%s"
+  ],
+  "agent started": [
+   "代理已启动"
+  ],
+  "%s: unexpected error": [
+   "%s：意外错误"
+  ],
+  "agent stopped": [
+   "代理已停止"
+  ],
+  "%s: unexpected error, restarting in %d s": [
+   "%s：意外错误，将在 %d 秒后重启"
+  ],
+  "no changes": [
+   "无更改"
+  ],
+  "settings backup: %s": [
+   "设置备份：%s"
+  ],
+  "settings backup failed: %s": [
+   "设置备份失败：%s"
+  ],
+  "settings backup": [
+   "设置备份"
+  ],
+  "invalid config.toml, using previous version: %s": [
+   "无效的 config.toml，正在使用以前的版本：%s"
+  ],
+  "Stays always available": [
+   "始终保持可用"
+  ],
+  "«{old}» is now «{new}» and is still kept": [
+   "«{old}» 现已变为 «{new}» 且仍被保留"
+  ],
+  "%s: kept %s (%d files downloaded)": [
+   "%s：已保留 %s（已下载 %d 个文件）"
+  ],
+  "available on this device": [
+   "在此设备上可用"
+  ],
+  "«{name}» is stored locally": [
+   "«{name}» 已存储在本地"
+  ],
+  "%s: removed %d files no longer present in the cloud from cache": [
+   "%s：已从缓存中移除 %d 个云端已不存在的文件"
+  ],
+  "%s: freed %d files (%d bytes) to respect cache limits": [
+   "%s：已释放 %d 个文件（%d 字节）以遵守缓存限制"
+  ],
+  "Cache for {remote} exceeds the limit": [
+   "{remote} 的缓存超出限制"
+  ],
+  "Kept files take up more than {limit}. Increase cache_max_size or remove some «Always keep».": [
+   "保留的文件占用的空间超过了 {limit}。请增加 cache_max_size 或移除一些「始终在此设备上保留」。"
+  ],
+  "%s: delta not available: %s": [
+   "%s：增量不可用：%s"
+  ],
+  "%s: remote deletion in «%s», folder updated": [
+   "%s：在 «%s» 中进行了远程删除，文件夹已更新"
+  ],
+  "%s: refresh of %s failed: %s": [
+   "%s：刷新 %s 失败：%s"
+  ],
+  "cloud previews not available: PyQt6 is missing": [
+   "云端预览不可用：缺少 PyQt6"
+  ],
+  "cloud previews: inotify not available: %s": [
+   "云端预览：inotify 不可用：%s"
+  ],
+  "cloud previews: %s": [
+   "云端预览：%s"
+  ],
+  "cloud previews: interrupted after %d s (%s)": [
+   "云端预览：在 %d 秒后中断 (%s)"
+  ],
+  "cloud previews: %d new in %d folders": [
+   "云端预览：%d 个新项目，位于 %d 个文件夹中"
+  ],
+  "%s: conflicts: %s": [
+   "%s：冲突：%s"
+  ],
+  "%s: conflicts: unexpected error": [
+   "%s：冲突：未知错误"
+  ],
+  "%s: «%s» changed elsewhere too, the other version is in «%s»": [
+   "%s：«%s» 在其他地方也发生了更改，另一个版本位于 «%s»"
+  ],
+  "Modified on another device as well": [
+   "在其他设备上也已被修改"
+  ],
+  "«{name}» is this PC version. The other device version is in «{copy}».": [
+   "«{name}» 是此电脑的版本。另一台设备的版本位于 «{copy}»。"
+  ],
+  "%s: space: %s": [
+   "%s：空间：%s"
+  ],
+  "Space running low on {remote}": [
+   "{remote} 上的空间不足"
+  ],
+  "Files on-demand for OneDrive, Google Drive, and other rclone clouds": [
+   "适用于 OneDrive、Google Drive 和其他 rclone 云盘按需加载的文件"
+  ],
+  "Cloud-sync tray icon": [
+   "Cloud-sync 托盘图标"
+  ],
+  "Cloud-sync: backup password": [
+   "Cloud-sync：备份密码"
+  ],
+  "Choose the backup cloud folder": [
+   "选择备份云端文件夹"
+  ],
+  "Set the backup password first": [
+   "请先设置备份密码"
+  ],
+  "rclone failed to upload the file": [
+   "rclone 上传文件失败"
+  ],
+  "gpg (gnupg package) is required to encrypt and decrypt the file": [
+   "需要 gpg (gnupg 软件包) 来加密和解密文件"
+  ],
+  "Incorrect password, or the file is corrupted": [
+   "密码错误，或者文件已损坏"
+  ],
+  "gpg failed: {error}": [
+   "gpg 失败：{error}"
+  ],
+  "File not found: {path}": [
+   "未找到文件：{path}"
+  ],
+  "{name} ({label}): after importing, use it only on the new PC. {label} accepts each login only once: it will stop working on this PC and a new login will be required.": [
+   "{name} ({label})：导入后，请仅在新电脑上使用它。{label} 每次登录只接受一次：它将在此电脑上停止工作，并且需要重新登录。"
+  ],
+  "The password must be at least {count} characters long": [
+   "密码长度必须至少为 {count} 个字符"
+  ],
+  "The file is not a Cloud-sync export": [
+   "该文件不是 Cloud-sync 导出文件"
+  ],
+  "Export in an unsupported format (version {version}): please update Cloud-sync": [
+   "导出的格式不受支持（版本 {version}）：请更新 Cloud-sync"
+  ],
+  "Invalid value in rclone.conf (newline)": [
+   "rclone.conf 中的值无效（换行符）"
+  ],
+  "rclone.conf is encrypted: importing accounts requires removing the encryption (rclone config encryption remove) and adding it back afterwards": [
+   "rclone.conf 已加密：导入账户需要先移除加密（rclone config encryption remove），之后再重新添加"
+  ],
+  "{name}: missing login data, skipped": [
+   "{name}：缺少登录数据，已跳过"
+  ],
+  "{name}: invalid icon, skipped": [
+   "{name}：图标无效，已跳过"
+  ],
+  "{name} ({label}): use it only on this PC; a new login will be required on the original PC.": [
+   "{name} ({label})：请仅在此电脑上使用它；在原电脑上将需要重新登录。"
+  ],
+  "{key} = {value}: the folder does not exist on this PC and cannot be created, keeping the default value": [
+   "{key} = {value}：该文件夹在此电脑上不存在且无法创建，将保留默认值"
+  ],
+  "Setting {key} ignored: {error}": [
+   "设置 {key} 已忽略：{error}"
+  ],
+  "«{name}» is not among the conflicts to resolve": [
+   "«{name}» 不在要解决的冲突中"
+  ],
+  "There is no disk space available to set aside the discarded version": [
+   "没有可用的磁盘空间来存放被放弃的版本"
+  ],
+  "«{name}» has just changed: please try again": [
+   "«{name}» 刚刚发生了更改：请重试"
+  ],
+  "«{name}» was not written correctly: both versions remain where they are": [
+   "«{name}» 写入不正确：两个版本保持原样"
+  ],
+  "Invalid duration: {value} (examples: 15s, 10m, 720h)": [
+   "持续时间无效：{value}（示例：15s, 10m, 720h）"
+  ],
+  "Invalid size: {value} (examples: 10G, 512M, off)": [
+   "大小无效：{value}（示例：10G, 512M, off）"
+  ],
+  "Invalid bandwidth limit: {value} (examples: off, 2M, 2M:off = upload only at 2 MB/s)": [
+   "带宽限制无效：{value}（示例：off, 2M, 2M:off = 仅以 2 MB/s 上传）"
+  ],
+  "Invalid value: {value} (allowed: {choices})": [
+   "值无效：{value}（允许的值：{choices}）"
+  ],
+  "folder containing the mount points": [
+   "包含挂载点的文件夹"
+  ],
+  "rclone cache folder (empty = app default)": [
+   "rclone 缓存文件夹（留空 = 应用默认值）"
+  ],
+  "how often the agent checks stored files and cache limits": [
+   "代理检查存储的文件和缓存限制的频率"
+  ],
+  "remote folder for «Upload and open in Office Web», e.g., OneDrive:Documents": [
+   "用于「上传并在 Office Web 中打开」的远程文件夹，例如 OneDrive:Documents"
+  ],
+  "cloud folder for automatic settings backup, e.g., OneDrive:Backup": [
+   "用于自动备份设置的云端文件夹，例如 OneDrive:Backup"
+  ],
+  "save an encrypted copy of the settings to the cloud every day": [
+   "每天向云端保存一份设置的加密副本"
+  ],
+  "personal Google client_id for Google Drive login": [
+   "用于登录 Google Drive 的个人 Google client_id"
+  ],
+  "personal Google client secret": [
+   "个人 Google client secret"
+  ],
+  "tray icons: color or white": [
+   "托盘图标：彩色或白色"
+  ],
+  "show pauses and resumes in the panel history": [
+   "在面板历史记录中显示暂停和恢复"
+  ],
+  "suggest archiving folders with many small files before uploading them": [
+   "建议在上传前压缩包含许多小文件的文件夹"
+  ],
+  "in the login window, do not load fingerprinting scripts that break security keys (Dropbox)": [
+   "在登录窗口中，不加载会破坏安全密钥的指纹脚本 (Dropbox)"
+  ],
+  "cloud folder entry in the file managers sidebar": [
+   "文件管理器侧边栏中的云端文件夹条目"
+  ],
+  "previews in the file manager using ready-made thumbnails from the cloud, without downloading files (OneDrive)": [
+   "在文件管理器中使用云端现成的缩略图预览，无需下载文件 (OneDrive)"
+  ],
+  "warn when an account is full beyond this percentage: 80, 90, or 95 (0 = never)": [
+   "当账户空间使用超过此百分比时发出警告：80、90 或 95（0 = 从不）"
+  ],
+  "closing the window keeps Cloud-sync in the tray": [
+   "关闭窗口使 Cloud-sync 留在托盘中"
+  ],
+  "language of the program: it, de, fr… (empty = language of the system)": [
+   "程序语言：it, de, fr…（留空 = 系统语言）"
+  ],
+  "download corrected translations from GitHub by itself": [
+   "自行从 GitHub 下载更正后的翻译"
+  ],
+  "when starting the tray, check for a new version on GitHub and offer to install it": [
+   "启动托盘时，检查 GitHub 上的新版本并提示安装"
+  ],
+  "included in --all commands": [
+   "包含在 --all 命令中"
+  ],
+  "mount point (empty = [mount_root]/[remote])": [
+   "挂载点（留空 = [mount_root]/[remote]）"
+  ],
+  "remote subfolder to mount (empty = entire cloud)": [
+   "要挂载的远程子文件夹（留空 = 整个云盘）"
+  ],
+  "remote modification polling interval": [
+   "远程修改轮询间隔"
+  ],
+  "folder cache duration": [
+   "文件夹缓存持续时间"
+  ],
+  "maximum cache size for this remote": [
+   "此远程端点的最大缓存大小"
+  ],
+  "time since last access after which a file leaves the cache": [
+   "文件在多长时间未访问后离开缓存"
+  ],
+  "minimum free space to leave on disk": [
+   "磁盘上要保留的最小可用空间"
+  ],
+  "wait time after close before uploading a file": [
+   "关闭后上传文件前的等待时间"
+  ],
+  "bandwidth limit, upload:download (e.g. 2M:off; off = none)": [
+   "带宽限制，上传:下载（例如 2M:off；off = 无）"
+  ],
+  "destination folder for «Upload to…» (empty = cloud root)": [
+   "「上传到…」的目标文件夹（留空 = 云端根目录）"
+  ],
+  "Unknown setting: {key}": [
+   "未知设置：{key}"
+  ],
+  "poll_interval must be less than dir_cache_time": [
+   "poll_interval 必须小于 dir_cache_time"
+  ],
+  "Error in {path}: {error}": [
+   "{path} 中出错：{error}"
+  ],
+  "# Cloud-sync configuration. Can be edited manually or with: cloud-sync config set": [
+   "# Cloud-sync 配置。可以手动编辑，也可以使用：cloud-sync config set"
+  ],
+  "conflict": [
+   "冲突"
+  ],
+  "%s: «%s» uploaded without checking for conflicts: the cloud is not responding for this file": [
+   "%s：«%s» 已上传但未检查冲突：云盘未响应此文件"
+  ],
+  "«{rel}»: copy not found on the cloud": [
+   "«{rel}»：在云端未找到副本"
+  ],
+  "FUSE 3": [
+   "FUSE 3"
+  ],
+  "required to mount clouds": [
+   "挂载云盘所需"
+  ],
+  "required to export and import configuration": [
+   "导出和导入配置所需"
+  ],
+  "window and tray icon": [
+   "窗口和托盘图标"
+  ],
+  "Qt SVG plugin": [
+   "Qt SVG 插件"
+  ],
+  "tray icons": [
+   "托盘图标"
+  ],
+  "GNOME AppIndicator extension": [
+   "GNOME AppIndicator 扩展"
+  ],
+  "GNOME does not have a tray without an extension": [
+   "GNOME 没有扩展则没有托盘"
+  ],
+  "{fm} integration (menus, status icons)": [
+   "{fm} 集成（菜单、状态图标）"
+  ],
+  "Repository installation present alongside the package": [
+   "软件包旁存在仓库安装"
+  ],
+  "Remove it with ./install.sh --uninstall from the cloned repository": [
+   "请从克隆的仓库中使用 ./install.sh --uninstall 将其移除"
+  ],
+  "Package not yet activated for this user": [
+   "软件包尚未为此用户激活"
+  ],
+  "Run: cloud-sync install": [
+   "运行：cloud-sync install"
+  ],
+  "Installed as a package ({format})": [
+   "已作为软件包安装 ({format})"
+  ],
+  "Keep only the package: ./install.sh --uninstall": [
+   "仅保留软件包：./install.sh --uninstall"
+  ],
+  "Installed from repository (current user only)": [
+   "从仓库安装（仅限当前用户）"
+  ],
+  "Python {version}": [
+   "Python {version}"
+  ],
+  "Python {version} is too old": [
+   "Python {version} 版本过旧"
+  ],
+  "Python {minimum} or newer is required": [
+   "需要 Python {minimum} 或更新版本"
+  ],
+  "Unrecognized distribution: {name}": [
+   "无法识别的发行版：{name}"
+  ],
+  "System packages will need to be installed manually": [
+   "系统软件包需要手动安装"
+  ],
+  "family: {family}": [
+   "系列：{family}"
+  ],
+  "FUSE 3 available": [
+   "FUSE 3 可用"
+  ],
+  "Install FUSE 3": [
+   "安装 FUSE 3"
+  ],
+  "Install FUSE 3: {command}": [
+   "安装 FUSE 3：{command}"
+  ],
+  "FUSE 3 not available (required for mounting)": [
+   "FUSE 3 不可用（挂载所需）"
+  ],
+  "Background services require systemd": [
+   "后台服务需要 systemd"
+  ],
+  "systemd not found": [
+   "未找到 systemd"
+  ],
+  "systemd --user is unreachable": [
+   "systemd --user 无法访问"
+  ],
+  "status: {state}": [
+   "状态：{state}"
+  ],
+  "systemd --user active": [
+   "systemd --user 已激活"
+  ],
+  "systemd --user not active": [
+   "systemd --user 未激活"
+  ],
+  "Run: cloud-sync rclone install": [
+   "运行：cloud-sync rclone install"
+  ],
+  "rclone is not responding": [
+   "rclone 无响应"
+  ],
+  "rclone {version} is too old (minimum {minimum})": [
+   "rclone {version} 版本过旧（最低要求 {minimum}）"
+  ],
+  "rclone {version}": [
+   "rclone {version}"
+  ],
+  "Unable to read rclone remotes": [
+   "无法读取 rclone 远端"
+  ],
+  "No remotes configured in rclone": [
+   "rclone 中未配置远端"
+  ],
+  "Add an account from the window (Accounts page → Add) or run: cloud-sync login onedrive": [
+   "在窗口中添加账户（“账户”页面 →“添加”）或运行：cloud-sync login onedrive"
+  ],
+  "{count} remotes configured": [
+   "已配置 {count} 个远端"
+  ],
+  "With OneDrive, rclone {version} or newer is recommended": [
+   "建议针对 OneDrive 使用 rclone {version} 或更高版本"
+  ],
+  "In previous versions, a network error could disrupt remote change detection until remounted (rclone issue #10009)": [
+   "在以前的版本中，网络错误可能会中断远端更改检测，直到重新挂载（rclone 问题 #10009）"
+  ],
+  "Update as soon as available: cloud-sync rclone install --force": [
+   "请尽快更新：cloud-sync rclone install --force"
+  ],
+  "Agent not active": [
+   "代理未激活"
+  ],
+  "without the agent, kept files do not update and cache limits do not apply": [
+   "没有代理时，保留的文件将不会更新，且缓存限制将不生效"
+  ],
+  "Start it with: cloud-sync agent enable": [
+   "通过以下方式启动：cloud-sync agent enable"
+  ],
+  "{remote}: a trash folder exists in the cloud": [
+   "{remote}：云端存在回收站文件夹"
+  ],
+  "Empty and delete it from the cloud website, then unmount and remount the remote": [
+   "请在云端网站中将其清空并删除，然后卸载并重新挂载该远端"
+  ],
+  "No graphical session detected": [
+   "未检测到图形会话"
+  ],
+  "Suitable for CLI-only use": [
+   "适合仅使用命令行界面（CLI）"
+  ],
+  "No supported file manager found": [
+   "未找到受支持的文件管理器"
+  ],
+  "File manager: {names}": [
+   "文件管理器：{names}"
+  ],
+  "Install PyQt6 for the window and tray: cloud-sync deps --install": [
+   "为窗口和托盘安装 PyQt6：cloud-sync deps --install"
+  ],
+  "PyQt6 not installed: no window or tray available": [
+   "未安装 PyQt6：无可用窗口或托盘"
+  ],
+  "the CLI and Dolphin integration still work": [
+   "CLI 和 Dolphin 集成仍可正常工作"
+  ],
+  "PyQt6 available for window and tray": [
+   "PyQt6 可用于窗口和托盘"
+  ],
+  "login uses the system browser (integrated login window unavailable)": [
+   "登录使用系统浏览器（集成登录窗口不可用）"
+  ],
+  "Optional, to sign in within the app window: PyQt6 WebEngine package (Arch: python-pyqt6-webengine)": [
+   "可选，用于在应用窗口内登录：PyQt6 WebEngine 软件包（Arch：python-pyqt6-webengine）"
+  ],
+  "integrated login window available (not for Google Drive)": [
+   "集成登录 window 可用（不适用于 Google Drive）"
+  ],
+  "Tray not verified (no graphical session)": [
+   "托盘未验证（无图形会话）"
+  ],
+  "Unable to verify system tray": [
+   "无法验证系统托盘"
+  ],
+  "System tray available": [
+   "系统托盘可用"
+  ],
+  "AppIndicator extension installed: log out and back in to your session for GNOME to load it": [
+   "已安装 AppIndicator 扩展：请注销并重新登录会话以供 GNOME 加载"
+  ],
+  "GNOME requires the AppIndicator extension: cloud-sync deps --install": [
+   "GNOME 需要 AppIndicator 扩展：cloud-sync deps --install"
+  ],
+  "No compatible tray in session": [
+   "会话中没有兼容的托盘"
+  ],
+  "{dir} is in your PATH": [
+   "{dir} 位于你的 PATH 中"
+  ],
+  "{dir} will be in your PATH starting from your next login": [
+   "{dir} 将从你的下一次登录开始加入 PATH"
+  ],
+  "Log out and back in to your session (until then: {dir}/cloud-sync)": [
+   "注销并重新登录会话（在此之前：{dir}/cloud-sync）"
+  ],
+  "{dir} is not in your PATH": [
+   "{dir} 不在你的 PATH 中"
+  ],
+  "Add it to your PATH to use the cloud-sync command from any terminal": [
+   "将其添加到 PATH 中以便从任意终端使用 cloud-sync 命令"
+  ],
+  "{path} is not located in a mounted cloud": [
+   "{path} 不在已挂载的云端中"
+  ],
+  "Mount for {remote} unreachable: {error}": [
+   "{remote} 的挂载点无法访问：{error}"
+  ],
+  "already kept because it is inside «{dir}»": [
+   "已保留，因为它位于 «{dir}» 内部"
+  ],
+  "is part of the kept folder «{dir}»: remove «Always keep on this device» from it": [
+   "属于保留文件夹 «{dir}» 的一部分：请从中移除“始终在此设备上保留”"
+  ],
+  "is part of the kept folder «{dir}»: turn off «Always keep on this device» for that folder first": [
+   "属于保留文件夹 «{dir}» 的一部分：请先为该文件夹关闭“始终在此设备上保留”"
+  ],
+  "{path} does not exist": [
+   "{path} 不存在"
+  ],
+  "not found: it may have been moved or renamed": [
+   "未找到：它可能已被移动或重命名"
+  ],
+  "{path} is not a folder": [
+   "{path} 不是文件夹"
+  ],
+  "{path} already exists and was not created by Cloud-sync": [
+   "{path} 已存在且不是由 Cloud-sync 创建的"
+  ],
+  "Google Drive requires a personal Google client_id (the shared rclone one is being retired in 2026). Create it once by following docs/GOOGLE_DRIVE.md, then:\n  cloud-sync config set google_client_id [ID]\n  cloud-sync config set google_client_secret [SECRET]": [
+   "Google Drive 需要个人的 Google client_id（rclone 共享的 client_id 将于 2026 年退役）。请参考 docs/GOOGLE_DRIVE.md 创建一次，然后运行：\n  cloud-sync config set google_client_id [ID]\n  cloud-sync config set google_client_secret [SECRET]"
+  ],
+  "OneDrive rejected all account drives ({count}). This is a known issue with some recent Microsoft accounts (rclone issue #8695).\nLast error: {error}": [
+   "OneDrive 拒绝了所有账户云盘 ({count})。这是某些近期 Microsoft 账户的已知问题（rclone 问题 #8695）。\n最后错误：{error}"
+  ],
+  "{label} requires email and password": [
+   "{label} 需要电子邮件和密码"
+  ],
+  "rclone configuration interrupted: too many questions": [
+   "rclone 配置中断：问题过多"
+  ],
+  "rclone obscure failed": [
+   "rclone obscure 失败"
+  ],
+  "Sign-in to {label} failed: incorrect email or password, or missing or expired 2FA code.\nrclone: {error}": [
+   "登录 {label} 失败：电子邮件或密码不正确，或者 2 因素认证（2FA）代码缺失或已过期。\nrclone：{error}"
+  ],
+  "{label} did not return a session: please try again": [
+   "{label} 未返回会话：请重试"
+  ],
+  "Timeout: rclone did not respond": [
+   "超时：rclone 无响应"
+  ],
+  "rclone config failed": [
+   "rclone 配置失败"
+  ],
+  "Timeout: browser login was not completed": [
+   "超时：未完成浏览器登录"
+  ],
+  "Unexpected response from rclone config": [
+   "来自 rclone config 的意外响应"
+  ],
+  "Could not find the rclone configuration file": [
+   "找不到 rclone 配置文件"
+  ],
+  "Unusable mount point: {path} ({error})": [
+   "不可用的挂载点：{path} ({error})"
+  ],
+  "{path} is already mounted": [
+   "{path} 已挂载"
+  ],
+  "Mount point {path} is not empty": [
+   "挂载点 {path} 不为空"
+  ],
+  "rclone is missing or too old": [
+   "rclone 缺失或版本过旧"
+  ],
+  "Office Web is not available for {type} remotes": [
+   "Office Web 不适用于 {type} 远端"
+  ],
+  "The upload of «{name}» is not finished yet: please try again shortly": [
+   "«{name}» 尚未上传完成：请稍后重试"
+  ],
+  "xdg-open not found: open {url} manually": [
+   "未找到 xdg-open：请手动打开 {url}"
+  ],
+  "«{name}» is not in the cloud: use «Upload and open in Office Web»": [
+   "«{name}» 不在云端：请使用“上传并在 Office Web 中打开”"
+  ],
+  "office_upload must be in the form remote:folder": [
+   "office_upload 必须为 remote:folder 格式"
+  ],
+  "No OneDrive remote configured for «Upload and open»": [
+   "未为“上传并打开”配置 OneDrive 远端"
+  ],
+  "Could not read folders of {remote}": [
+   "无法读取 {remote} 的文件夹"
+  ],
+  "upload failed": [
+   "上传失败"
+  ],
+  "{path} is not a file": [
+   "{path} 不是文件"
+  ],
+  "%s: «%s» is now «%s», remains kept": [
+   "%s：«%s» 现为 «%s»，保持保留状态"
+  ],
+  "refresh of «%s»: %s": [
+   "刷新 «%s»：%s"
+  ],
+  "%s: ID of «%s» not available: %s": [
+   "%s：«%s» 的 ID 不可用：%s"
+  ],
+  "%s: search for «%s»: %s": [
+   "%s：搜索 «%s»：%s"
+  ],
+  "rc unreachable on {path}: {error}": [
+   "rc 在 {path} 上无法访问：{error}"
+  ],
+  "rc {method}: {error}": [
+   "rc {method}：{error}"
+  ],
+  "Unsupported architecture: {arch}": [
+   "不支持的架构：{arch}"
+  ],
+  "The SHA256SUMS file is not in the expected format": [
+   "SHA256SUMS 文件格式不符合预期"
+  ],
+  "Could not read the latest rclone version": [
+   "无法读取最新的 rclone 版本"
+  ],
+  "{name} is not listed in SHA256SUMS": [
+   "{name} 未列在 SHA256SUMS 中"
+  ],
+  "Incorrect SHA256 hash for {name}: expected {expected}, got {actual}": [
+   "{name} 的 SHA256 哈希不正确：期望 {expected}，实际得到 {actual}"
+  ],
+  "The installed binary does not respond as expected: {path}": [
+   "已安装的二进制文件未按预期响应：{path}"
+  ],
+  "Download failed from {url}: {error}": [
+   "从 {url} 下载失败：{error}"
+  ],
+  "Signature verification failed: {error}": [
+   "签名验证失败：{error}"
+  ],
+  "SHA256SUMS signature is invalid: installation cancelled": [
+   "SHA256SUMS 签名无效：已取消安装"
+  ],
+  "Invalid rclone archive: {error}": [
+   "无效的 rclone 压缩包：{error}"
+  ],
+  "rclone listremotes failed": [
+   "rclone listremotes 失败"
+  ],
+  "Cloud-sync is installed from source (git clone): update it with git pull and ./install.sh.": [
+   "Cloud-sync 是从源码安装的（git clone）：请使用 git pull 和 ./install.sh 更新它。"
+  ],
+  "The repository is not public and the «gh» (GitHub CLI) command is missing to read it.": [
+   "仓库不是公开的，且缺少读取它所需的 «gh»（GitHub CLI）命令。"
+  ],
+  "GitHub responded with error {code}": [
+   "GitHub 返回错误 {code}"
+  ],
+  "Failed to contact GitHub: {error}": [
+   "联系 GitHub 失败：{error}"
+  ],
+  "Failed to read the latest version from GitHub (gh): {error}": [
+   "从 GitHub (gh) 读取最新版本失败：{error}"
+  ],
+  "Download failed: {error}": [
+   "下载失败：{error}"
+  ],
+  "Missing file {name} in Release": [
+   "Release 中缺少文件 {name}"
+  ],
+  "Package for this system not found in Release {version}": [
+   "在 Release {version} 中未找到适用于此系统的软件包"
+  ],
+  "{name} is not in SHA256SUMS: cancelling": [
+   "{name} 不在 SHA256SUMS 中：正在取消"
+  ],
+  "Incorrect package hash: cancelling update": [
+   "软件包哈希不正确：正在取消更新"
+  ],
+  "pkexec or sudo is required to install the update": [
+   "安装更新需要 pkexec 或 sudo"
+  ],
+  "password not entered": [
+   "未输入密码"
+  ],
+  "Installation failed or cancelled (code {code}): {reason}": [
+   "安装失败或已取消（代码 {code}）：{reason}"
+  ],
+  "{used} used": [
+   "已使用 {used}"
+  ],
+  "{free} free of {total} ({percent}% used)": [
+   "可用 {free}，共 {total}（已使用 {percent}%）"
+  ],
+  "The cloud trash contains {size}: empty it to free up space.": [
+   "云端回收站包含 {size}：清空它以释放空间。"
+  ],
+  "cannot write {temp}": [
+   "无法写入 {temp}"
+  ],
+  "{path}: not inside an rclone mount": [
+   "{path}：不在 rclone 挂载内部"
+  ],
+  "{remote}: cloud previews are only available for OneDrive": [
+   "{remote}：云端预览仅适用于 OneDrive"
+  ],
+  "systemctl not found": [
+   "未找到 systemctl"
+  ],
+  "systemctl {args}: timed out": [
+   "systemctl {args}：超时"
+  ],
+  "systemctl {args} failed": [
+   "systemctl {args} 失败"
+  ],
+  "Invalid destination folder": [
+   "无效的目标文件夹"
+  ],
+  "The destination folder cannot contain «..»": [
+   "目标文件夹不能包含 «..»"
+  ],
+  "Specify the destination cloud, e.g. --to MyOneDrive:Archive": [
+   "请指定目标云端，例如 --to MyOneDrive:Archive"
+  ],
+  "«{path}» does not exist": [
+   "«{path}» 不存在"
+  ],
+  "«{name}» is already in the cloud: no need to upload it": [
+   "«{name}» 已在云端：无需上传"
+  ],
+  "Cannot upload the entire disk": [
+   "无法上传整个磁盘"
+  ],
+  "Specify at least one file or folder": [
+   "请指定至少一个文件或文件夹"
+  ],
+  "Two items are named «{name}»: one would replace the other. Upload them separately.": [
+   "有两个项目同名 «{name}»：一个会替换另一个。请分别上传它们。"
+  ],
+  "{n} seconds": [
+   "{n} 秒"
+  ],
+  "{n} minutes": [
+   "{n} 分钟"
+  ],
+  "{n} hours": [
+   "{n} 小时"
+  ],
+  "The «tar» program is required for archiving": [
+   "归档需要 «tar» 程序"
+  ],
+  "Archive not created": [
+   "未创建归档"
+  ],
+  "Specify the archive as CLOUD:path/archive.tar.zst": [
+   "请将归档指定为 CLOUD:path/archive.tar.zst"
+  ],
+  "The «tar» program is required for extraction": [
+   "解压需要 «tar» 程序"
+  ],
+  "Failed to download archive": [
+   "下载归档失败"
+  ],
+  "Failed to extract archive": [
+   "解压归档失败"
+  ],
+  "systemd-run not found": [
+   "未找到 systemd-run"
+  ],
+  "Failed to start upload": [
+   "启动上传失败"
+  ],
+  "Upload {id} not found": [
+   "未找到上传 {id}"
+  ],
+  "Upload {id} is still in progress": [
+   "上传 {id} 仍在进行中"
+  ],
+  "Upload {id} has no issues to mark as resolved": [
+   "上传 {id} 没有需要标记为已解决的问题"
+  ],
+  "Marked as resolved": [
+   "已标记为已解决"
+  ],
+  "Upload {id} is not in progress": [
+   "上传 {id} 未在进行中"
+  ],
+  "Paused": [
+   "已暂停"
+  ],
+  "Upload {id} is not paused": [
+   "上传 {id} 未暂停"
+  ],
+  "Upload {id} is still stopping: try again in a moment": [
+   "上传 {id} 仍在停止中：请稍后再试"
+  ],
+  "Upload {id} is already completed": [
+   "上传 {id} 已完成"
+  ],
+  "Cancelled": [
+   "已取消"
+  ],
+  "Interrupted: run again, already uploaded files will be skipped": [
+   "已中断：请再次运行，已上传的文件将被跳过"
+  ],
+  "«{name}» no longer exists": [
+   "«{name}» 不复存在"
+  ],
+  "different": [
+   "不同"
+  ],
+  "missing": [
+   "缺失"
+  ],
+  "{count} file to check": [
+   "要检查 {count} 个文件"
+  ],
+  "Errors during copy: see service log": [
+   "复制时出错：请查看服务日志"
+  ],
+  "Files copied, but verification failed: see service log": [
+   "文件已复制，但验证失败：请查看服务日志"
+  ],
+  "Upload incomplete": [
+   "上传未完成"
+  ],
+  "{message}. Run it again to retry only what is missing.": [
+   "{message}。请再次运行以重试缺失的部分。"
+  ],
+  "Verified": [
+   "已验证"
+  ],
+  "Upload complete": [
+   "上传完成"
+  ],
+  "{count} file ({size}) uploaded to {remote} and verified": [
+   "已将 {count} 个文件 ({size}) 上传到 {remote} 并完成验证"
+  ],
+  "rclone failed to check the destination": [
+   "rclone 检查目标失败"
+  ],
+  "VFS cache not active": [
+   "VFS 缓存未激活"
+  ],
+  "Sign in to {label}": [
+   "登录到 {label}"
+  ],
+  "The name the account appears under in Cloud-sync and in the ~/Cloud folder": [
+   "帐户在 Cloud-sync 和 ~/Cloud 文件夹中显示的名称"
+  ],
+  "Account name": [
+   "帐户名"
+  ],
+  "only if you enabled two-step verification": [
+   "仅在你启用两步验证时"
+  ],
+  "Email": [
+   "电子邮件"
+  ],
+  "Password": [
+   "密码"
+  ],
+  "2FA code": [
+   "两步验证代码"
+  ],
+  "The password is only used for the first sign-in and is not saved: rclone keeps a session for {label}. If you close it from the website, add the account again.": [
+   "密码仅用于首次登录且不会保存：rclone 会为 {label} 保留会话。如果从网站关闭了它，请重新添加帐户。"
+  ],
+  "Click «Sign in»: the browser will open, sign in to {label} and come back here.\nCloud-sync never sees your password.": [
+   "点击 «Sign in»：浏览器将会打开，登录到 {label} 然后回到此处。\nCloud-sync 绝不会获取你的密码。"
+  ],
+  "Sign in": [
+   "登录"
+  ],
+  "Signing in…": [
+   "正在登录…"
+  ],
+  "The sign-in window will open: sign in and then come back here.": [
+   "将打开登录窗口：请登录然后回到此处。"
+  ],
+  "The browser will open: sign in and then come back here.": [
+   "将打开浏览器：请登录然后回到此处。"
+  ],
+  "The browser did not open? <a href=\"{url}\">Open the sign-in page</a>": [
+   "浏览器未打开？<a href=\"{url}\">打开登录页面</a>"
+  ],
+  "Window closed. <a href=\"{url}\">Open the sign-in page in the browser</a>": [
+   "窗口已关闭。<a href=\"{url}\">在浏览器中打开登录页面</a>"
+  ],
+  "Try again": [
+   "重试"
+  ],
+  "Mount point": [
+   "挂载点"
+  ],
+  "empty = ~/Cloud/[name]": [
+   "留空 = ~/Cloud/[name]"
+  ],
+  "Cloud subfolder to mount": [
+   "要挂载的云端子文件夹"
+  ],
+  "empty = entire cloud": [
+   "留空 = 整个云端"
+  ],
+  "Remote changes check": [
+   "远程更改检查"
+  ],
+  "e.g. 15s": [
+   "例如 15s"
+  ],
+  "Maximum cache space": [
+   "最大缓存空间"
+  ],
+  "e.g. 10G": [
+   "例如 10G"
+  ],
+  "Remove from cache after": [
+   "在此之后从缓存中移除"
+  ],
+  "e.g. 720h (30 days without use)": [
+   "例如 720h（30 天未使用）"
+  ],
+  "Bandwidth limit": [
+   "带宽限制"
+  ],
+  "e.g. 2M:off (upload:download)": [
+   "例如 2M:off（上传:下载）"
+  ],
+  "empty = cloud root": [
+   "留空 = 云端根目录"
+  ],
+  "«Upload to …» folder": [
+   "«Upload to …» 文件夹"
+  ],
+  "{name} settings": [
+   "{name} 设置"
+  ],
+  "Renaming unmounts and remounts the account with the new name; cache, «always keep on this device» files, and settings remain.": [
+   "重命名会以新名称卸载并重新挂载帐户；缓存、「始终在此设备上保留」的文件以及设置将保留。"
+  ],
+  "Name": [
+   "名称"
+  ],
+  "Choose…": [
+   "请选择…"
+  ],
+  "Default": [
+   "默认"
+  ],
+  "Icon (app only)": [
+   "图标（仅限应用）"
+  ],
+  "Mount at login": [
+   "登录时挂载"
+  ],
+  "Include in «all» commands": [
+   "包含在 «all» 命令中"
+  ],
+  "Changes apply from the next mount.": [
+   "更改将在下次挂载时生效。"
+  ],
+  "Choose an icon": [
+   "选择图标"
+  ],
+  "Images (*.png *.svg *.jpg *.jpeg *.ico *.webp)": [
+   "图像 (*.png *.svg *.jpg *.jpeg *.ico *.webp)"
+  ],
+  "Invalid setting": [
+   "无效的设置"
+  ],
+  "Add": [
+   "添加"
+  ],
+  "Remove": [
+   "移除"
+  ],
+  "Configure": [
+   "配置"
+  ],
+  "Accounts": [
+   "账户"
+  ],
+  "{percent}% full of {total}": [
+   "已用 {percent}%，共 {total}"
+  ],
+  "Cloud storage: {space}": [
+   "云存储空间：{space}"
+  ],
+  "No accounts. Add one with «Add».": [
+   "无帐户。请使用 «Add» 添加一个。"
+  ],
+  "{name} is not mounted. Click «Mount» to view files.": [
+   "{name} 未挂载。点击 “挂载” 以查看文件。"
+  ],
+  "Mount": [
+   "挂载"
+  ],
+  "Unmount": [
+   "卸载"
+  ],
+  "Remove the account?": [
+   "移除帐户？"
+  ],
+  "«{name}» will be unmounted and disconnected from this computer. The local cache and the «Always keep on this device» status will be cleared.\n\nFiles on the cloud are not touched.": [
+   "«{name}» 将被卸载并与此计算机断开连接。本地缓存和「始终在此设备上保留」状态将被清除。\n\n云端上的文件不会被触及。"
+  ],
+  "Changes not uploaded yet": [
+   "更改尚未上传"
+  ],
+  "«{name}» was not removed: these files are not yet on the cloud.\n\n{files}\n\nRemoving it now will cause changes to be LOST. Remove anyway?": [
+   "«{name}» 未被移除：这些文件尚不在云端。\n\n{files}\n\n现在移除将导致更改丢失。是否仍要移除？"
+  ],
+  "Operation failed: check the Services page": [
+   "操作失败：请检查“服务”页面"
+  ],
+  "2 hours": [
+   "2 小时"
+  ],
+  "24 hours": [
+   "24 小时"
+  ],
+  "8 hours": [
+   "8 小时"
+  ],
+  "Until resumed": [
+   "直到恢复"
+  ],
+  "Settings": [
+   "设置"
+  ],
+  "Conflicts…": [
+   "冲突…"
+  ],
+  "Sync now": [
+   "立即同步"
+  ],
+  "Pause synchronization": [
+   "暂停同步"
+  ],
+  "Resume synchronization": [
+   "恢复同步"
+  ],
+  "Exit": [
+   "退出"
+  ],
+  "Update available": [
+   "有可用更新"
+  ],
+  "Cloud-sync {latest} is available (installed: {installed}).": [
+   "Cloud-sync {latest} 可用（已安装：{installed}）。"
+  ],
+  "Update now? The system will ask for your administrator password, then Cloud-sync will restart.": [
+   "立即更新？系统将要求输入管理员密码，然后 Cloud-sync 将重新启动。"
+  ],
+  "Update": [
+   "更新"
+  ],
+  "Cancel": [
+   "取消"
+  ],
+  "Cloud-sync is installed from source: update it with git pull and ./install.sh.": [
+   "Cloud-sync 是从源码安装的：请使用 git pull 和 ./install.sh 更新它。"
+  ],
+  "{count} transfers in progress": [
+   "{count} 个传输正在进行"
+  ],
+  "{count} direct uploads in progress": [
+   "{count} 个直接上传正在进行"
+  ],
+  "Tray not available: on GNOME install the «AppIndicator and KStatusNotifierItem Support» extension.": [
+   "托盘不可用：在 GNOME 上请安装 «AppIndicator and KStatusNotifierItem Support» 扩展。"
+  ],
+  "Cloud-sync cannot start its commands: close and reopen the app.\n{error}": [
+   "Cloud-sync 无法启动其命令：请关闭并重新打开应用。\n{error}"
+  ],
+  "Command failed: cloud-sync {args}": [
+   "命令失败：cloud-sync {args}"
+  ],
+  "newer": [
+   "较新"
+  ],
+  "Open": [
+   "打开"
+  ],
+  "Keep this one": [
+   "保留此项"
+  ],
+  "Comparing both versions…": [
+   "正在比较两个版本…"
+  ],
+  "Preview not available": [
+   "预览不可用"
+  ],
+  "Files changed on two devices": [
+   "文件在两个设备上均已更改"
+  ],
+  "The other device": [
+   "其他设备"
+  ],
+  "This PC": [
+   "此 PC"
+  ],
+  "The version you discard will stay on this PC for 30 days.": [
+   "你放弃的版本将在此 PC 上保留 30 天。"
+  ],
+  "Keep both": [
+   "两者都保留"
+  ],
+  "The files will remain as they are, with their two names": [
+   "文件将保持原样，保留两个名称"
+  ],
+  "Close": [
+   "关闭"
+  ],
+  "No conflicts to resolve.": [
+   "没有需要解决的冲突。"
+  ],
+  "Preview not available: open both to compare them": [
+   "预览不可用：请打开两者进行比较"
+  ],
+  "Just a moment…": [
+   "请稍候…"
+  ],
+  "Done: kept this PC version of «{name}».": [
+   "完成：已保留 «{name}» 的此 PC 版本。"
+  ],
+  "Done: kept the other device version of «{name}».": [
+   "完成：已保留 «{name}» 的其他设备版本。"
+  ],
+  "Kept both versions of «{name}».": [
+   "已保留 «{name}» 的两个版本。"
+  ],
+  "The other is for 30 days in {path}": [
+   "另一个版本将保存在 {path} 中 30 天"
+  ],
+  "Unexpected error": [
+   "意外错误"
+  ],
+  "Something went wrong, but the program stays open.": [
+   "出错了，但程序将保持打开状态。"
+  ],
+  "Refreshes open folders from the cloud": [
+   "从云端刷新打开的文件夹"
+  ],
+  "Open in file manager": [
+   "在文件管理器中打开"
+  ],
+  "Availability": [
+   "可用性"
+  ],
+  "Modified": [
+   "修改时间"
+  ],
+  "Size": [
+   "大小"
+  ],
+  "Status": [
+   "状态"
+  ],
+  "Select an account": [
+   "选择帐户"
+  ],
+  "{label} (folder)": [
+   "{label}（文件夹）"
+  ],
+  "{size} on this device": [
+   "在此设备上占用 {size}"
+  ],
+  "Download folder?": [
+   "下载文件夹？"
+  ],
+  "All contents of the folder will be downloaded. This may take up a lot of space.": [
+   "将下载该文件夹的所有内容。这可能会占用大量空间。"
+  ],
+  "Downloading…": [
+   "正在下载…"
+  ],
+  "Open containing folder": [
+   "打开包含此文件的文件夹"
+  ],
+  "Open in Office Web": [
+   "在 Office Web 中打开"
+  ],
+  "Available": [
+   "可用"
+  ],
+  "Always available": [
+   "始终在此设备上保留"
+  ],
+  "Online-only: does not take up space, downloads when you open it.\nAvailable: is on this device; can be removed automatically if space is needed.\nAlways available: always stays on this device and updates when it changes on the cloud.": [
+   "仅联机：不占用空间，打开时下载。\n在此设备上：位于此设备上；如果需要空间，可以自动删除。\n始终在此设备上：始终保留在此设备上，并在云端更改时进行更新。"
+  ],
+  "Uploaded": [
+   "已上传"
+  ],
+  "Downloaded": [
+   "已下载"
+  ],
+  "Deleted from another device": [
+   "已从另一台设备删除"
+  ],
+  "Other device version: the file had changed here too": [
+   "其他设备版本：此文件在此处也发生了更改"
+  ],
+  "Now on this device": [
+   "现在位于此设备上"
+  ],
+  "Moved or renamed: stays always available": [
+   "已移动或重命名：保持始终在此设备上"
+  ],
+  "No longer always available": [
+   "不再始终在此设备上"
+  ],
+  "Space freed": [
+   "已释放空间"
+  ],
+  "Synchronization paused": [
+   "同步已暂停"
+  ],
+  "Error": [
+   "错误"
+  ],
+  "Files updated": [
+   "文件已更新"
+  ],
+  "Synchronizing…": [
+   "正在同步…"
+  ],
+  "Attention: there is a problem": [
+   "注意：出现问题"
+  ],
+  "Valid from the next time you open the program.": [
+   "将在下次打开程序时生效。"
+  ],
+  "Restart now": [
+   "立即重新启动"
+  ],
+  "The language was not saved:\n{e}": [
+   "语言设置保存失败：\n{e}"
+  ],
+  "fingerprinting script not loaded: {name}": [
+   "指纹识别脚本未加载：{name}"
+  ],
+  "loaded {url} ok={ok}": [
+   "已加载 {url} ok={ok}"
+  ],
+  "WebAuthn requested by {relyingPartyId} state={name}": [
+   "由 {relyingPartyId} 请求的 WebAuthn 状态={name}"
+  ],
+  "WebAuthn state={name}": [
+   "WebAuthn 状态={name}"
+  ],
+  "Sign in to cloud — Cloud-sync": [
+   "登录到云端 — Cloud-sync"
+  ],
+  "secondary window opened": [
+   "次要窗口已打开"
+  ],
+  "Check that the address is your provider's before signing in": [
+   "登录前请检查该地址是否为你的提供商的地址"
+  ],
+  "Open in browser": [
+   "在浏览器中打开"
+  ],
+  "Continue sign-in in the system browser instead of this window": [
+   "在系统浏览器中继续登录，而不是在此窗口中"
+  ],
+  "--- new login window ---": [
+   "--- 新登录窗口 ---"
+  ],
+  "Invalid address: rclone sign-in page is required": [
+   "无效地址：需要 rclone 登录页面"
+  ],
+  "just now": [
+   "刚刚"
+  ],
+  "{n} min ago": [
+   "{n} 分钟前"
+  ],
+  "{n} h ago": [
+   "{n} 小时前"
+  ],
+  "Show in folder": [
+   "在文件夹中显示"
+  ],
+  "Copy path": [
+   "复制路径"
+  ],
+  "Remove from history (files are not touched)": [
+   "从历史记录中移除（不触及文件）"
+  ],
+  "Error: {detail}": [
+   "错误：{detail}"
+  ],
+  "Something in «{name}»": [
+   "«{name}» 中出现问题"
+  ],
+  "Compare the two versions…": [
+   "比较两个版本…"
+  ],
+  "Download": [
+   "下载"
+  ],
+  "Upload": [
+   "上传"
+  ],
+  "Upload: {name}": [
+   "上传：{name}"
+  ],
+  "Paused · %p% · {size}": [
+   "已暂停 · %p% · {size}"
+  ],
+  "Verifying…": [
+   "正在验证…"
+  ],
+  "Waiting…": [
+   "正在等待…"
+  ],
+  "Resume": [
+   "恢复"
+  ],
+  "Resumes from where it left off: already uploaded files are skipped": [
+   "从中断处恢复：已上传的文件将被跳过"
+  ],
+  "Pause": [
+   "暂停"
+  ],
+  "Suspends the upload keeping state and progress": [
+   "暂停上传并保留状态和进度"
+  ],
+  "Cancel?": [
+   "要取消吗？"
+  ],
+  "Yes, cancel": [
+   "是的，取消"
+  ],
+  "No": [
+   "否"
+  ],
+  "Completed and verified · {size} · {when}": [
+   "已完成并验证 · {size} · {when}"
+  ],
+  "Not completed": [
+   "未完成"
+  ],
+  "Relaunch: already uploaded files are skipped": [
+   "重新启动：已上传的文件将被跳过"
+  ],
+  "Mark resolved": [
+   "标记为已解决"
+  ],
+  "Removes the warning without relaunching: for files intentionally left out": [
+   "不重新启动即可消除警告：用于故意保留在外的文件"
+  ],
+  "Cloud web site": [
+   "云端网站"
+  ],
+  "Pause / resume synchronization": [
+   "暂停/恢复同步"
+  ],
+  "Open cloud folder": [
+   "打开云端文件夹"
+  ],
+  "{n} to synchronize": [
+   "{n} 个待同步"
+  ],
+  "↑ {size} to upload": [
+   "↑ {size} 待上传"
+  ],
+  "↓ {size} to download": [
+   "↓ {size} 待下载"
+  ],
+  "No recent activity": [
+   "近期无活动"
+  ],
+  "Clear history": [
+   "清除历史记录"
+  ],
+  "Pause {name}": [
+   "暂停 {name}"
+  ],
+  "Resume {name}": [
+   "恢复 {name}"
+  ],
+  "active": [
+   "活跃"
+  ],
+  "in error": [
+   "出错"
+  ],
+  "stopped": [
+   "已停止"
+  ],
+  "stopping": [
+   "正在停止"
+  ],
+  "Cloud-sync logs": [
+   "Cloud-sync 日志"
+  ],
+  "Agent and all mounts": [
+   "代理和所有挂载"
+  ],
+  "Mount of {name}": [
+   "{name} 的挂载"
+  ],
+  "Agent": [
+   "代理"
+  ],
+  "Keeps «always available» files up to date, applies cache limits, records history, and tracks deletions made by other devices.": [
+   "保持«始终在此设备上»的文件最新、应用缓存限制、记录历史记录并跟踪其他设备所做的删除。"
+  ],
+  "Start": [
+   "开始"
+  ],
+  "Stop": [
+   "停止"
+  ],
+  "Cloud mounts": [
+   "云端挂载"
+  ],
+  "Service": [
+   "服务"
+  ],
+  "Start at login": [
+   "登录时启动"
+  ],
+  "Mount all": [
+   "全部挂载"
+  ],
+  "Unmount all": [
+   "全部卸载"
+  ],
+  "rclone and diagnostics": [
+   "rclone 与诊断"
+  ],
+  "Install the latest version of rclone": [
+   "安装最新版本的 rclone"
+  ],
+  "rclone updated": [
+   "rclone 已更新"
+  ],
+  "Check environment": [
+   "检查环境"
+  ],
+  "Show log": [
+   "显示日志"
+  ],
+  "Status: active": [
+   "状态：活跃"
+  ],
+  "Status: stopped": [
+   "状态：已停止"
+  ],
+  "rclone {version} ({origin})": [
+   "rclone {version} ({origin})"
+  ],
+  "Synchronization (for all clouds)": [
+   "同步（适用于所有云）"
+  ],
+  "Check for remote changes every": [
+   "检查远程更改的时间间隔"
+  ],
+  "e.g., 15s: lower = changes seen sooner, more cloud requests": [
+   "例如 15s：越低 = 越快发现更改，云端请求越多"
+  ],
+  "Delay before uploading a saved file": [
+   "保存文件前的上传延迟"
+  ],
+  "e.g., 5s": [
+   "例如 5s"
+  ],
+  "Bandwidth limit (upload:download)": [
+   "带宽限制（上传：下载）"
+  ],
+  "e.g., 2M:off = upload at most 2 MB/s, free download; off = no limit": [
+   "例如 2M:off = 最大上传 2 MB/s，下载不限速；off = 无限制"
+  ],
+  "Folder cache duration": [
+   "文件夹缓存持续时间"
+  ],
+  "e.g., 10m: must be greater than the change check interval": [
+   "例如 10m：必须大于更改检查间隔"
+  ],
+  "80, 90, or 95; 0 = never": [
+   "80、90 或 95；0 = 从不"
+  ],
+  "Warn if an account is full beyond (%)": [
+   "如果帐户空间使用超过 (%) 则发出警告"
+  ],
+  "Check «always available» files every": [
+   "检查«始终在此设备上»文件的时间间隔"
+  ],
+  "e.g., 30s": [
+   "例如 30s"
+  ],
+  "Space on this device (for each cloud)": [
+   "此设备上的空间（每个云）"
+  ],
+  "e.g., 10G; «always available» files are never removed": [
+   "例如 10G；«始终在此设备上»的文件永不删除"
+  ],
+  "Remove unused files after": [
+   "删除未使用文件的期限"
+  ],
+  "e.g., 720h = 30 days": [
+   "例如 720h = 30 天"
+  ],
+  "Minimum free disk space": [
+   "最小可用磁盘空间"
+  ],
+  "e.g., 5G: below this threshold rclone frees the cache": [
+   "例如 5G：低于此阈值 rclone 将释放缓存"
+  ],
+  "Folders": [
+   "文件夹"
+  ],
+  "Cloud folder": [
+   "云端文件夹"
+  ],
+  "each cloud has its subfolder here, e.g., ~/Cloud": [
+   "每个云在此处都有其子文件夹，例如 ~/Cloud"
+  ],
+  "Cache folder": [
+   "缓存文件夹"
+  ],
+  "empty = ~/.cache/cloud-sync/rclone": [
+   "空 = ~/.cache/cloud-sync/rclone"
+  ],
+  "Cloud-sync configuration (*.cloudsync)": [
+   "Cloud-sync 配置 (*.cloudsync)"
+  ],
+  "Export configuration": [
+   "导出配置"
+  ],
+  "Import configuration": [
+   "导入配置"
+  ],
+  "Also import \"always available\" files (they will be downloaded immediately)": [
+   "同时导入«始终在此设备上»的文件（将立即下载）"
+  ],
+  "File password": [
+   "文件密码"
+  ],
+  "Repeat password": [
+   "重复密码"
+  ],
+  "The file will contain the logins for all accounts: anyone who opens it gains access to your clouds. It is encrypted with this password (at least {count} characters): without it, it cannot be recovered.": [
+   "该文件将包含所有帐户的登录信息：任何打开它的人都可以访问你的云。它使用此密码加密（至少 {count} 个字符）：没有密码则无法恢复。"
+  ],
+  "Accounts with a name already present on this PC are skipped. The others are mounted and started at login, already connected.": [
+   "此 PC 上已存在名称的帐户将被跳过。其余帐户将在登录时挂载并启动，且已处于连接状态。"
+  ],
+  "Use backup password": [
+   "使用备份密码"
+  ],
+  "Enter the password": [
+   "输入密码"
+  ],
+  "Backup password": [
+   "备份密码"
+  ],
+  "Encrypts copies in the cloud, which contain the logins for all your accounts. It stays on this PC and is not asked for again. It is needed to restore on another PC: write it down in a safe place, if you lose it the backups cannot be recovered. At least {count} characters.": [
+   "对包含所有账户登录信息的云端备份进行加密。此加密保留在本机上，后续不再询问。恢复到其他 PC 时需要用到它：请将其写在安全的地方，如果丢失，备份将无法恢复。至少 {count} 个字符。"
+  ],
+  "Folder for «Upload and open in Office Web»": [
+   "用于“上传并在 Office Web 中打开”的文件夹"
+  ],
+  "A single entry, containing a folder for each cloud. Dolphin, Thunar, Nautilus, Nemo, Caja, PCManFM, and COSMIC Files.": [
+   "单个条目，包含每个云盘的文件夹。支持 Dolphin、Thunar、Nautilus、Nem​​o、Caja、PCManFM 和 COSMIC Files。"
+  ],
+  "Suggest archiving folders with many small files before uploading them": [
+   "建议在上传前打包包含许多小文件的文件夹"
+  ],
+  "Many tiny files upload slowly (2-3 per second). If you disable this suggestion, the upload remains the standard one.": [
+   "大量微小文件的上传速度很慢（每秒 2-3 个）。如果禁用此建议，将使用标准上传方式。"
+  ],
+  "File previews in the file manager using cloud thumbnails (OneDrive)": [
+   "使用云端缩略图在文件管理器中预览文件 (OneDrive)"
+  ],
+  "When you open a folder, Cloud-sync downloads the thumbnails already prepared on the server, not the files. It works with Dolphin and file managers that read them from ~/.cache/thumbnails.": [
+   "当你打开文件夹时，Cloud-sync 会下载服务器上已准备好的缩略图，而不是文件。适用于 Dolphin 以及从 ~/.cache/thumbnails 读取缩略图的文件管理器。"
+  ],
+  "Appearance and startup": [
+   "外观与启动"
+  ],
+  "Colored icons": [
+   "彩色图标"
+  ],
+  "White icons (for dark panels)": [
+   "白色图标（适用于深色面板）"
+  ],
+  "Language…": [
+   "语言…"
+  ],
+  "Transfer to another PC": [
+   "转移到其他 PC"
+  ],
+  "Export accounts (with logins), settings, and icons to a password-encrypted file. Import it on another PC to find your clouds ready and connected.": [
+   "将账户（含登录信息）、设置和图标导出到密码加密的文件中。在另一台 PC 上导入它，即可直接使用已连接好的云盘。"
+  ],
+  "Export…": [
+   "导出…"
+  ],
+  "Import…": [
+   "导入…"
+  ],
+  "Save": [
+   "保存"
+  ],
+  "Discard changes": [
+   "放弃更改"
+  ],
+  "Polling and cache settings apply from the next mount.": [
+   "轮询和缓存设置从下一次挂载开始生效。"
+  ],
+  "Updates": [
+   "更新"
+  ],
+  "Installed version: {version}": [
+   "已安装版本：{version}"
+  ],
+  "Check for updates": [
+   "检查更新"
+  ],
+  "Install and restart": [
+   "安装并重启"
+  ],
+  "Downloads the package from GitHub, checks its hash, and installs it: the system will ask for your administrator password": [
+   "从 GitHub 下载安装包、检查其哈希值并进行安装：系统将要求你输入管理员密码"
+  ],
+  "What's new": [
+   "新功能"
+  ],
+  "Checking on GitHub…": [
+   "正在 GitHub 上检查…"
+  ],
+  "Check failed: {error}": [
+   "检查失败：{error}"
+  ],
+  "Cloud-sync is up to date (version {version}).": [
+   "Cloud-sync 已是最新版本（版本 {version}）。"
+  ],
+  "Version {latest} available (installed: {installed}).": [
+   "有可用版本 {latest}（已安装：{installed}）。"
+  ],
+  "Install {version} and restart": [
+   "安装 {version} 并重启"
+  ],
+  "Downloading and installing… the system will ask for your administrator password.": [
+   "正在下载并安装…系统将要求你输入管理员密码。"
+  ],
+  "Update failed: {error}": [
+   "更新失败：{error}"
+  ],
+  "No updates to install.": [
+   "没有需要安装的更新。"
+  ],
+  "Updated to {version}: Cloud-sync is restarting…": [
+   "已更新至 {version}：Cloud-sync 正在重启…"
+  ],
+  "Browse…": [
+   "浏览…"
+  ],
+  "Choose folder": [
+   "选择文件夹"
+  ],
+  "OneDrive account where local files to be opened in Office Web will be uploaded": [
+   "将上传要在 Office Web 中打开的本地文件的 OneDrive 账户"
+  ],
+  "folder, e.g. Documents/Office": [
+   "文件夹，例如 Documents/Office"
+  ],
+  "Automatic cloud copy (encrypted)": [
+   "自动云端副本（已加密）"
+  ],
+  "Account where settings copies will be saved": [
+   "保存设置副本的账户"
+  ],
+  "folder, e.g. Backup/Cloud-sync": [
+   "文件夹，例如 Backup/Cloud-sync"
+  ],
+  "Automatically save a copy every day": [
+   "每天自动保存一个副本"
+  ],
+  "Backup password…": [
+   "备份密码…"
+  ],
+  "Save now": [
+   "立即保存"
+  ],
+  "Change backup password…": [
+   "更改备份密码…"
+  ],
+  "Set backup password…": [
+   "设置备份密码…"
+  ],
+  "Set the backup password first: it is used to encrypt the copies.": [
+   "请先设置备份密码：它用于加密副本。"
+  ],
+  "Keeping the last {count} copies of this PC.": [
+   "保留此 PC 的最近 {count} 个副本。"
+  ],
+  "Last backup: {when}.": [
+   "上次备份：{when}。"
+  ],
+  "Last attempt failed: {text}": [
+   "上次尝试失败：{text}"
+  ],
+  "Password not saved": [
+   "密码未保存"
+  ],
+  "Saving a copy…": [
+   "正在保存副本…"
+  ],
+  "Copy failed": [
+   "复制失败"
+  ],
+  "Exporting…": [
+   "正在导出…"
+  ],
+  "Export failed": [
+   "导出失败"
+  ],
+  "Exported {count} accounts to:\n{path}\n\nKeep it safe: it contains the logins.": [
+   "已将 {count} 个账户导出至：\n{path}\n\n请妥善保管：其中包含登录信息。"
+  ],
+  "Configuration exported": [
+   "配置已导出"
+  ],
+  "All files (*)": [
+   "所有文件 (*)"
+  ],
+  "Importing and mounting accounts…": [
+   "正在导入并挂载账户…"
+  ],
+  "Import failed": [
+   "导入失败"
+  ],
+  "Not mounted (try from «Accounts»): {names}": [
+   "未挂载（请在“账户”中重试）：{names}"
+  ],
+  "«Always available» files: {count}": [
+   "“始终可用”的文件：{count}"
+  ],
+  "To be connected with the password (one session per PC): {names}": [
+   "需使用密码连接（每台 PC 一个会话）：{names}"
+  ],
+  "Configuration imported": [
+   "配置已导入"
+  ],
+  "Automatic (first OneDrive, Cloud-sync folder)": [
+   "自动（第一个 OneDrive，Cloud-sync 文件夹）"
+  ],
+  "None (copy disabled)": [
+   "无（已禁用复制）"
+  ],
+  "Settings saved": [
+   "设置已保存"
+  ],
+  "{count} item: {names}": [
+   "{count} 个项目：{names}"
+  ],
+  "Upload to cloud": [
+   "上传到云端"
+  ],
+  "{summary}\n\nFiles go directly to the cloud, without copying to this disk. You can close the window: the upload continues and is verified when finished.": [
+   "{summary}\n\n文件将直接上传到云端，无需复制到此磁盘。你可以关闭窗口：上传仍在继续，并在完成后进行验证。"
+  ],
+  "New folder…": [
+   "新建文件夹…"
+  ],
+  "Cloud": [
+   "云盘"
+  ],
+  "Folder": [
+   "文件夹"
+  ],
+  "Unable to read the list of clouds": [
+   "无法读取云盘列表"
+  ],
+  "No cloud configured: add one from the Accounts tab": [
+   "未配置云盘：请从“账户”选项卡添加一个"
+  ],
+  "Cloud root": [
+   "云端根目录"
+  ],
+  "Loading…": [
+   "正在加载…"
+  ],
+  "Unable to read folders": [
+   "无法读取文件夹"
+  ],
+  "Folder name:": [
+   "文件夹名称："
+  ],
+  "New folder": [
+   "新建文件夹"
+  ],
+  "The name cannot contain «/»": [
+   "名称不能包含“/”"
+  ],
+  "Many small files": [
+   "大量小文件"
+  ],
+  "There are {files} very small files (average {average} bytes).": [
+   "存在 {files} 个非常小的文件（平均大小 {average} 字节）。"
+  ],
+  "Uploading them one by one would take about {slow}: clouds are slow with tiny files. As a single archive (.tar.zst) about {fast}. To get the files back, just run «cloud-sync extract».": [
+   "逐个上传大约需要 {slow}：云盘处理微小文件时速度较慢。打包为单个压缩包 (.tar.zst) 大约需要 {fast}。若要取回文件，只需运行 “cloud-sync extract”。"
+  ],
+  "Archive and upload": [
+   "打包并上传"
+  ],
+  "Upload normally": [
+   "正常上传"
+  ],
+  "Do not ask me again": [
+   "不再询问我"
+  ],
+  "You can re-enable it from settings": [
+   "你可以从设置中重新启用"
+  ],
+  "Upload not started": [
+   "上传未开始"
+  ],
+  "Create a PIN for the security key (at least {n} characters).": [
+   "为安全密钥创建 PIN 码（至少 {n} 个字符）。"
+  ],
+  "The key PIN must be changed: choose a new one (at least {n} characters).": [
+   "必须更改密钥 PIN 码：请选择一个新 PIN 码（至少 {n} 个字符）。"
+  ],
+  "Enter the security key PIN.": [
+   "输入安全密钥 PIN 码。"
+  ],
+  "Incorrect PIN. {n} attempt left.": [
+   "PIN 码错误。还剩 {n} 次尝试机会。"
+  ],
+  "Incorrect PIN.": [
+   "PIN 码错误。"
+  ],
+  "The PIN is too short (minimum {n} characters).": [
+   "PIN 码太短（最少 {n} 个字符）。"
+  ],
+  "The PIN contains disallowed characters.": [
+   "PIN 码包含不允许的字符。"
+  ],
+  "The new PIN must be different from the current one.": [
+   "新 PIN 码必须与当前 PIN 码不同。"
+  ],
+  "The built-in verification of the key is locked: PIN required.": [
+   "密钥的内置验证已锁定：需要输入 PIN 码。"
+  ],
+  "Timeout: the key was not touched in time.": [
+   "超时：未能在规定时间内触碰密钥。"
+  ],
+  "This key is not registered for the account. Try another key.": [
+   "此密钥未注册到该账户。请尝试其他密钥。"
+  ],
+  "This key is already registered for the account.": [
+   "此密钥已注册到该账户。"
+  ],
+  "Too many incorrect PINs: unplug and replug the key, then try again.": [
+   "PIN 码错误次数过多：请拔下并重新插上密钥，然后重试。"
+  ],
+  "The key PIN is locked: it must be reset (wipe the key).": [
+   "密钥 PIN 码已锁定：必须重置（擦除密钥）。"
+  ],
+  "The key was unplugged during PIN entry.": [
+   "输入 PIN 码时拔下了密钥。"
+  ],
+  "This key cannot store the requested credentials.": [
+   "此密钥无法存储请求的凭据。"
+  ],
+  "This key does not support the required verification (PIN or fingerprint).": [
+   "此密钥不支持所需的验证（PIN 码或指纹）。"
+  ],
+  "The key memory is full.": [
+   "密钥内存已满。"
+  ],
+  "Access with the key denied.": [
+   "拒绝使用密钥访问。"
+  ],
+  "Security key sign-in failed.": [
+   "安全密钥登录失败。"
+  ],
+  "Security key": [
+   "安全密钥"
+  ],
+  "Sign in to {site}": [
+   "登录到 {site}"
+  ],
+  "Insert the security key into the USB port or bring it close to the reader.": [
+   "将安全密钥插入 USB 端口或将其靠近读卡器。"
+  ],
+  "Touch the security key (usually the button or golden disc).": [
+   "触碰安全密钥（通常是按钮或金色圆盘）。"
+  ],
+  "Choose the account to use with the key:": [
+   "选择要与密钥一起使用的账户："
+  ],
+  "Continue": [
+   "继续"
+  ],
+  "No response? If the key is blinking, touch it. If nothing happens, use «Open in browser» in the sign-in window: the system browser handles the key completely.": [
+   "没有响应？如果密钥在闪烁，请触碰它。如果没有任何反应，请使用登录窗口中的“在浏览器中打开”：系统浏览器将完全处理该密钥。"
+  ],
+  "If it does not work, use «Open in browser» and sign in there.": [
+   "如果不起作用，请使用“在浏览器中打开”并在那里登录。"
+  ],
+  "Services": [
+   "服务"
+  ],
+  "Version {version}": [
+   "版本 {version}"
+  ],
+  "Cloud-sync {version}": [
+   "Cloud-sync {version}"
+  ],
+  "Do you like Cloud-sync? Buy me a 1UP!": [
+   "喜欢 Cloud-sync 吗？请我一个 1UP 吧！"
+  ],
+  "Support me ☕": [
+   "支持我 ☕"
+  ],
+  "Language of the system": [
+   "系统语言"
+  ],
+  "Get new and corrected translations from GitHub": [
+   "从 GitHub 获取最新及更正的翻译"
+  ],
+  "Look for them now": [
+   "立即检查"
+  ],
+  "Add a language": [
+   "添加语言"
+  ],
+  "New language:": [
+   "新语言："
+  ],
+  "Translated by:": [
+   "翻译者："
+  ],
+  "Forget the key": [
+   "清除密钥"
+  ],
+  "Get one": [
+   "获取密钥"
+  ],
+  "Your key:": [
+   "您的密钥："
+  ],
+  "Translate and add": [
+   "翻译并添加"
+  ],
+  "The texts of the app go to the service you choose, with your key: any cost is yours. The language stays on this computer.": [
+   "应用文本将发送至您选择的服务并使用您的密钥：相关费用由您承担。语言将保留在此计算机上。"
+  ],
+  "Change the key…": [
+   "更改密钥…"
+  ],
+  "Enter the key…": [
+   "输入密钥…"
+  ],
+  "%1 (texts in English: %2)": [
+   "%1（英文文本：%2）"
+  ],
+  "Complete": [
+   "补全"
+  ],
+  "Save to a file…": [
+   "保存到文件…"
+  ],
+  "The key is not valid.": [
+   "密钥无效。"
+  ],
+  "The service is overloaded: try again in a while.": [
+   "服务负载过高：请稍后重试。"
+  ],
+  "The credit is over.": [
+   "额度已用完。"
+  ],
+  "The key is missing.": [
+   "缺少密钥。"
+  ],
+  "The limit of this key is reached: try again later.": [
+   "此密钥已达到使用限制：请稍后重试。"
+  ],
+  "It did not work: try again, or with another service.": [
+   "操作失败：请重试，或更换其他服务。"
+  ],
+  "No answer: check the connection.": [
+   "无响应：请检查网络连接。"
+  ],
+  "Working…": [
+   "处理中…"
+  ],
+  "Updated: %1": [
+   "已更新：%1"
+  ],
+  "The translations are up to date.": [
+   "翻译已是最新。"
+  ],
+  "%1 added. Texts still in English: %2.": [
+   "已添加 %1。仍为英文的文本：%2。"
+  ],
+  "%1 is ready: choose it above.": [
+   "%1 已就绪：请在上方选择。"
+  ],
+  "API key of %1:": [
+   "%1 的 API 密钥："
+  ],
+  "Key saved in the keyring.": [
+   "密钥已保存在密钥环中。"
+  ],
+  "There is no keyring: the key is in a file only you can read.": [
+   "未找到密钥环：密钥已保存在仅您可读的文件中。"
+  ],
+  "Where should the language be saved?": [
+   "语言文件应保存到哪里？"
+  ],
+  "Language saved.": [
+   "语言已保存。"
+  ],
+  "Upload to cloud…": [
+   "上传到云端…"
+  ],
+  "Upload to {remote}": [
+   "上传到 {remote}"
+  ],
+  "menu items installed («Cloud-sync» submenu)": [
+   "已安装菜单项（“Cloud-sync”子菜单）"
+  ],
+  "menu items installed (with the «Cloud-sync:» prefix)": [
+   "已安装菜单项（带有“Cloud-sync:”前缀）"
+  ],
+  "Always keep (toggle)": [
+   "始终保留（切换）"
+  ],
+  "Free up space": [
+   "释放空间"
+  ],
+  "Refresh from cloud": [
+   "从云端刷新"
+  ],
+  "Show status": [
+   "显示状态"
+  ],
+  "Upload and open in Office Web": [
+   "上传并在 Office Web 中打开"
+  ],
+  "{path}: invalid COSMIC Files actions": [
+   "{path}：无效的 COSMIC Files 操作"
+  ],
+  "Always keep on this device (toggle)": [
+   "始终保留在此设备上（切换）"
+  ],
+  "menu items installed («Cloud-sync» submenu, only inside cloud folders)": [
+   "已安装菜单项（“Cloud-sync”子菜单，仅在云盘文件夹内显示）"
+  ],
+  "Always keep on this device": [
+   "始终保留在此设备上"
+  ],
+  "Cloud-sync": [
+   "Cloud-sync"
+  ],
+  "menu items installed (appear only inside cloud folders)": [
+   "已安装菜单项（仅显示在云盘文件夹内）"
+  ],
+  "menu items installed («Cloud-sync» submenu, only inside cloud folders; reopen PCManFM-Qt to see them)": [
+   "已安装菜单项（“Cloud-sync”子菜单，仅在云盘文件夹内显示；请重新打开 PCManFM-Qt 以查看它们）"
+  ],
+  "{path} is not readable ({error}): fix or move it and try again": [
+   "{path} 不可读（{error}）：请修复或移动它后重试"
+  ],
+  "{path} is not a Thunar actions file": [
+   "{path} 不是 Thunar 动作文件"
+  ],
+  "{places}: removed {path}": [
+   "{places}：已移除 {path}"
+  ],
+  "{places}: added {path}": [
+   "{places}：已添加 {path}"
+  ],
+  "{file}: invalid COSMIC favorites": [
+   "{file}：无效的 COSMIC 收藏"
+  ],
+  "{path}: invalid KDE places file": [
+   "{path}：无效的 KDE 位置文件"
+  ],
+  "rclone failed": [
+   "rclone 运行失败"
+  ],
+  "Folder ID not available": [
+   "文件夹 ID 不可用"
+  ],
+  "file not found on Google Drive": [
+   "在 Google Drive 上未找到文件"
+  ],
+  "missing drive_id for {remote}": [
+   "{remote} 缺少 drive_id"
+  ],
+  "token expired: rclone has not renewed it yet": [
+   "令牌已过期：rclone 尚未续期"
+  ],
+  "Graph unreachable: {exc}": [
+   "无法连接到 Graph：{exc}"
+  ],
+  "webUrl not available for this item": [
+   "此项目的 webUrl 不可用"
+  ],
+  "OneDrive delta to be reinitialized for %s": [
+   "将为 %s 重新初始化 OneDrive 增量"
+  ],
+  "folder %s cannot be resolved: %s": [
+   "无法解析文件夹 %s：%s"
+  ],
+  "remote {remote!r} not found in rclone.conf": [
+   "在 rclone.conf 中未找到远端 {remote!r}"
+  ],
+  "missing token for {remote!r}": [
+   "{remote!r} 缺少令牌"
+  ]
+ }
+}
