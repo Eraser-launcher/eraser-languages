@@ -1,0 +1,408 @@
+{
+ "language": "es",
+ "revision": 5,
+ "texts": {
+  "General": [
+   "General"
+  ],
+  "What to follow": [
+   "Qué seguir"
+  ],
+  "Language": [
+   "Idioma"
+  ],
+  "Copy of the settings": [
+   "Copia de la configuración"
+  ],
+  "Check now": [
+   "Comprobar ahora"
+  ],
+  "Settings": [
+   "Configuración"
+  ],
+  "Keep open": [
+   "Mantener abierto"
+  ],
+  "paused": [
+   "en pausa"
+  ],
+  "stopped by an error": [
+   "detenido por un error"
+  ],
+  "waiting": [
+   "esperando"
+  ],
+  "%1 left": [
+   "Queda %1"
+  ],
+  "Sure?": [
+   "¿Seguro?"
+  ],
+  "%1 video made today": [
+   "Hecho %1 vídeo hoy",
+   "Hechos %1 vídeos hoy"
+  ],
+  "Nothing in progress": [
+   "Nada en curso"
+  ],
+  "The long jobs appear here by themselves.": [
+   "Las tareas largas aparecen aquí automáticamente."
+  ],
+  "Finished": [
+   "Finalizado"
+  ],
+  "Video card": [
+   "Tarjeta gráfica"
+  ],
+  "Power": [
+   "Potencia"
+  ],
+  "Automatic": [
+   "Automático"
+  ],
+  "Maximum": [
+   "Máximo"
+  ],
+  "How much of the computer Soul Spark and Officina use": [
+   "Cuánto uso hacen Soul Spark y Officina del ordenador"
+  ],
+  "Continue": [
+   "Continuar"
+  ],
+  "Pause": [
+   "Pausar"
+  ],
+  "Stop": [
+   "Detener"
+  ],
+  "Plasma": [
+   "Plasma"
+  ],
+  "today at %1": [
+   "hoy a las %1"
+  ],
+  "yesterday at %1": [
+   "ayer a las %1"
+  ],
+  "tomorrow at %1": [
+   "mañana a las %1"
+  ],
+  "on %1 at %2": [
+   "el %1 a las %2"
+  ],
+  "%1 min": [
+   "%1 min"
+  ],
+  "%1 d %2 h": [
+   "%1 d %2 h"
+  ],
+  "%1 h %2 min": [
+   "%1 h %2 min"
+  ],
+  "Chosen by me": [
+   "Elegido por mí"
+  ],
+  "Neon": [
+   "Neón"
+  ],
+  "Of the Plasma theme": [
+   "Del tema de Plasma"
+  ],
+  "All fine": [
+   "Todo correcto"
+  ],
+  "Attention": [
+   "Atención"
+  ],
+  "Problem": [
+   "Problema"
+  ],
+  "fine · attention · problem": [
+   "correcto · atención · problema"
+  ],
+  "Where should the settings be saved?": [
+   "¿Dónde se debe guardar la configuración?"
+  ],
+  "Settings saved.": [
+   "Configuración guardada."
+  ],
+  "The settings could not be saved.": [
+   "No se ha podido guardar la configuración."
+  ],
+  "Choose the settings to load": [
+   "Elija la configuración a cargar"
+  ],
+  "This file does not hold settings of this widget.": [
+   "Este archivo no contiene la configuración de este widget."
+  ],
+  "Settings loaded: the widget already uses them.": [
+   "Configuración cargada: el widget ya la está utilizando."
+  ],
+  "A file with all the settings of this widget, to find them again after a reinstall or on another computer. What you changed in the other pages must be applied first.": [
+   "Un archivo con toda la configuración de este widget, para recuperarla tras una reinstalación o en otro equipo. Los cambios realizados en otras páginas deben aplicarse primero."
+  ],
+  "Save to a file…": [
+   "Guardar en un archivo…"
+  ],
+  "Load from a file…": [
+   "Cargar desde un archivo…"
+  ],
+  "Preview:": [
+   "Vista previa:"
+  ],
+  "In the middle:": [
+   "En el centro:"
+  ],
+  "How many jobs": [
+   "Cuántas tareas"
+  ],
+  "Nothing": [
+   "Nada"
+  ],
+  "The icon of the job": [
+   "El icono de la tarea"
+  ],
+  "The percentage": [
+   "El porcentaje"
+  ],
+  "With more jobs, the ring shows:": [
+   "Con más tareas, el anillo muestra:"
+  ],
+  "The average": [
+   "La media"
+  ],
+  "The one closest to the end": [
+   "La más cercana al final"
+  ],
+  "Thickness:": [
+   "Grosor:"
+  ],
+  "Colors:": [
+   "Colores:"
+  ],
+  "Write the name of the job and the time left next to it": [
+   "Escribir el nombre de la tarea y el tiempo restante al lado"
+  ],
+  "Disappear from the panel when there is nothing in progress": [
+   "Desaparecer del panel cuando no haya nada en curso"
+  ],
+  "When a job ends:": [
+   "Cuando finalice una tarea:"
+  ],
+  "Send a notification": [
+   "Enviar una notificación"
+  ],
+  "Only if it lasted at least:": [
+   "Solo si ha durado al menos:"
+  ],
+  "minutes": [
+   "minutos"
+  ],
+  "Finished jobs to remember:": [
+   "Tareas finalizadas a recordar:"
+  ],
+  "Look every:": [
+   "Comprobar cada:"
+  ],
+  "seconds with something at work,": [
+   "segundos con algo en marcha,"
+  ],
+  "otherwise": [
+   "si no"
+  ],
+  "The service is overloaded: try again in a while.": [
+   "El servicio está sobrecargado: inténtalo de nuevo en un momento."
+  ],
+  "The key is not valid.": [
+   "La clave no es válida."
+  ],
+  "The key is missing.": [
+   "Falta la clave."
+  ],
+  "The credit is over.": [
+   "El crédito se ha agotado."
+  ],
+  "The limit of this key is reached: try again later.": [
+   "Se ha alcanzado el límite de esta clave: inténtalo más tarde."
+  ],
+  "No answer: check the connection.": [
+   "Sin respuesta: comprueba la conexión."
+  ],
+  "It did not work: try again, or with another service.": [
+   "No ha funcionado: inténtalo de nuevo o prueba con otro servicio."
+  ],
+  "%1 added. Texts still in English: %2.": [
+   "%1 añadido. Textos aún en inglés: %2."
+  ],
+  "%1 is ready: choose it above.": [
+   "%1 está listo: elígelo arriba."
+  ],
+  "Where should the language be saved?": [
+   "¿Dónde se debe guardar el idioma?"
+  ],
+  "Language saved.": [
+   "Idioma guardado."
+  ],
+  "Language:": [
+   "Idioma:"
+  ],
+  "Same as Plasma (%1)": [
+   "El mismo que Plasma (%1)"
+  ],
+  "Get new and corrected translations from GitHub": [
+   "Obtener traducciones nuevas y corregidas de GitHub"
+  ],
+  "Look for them now": [
+   "Buscar ahora"
+  ],
+  "The translations are up to date.": [
+   "Las traducciones están actualizadas."
+  ],
+  "Updated: %1": [
+   "Actualizado: %1"
+  ],
+  "Add a language": [
+   "Añadir un idioma"
+  ],
+  "New language:": [
+   "Nuevo idioma:"
+  ],
+  "Translated by:": [
+   "Traducido por:"
+  ],
+  "Your key:": [
+   "Tu clave:"
+  ],
+  "Change the key…": [
+   "Cambiar la clave…"
+  ],
+  "Enter the key…": [
+   "Introduce la clave…"
+  ],
+  "API key of %1:": [
+   "Clave de API de %1:"
+  ],
+  "Key saved in the keyring.": [
+   "Clave guardada en el depósito de claves."
+  ],
+  "There is no keyring: the key is in a file only you can read.": [
+   "No hay ningún depósito de claves: la clave está en un archivo que solo tú puedes leer."
+  ],
+  "Forget the key": [
+   "Olvidar la clave"
+  ],
+  "Get one": [
+   "Obtener una"
+  ],
+  "Translate and add": [
+   "Traducir y añadir"
+  ],
+  "The texts of the widget go to the service you choose, with your key: any cost is yours. The language stays on this computer.": [
+   "Los textos del widget se envían al servicio que elijas con tu clave: cualquier coste corre por tu cuenta. El idioma permanece en este equipo."
+  ],
+  "%1 (texts in English: %2)": [
+   "%1 (textos en inglés: %2)"
+  ],
+  "Complete": [
+   "Completar"
+  ],
+  "Remove": [
+   "Eliminar"
+  ],
+  "The buttons of this window stay in the language of Plasma.": [
+   "Los botones de esta ventana se mantendrán en el idioma de Plasma."
+  ],
+  "Follow:": [
+   "Seguir:"
+  ],
+  "The videos of Soul Spark": [
+   "Los vídeos de Soul Spark"
+  ],
+  "The images of Officina": [
+   "Las imágenes de Officina"
+  ],
+  "The uploads of Cloud-sync": [
+   "Las subidas de Cloud-sync"
+  ],
+  "Copies and downloads of Plasma": [
+   "Copias y descargas de Plasma"
+  ],
+  "Your own scripts": [
+   "Tus propios scripts"
+  ],
+  "In the popup:": [
+   "En la ventana:"
+  ],
+  "The video card": [
+   "La tarjeta gráfica"
+  ],
+  "Programs:": [
+   "Programas:"
+  ],
+  "Names separated by commas. While one of them runs, the ring turns: they do not say how much is left.": [
+   "Nombres separados por comas. Mientras uno de ellos se ejecuta, el anillo gira: no indican cuánto falta."
+  ],
+  "Like %1? Support me ☕": [
+   "¿Te gusta %1? Apóyame ☕"
+  ],
+  "%1 job at work": [
+   "%1 tarea en marcha",
+   "%1 tareas en marcha"
+  ],
+  "%1 job waiting": [
+   "%1 tarea en espera",
+   "%1 tareas en espera"
+  ],
+  "%1 has a problem": [
+   "%1 tiene un problema"
+  ],
+  "%1 has finished": [
+   "%1 ha terminado"
+  ],
+  "It worked for %1": [
+   "Ha trabajado durante %1"
+  ],
+  "Forget the finished jobs": [
+   "Olvidar las tareas finalizadas"
+  ],
+  "Working for %1": [
+   "En marcha desde hace %1"
+  ],
+  "%1 at the same time": [
+   "%1 a la vez"
+  ],
+  "%1 of %2 images": [
+   "%1 de %2 imágenes"
+  ],
+  "%1 failed": [
+   "%1 con error"
+  ],
+  "Stopping…": [
+   "Deteniendo…"
+  ],
+  "Open": [
+   "Abrir"
+  ],
+  "Start": [
+   "Iniciar"
+  ],
+  "%1 videos waiting in the queue": [
+   "%1 vídeos en espera en la cola"
+  ],
+  "%1 of %2": [
+   "%1 de %2"
+  ],
+  "Checking the files": [
+   "Comprobando los archivos"
+  ],
+  "Getting ready": [
+   "Preparando"
+  ],
+  "Waiting": [
+   "En espera"
+  ],
+  "Remove from the list": [
+   "Quitar de la lista"
+  ]
+ }
+}

@@ -1,0 +1,362 @@
+{
+ "language": "ar",
+ "revision": 5,
+ "texts": {
+  "Files": [
+   "الملفات"
+  ],
+  "Appearance and clicks": [
+   "المظهر والنقرات"
+  ],
+  "Language": [
+   "اللغة"
+  ],
+  "Copy of the settings": [
+   "نسخة من الإعدادات"
+  ],
+  "Check now": [
+   "التحقق الآن"
+  ],
+  "Settings": [
+   "الإعدادات"
+  ],
+  "Keep open": [
+   "إبقاء مفتوحاً"
+  ],
+  "It works": [
+   "يعمل"
+  ],
+  "It does not work…": [
+   "لا يعمل…"
+  ],
+  "To try again": [
+   "للتجربة مرة أخرى"
+  ],
+  "Tomorrow": [
+   "غداً"
+  ],
+  "In a week": [
+   "خلال أسبوع"
+  ],
+  "Bring back now": [
+   "الإعادة الآن"
+  ],
+  "Copy": [
+   "نسخ"
+  ],
+  "What happened? (optional)": [
+   "ما الذي حدث؟ (اختياري)"
+  ],
+  "Save": [
+   "حفظ"
+  ],
+  "Later": [
+   "لاحقاً"
+  ],
+  "Other": [
+   "أخرى"
+  ],
+  "Outcomes": [
+   "النتائج"
+  ],
+  "Undo the last change": [
+   "التراجع عن التغيير الأخير"
+  ],
+  "Open the file": [
+   "فتح الملف"
+  ],
+  "Search…": [
+   "بحث…"
+  ],
+  "I cannot read %1": [
+   "تعذر قراءة %1"
+  ],
+  "Nothing found": [
+   "لم يتم العثور على شيء"
+  ],
+  "A Markdown file with a list: every line that starts with a dash becomes a thing to do.": [
+   "ملف ماركدون (Markdown) يحوي قائمة: كل سطر يبدأ بشرطة يصبح مهمة للقيام بها."
+  ],
+  "Choose…": [
+   "اختر…"
+  ],
+  "No outcomes yet": [
+   "لا توجد نتائج بعد"
+  ],
+  "Add to «%1»…": [
+   "إضافة إلى «%1»…"
+  ],
+  "Add…": [
+   "إضافة…"
+  ],
+  "Add": [
+   "إضافة"
+  ],
+  "today at %1": [
+   "اليوم في %1"
+  ],
+  "yesterday at %1": [
+   "أمس في %1"
+  ],
+  "tomorrow at %1": [
+   "غداً في %1"
+  ],
+  "on %1 at %2": [
+   "في %1 عند %2"
+  ],
+  "%1 min": [
+   "%1 دقيقة"
+  ],
+  "%1 d %2 h": [
+   "%1 يوم %2 ساعة"
+  ],
+  "%1 h %2 min": [
+   "%1 ساعة %2 دقيقة"
+  ],
+  "Chosen by me": [
+   "من اختياري"
+  ],
+  "Neon": [
+   "نيون"
+  ],
+  "Of the Plasma theme": [
+   "حسب سمة بلازما (Plasma)"
+  ],
+  "All fine": [
+   "كل شيء على ما يرام"
+  ],
+  "Attention": [
+   "تنبيه"
+  ],
+  "Problem": [
+   "مشكلة"
+  ],
+  "fine · attention · problem": [
+   "جيد · تنبيه · مشكلة"
+  ],
+  "Where should the settings be saved?": [
+   "أين يجب حفظ الإعدادات؟"
+  ],
+  "Settings saved.": [
+   "حُفظت الإعدادات."
+  ],
+  "The settings could not be saved.": [
+   "تعذر حفظ الإعدادات."
+  ],
+  "Choose the settings to load": [
+   "اختر الإعدادات لتحميلها"
+  ],
+  "This file does not hold settings of this widget.": [
+   "لا يحتوي هذا الملف على إعدادات لهذه الأداة."
+  ],
+  "Settings loaded: the widget already uses them.": [
+   "تم تحميل الإعدادات: الأداة تستخدمها بالفعل."
+  ],
+  "A file with all the settings of this widget, to find them again after a reinstall or on another computer. What you changed in the other pages must be applied first.": [
+   "ملف يحتوي على جميع إعدادات هذه الأداة، لاستعادتها بعد إعادة التثبيت أو على حاسوب آخر. يجب تطبيق التغييرات التي أجريتها في الصفحات الأخرى أولاً."
+  ],
+  "Save to a file…": [
+   "الحفظ إلى ملف…"
+  ],
+  "Load from a file…": [
+   "التحميل من ملف…"
+  ],
+  "Choose a Markdown file": [
+   "اختر ملف ماركدون (Markdown)"
+  ],
+  "Text files": [
+   "الملفات النصية"
+  ],
+  "Every line that starts with a dash is a thing to do. Words in bold at the start are its title.": [
+   "كل سطر يبدأ بشرطة هو مهمة للقيام بها. الكلمات الغامقة في البداية هي عنوانها."
+  ],
+  "I cannot read this file.": [
+   "تعذر قراءة هذا الملف."
+  ],
+  "Remove from the widget (the file stays)": [
+   "إزالة من الأداة (يبقى الملف على حاله)"
+  ],
+  "Add a file…": [
+   "إضافة ملف…"
+  ],
+  "Icon:": [
+   "الأيقونة:"
+  ],
+  "Back to the usual icon": [
+   "العودة إلى الأيقونة المعتادة"
+  ],
+  "Write on the icon how many things are left": [
+   "كتابة عدد المهام المتبقية على الأيقونة"
+  ],
+  "Colors:": [
+   "الألوان:"
+  ],
+  "Put together:": [
+   "التجميع:"
+  ],
+  "Nothing, as in the file": [
+   "لا شيء، كما في الملف"
+  ],
+  "The sections of the file": [
+   "أقسام الملف"
+  ],
+  "The things of the same program": [
+   "مهام البرمجية نفسها"
+  ],
+  "What does not work at the top": [
+   "في الأعلى ما لا يعمل"
+  ],
+  "Show what is already ticked too": [
+   "إظهار ما تم إنجازه أيضاً"
+  ],
+  "When it works:": [
+   "عند نجاح العمل:"
+  ],
+  "Cross it out": [
+   "شطبه"
+  ],
+  "Remove the line from the file": [
+   "إزالة السطر من الملف"
+  ],
+  "Tick it: [x]": [
+   "تحديده: [x]"
+  ],
+  "When it does not, write:": [
+   "عند فشل العمل، اكتب:"
+  ],
+  "NOT WORKING": [
+   "لا يعمل"
+  ],
+  "Read the file again every:": [
+   "إعادة قراءة الملف كل:"
+  ],
+  "seconds": [
+   "ثوانٍ"
+  ],
+  "The service is overloaded: try again in a while.": [
+   "الخدمة مشغولة جداً: حاول مرة أخرى لاحقاً."
+  ],
+  "The key is not valid.": [
+   "المفتاح غير صالح."
+  ],
+  "The key is missing.": [
+   "المفتاح مفقود."
+  ],
+  "The credit is over.": [
+   "انتهى الرصيد."
+  ],
+  "The limit of this key is reached: try again later.": [
+   "تم بلوغ الحد الأقصى لهذا المفتاح: حاول مرة أخرى لاحقاً."
+  ],
+  "No answer: check the connection.": [
+   "لا توجد استجابة: تحقق من الاتصال."
+  ],
+  "It did not work: try again, or with another service.": [
+   "لم ينجح الأمر: حاول مرة أخرى، أو استخدم خدمة أخرى."
+  ],
+  "%1 added. Texts still in English: %2.": [
+   "تمت إضافة %1. النصوص التي لا تزال بالإنجليزية: %2."
+  ],
+  "%1 is ready: choose it above.": [
+   "%1 جاهز: اختره أعلاه."
+  ],
+  "Where should the language be saved?": [
+   "أين تريد حفظ اللغة؟"
+  ],
+  "Language saved.": [
+   "تم حفظ اللغة."
+  ],
+  "Language:": [
+   "اللغة:"
+  ],
+  "Same as Plasma (%1)": [
+   "مثل بلازما (%1)"
+  ],
+  "Get new and corrected translations from GitHub": [
+   "احصل على ترجمات جديدة ومصححة من GitHub"
+  ],
+  "Look for them now": [
+   "البحث عنها الآن"
+  ],
+  "The translations are up to date.": [
+   "الترجمات محدثة."
+  ],
+  "Updated: %1": [
+   "المحدث: %1"
+  ],
+  "Add a language": [
+   "إضافة لغة"
+  ],
+  "New language:": [
+   "لغة جديدة:"
+  ],
+  "Translated by:": [
+   "ترجمة:"
+  ],
+  "Your key:": [
+   "مفتاحك:"
+  ],
+  "Change the key…": [
+   "تغيير المفتاح…"
+  ],
+  "Enter the key…": [
+   "أدخل المفتاح…"
+  ],
+  "API key of %1:": [
+   "مفتاح API الخاص بـ %1:"
+  ],
+  "Key saved in the keyring.": [
+   "تم حفظ المفتاح في سلسلة المفاتيح."
+  ],
+  "There is no keyring: the key is in a file only you can read.": [
+   "لا توجد سلسلة مفاتيح: تم حفظ المفتاح في ملف لا يمكن لأحد سواك قراءته."
+  ],
+  "Forget the key": [
+   "نسيان المفتاح"
+  ],
+  "Get one": [
+   "احصل على واحد"
+  ],
+  "Translate and add": [
+   "ترجمة وإضافة"
+  ],
+  "The texts of the widget go to the service you choose, with your key: any cost is yours. The language stays on this computer.": [
+   "تُرسل نصوص الويجت إلى الخدمة التي تختارها باستخدام مفتاحك: وأي تكلفة تقع على عاتقك. تبقى اللغة على هذا الحاسوب."
+  ],
+  "%1 (texts in English: %2)": [
+   "%1 (النصوص بالإنجليزية: %2)"
+  ],
+  "Complete": [
+   "إكمال"
+  ],
+  "Remove": [
+   "إزالة"
+  ],
+  "The buttons of this window stay in the language of Plasma.": [
+   "أزرار هذه النافذة تبقى بلغة بلازما."
+  ],
+  "Like %1? Support me ☕": [
+   "أعجبك %1؟ ادعمني ☕"
+  ],
+  "Choose a file": [
+   "اختر ملفاً"
+  ],
+  "%1 thing to do": [
+   "لا شيء للقيام به",
+   "شيء واحد للقيام به",
+   "شيئان للقيام بهما",
+   "%1 أشياء للقيام بها",
+   "%1 شيئاً للقيام به",
+   "%1 شيء للقيام به"
+  ],
+  "Nothing left to do": [
+   "لم يتبق شيء للقيام به"
+  ],
+  "The file changed in the meantime: nothing was written. Look at it again.": [
+   "تغير الملف في هذه الأثناء: لم يُكتب شيء. راجعه مرة أخرى."
+  ],
+  "I could not write the file.": [
+   "تعذر عليّ كتابة الملف."
+  ]
+ }
+}

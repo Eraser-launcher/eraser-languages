@@ -1,0 +1,484 @@
+{
+ "language": "pt",
+ "revision": 5,
+ "texts": {
+  "General": [
+   "Geral"
+  ],
+  "What to check": [
+   "O que verificar"
+  ],
+  "Your own checks": [
+   "As suas próprias verificações"
+  ],
+  "Language": [
+   "Idioma"
+  ],
+  "Copy of the settings": [
+   "Cópia das definições"
+  ],
+  "muted": [
+   "silenciado"
+  ],
+  "Sure?": [
+   "Tem a certeza?"
+  ],
+  "Messages": [
+   "Mensagens"
+  ],
+  "Stop muting": [
+   "Ativar som"
+  ],
+  "Mute for a day": [
+   "Silenciar por um dia"
+  ],
+  "Mute until it is fine": [
+   "Silenciar até ficar bom"
+  ],
+  "Cloud": [
+   "Nuvem"
+  ],
+  "Disks": [
+   "Discos"
+  ],
+  "Scheduled jobs": [
+   "Tarefas agendadas"
+  ],
+  "System": [
+   "Sistema"
+  ],
+  "To look at": [
+   "Para ver"
+  ],
+  "Reading…": [
+   "A ler…"
+  ],
+  "No messages.": [
+   "Sem mensagens."
+  ],
+  "Checked %1": [
+   "Verificado %1"
+  ],
+  "Show only the problems": [
+   "Mostrar apenas os problemas"
+  ],
+  "Every check is switched off in the settings.": [
+   "Todas as verificações estão desativadas nas definições."
+  ],
+  "Back": [
+   "Voltar"
+  ],
+  "Copy": [
+   "Copiar"
+  ],
+  "Check now": [
+   "Verificar agora"
+  ],
+  "Settings": [
+   "Definições"
+  ],
+  "Keep open": [
+   "Manter aberto"
+  ],
+  "today at %1": [
+   "hoje às %1"
+  ],
+  "yesterday at %1": [
+   "ontem às %1"
+  ],
+  "tomorrow at %1": [
+   "amanhã às %1"
+  ],
+  "on %1 at %2": [
+   "a %1 às %2"
+  ],
+  "%1 min": [
+   "%1 min"
+  ],
+  "%1 d %2 h": [
+   "%1 d %2 h"
+  ],
+  "%1 h %2 min": [
+   "%1 h %2 min"
+  ],
+  "Chosen by me": [
+   "Escolhido por mim"
+  ],
+  "Neon": [
+   "Neon"
+  ],
+  "Of the Plasma theme": [
+   "Do tema do Plasma"
+  ],
+  "All fine": [
+   "Tudo bem"
+  ],
+  "Attention": [
+   "Atenção"
+  ],
+  "Problem": [
+   "Problema"
+  ],
+  "fine · attention · problem": [
+   "bem · atenção · problema"
+  ],
+  "What is switched off is not checked at all. New jobs and disks appear by themselves.": [
+   "O que estiver desativado não é verificado. Novos trabalhos e discos aparecem automaticamente."
+  ],
+  "Where should the settings be saved?": [
+   "Onde devem ser guardadas as definições?"
+  ],
+  "Settings saved.": [
+   "Definições guardadas."
+  ],
+  "The settings could not be saved.": [
+   "Não foi possível guardar as definições."
+  ],
+  "Choose the settings to load": [
+   "Escolha as definições a carregar"
+  ],
+  "This file does not hold settings of this widget.": [
+   "Este ficheiro não contém definições deste widget."
+  ],
+  "Settings loaded: the widget already uses them.": [
+   "Definições carregadas: o widget já as está a utilizar."
+  ],
+  "A file with all the settings of this widget, to find them again after a reinstall or on another computer. What you changed in the other pages must be applied first.": [
+   "Um ficheiro com todas as definições deste widget, para as recuperar após uma reinstalação ou noutro computador. O que alterou nas outras páginas deve ser aplicado primeiro."
+  ],
+  "Save to a file…": [
+   "Guardar para um ficheiro…"
+  ],
+  "Load from a file…": [
+   "Carregar de um ficheiro…"
+  ],
+  "Add your own checks: a name and a command. If it ends with 0 the light is green, with 1 yellow, with anything else red. The first line it writes is shown in the list. It runs at every check, for 20 seconds at most.": [
+   "Adicione as suas próprias verificações: um nome e um comando. Se terminar em 0, a luz fica verde; com 1, amarela; com qualquer outra coisa, vermelha. A primeira linha escrita é mostrada na lista. É executada em cada verificação, no máximo durante 20 segundos."
+  ],
+  "Name": [
+   "Nome"
+  ],
+  "Command": [
+   "Comando"
+  ],
+  "Remove": [
+   "Remover"
+  ],
+  "Add": [
+   "Adicionar"
+  ],
+  "Example: is the Internet there?": [
+   "Exemplo: há ligação à Internet?"
+  ],
+  "In the panel:": [
+   "No painel:"
+  ],
+  "A shield": [
+   "Um escudo"
+  ],
+  "A traffic light": [
+   "Um semáforo"
+  ],
+  "Light and words": [
+   "Luz e palavras"
+  ],
+  "Write how many problems there are": [
+   "Escrever quantos problemas existem"
+  ],
+  "The light beats when something is broken": [
+   "A luz pisca quando algo está avariado"
+  ],
+  "Colors:": [
+   "Cores:"
+  ],
+  "In the list:": [
+   "Na lista:"
+  ],
+  "Check every:": [
+   "Verificar a cada:"
+  ],
+  "minutes": [
+   "minutos"
+  ],
+  "Notifications:": [
+   "Notificações:"
+  ],
+  "Never": [
+   "Nunca"
+  ],
+  "When something breaks": [
+   "Quando algo avaria"
+  ],
+  "When something needs attention too": [
+   "Também quando algo precisa de atenção"
+  ],
+  "When to turn on the light": [
+   "Quando acender a luz"
+  ],
+  "Disk almost full:": [
+   "Disco quase cheio:"
+  ],
+  "% attention,": [
+   "% atenção,"
+  ],
+  "% problem": [
+   "% problema"
+  ],
+  "Updates waiting:": [
+   "Atualizações pendentes:"
+  ],
+  "or more (0 = never)": [
+   "ou mais (0 = nunca)"
+  ],
+  "Processor from:": [
+   "Processador a partir de:"
+  ],
+  "Video card from:": [
+   "Placa de vídeo a partir de:"
+  ],
+  "Memory in use from:": [
+   "Memória em uso a partir de:"
+  ],
+  "Configuration files:": [
+   "Ficheiros de configuração:"
+  ],
+  "Attention when there are new versions to compare (.pacnew)": [
+   "Atenção quando houver novas versões para comparar (.pacnew)"
+  ],
+  "The service is overloaded: try again in a while.": [
+   "O serviço está sobrecarregado: tente novamente mais tarde."
+  ],
+  "The key is not valid.": [
+   "A chave não é válida."
+  ],
+  "The key is missing.": [
+   "A chave está em falta."
+  ],
+  "The credit is over.": [
+   "O crédito terminou."
+  ],
+  "The limit of this key is reached: try again later.": [
+   "O limite desta chave foi atingido: tente novamente mais tarde."
+  ],
+  "No answer: check the connection.": [
+   "Sem resposta: verifique a ligação."
+  ],
+  "It did not work: try again, or with another service.": [
+   "Não funcionou: tente novamente, ou com outro serviço."
+  ],
+  "%1 added. Texts still in English: %2.": [
+   "%1 adicionado. Textos ainda em inglês: %2."
+  ],
+  "%1 is ready: choose it above.": [
+   "%1 está pronto: escolha-o acima."
+  ],
+  "Where should the language be saved?": [
+   "Onde deve o idioma ser guardado?"
+  ],
+  "Language saved.": [
+   "Idioma guardado."
+  ],
+  "Language:": [
+   "Idioma:"
+  ],
+  "Same as Plasma (%1)": [
+   "O mesmo que o Plasma (%1)"
+  ],
+  "Get new and corrected translations from GitHub": [
+   "Obter traduções novas e corrigidas do GitHub"
+  ],
+  "Look for them now": [
+   "Procurar agora"
+  ],
+  "The translations are up to date.": [
+   "As traduções estão atualizadas."
+  ],
+  "Updated: %1": [
+   "Atualizado: %1"
+  ],
+  "Add a language": [
+   "Adicionar um idioma"
+  ],
+  "New language:": [
+   "Novo idioma:"
+  ],
+  "Translated by:": [
+   "Traduzido por:"
+  ],
+  "Your key:": [
+   "A sua chave:"
+  ],
+  "Change the key…": [
+   "Alterar a chave…"
+  ],
+  "Enter the key…": [
+   "Introduzir a chave…"
+  ],
+  "API key of %1:": [
+   "Chave API de %1:"
+  ],
+  "Key saved in the keyring.": [
+   "Chave guardada no chaveiro."
+  ],
+  "There is no keyring: the key is in a file only you can read.": [
+   "Não existe nenhum chaveiro: a chave está num ficheiro que só você pode ler."
+  ],
+  "Forget the key": [
+   "Esquecer a chave"
+  ],
+  "Get one": [
+   "Obter uma"
+  ],
+  "Translate and add": [
+   "Traduzir e adicionar"
+  ],
+  "The texts of the widget go to the service you choose, with your key: any cost is yours. The language stays on this computer.": [
+   "Os textos do widget vão para o serviço que escolher, com a sua chave: quaisquer custos são seus. O idioma permanece neste computador."
+  ],
+  "%1 (texts in English: %2)": [
+   "%1 (textos em inglês: %2)"
+  ],
+  "Complete": [
+   "Completar"
+  ],
+  "The buttons of this window stay in the language of Plasma.": [
+   "Os botões desta janela mantêm-se no idioma do Plasma."
+  ],
+  "Like %1? Support me ☕": [
+   "Gosta do %1? Apoie-me ☕"
+  ],
+  "Checking…": [
+   "A verificar…"
+  ],
+  "%1 thing to look at": [
+   "%1 aspeto a verificar",
+   "%1 aspetos a verificar"
+  ],
+  "Last run %1": [
+   "Última execução: %1"
+  ],
+  "Never run yet": [
+   "Ainda nunca executado"
+  ],
+  "Working now": [
+   "Em execução"
+  ],
+  "Failed": [
+   "Falhou"
+  ],
+  "Failed %1": [
+   "Falhou: %1"
+  ],
+  "No next run planned": [
+   "Sem próxima execução planeada"
+  ],
+  "%1\nNext run %2": [
+   "%1\nPróxima execução: %2"
+  ],
+  "Run now": [
+   "Executar agora"
+  ],
+  "System services": [
+   "Serviços do sistema"
+  ],
+  "Your programs in the background": [
+   "Os seus programas em segundo plano"
+  ],
+  "Restart": [
+   "Reiniciar"
+  ],
+  "Forget the error": [
+   "Esquecer o erro"
+  ],
+  "Failed: %1": [
+   "Falhou: %1"
+  ],
+  "It does not answer": [
+   "Não responde"
+  ],
+  "Open Cloud-sync": [
+   "Abrir o Cloud-sync"
+  ],
+  "Connected": [
+   "Ligado"
+  ],
+  "Not connected": [
+   "Não ligado"
+  ],
+  "Connected, %1 free": [
+   "Ligado, %1 livre"
+  ],
+  "Connect again": [
+   "Ligar novamente"
+  ],
+  "Open": [
+   "Abrir"
+  ],
+  "What takes up space": [
+   "O que está a ocupar espaço"
+  ],
+  "%1% full, %2 free": [
+   "%1% cheio, %2 livre"
+  ],
+  "Healthy": [
+   "Saudável"
+  ],
+  "Healthy, %1 °C": [
+   "Saudável, %1 °C"
+  ],
+  "It says it is failing: save your files": [
+   "Indica falha: guarde os seus ficheiros"
+  ],
+  "%1 bad sectors": [
+   "%1 setores danificados"
+  ],
+  "Update": [
+   "Atualizar"
+  ],
+  "Updates": [
+   "Atualizações"
+  ],
+  "%1 waiting": [
+   "%1 pendentes"
+  ],
+  "Up to date": [
+   "Atualizado"
+  ],
+  "Not needed": [
+   "Não necessário"
+  ],
+  "The system was updated: restart the computer": [
+   "O sistema foi atualizado: reinicie o computador"
+  ],
+  "Configuration files to compare": [
+   "Ficheiros de configuração para comparar"
+  ],
+  "%1 new versions (.pacnew)": [
+   "%1 novas versões (.pacnew)"
+  ],
+  "None": [
+   "Nenhum"
+  ],
+  "Memory": [
+   "Memória"
+  ],
+  "%1% in use, %2 free": [
+   "%1% em uso, %2 livre"
+  ],
+  "Processor temperature": [
+   "Temperatura do processador"
+  ],
+  "%1 °C": [
+   "%1 °C"
+  ],
+  "Video card temperature": [
+   "Temperatura da placa de vídeo"
+  ],
+  "Error %1": [
+   "Erro %1"
+  ],
+  "I could not check: %1": [
+   "Não foi possível verificar: %1"
+  ]
+ }
+}

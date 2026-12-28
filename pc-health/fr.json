@@ -1,0 +1,484 @@
+{
+ "language": "fr",
+ "revision": 5,
+ "texts": {
+  "General": [
+   "Général"
+  ],
+  "What to check": [
+   "Éléments à vérifier"
+  ],
+  "Your own checks": [
+   "Vos propres vérifications"
+  ],
+  "Language": [
+   "Langue"
+  ],
+  "Copy of the settings": [
+   "Copie des paramètres"
+  ],
+  "muted": [
+   "masqué"
+  ],
+  "Sure?": [
+   "Êtes-vous sûr ?"
+  ],
+  "Messages": [
+   "Messages"
+  ],
+  "Stop muting": [
+   "Ne plus masquer"
+  ],
+  "Mute for a day": [
+   "Masquer pour un jour"
+  ],
+  "Mute until it is fine": [
+   "Masquer jusqu'à résolution"
+  ],
+  "Cloud": [
+   "Cloud"
+  ],
+  "Disks": [
+   "Disques"
+  ],
+  "Scheduled jobs": [
+   "Tâches planifiées"
+  ],
+  "System": [
+   "Système"
+  ],
+  "To look at": [
+   "À examiner"
+  ],
+  "Reading…": [
+   "Lecture…"
+  ],
+  "No messages.": [
+   "Aucun message."
+  ],
+  "Checked %1": [
+   "Vérifié %1"
+  ],
+  "Show only the problems": [
+   "Afficher uniquement les problèmes"
+  ],
+  "Every check is switched off in the settings.": [
+   "Toutes les vérifications sont désactivées dans les paramètres."
+  ],
+  "Back": [
+   "Retour"
+  ],
+  "Copy": [
+   "Copier"
+  ],
+  "Check now": [
+   "Vérifier maintenant"
+  ],
+  "Settings": [
+   "Paramètres"
+  ],
+  "Keep open": [
+   "Garder ouvert"
+  ],
+  "today at %1": [
+   "aujourd'hui à %1"
+  ],
+  "yesterday at %1": [
+   "hier à %1"
+  ],
+  "tomorrow at %1": [
+   "demain à %1"
+  ],
+  "on %1 at %2": [
+   "le %1 à %2"
+  ],
+  "%1 min": [
+   "%1 min"
+  ],
+  "%1 d %2 h": [
+   "%1 j %2 h"
+  ],
+  "%1 h %2 min": [
+   "%1 h %2 min"
+  ],
+  "Chosen by me": [
+   "Personnalisés"
+  ],
+  "Neon": [
+   "Néon"
+  ],
+  "Of the Plasma theme": [
+   "Du thème Plasma"
+  ],
+  "All fine": [
+   "Tout va bien"
+  ],
+  "Attention": [
+   "Attention"
+  ],
+  "Problem": [
+   "Problème"
+  ],
+  "fine · attention · problem": [
+   "tout va bien · attention · problème"
+  ],
+  "What is switched off is not checked at all. New jobs and disks appear by themselves.": [
+   "Ce qui est désactivé n'est pas vérifié. Les nouveaux travaux et disques apparaissent automatiquement."
+  ],
+  "Where should the settings be saved?": [
+   "Où enregistrer les paramètres ?"
+  ],
+  "Settings saved.": [
+   "Paramètres enregistrés."
+  ],
+  "The settings could not be saved.": [
+   "Impossible d'enregistrer les paramètres."
+  ],
+  "Choose the settings to load": [
+   "Choisissez les paramètres à charger"
+  ],
+  "This file does not hold settings of this widget.": [
+   "Ce fichier ne contient pas les paramètres de ce widget."
+  ],
+  "Settings loaded: the widget already uses them.": [
+   "Paramètres chargés : le widget les utilise déjà."
+  ],
+  "A file with all the settings of this widget, to find them again after a reinstall or on another computer. What you changed in the other pages must be applied first.": [
+   "Un fichier contenant tous les paramètres de ce widget, pour les retrouver après une réinstallation ou sur un autre ordinateur. Les modifications faites dans les autres pages doivent être appliquées d'abord."
+  ],
+  "Save to a file…": [
+   "Enregistrer dans un fichier…"
+  ],
+  "Load from a file…": [
+   "Charger depuis un fichier…"
+  ],
+  "Add your own checks: a name and a command. If it ends with 0 the light is green, with 1 yellow, with anything else red. The first line it writes is shown in the list. It runs at every check, for 20 seconds at most.": [
+   "Ajoutez vos propres vérifications : un nom et une commande. Si elle se termine par 0, le voyant est vert, par 1, jaune, et par tout autre résultat, rouge. La première ligne de sa sortie est affichée dans la liste. Elle s'exécute à chaque vérification, pendant 20 secondes au maximum."
+  ],
+  "Name": [
+   "Nom"
+  ],
+  "Command": [
+   "Commande"
+  ],
+  "Remove": [
+   "Supprimer"
+  ],
+  "Add": [
+   "Ajouter"
+  ],
+  "Example: is the Internet there?": [
+   "Exemple : Internet est-il disponible ?"
+  ],
+  "In the panel:": [
+   "Dans le panneau :"
+  ],
+  "A shield": [
+   "Un bouclier"
+  ],
+  "A traffic light": [
+   "Un feu tricolore"
+  ],
+  "Light and words": [
+   "Voyant et texte"
+  ],
+  "Write how many problems there are": [
+   "Afficher le nombre de problèmes"
+  ],
+  "The light beats when something is broken": [
+   "Le voyant clignote en cas de problème"
+  ],
+  "Colors:": [
+   "Couleurs :"
+  ],
+  "In the list:": [
+   "Dans la liste :"
+  ],
+  "Check every:": [
+   "Vérifier toutes les :"
+  ],
+  "minutes": [
+   "minutes"
+  ],
+  "Notifications:": [
+   "Notifications :"
+  ],
+  "Never": [
+   "Jamais"
+  ],
+  "When something breaks": [
+   "En cas de problème"
+  ],
+  "When something needs attention too": [
+   "Aussi quand quelque chose demande de l'attention"
+  ],
+  "When to turn on the light": [
+   "Quand allumer le voyant"
+  ],
+  "Disk almost full:": [
+   "Disque presque plein :"
+  ],
+  "% attention,": [
+   "% attention,"
+  ],
+  "% problem": [
+   "% problème"
+  ],
+  "Updates waiting:": [
+   "Mises à jour en attente :"
+  ],
+  "or more (0 = never)": [
+   "ou plus (0 = jamais)"
+  ],
+  "Processor from:": [
+   "Processeur à partir de :"
+  ],
+  "Video card from:": [
+   "Carte graphique à partir de :"
+  ],
+  "Memory in use from:": [
+   "Mémoire utilisée à partir de :"
+  ],
+  "Configuration files:": [
+   "Fichiers de configuration :"
+  ],
+  "Attention when there are new versions to compare (.pacnew)": [
+   "Attention en cas de nouvelles versions à comparer (.pacnew)"
+  ],
+  "The service is overloaded: try again in a while.": [
+   "Le service est surchargé : réessayez dans un moment."
+  ],
+  "The key is not valid.": [
+   "La clé n’est pas valide."
+  ],
+  "The key is missing.": [
+   "La clé est manquante."
+  ],
+  "The credit is over.": [
+   "Le crédit est épuisé."
+  ],
+  "The limit of this key is reached: try again later.": [
+   "La limite de cette clé est atteinte : réessayez plus tard."
+  ],
+  "No answer: check the connection.": [
+   "Aucune réponse : vérifiez la connexion."
+  ],
+  "It did not work: try again, or with another service.": [
+   "Échec de l’opération : réessayez ou utilisez un autre service."
+  ],
+  "%1 added. Texts still in English: %2.": [
+   "%1 ajouté. Textes encore en anglais : %2."
+  ],
+  "%1 is ready: choose it above.": [
+   "%1 est prêt : sélectionnez-le ci-dessus."
+  ],
+  "Where should the language be saved?": [
+   "Où enregistrer la langue ?"
+  ],
+  "Language saved.": [
+   "Langue enregistrée."
+  ],
+  "Language:": [
+   "Langue :"
+  ],
+  "Same as Plasma (%1)": [
+   "Identique à Plasma (%1)"
+  ],
+  "Get new and corrected translations from GitHub": [
+   "Obtenir des traductions nouvelles et corrigées depuis GitHub"
+  ],
+  "Look for them now": [
+   "Rechercher maintenant"
+  ],
+  "The translations are up to date.": [
+   "Les traductions sont à jour."
+  ],
+  "Updated: %1": [
+   "Mis à jour : %1"
+  ],
+  "Add a language": [
+   "Ajouter une langue"
+  ],
+  "New language:": [
+   "Nouvelle langue :"
+  ],
+  "Translated by:": [
+   "Traduit par :"
+  ],
+  "Your key:": [
+   "Votre clé :"
+  ],
+  "Change the key…": [
+   "Modifier la clé…"
+  ],
+  "Enter the key…": [
+   "Saisir la clé…"
+  ],
+  "API key of %1:": [
+   "Clé API de %1 :"
+  ],
+  "Key saved in the keyring.": [
+   "Clé enregistrée dans le trousseau de clés."
+  ],
+  "There is no keyring: the key is in a file only you can read.": [
+   "Aucun trousseau de clés disponible : la clé est enregistrée dans un fichier accessible uniquement par vous."
+  ],
+  "Forget the key": [
+   "Oublier la clé"
+  ],
+  "Get one": [
+   "En obtenir une"
+  ],
+  "Translate and add": [
+   "Traduire et ajouter"
+  ],
+  "The texts of the widget go to the service you choose, with your key: any cost is yours. The language stays on this computer.": [
+   "Les textes du widget sont envoyés au service de votre choix avec votre clé : tous les frais éventuels restent à votre charge. La langue reste sur cet ordinateur."
+  ],
+  "%1 (texts in English: %2)": [
+   "%1 (textes en anglais : %2)"
+  ],
+  "Complete": [
+   "Compléter"
+  ],
+  "The buttons of this window stay in the language of Plasma.": [
+   "Les boutons de cette fenêtre restent dans la langue de Plasma."
+  ],
+  "Like %1? Support me ☕": [
+   "Vous aimez %1 ? Soutenez-moi ☕"
+  ],
+  "Checking…": [
+   "Vérification…"
+  ],
+  "%1 thing to look at": [
+   "%1 élément à examiner",
+   "%1 éléments à examiner"
+  ],
+  "Last run %1": [
+   "Dernière exécution : %1"
+  ],
+  "Never run yet": [
+   "Jamais exécuté"
+  ],
+  "Working now": [
+   "En cours"
+  ],
+  "Failed": [
+   "Échec"
+  ],
+  "Failed %1": [
+   "Échec : %1"
+  ],
+  "No next run planned": [
+   "Aucune prochaine exécution planifiée"
+  ],
+  "%1\nNext run %2": [
+   "%1\nProchaine exécution : %2"
+  ],
+  "Run now": [
+   "Exécuter maintenant"
+  ],
+  "System services": [
+   "Services système"
+  ],
+  "Your programs in the background": [
+   "Vos programmes en arrière-plan"
+  ],
+  "Restart": [
+   "Redémarrer"
+  ],
+  "Forget the error": [
+   "Ignorer l'erreur"
+  ],
+  "Failed: %1": [
+   "Échec : %1"
+  ],
+  "It does not answer": [
+   "Ne répond pas"
+  ],
+  "Open Cloud-sync": [
+   "Ouvrir Cloud-sync"
+  ],
+  "Connected": [
+   "Connecté"
+  ],
+  "Not connected": [
+   "Non connecté"
+  ],
+  "Connected, %1 free": [
+   "Connecté, %1 libre"
+  ],
+  "Connect again": [
+   "Se reconnecter"
+  ],
+  "Open": [
+   "Ouvrir"
+  ],
+  "What takes up space": [
+   "Ce qui prend de la place"
+  ],
+  "%1% full, %2 free": [
+   "%1% plein, %2 libre"
+  ],
+  "Healthy": [
+   "Sain"
+  ],
+  "Healthy, %1 °C": [
+   "Sain, %1 °C"
+  ],
+  "It says it is failing: save your files": [
+   "Indique une défaillance : sauvegardez vos fichiers"
+  ],
+  "%1 bad sectors": [
+   "%1 secteurs défectueux"
+  ],
+  "Update": [
+   "Mettre à jour"
+  ],
+  "Updates": [
+   "Mises à jour"
+  ],
+  "%1 waiting": [
+   "%1 en attente"
+  ],
+  "Up to date": [
+   "À jour"
+  ],
+  "Not needed": [
+   "Non requis"
+  ],
+  "The system was updated: restart the computer": [
+   "Le système a été mis à jour : redémarrez l'ordinateur"
+  ],
+  "Configuration files to compare": [
+   "Fichiers de configuration à comparer"
+  ],
+  "%1 new versions (.pacnew)": [
+   "%1 nouvelles versions (.pacnew)"
+  ],
+  "None": [
+   "Aucun"
+  ],
+  "Memory": [
+   "Mémoire"
+  ],
+  "%1% in use, %2 free": [
+   "%1% utilisé, %2 libre"
+  ],
+  "Processor temperature": [
+   "Température du processeur"
+  ],
+  "%1 °C": [
+   "%1 °C"
+  ],
+  "Video card temperature": [
+   "Température de la carte graphique"
+  ],
+  "Error %1": [
+   "Erreur %1"
+  ],
+  "I could not check: %1": [
+   "Impossible de vérifier : %1"
+  ]
+ }
+}

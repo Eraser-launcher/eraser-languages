@@ -1,0 +1,357 @@
+{
+ "language": "ja",
+ "revision": 5,
+ "texts": {
+  "Files": [
+   "ファイル"
+  ],
+  "Appearance and clicks": [
+   "外観とクリック"
+  ],
+  "Language": [
+   "言語"
+  ],
+  "Copy of the settings": [
+   "設定のコピー"
+  ],
+  "Check now": [
+   "今すぐ確認"
+  ],
+  "Settings": [
+   "設定"
+  ],
+  "Keep open": [
+   "開いたままにする"
+  ],
+  "It works": [
+   "動作する"
+  ],
+  "It does not work…": [
+   "動作しない…"
+  ],
+  "To try again": [
+   "再試行"
+  ],
+  "Tomorrow": [
+   "明日"
+  ],
+  "In a week": [
+   "1週間後"
+  ],
+  "Bring back now": [
+   "今すぐ元に戻す"
+  ],
+  "Copy": [
+   "コピー"
+  ],
+  "What happened? (optional)": [
+   "何が起きましたか？（任意）"
+  ],
+  "Save": [
+   "保存"
+  ],
+  "Later": [
+   "後で"
+  ],
+  "Other": [
+   "その他"
+  ],
+  "Outcomes": [
+   "結果"
+  ],
+  "Undo the last change": [
+   "最後の変更を元に戻す"
+  ],
+  "Open the file": [
+   "ファイルを開く"
+  ],
+  "Search…": [
+   "検索…"
+  ],
+  "I cannot read %1": [
+   "%1 を読み込めません"
+  ],
+  "Nothing found": [
+   "見つかりませんでした"
+  ],
+  "A Markdown file with a list: every line that starts with a dash becomes a thing to do.": [
+   "リストが含まれる Markdown ファイル。ハイフンで始まる各行がタスクになります。"
+  ],
+  "Choose…": [
+   "選択…"
+  ],
+  "No outcomes yet": [
+   "まだ結果はありません"
+  ],
+  "Add to «%1»…": [
+   "「%1」に追加…"
+  ],
+  "Add…": [
+   "追加…"
+  ],
+  "Add": [
+   "追加"
+  ],
+  "today at %1": [
+   "今日の %1"
+  ],
+  "yesterday at %1": [
+   "昨日の %1"
+  ],
+  "tomorrow at %1": [
+   "明日の %1"
+  ],
+  "on %1 at %2": [
+   "%1 %2"
+  ],
+  "%1 min": [
+   "%1 分"
+  ],
+  "%1 d %2 h": [
+   "%1日 %2時間"
+  ],
+  "%1 h %2 min": [
+   "%1時間 %2分"
+  ],
+  "Chosen by me": [
+   "カスタム"
+  ],
+  "Neon": [
+   "ネオン"
+  ],
+  "Of the Plasma theme": [
+   "Plasma テーマに従う"
+  ],
+  "All fine": [
+   "すべて正常"
+  ],
+  "Attention": [
+   "注意"
+  ],
+  "Problem": [
+   "問題"
+  ],
+  "fine · attention · problem": [
+   "正常 · 注意 · 問題"
+  ],
+  "Where should the settings be saved?": [
+   "設定をどこに保存しますか？"
+  ],
+  "Settings saved.": [
+   "設定を保存しました。"
+  ],
+  "The settings could not be saved.": [
+   "設定を保存できませんでした。"
+  ],
+  "Choose the settings to load": [
+   "読み込む設定を選択してください"
+  ],
+  "This file does not hold settings of this widget.": [
+   "このファイルにはこのウィジェットの設定が含まれていません。"
+  ],
+  "Settings loaded: the widget already uses them.": [
+   "設定を読み込みました: ウィジェットはすでにこれらを使用しています。"
+  ],
+  "A file with all the settings of this widget, to find them again after a reinstall or on another computer. What you changed in the other pages must be applied first.": [
+   "再インストール後や別のコンピューターで復元するための、このウィジェットのすべての設定を含むファイルです。他のページで行った変更は、事前に適用する必要があります。"
+  ],
+  "Save to a file…": [
+   "ファイルに保存…"
+  ],
+  "Load from a file…": [
+   "ファイルから読み込み…"
+  ],
+  "Choose a Markdown file": [
+   "Markdown ファイルを選択"
+  ],
+  "Text files": [
+   "テキストファイル"
+  ],
+  "Every line that starts with a dash is a thing to do. Words in bold at the start are its title.": [
+   "ハイフンで始まる各行はタスクです。先頭の太字の単語がそのタイトルになります。"
+  ],
+  "I cannot read this file.": [
+   "このファイルを読み込めません。"
+  ],
+  "Remove from the widget (the file stays)": [
+   "ウィジェットから削除（ファイルは残ります）"
+  ],
+  "Add a file…": [
+   "ファイルを追加…"
+  ],
+  "Icon:": [
+   "アイコン:"
+  ],
+  "Back to the usual icon": [
+   "通常のアイコンに戻す"
+  ],
+  "Write on the icon how many things are left": [
+   "残りのタスク数をアイコンに表示する"
+  ],
+  "Colors:": [
+   "色:"
+  ],
+  "Put together:": [
+   "グループ化:"
+  ],
+  "Nothing, as in the file": [
+   "なし（ファイル通り）"
+  ],
+  "The sections of the file": [
+   "ファイルのセクション"
+  ],
+  "The things of the same program": [
+   "同じプログラムのタスク"
+  ],
+  "What does not work at the top": [
+   "動作しないものを上部に表示"
+  ],
+  "Show what is already ticked too": [
+   "チェック済みのものも表示する"
+  ],
+  "When it works:": [
+   "動作する場合:"
+  ],
+  "Cross it out": [
+   "取り消し線を引く"
+  ],
+  "Remove the line from the file": [
+   "ファイルから行を削除する"
+  ],
+  "Tick it: [x]": [
+   "チェックを入れる: [x]"
+  ],
+  "When it does not, write:": [
+   "動作しない場合、以下を書き込む:"
+  ],
+  "NOT WORKING": [
+   "動作しません"
+  ],
+  "Read the file again every:": [
+   "ファイルを再読み込みする間隔:"
+  ],
+  "seconds": [
+   "秒"
+  ],
+  "The service is overloaded: try again in a while.": [
+   "サービスが混雑しています。しばらくしてからもう一度お試しください。"
+  ],
+  "The key is not valid.": [
+   "キーが無効です。"
+  ],
+  "The key is missing.": [
+   "キーがありません。"
+  ],
+  "The credit is over.": [
+   "クレジットが終了しました。"
+  ],
+  "The limit of this key is reached: try again later.": [
+   "このキーの制限に達しました。後で再度お試しください。"
+  ],
+  "No answer: check the connection.": [
+   "応答がありません。接続を確認してください。"
+  ],
+  "It did not work: try again, or with another service.": [
+   "機能しませんでした。もう一度試すか、別のサービスを使用してください。"
+  ],
+  "%1 added. Texts still in English: %2.": [
+   "%1 が追加されました。まだ英語のテキスト: %2。"
+  ],
+  "%1 is ready: choose it above.": [
+   "%1 の準備ができました: 上から選択してください。"
+  ],
+  "Where should the language be saved?": [
+   "言語をどこに保存しますか？"
+  ],
+  "Language saved.": [
+   "言語が保存されました。"
+  ],
+  "Language:": [
+   "言語:"
+  ],
+  "Same as Plasma (%1)": [
+   "Plasma と同じ (%1)"
+  ],
+  "Get new and corrected translations from GitHub": [
+   "GitHubから新しい修正された翻訳を取得する"
+  ],
+  "Look for them now": [
+   "今すぐ確認する"
+  ],
+  "The translations are up to date.": [
+   "翻訳は最新の状態です。"
+  ],
+  "Updated: %1": [
+   "更新日: %1"
+  ],
+  "Add a language": [
+   "言語を追加"
+  ],
+  "New language:": [
+   "新しい言語:"
+  ],
+  "Translated by:": [
+   "翻訳者:"
+  ],
+  "Your key:": [
+   "あなたのキー:"
+  ],
+  "Change the key…": [
+   "キーを変更…"
+  ],
+  "Enter the key…": [
+   "キーを入力…"
+  ],
+  "API key of %1:": [
+   "%1 のAPIキー:"
+  ],
+  "Key saved in the keyring.": [
+   "キーがキーリングに保存されました。"
+  ],
+  "There is no keyring: the key is in a file only you can read.": [
+   "キーリングがありません。キーはあなただけが読み取れるファイルに保存されます。"
+  ],
+  "Forget the key": [
+   "キーを忘れる"
+  ],
+  "Get one": [
+   "取得する"
+  ],
+  "Translate and add": [
+   "翻訳して追加"
+  ],
+  "The texts of the widget go to the service you choose, with your key: any cost is yours. The language stays on this computer.": [
+   "ウィジェットのテキストは選択したサービスに送信され、キーが使用されます。費用はお客様の負担となります。言語はこのコンピューター内に保存されます。"
+  ],
+  "%1 (texts in English: %2)": [
+   "%1 (英語テキスト: %2)"
+  ],
+  "Complete": [
+   "残りを翻訳"
+  ],
+  "Remove": [
+   "削除"
+  ],
+  "The buttons of this window stay in the language of Plasma.": [
+   "このウィンドウのボタンは Plasma の言語を維持します。"
+  ],
+  "Like %1? Support me ☕": [
+   "%1 が気に入りましたか？ 支援する ☕"
+  ],
+  "Choose a file": [
+   "ファイルを選択"
+  ],
+  "%1 thing to do": [
+   "やるべきこと: %1 件"
+  ],
+  "Nothing left to do": [
+   "やるべきことはもうありません"
+  ],
+  "The file changed in the meantime: nothing was written. Look at it again.": [
+   "その間にファイルが変更されたため、書き込まれませんでした。もう一度確認してください。"
+  ],
+  "I could not write the file.": [
+   "ファイルに書き込めませんでした。"
+  ]
+ }
+}

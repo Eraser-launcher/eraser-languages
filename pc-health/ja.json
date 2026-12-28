@@ -1,0 +1,483 @@
+{
+ "language": "ja",
+ "revision": 5,
+ "texts": {
+  "General": [
+   "一般"
+  ],
+  "What to check": [
+   "確認する項目"
+  ],
+  "Your own checks": [
+   "独自の確認"
+  ],
+  "Language": [
+   "言語"
+  ],
+  "Copy of the settings": [
+   "設定のコピー"
+  ],
+  "muted": [
+   "ミュート中"
+  ],
+  "Sure?": [
+   "本当によろしいですか？"
+  ],
+  "Messages": [
+   "メッセージ"
+  ],
+  "Stop muting": [
+   "ミュートを解除"
+  ],
+  "Mute for a day": [
+   "1日間ミュート"
+  ],
+  "Mute until it is fine": [
+   "正常になるまでミュート"
+  ],
+  "Cloud": [
+   "クラウド"
+  ],
+  "Disks": [
+   "ディスク"
+  ],
+  "Scheduled jobs": [
+   "スケジュールされたジョブ"
+  ],
+  "System": [
+   "システム"
+  ],
+  "To look at": [
+   "確認対象"
+  ],
+  "Reading…": [
+   "読み込み中…"
+  ],
+  "No messages.": [
+   "メッセージはありません。"
+  ],
+  "Checked %1": [
+   "確認日時: %1"
+  ],
+  "Show only the problems": [
+   "問題のみを表示"
+  ],
+  "Every check is switched off in the settings.": [
+   "設定ですべての確認が無効になっています。"
+  ],
+  "Back": [
+   "戻る"
+  ],
+  "Copy": [
+   "コピー"
+  ],
+  "Check now": [
+   "今すぐ確認"
+  ],
+  "Settings": [
+   "設定"
+  ],
+  "Keep open": [
+   "開いたままにする"
+  ],
+  "today at %1": [
+   "今日の %1"
+  ],
+  "yesterday at %1": [
+   "昨日の %1"
+  ],
+  "tomorrow at %1": [
+   "明日の %1"
+  ],
+  "on %1 at %2": [
+   "%1 %2"
+  ],
+  "%1 min": [
+   "%1 分"
+  ],
+  "%1 d %2 h": [
+   "%1日 %2時間"
+  ],
+  "%1 h %2 min": [
+   "%1時間 %2分"
+  ],
+  "Chosen by me": [
+   "カスタム"
+  ],
+  "Neon": [
+   "ネオン"
+  ],
+  "Of the Plasma theme": [
+   "Plasma テーマに合わせる"
+  ],
+  "All fine": [
+   "すべて正常"
+  ],
+  "Attention": [
+   "注意"
+  ],
+  "Problem": [
+   "問題"
+  ],
+  "fine · attention · problem": [
+   "正常 · 注意 · 問題"
+  ],
+  "What is switched off is not checked at all. New jobs and disks appear by themselves.": [
+   "オフにした項目は確認されません。新しいジョブやディスクは自動的に追加されます。"
+  ],
+  "Where should the settings be saved?": [
+   "設定の保存先を選択してください:"
+  ],
+  "Settings saved.": [
+   "設定を保存しました。"
+  ],
+  "The settings could not be saved.": [
+   "設定を保存できませんでした。"
+  ],
+  "Choose the settings to load": [
+   "読み込む設定を選択してください"
+  ],
+  "This file does not hold settings of this widget.": [
+   "このファイルにはこのウィジェットの設定が含まれていません。"
+  ],
+  "Settings loaded: the widget already uses them.": [
+   "設定を読み込みました: ウィジェットはすでにそれを使用しています。"
+  ],
+  "A file with all the settings of this widget, to find them again after a reinstall or on another computer. What you changed in the other pages must be applied first.": [
+   "再インストール後や別のコンピューターで復元するための、このウィジェットの設定をすべて含むファイルです。他のページで変更した内容は、あらかじめ適用しておく必要があります。"
+  ],
+  "Save to a file…": [
+   "ファイルに保存…"
+  ],
+  "Load from a file…": [
+   "ファイルから読み込み…"
+  ],
+  "Add your own checks: a name and a command. If it ends with 0 the light is green, with 1 yellow, with anything else red. The first line it writes is shown in the list. It runs at every check, for 20 seconds at most.": [
+   "独自の確認を追加: 名前とコマンドを入力します。終了ステータスが 0 の場合は緑、1 の場合は黄色、それ以外の場合は赤になります。最初に出力された行がリストに表示されます。確認のたびに実行され、最長 20 秒間実行されます。"
+  ],
+  "Name": [
+   "名前"
+  ],
+  "Command": [
+   "コマンド"
+  ],
+  "Remove": [
+   "削除"
+  ],
+  "Add": [
+   "追加"
+  ],
+  "Example: is the Internet there?": [
+   "例: インターネットに接続されているか"
+  ],
+  "In the panel:": [
+   "パネル内:"
+  ],
+  "A shield": [
+   "シールド"
+  ],
+  "A traffic light": [
+   "信号機"
+  ],
+  "Light and words": [
+   "ランプと文字"
+  ],
+  "Write how many problems there are": [
+   "問題の数を表示する"
+  ],
+  "The light beats when something is broken": [
+   "問題が発生したときにランプを点滅させる"
+  ],
+  "Colors:": [
+   "色:"
+  ],
+  "In the list:": [
+   "リスト内:"
+  ],
+  "Check every:": [
+   "確認間隔:"
+  ],
+  "minutes": [
+   "分"
+  ],
+  "Notifications:": [
+   "通知:"
+  ],
+  "Never": [
+   "通知しない"
+  ],
+  "When something breaks": [
+   "問題が発生したとき"
+  ],
+  "When something needs attention too": [
+   "注意が必要なときも含める"
+  ],
+  "When to turn on the light": [
+   "ランプを点灯させる条件"
+  ],
+  "Disk almost full:": [
+   "ディスクの空き容量がわずか:"
+  ],
+  "% attention,": [
+   "% で注意、"
+  ],
+  "% problem": [
+   "% で問題"
+  ],
+  "Updates waiting:": [
+   "保留中のアップデート:"
+  ],
+  "or more (0 = never)": [
+   "以上（0 = なし）"
+  ],
+  "Processor from:": [
+   "プロセッサーの温度が次以上:"
+  ],
+  "Video card from:": [
+   "ビデオカードの温度が次以上:"
+  ],
+  "Memory in use from:": [
+   "メモリ使用量が次以上:"
+  ],
+  "Configuration files:": [
+   "設定ファイル:"
+  ],
+  "Attention when there are new versions to compare (.pacnew)": [
+   "比較すべき新しいバージョンがある場合（.pacnew）に通知する"
+  ],
+  "The service is overloaded: try again in a while.": [
+   "サービスが混雑しています。しばらくしてからもう一度お試しください。"
+  ],
+  "The key is not valid.": [
+   "キーが無効です。"
+  ],
+  "The key is missing.": [
+   "キーがありません。"
+  ],
+  "The credit is over.": [
+   "クレジットが終了しました。"
+  ],
+  "The limit of this key is reached: try again later.": [
+   "このキーの制限に達しました。後で再度お試しください。"
+  ],
+  "No answer: check the connection.": [
+   "応答がありません。接続を確認してください。"
+  ],
+  "It did not work: try again, or with another service.": [
+   "機能しませんでした。もう一度試すか、別のサービスを使用してください。"
+  ],
+  "%1 added. Texts still in English: %2.": [
+   "%1 が追加されました。まだ英語のテキスト: %2。"
+  ],
+  "%1 is ready: choose it above.": [
+   "%1 の準備ができました: 上から選択してください。"
+  ],
+  "Where should the language be saved?": [
+   "言語をどこに保存しますか？"
+  ],
+  "Language saved.": [
+   "言語が保存されました。"
+  ],
+  "Language:": [
+   "言語:"
+  ],
+  "Same as Plasma (%1)": [
+   "Plasma と同じ (%1)"
+  ],
+  "Get new and corrected translations from GitHub": [
+   "GitHubから新しい修正された翻訳を取得する"
+  ],
+  "Look for them now": [
+   "今すぐ確認する"
+  ],
+  "The translations are up to date.": [
+   "翻訳は最新の状態です。"
+  ],
+  "Updated: %1": [
+   "更新日: %1"
+  ],
+  "Add a language": [
+   "言語を追加"
+  ],
+  "New language:": [
+   "新しい言語:"
+  ],
+  "Translated by:": [
+   "翻訳者:"
+  ],
+  "Your key:": [
+   "あなたのキー:"
+  ],
+  "Change the key…": [
+   "キーを変更…"
+  ],
+  "Enter the key…": [
+   "キーを入力…"
+  ],
+  "API key of %1:": [
+   "%1 のAPIキー:"
+  ],
+  "Key saved in the keyring.": [
+   "キーがキーリングに保存されました。"
+  ],
+  "There is no keyring: the key is in a file only you can read.": [
+   "キーリングがありません。キーはあなただけが読み取れるファイルに保存されます。"
+  ],
+  "Forget the key": [
+   "キーを忘れる"
+  ],
+  "Get one": [
+   "取得する"
+  ],
+  "Translate and add": [
+   "翻訳して追加"
+  ],
+  "The texts of the widget go to the service you choose, with your key: any cost is yours. The language stays on this computer.": [
+   "ウィジェットのテキストは選択したサービスに送信され、キーが使用されます。費用はお客様の負担となります。言語はこのコンピューター内に保存されます。"
+  ],
+  "%1 (texts in English: %2)": [
+   "%1 (英語テキスト: %2)"
+  ],
+  "Complete": [
+   "残りを翻訳"
+  ],
+  "The buttons of this window stay in the language of Plasma.": [
+   "このウィンドウのボタンは Plasma の言語で表示されます。"
+  ],
+  "Like %1? Support me ☕": [
+   "%1 が気に入りましたか？ 支援する ☕"
+  ],
+  "Checking…": [
+   "確認中…"
+  ],
+  "%1 thing to look at": [
+   "確認すべき項目: %1"
+  ],
+  "Last run %1": [
+   "前回の実行: %1"
+  ],
+  "Never run yet": [
+   "未実行"
+  ],
+  "Working now": [
+   "実行中"
+  ],
+  "Failed": [
+   "失敗しました"
+  ],
+  "Failed %1": [
+   "失敗: %1"
+  ],
+  "No next run planned": [
+   "次回の予定はありません"
+  ],
+  "%1\nNext run %2": [
+   "%1\n次回の実行: %2"
+  ],
+  "Run now": [
+   "今すぐ実行"
+  ],
+  "System services": [
+   "システムサービス"
+  ],
+  "Your programs in the background": [
+   "バックグラウンドのプログラム"
+  ],
+  "Restart": [
+   "再起動"
+  ],
+  "Forget the error": [
+   "エラーを無視"
+  ],
+  "Failed: %1": [
+   "失敗: %1"
+  ],
+  "It does not answer": [
+   "応答しません"
+  ],
+  "Open Cloud-sync": [
+   "Cloud-sync を開く"
+  ],
+  "Connected": [
+   "接続済み"
+  ],
+  "Not connected": [
+   "未接続"
+  ],
+  "Connected, %1 free": [
+   "接続済み、空き容量: %1"
+  ],
+  "Connect again": [
+   "再接続"
+  ],
+  "Open": [
+   "開く"
+  ],
+  "What takes up space": [
+   "容量を消費しているもの"
+  ],
+  "%1% full, %2 free": [
+   "%1% 使用中、空き: %2"
+  ],
+  "Healthy": [
+   "正常"
+  ],
+  "Healthy, %1 °C": [
+   "正常、%1 °C"
+  ],
+  "It says it is failing: save your files": [
+   "ディスクが故障の兆候を報告しています: データを保存してください"
+  ],
+  "%1 bad sectors": [
+   "不良セクタ: %1"
+  ],
+  "Update": [
+   "アップデート"
+  ],
+  "Updates": [
+   "アップデート"
+  ],
+  "%1 waiting": [
+   "待機中: %1"
+  ],
+  "Up to date": [
+   "最新の状態です"
+  ],
+  "Not needed": [
+   "不要"
+  ],
+  "The system was updated: restart the computer": [
+   "システムがアップデートされました: コンピューターを再起動してください"
+  ],
+  "Configuration files to compare": [
+   "比較する設定ファイル"
+  ],
+  "%1 new versions (.pacnew)": [
+   "新しいバージョン: %1 (.pacnew)"
+  ],
+  "None": [
+   "なし"
+  ],
+  "Memory": [
+   "メモリ"
+  ],
+  "%1% in use, %2 free": [
+   "%1% 使用中、空き: %2"
+  ],
+  "Processor temperature": [
+   "プロセッサーの温度"
+  ],
+  "%1 °C": [
+   "%1 °C"
+  ],
+  "Video card temperature": [
+   "ビデオカードの温度"
+  ],
+  "Error %1": [
+   "エラー %1"
+  ],
+  "I could not check: %1": [
+   "確認できませんでした: %1"
+  ]
+ }
+}

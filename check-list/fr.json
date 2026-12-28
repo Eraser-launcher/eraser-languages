@@ -1,0 +1,358 @@
+{
+ "language": "fr",
+ "revision": 5,
+ "texts": {
+  "Files": [
+   "Fichiers"
+  ],
+  "Appearance and clicks": [
+   "Apparence et clics"
+  ],
+  "Language": [
+   "Langue"
+  ],
+  "Copy of the settings": [
+   "Copie des paramètres"
+  ],
+  "Check now": [
+   "Vérifier maintenant"
+  ],
+  "Settings": [
+   "Paramètres"
+  ],
+  "Keep open": [
+   "Garder ouvert"
+  ],
+  "It works": [
+   "Fonctionne"
+  ],
+  "It does not work…": [
+   "Ne fonctionne pas…"
+  ],
+  "To try again": [
+   "À réessayer"
+  ],
+  "Tomorrow": [
+   "Demain"
+  ],
+  "In a week": [
+   "Dans une semaine"
+  ],
+  "Bring back now": [
+   "Rétablir maintenant"
+  ],
+  "Copy": [
+   "Copier"
+  ],
+  "What happened? (optional)": [
+   "Que s'est-il passé ? (facultatif)"
+  ],
+  "Save": [
+   "Enregistrer"
+  ],
+  "Later": [
+   "Plus tard"
+  ],
+  "Other": [
+   "Autre"
+  ],
+  "Outcomes": [
+   "Résultats"
+  ],
+  "Undo the last change": [
+   "Annuler la dernière modification"
+  ],
+  "Open the file": [
+   "Ouvrir le fichier"
+  ],
+  "Search…": [
+   "Rechercher…"
+  ],
+  "I cannot read %1": [
+   "Impossible de lire %1"
+  ],
+  "Nothing found": [
+   "Aucun résultat trouvé"
+  ],
+  "A Markdown file with a list: every line that starts with a dash becomes a thing to do.": [
+   "Un fichier Markdown avec une liste : chaque ligne commençant par un tiret devient une tâche à faire."
+  ],
+  "Choose…": [
+   "Choisir…"
+  ],
+  "No outcomes yet": [
+   "Aucun résultat pour le moment"
+  ],
+  "Add to «%1»…": [
+   "Ajouter à « %1 »…"
+  ],
+  "Add…": [
+   "Ajouter…"
+  ],
+  "Add": [
+   "Ajouter"
+  ],
+  "today at %1": [
+   "aujourd'hui à %1"
+  ],
+  "yesterday at %1": [
+   "hier à %1"
+  ],
+  "tomorrow at %1": [
+   "demain à %1"
+  ],
+  "on %1 at %2": [
+   "le %1 à %2"
+  ],
+  "%1 min": [
+   "%1 min"
+  ],
+  "%1 d %2 h": [
+   "%1 j %2 h"
+  ],
+  "%1 h %2 min": [
+   "%1 h %2 min"
+  ],
+  "Chosen by me": [
+   "Personnalisés"
+  ],
+  "Neon": [
+   "Néon"
+  ],
+  "Of the Plasma theme": [
+   "Du thème Plasma"
+  ],
+  "All fine": [
+   "Tout va bien"
+  ],
+  "Attention": [
+   "Attention"
+  ],
+  "Problem": [
+   "Problème"
+  ],
+  "fine · attention · problem": [
+   "bien · attention · problème"
+  ],
+  "Where should the settings be saved?": [
+   "Où enregistrer les paramètres ?"
+  ],
+  "Settings saved.": [
+   "Paramètres enregistrés."
+  ],
+  "The settings could not be saved.": [
+   "Impossible d'enregistrer les paramètres."
+  ],
+  "Choose the settings to load": [
+   "Choisir les paramètres à charger"
+  ],
+  "This file does not hold settings of this widget.": [
+   "Ce fichier ne contient pas les paramètres de ce widget."
+  ],
+  "Settings loaded: the widget already uses them.": [
+   "Paramètres chargés : le widget les utilise déjà."
+  ],
+  "A file with all the settings of this widget, to find them again after a reinstall or on another computer. What you changed in the other pages must be applied first.": [
+   "Un fichier contenant tous les paramètres de ce widget, pour les retrouver après une réinstallation ou sur un autre ordinateur. Les modifications faites dans les autres pages doivent être appliquées d'abord."
+  ],
+  "Save to a file…": [
+   "Enregistrer dans un fichier…"
+  ],
+  "Load from a file…": [
+   "Charger à partir d'un fichier…"
+  ],
+  "Choose a Markdown file": [
+   "Choisir un fichier Markdown"
+  ],
+  "Text files": [
+   "Fichiers texte"
+  ],
+  "Every line that starts with a dash is a thing to do. Words in bold at the start are its title.": [
+   "Chaque ligne commençant par un tiret est une tâche à faire. Les mots en gras au début constituent son titre."
+  ],
+  "I cannot read this file.": [
+   "Impossible de lire ce fichier."
+  ],
+  "Remove from the widget (the file stays)": [
+   "Retirer du widget (le fichier est conservé)"
+  ],
+  "Add a file…": [
+   "Ajouter un fichier…"
+  ],
+  "Icon:": [
+   "Icône :"
+  ],
+  "Back to the usual icon": [
+   "Revenir à l'icône habituelle"
+  ],
+  "Write on the icon how many things are left": [
+   "Afficher le nombre de tâches restantes sur l'icône"
+  ],
+  "Colors:": [
+   "Couleurs :"
+  ],
+  "Put together:": [
+   "Regrouper :"
+  ],
+  "Nothing, as in the file": [
+   "Aucun, comme dans le fichier"
+  ],
+  "The sections of the file": [
+   "Les sections du fichier"
+  ],
+  "The things of the same program": [
+   "Les tâches du même programme"
+  ],
+  "What does not work at the top": [
+   "En haut, ce qui ne fonctionne pas"
+  ],
+  "Show what is already ticked too": [
+   "Afficher aussi ce qui est déjà coché"
+  ],
+  "When it works:": [
+   "Quand cela fonctionne :"
+  ],
+  "Cross it out": [
+   "La barrer"
+  ],
+  "Remove the line from the file": [
+   "Supprimer la ligne du fichier"
+  ],
+  "Tick it: [x]": [
+   "La cocher : [x]"
+  ],
+  "When it does not, write:": [
+   "Quand cela ne fonctionne pas, écrire :"
+  ],
+  "NOT WORKING": [
+   "NE FONCTIONNE PAS"
+  ],
+  "Read the file again every:": [
+   "Relire le fichier toutes les :"
+  ],
+  "seconds": [
+   "secondes"
+  ],
+  "The service is overloaded: try again in a while.": [
+   "Le service est surchargé : réessayez dans un moment."
+  ],
+  "The key is not valid.": [
+   "La clé n’est pas valide."
+  ],
+  "The key is missing.": [
+   "La clé est manquante."
+  ],
+  "The credit is over.": [
+   "Le crédit est épuisé."
+  ],
+  "The limit of this key is reached: try again later.": [
+   "La limite de cette clé est atteinte : réessayez plus tard."
+  ],
+  "No answer: check the connection.": [
+   "Aucune réponse : vérifiez la connexion."
+  ],
+  "It did not work: try again, or with another service.": [
+   "Échec de l’opération : réessayez ou utilisez un autre service."
+  ],
+  "%1 added. Texts still in English: %2.": [
+   "%1 ajouté. Textes encore en anglais : %2."
+  ],
+  "%1 is ready: choose it above.": [
+   "%1 est prêt : sélectionnez-le ci-dessus."
+  ],
+  "Where should the language be saved?": [
+   "Où enregistrer la langue ?"
+  ],
+  "Language saved.": [
+   "Langue enregistrée."
+  ],
+  "Language:": [
+   "Langue :"
+  ],
+  "Same as Plasma (%1)": [
+   "Identique à Plasma (%1)"
+  ],
+  "Get new and corrected translations from GitHub": [
+   "Obtenir des traductions nouvelles et corrigées depuis GitHub"
+  ],
+  "Look for them now": [
+   "Rechercher maintenant"
+  ],
+  "The translations are up to date.": [
+   "Les traductions sont à jour."
+  ],
+  "Updated: %1": [
+   "Mis à jour : %1"
+  ],
+  "Add a language": [
+   "Ajouter une langue"
+  ],
+  "New language:": [
+   "Nouvelle langue :"
+  ],
+  "Translated by:": [
+   "Traduit par :"
+  ],
+  "Your key:": [
+   "Votre clé :"
+  ],
+  "Change the key…": [
+   "Modifier la clé…"
+  ],
+  "Enter the key…": [
+   "Saisir la clé…"
+  ],
+  "API key of %1:": [
+   "Clé API de %1 :"
+  ],
+  "Key saved in the keyring.": [
+   "Clé enregistrée dans le trousseau de clés."
+  ],
+  "There is no keyring: the key is in a file only you can read.": [
+   "Aucun trousseau de clés disponible : la clé est enregistrée dans un fichier accessible uniquement par vous."
+  ],
+  "Forget the key": [
+   "Oublier la clé"
+  ],
+  "Get one": [
+   "En obtenir une"
+  ],
+  "Translate and add": [
+   "Traduire et ajouter"
+  ],
+  "The texts of the widget go to the service you choose, with your key: any cost is yours. The language stays on this computer.": [
+   "Les textes du widget sont envoyés au service de votre choix avec votre clé : tous les frais éventuels restent à votre charge. La langue reste sur cet ordinateur."
+  ],
+  "%1 (texts in English: %2)": [
+   "%1 (textes en anglais : %2)"
+  ],
+  "Complete": [
+   "Compléter"
+  ],
+  "Remove": [
+   "Supprimer"
+  ],
+  "The buttons of this window stay in the language of Plasma.": [
+   "Les boutons de cette fenêtre restent dans la langue de Plasma."
+  ],
+  "Like %1? Support me ☕": [
+   "Vous aimez %1 ? Soutenez-moi ☕"
+  ],
+  "Choose a file": [
+   "Choisir un fichier"
+  ],
+  "%1 thing to do": [
+   "%1 tâche à faire",
+   "%1 tâches à faire"
+  ],
+  "Nothing left to do": [
+   "Rien de plus à faire"
+  ],
+  "The file changed in the meantime: nothing was written. Look at it again.": [
+   "Le fichier a changé entre-temps : rien n'a été écrit. Veuillez le consulter à nouveau."
+  ],
+  "I could not write the file.": [
+   "Impossible d'écrire le fichier."
+  ]
+ }
+}

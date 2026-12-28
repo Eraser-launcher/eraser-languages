@@ -1,0 +1,358 @@
+{
+ "language": "de",
+ "revision": 5,
+ "texts": {
+  "Files": [
+   "Dateien"
+  ],
+  "Appearance and clicks": [
+   "Erscheinungsbild und Klicks"
+  ],
+  "Language": [
+   "Sprache"
+  ],
+  "Copy of the settings": [
+   "Kopie der Einstellungen"
+  ],
+  "Check now": [
+   "Jetzt überprüfen"
+  ],
+  "Settings": [
+   "Einstellungen"
+  ],
+  "Keep open": [
+   "Geöffnet lassen"
+  ],
+  "It works": [
+   "Es funktioniert"
+  ],
+  "It does not work…": [
+   "Es funktioniert nicht…"
+  ],
+  "To try again": [
+   "Erneut versuchen"
+  ],
+  "Tomorrow": [
+   "Morgen"
+  ],
+  "In a week": [
+   "In einer Woche"
+  ],
+  "Bring back now": [
+   "Jetzt zurückbringen"
+  ],
+  "Copy": [
+   "Kopieren"
+  ],
+  "What happened? (optional)": [
+   "Was ist passiert? (optional)"
+  ],
+  "Save": [
+   "Speichern"
+  ],
+  "Later": [
+   "Später"
+  ],
+  "Other": [
+   "Andere"
+  ],
+  "Outcomes": [
+   "Ergebnisse"
+  ],
+  "Undo the last change": [
+   "Letzte Änderung rückgängig machen"
+  ],
+  "Open the file": [
+   "Datei öffnen"
+  ],
+  "Search…": [
+   "Suchen…"
+  ],
+  "I cannot read %1": [
+   "%1 kann nicht gelesen werden"
+  ],
+  "Nothing found": [
+   "Nichts gefunden"
+  ],
+  "A Markdown file with a list: every line that starts with a dash becomes a thing to do.": [
+   "Eine Markdown-Datei mit einer Liste: Jede Zeile, die mit einem Bindestrich beginnt, wird zu einer Aufgabe."
+  ],
+  "Choose…": [
+   "Auswählen…"
+  ],
+  "No outcomes yet": [
+   "Noch keine Ergebnisse"
+  ],
+  "Add to «%1»…": [
+   "Zu „%1“ hinzufügen…"
+  ],
+  "Add…": [
+   "Hinzufügen…"
+  ],
+  "Add": [
+   "Hinzufügen"
+  ],
+  "today at %1": [
+   "heute um %1"
+  ],
+  "yesterday at %1": [
+   "gestern um %1"
+  ],
+  "tomorrow at %1": [
+   "morgen um %1"
+  ],
+  "on %1 at %2": [
+   "am %1 um %2"
+  ],
+  "%1 min": [
+   "%1 Min."
+  ],
+  "%1 d %2 h": [
+   "%1 T %2 Std."
+  ],
+  "%1 h %2 min": [
+   "%1 Std. %2 Min."
+  ],
+  "Chosen by me": [
+   "Von mir gewählt"
+  ],
+  "Neon": [
+   "Neon"
+  ],
+  "Of the Plasma theme": [
+   "Des Plasma-Designs"
+  ],
+  "All fine": [
+   "Alles in Ordnung"
+  ],
+  "Attention": [
+   "Achtung"
+  ],
+  "Problem": [
+   "Problem"
+  ],
+  "fine · attention · problem": [
+   "in Ordnung · Achtung · Problem"
+  ],
+  "Where should the settings be saved?": [
+   "Wo sollen die Einstellungen gespeichert werden?"
+  ],
+  "Settings saved.": [
+   "Einstellungen gespeichert."
+  ],
+  "The settings could not be saved.": [
+   "Die Einstellungen konnten nicht gespeichert werden."
+  ],
+  "Choose the settings to load": [
+   "Zu ladende Einstellungen auswählen"
+  ],
+  "This file does not hold settings of this widget.": [
+   "Diese Datei enthält keine Einstellungen für dieses Miniprogramm."
+  ],
+  "Settings loaded: the widget already uses them.": [
+   "Einstellungen geladen: Das Miniprogramm verwendet sie bereits."
+  ],
+  "A file with all the settings of this widget, to find them again after a reinstall or on another computer. What you changed in the other pages must be applied first.": [
+   "Eine Datei mit allen Einstellungen dieses Miniprogramms, um sie nach einer Neuinstallation oder auf einem anderen Computer wiederzufinden. Was Sie auf den anderen Seiten geändert haben, muss zuerst angewendet werden."
+  ],
+  "Save to a file…": [
+   "In Datei speichern…"
+  ],
+  "Load from a file…": [
+   "Aus Datei laden…"
+  ],
+  "Choose a Markdown file": [
+   "Markdown-Datei auswählen"
+  ],
+  "Text files": [
+   "Textdateien"
+  ],
+  "Every line that starts with a dash is a thing to do. Words in bold at the start are its title.": [
+   "Jede Zeile, die mit einem Bindestrich beginnt, ist eine Aufgabe. Fett gedruckte Wörter am Anfang sind der Titel."
+  ],
+  "I cannot read this file.": [
+   "Diese Datei kann nicht gelesen werden."
+  ],
+  "Remove from the widget (the file stays)": [
+   "Aus dem Miniprogramm entfernen (die Datei bleibt erhalten)"
+  ],
+  "Add a file…": [
+   "Datei hinzufügen…"
+  ],
+  "Icon:": [
+   "Symbol:"
+  ],
+  "Back to the usual icon": [
+   "Zurück zum Standardsymbol"
+  ],
+  "Write on the icon how many things are left": [
+   "Anzahl der verbleibenden Aufgaben auf dem Symbol anzeigen"
+  ],
+  "Colors:": [
+   "Farben:"
+  ],
+  "Put together:": [
+   "Zusammenfassen:"
+  ],
+  "Nothing, as in the file": [
+   "Nichts, wie in der Datei"
+  ],
+  "The sections of the file": [
+   "Die Abschnitte der Datei"
+  ],
+  "The things of the same program": [
+   "Die Aufgaben desselben Programms"
+  ],
+  "What does not work at the top": [
+   "Was nicht funktioniert, steht oben"
+  ],
+  "Show what is already ticked too": [
+   "Auch bereits abgehakte anzeigen"
+  ],
+  "When it works:": [
+   "Wenn es funktioniert:"
+  ],
+  "Cross it out": [
+   "Durchstreichen"
+  ],
+  "Remove the line from the file": [
+   "Zeile aus der Datei entfernen"
+  ],
+  "Tick it: [x]": [
+   "Abhaken: [x]"
+  ],
+  "When it does not, write:": [
+   "Wenn es nicht funktioniert, schreiben:"
+  ],
+  "NOT WORKING": [
+   "FUNKTIONIERT NICHT"
+  ],
+  "Read the file again every:": [
+   "Datei erneut lesen alle:"
+  ],
+  "seconds": [
+   "Sekunden"
+  ],
+  "The service is overloaded: try again in a while.": [
+   "Der Dienst ist überlastet: Versuche es später noch einmal."
+  ],
+  "The key is not valid.": [
+   "Der Schlüssel ist ungültig."
+  ],
+  "The key is missing.": [
+   "Der Schlüssel fehlt."
+  ],
+  "The credit is over.": [
+   "Das Guthaben ist aufgebraucht."
+  ],
+  "The limit of this key is reached: try again later.": [
+   "Das Limit dieses Schlüssels ist erreicht: Versuche es später noch einmal."
+  ],
+  "No answer: check the connection.": [
+   "Keine Antwort: Überprüfe die Verbindung."
+  ],
+  "It did not work: try again, or with another service.": [
+   "Es hat nicht funktioniert: Versuche es noch einmal oder mit einem anderen Dienst."
+  ],
+  "%1 added. Texts still in English: %2.": [
+   "%1 hinzugefügt. Texte noch auf Englisch: %2."
+  ],
+  "%1 is ready: choose it above.": [
+   "%1 ist bereit: Wähle es oben aus."
+  ],
+  "Where should the language be saved?": [
+   "Wo soll die Sprache gespeichert werden?"
+  ],
+  "Language saved.": [
+   "Sprache gespeichert."
+  ],
+  "Language:": [
+   "Sprache:"
+  ],
+  "Same as Plasma (%1)": [
+   "Wie Plasma (%1)"
+  ],
+  "Get new and corrected translations from GitHub": [
+   "Neue und korrigierte Übersetzungen von GitHub abrufen"
+  ],
+  "Look for them now": [
+   "Jetzt suchen"
+  ],
+  "The translations are up to date.": [
+   "Die Übersetzungen sind auf dem neuesten Stand."
+  ],
+  "Updated: %1": [
+   "Aktualisiert: %1"
+  ],
+  "Add a language": [
+   "Sprache hinzufügen"
+  ],
+  "New language:": [
+   "Neue Sprache:"
+  ],
+  "Translated by:": [
+   "Übersetzt von:"
+  ],
+  "Your key:": [
+   "Dein Schlüssel:"
+  ],
+  "Change the key…": [
+   "Schlüssel ändern…"
+  ],
+  "Enter the key…": [
+   "Schlüssel eingeben…"
+  ],
+  "API key of %1:": [
+   "API-Schlüssel von %1:"
+  ],
+  "Key saved in the keyring.": [
+   "Schlüssel im Schlüsselbund gespeichert."
+  ],
+  "There is no keyring: the key is in a file only you can read.": [
+   "Es gibt keinen Schlüsselbund: Der Schlüssel befindet sich in einer Datei, die nur du lesen kannst."
+  ],
+  "Forget the key": [
+   "Schlüssel vergessen"
+  ],
+  "Get one": [
+   "Schlüssel besorgen"
+  ],
+  "Translate and add": [
+   "Übersetzen und hinzufügen"
+  ],
+  "The texts of the widget go to the service you choose, with your key: any cost is yours. The language stays on this computer.": [
+   "Die Texte des Widgets werden mit deinem Schlüssel an den von dir gewählten Dienst gesendet: anfallende Kosten trägt du. Die Sprache verbleibt auf diesem Computer."
+  ],
+  "%1 (texts in English: %2)": [
+   "%1 (Englische Texte: %2)"
+  ],
+  "Complete": [
+   "Vervollständigen"
+  ],
+  "Remove": [
+   "Entfernen"
+  ],
+  "The buttons of this window stay in the language of Plasma.": [
+   "Die Schaltflächen dieses Fensters bleiben in der Sprache von Plasma."
+  ],
+  "Like %1? Support me ☕": [
+   "%1 gefällt dir? Unterstütze mich ☕"
+  ],
+  "Choose a file": [
+   "Datei auswählen"
+  ],
+  "%1 thing to do": [
+   "Noch %1 Sache zu tun",
+   "Noch %1 Sachen zu tun"
+  ],
+  "Nothing left to do": [
+   "Nichts mehr zu tun"
+  ],
+  "The file changed in the meantime: nothing was written. Look at it again.": [
+   "Die Datei wurde zwischenzeitlich geändert: Es wurde nichts geschrieben. Sieh sie dir noch einmal an."
+  ],
+  "I could not write the file.": [
+   "Die Datei konnte nicht geschrieben werden."
+  ]
+ }
+}

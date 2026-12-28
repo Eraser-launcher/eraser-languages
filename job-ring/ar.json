@@ -1,0 +1,420 @@
+{
+ "language": "ar",
+ "revision": 5,
+ "texts": {
+  "General": [
+   "عام"
+  ],
+  "What to follow": [
+   "ما الذي يتم متابعته"
+  ],
+  "Language": [
+   "اللغة"
+  ],
+  "Copy of the settings": [
+   "نسخة من الإعدادات"
+  ],
+  "Check now": [
+   "تحقق الآن"
+  ],
+  "Settings": [
+   "الإعدادات"
+  ],
+  "Keep open": [
+   "إبقاء مفتوحاً"
+  ],
+  "paused": [
+   "مؤقت"
+  ],
+  "stopped by an error": [
+   "متوقف بسبب خطأ"
+  ],
+  "waiting": [
+   "قيد الانتظار"
+  ],
+  "%1 left": [
+   "متبقي %1"
+  ],
+  "Sure?": [
+   "متأكد؟"
+  ],
+  "%1 video made today": [
+   "لم يُنشأ أي فيديو اليوم",
+   "أُنشئ فيديو واحد اليوم",
+   "أُنشئ فيديوهان اليوم",
+   "أُنشئت %1 فيديوهات اليوم",
+   "أُنشئ %1 فيديو اليوم",
+   "أُنشئ %1 فيديو اليوم"
+  ],
+  "Nothing in progress": [
+   "لا يوجد شيء قيد التقدم"
+  ],
+  "The long jobs appear here by themselves.": [
+   "تظهر المهام الطويلة هنا تلقائياً."
+  ],
+  "Finished": [
+   "مكتمل"
+  ],
+  "Video card": [
+   "بطاقة الرسوميات"
+  ],
+  "Power": [
+   "الأداء"
+  ],
+  "Automatic": [
+   "تلقائي"
+  ],
+  "Maximum": [
+   "الحد الأقصى"
+  ],
+  "How much of the computer Soul Spark and Officina use": [
+   "مقدار استخدام الحاسوب بواسطة Soul Spark و Officina"
+  ],
+  "Continue": [
+   "متابعة"
+  ],
+  "Pause": [
+   "إيقاف مؤقت"
+  ],
+  "Stop": [
+   "إيقاف"
+  ],
+  "Plasma": [
+   "Plasma"
+  ],
+  "today at %1": [
+   "اليوم في %1"
+  ],
+  "yesterday at %1": [
+   "أمس في %1"
+  ],
+  "tomorrow at %1": [
+   "غداً في %1"
+  ],
+  "on %1 at %2": [
+   "في %1 عند %2"
+  ],
+  "%1 min": [
+   "%1 دقيقة"
+  ],
+  "%1 d %2 h": [
+   "%1 يوم %2 ساعة"
+  ],
+  "%1 h %2 min": [
+   "%1 ساعة %2 دقيقة"
+  ],
+  "Chosen by me": [
+   "مختار بواسطتي"
+  ],
+  "Neon": [
+   "نيون"
+  ],
+  "Of the Plasma theme": [
+   "حسب سمة بلازما"
+  ],
+  "All fine": [
+   "كل شيء على ما يرام"
+  ],
+  "Attention": [
+   "تنبيه"
+  ],
+  "Problem": [
+   "مشكلة"
+  ],
+  "fine · attention · problem": [
+   "سليم · تنبيه · مشكلة"
+  ],
+  "Where should the settings be saved?": [
+   "أين يجب حفظ الإعدادات؟"
+  ],
+  "Settings saved.": [
+   "تم حفظ الإعدادات."
+  ],
+  "The settings could not be saved.": [
+   "تعذر حفظ الإعدادات."
+  ],
+  "Choose the settings to load": [
+   "اختر الإعدادات لتحميلها"
+  ],
+  "This file does not hold settings of this widget.": [
+   "هذا الملف لا يحتوي على إعدادات هذه الوظيفة الإضافية."
+  ],
+  "Settings loaded: the widget already uses them.": [
+   "تم تحميل الإعدادات: الوظيفة الإضافية تستخدمها بالفعل."
+  ],
+  "A file with all the settings of this widget, to find them again after a reinstall or on another computer. What you changed in the other pages must be applied first.": [
+   "ملف يحتوي على جميع إعدادات هذه الأداة، لاستعادتها بعد إعادة التثبيت أو على حاسوب آخر. يجب تطبيق التغييرات التي أجريتها في الصفحات الأخرى أولاً."
+  ],
+  "Save to a file…": [
+   "حفظ إلى ملف…"
+  ],
+  "Load from a file…": [
+   "تحميل من ملف…"
+  ],
+  "Preview:": [
+   "معاينة:"
+  ],
+  "In the middle:": [
+   "في المنتصف:"
+  ],
+  "How many jobs": [
+   "كم عدد المهام"
+  ],
+  "Nothing": [
+   "لاشيء"
+  ],
+  "The icon of the job": [
+   "أيقونة المهمة"
+  ],
+  "The percentage": [
+   "النسبة المئوية"
+  ],
+  "With more jobs, the ring shows:": [
+   "عند وجود عدة مهام، تعرض الحلقة:"
+  ],
+  "The average": [
+   "المتوسط"
+  ],
+  "The one closest to the end": [
+   "الأقرب إلى الاكتمال"
+  ],
+  "Thickness:": [
+   "السُمك:"
+  ],
+  "Colors:": [
+   "الألوان:"
+  ],
+  "Write the name of the job and the time left next to it": [
+   "اكتب اسم المهمة والوقت المتبقي بجانبها"
+  ],
+  "Disappear from the panel when there is nothing in progress": [
+   "الاختفاء من اللوحة عند عدم وجود أي شيء قيد التقدم"
+  ],
+  "When a job ends:": [
+   "عند انتهاء المهمة:"
+  ],
+  "Send a notification": [
+   "إرسال إشعار"
+  ],
+  "Only if it lasted at least:": [
+   "فقط إذا استمرت لمدة لا تقل عن:"
+  ],
+  "minutes": [
+   "دقائق"
+  ],
+  "Finished jobs to remember:": [
+   "المهام المكتملة المراد تذكرها:"
+  ],
+  "Look every:": [
+   "التحقق كل:"
+  ],
+  "seconds with something at work,": [
+   "ثوانٍ عند وجود مهام قيد التنفيذ،"
+  ],
+  "otherwise": [
+   "وإلا"
+  ],
+  "The service is overloaded: try again in a while.": [
+   "الخدمة مشغولة جداً: حاول مرة أخرى لاحقاً."
+  ],
+  "The key is not valid.": [
+   "المفتاح غير صالح."
+  ],
+  "The key is missing.": [
+   "المفتاح مفقود."
+  ],
+  "The credit is over.": [
+   "انتهى الرصيد."
+  ],
+  "The limit of this key is reached: try again later.": [
+   "تم بلوغ الحد الأقصى لهذا المفتاح: حاول مرة أخرى لاحقاً."
+  ],
+  "No answer: check the connection.": [
+   "لا توجد استجابة: تحقق من الاتصال."
+  ],
+  "It did not work: try again, or with another service.": [
+   "لم ينجح الأمر: حاول مرة أخرى، أو استخدم خدمة أخرى."
+  ],
+  "%1 added. Texts still in English: %2.": [
+   "تمت إضافة %1. النصوص التي لا تزال بالإنجليزية: %2."
+  ],
+  "%1 is ready: choose it above.": [
+   "%1 جاهز: اختره أعلاه."
+  ],
+  "Where should the language be saved?": [
+   "أين تريد حفظ اللغة؟"
+  ],
+  "Language saved.": [
+   "تم حفظ اللغة."
+  ],
+  "Language:": [
+   "اللغة:"
+  ],
+  "Same as Plasma (%1)": [
+   "نفس لغة بلازما (%1)"
+  ],
+  "Get new and corrected translations from GitHub": [
+   "احصل على ترجمات جديدة ومصححة من GitHub"
+  ],
+  "Look for them now": [
+   "البحث عنها الآن"
+  ],
+  "The translations are up to date.": [
+   "الترجمات محدثة."
+  ],
+  "Updated: %1": [
+   "المحدث: %1"
+  ],
+  "Add a language": [
+   "إضافة لغة"
+  ],
+  "New language:": [
+   "لغة جديدة:"
+  ],
+  "Translated by:": [
+   "ترجمة:"
+  ],
+  "Your key:": [
+   "مفتاحك:"
+  ],
+  "Change the key…": [
+   "تغيير المفتاح…"
+  ],
+  "Enter the key…": [
+   "أدخل المفتاح…"
+  ],
+  "API key of %1:": [
+   "مفتاح API الخاص بـ %1:"
+  ],
+  "Key saved in the keyring.": [
+   "تم حفظ المفتاح في سلسلة المفاتيح."
+  ],
+  "There is no keyring: the key is in a file only you can read.": [
+   "لا توجد سلسلة مفاتيح: تم حفظ المفتاح في ملف لا يمكن لأحد سواك قراءته."
+  ],
+  "Forget the key": [
+   "نسيان المفتاح"
+  ],
+  "Get one": [
+   "احصل على واحد"
+  ],
+  "Translate and add": [
+   "ترجمة وإضافة"
+  ],
+  "The texts of the widget go to the service you choose, with your key: any cost is yours. The language stays on this computer.": [
+   "تُرسل نصوص الويجت إلى الخدمة التي تختارها باستخدام مفتاحك: وأي تكلفة تقع على عاتقك. تبقى اللغة على هذا الحاسوب."
+  ],
+  "%1 (texts in English: %2)": [
+   "%1 (النصوص بالإنجليزية: %2)"
+  ],
+  "Complete": [
+   "إكمال"
+  ],
+  "Remove": [
+   "إزالة"
+  ],
+  "The buttons of this window stay in the language of Plasma.": [
+   "تبقى أزرار هذه النافذة بلغة بلازما."
+  ],
+  "Follow:": [
+   "متابعة:"
+  ],
+  "The videos of Soul Spark": [
+   "فيديوهات Soul Spark"
+  ],
+  "The images of Officina": [
+   "صور Officina"
+  ],
+  "The uploads of Cloud-sync": [
+   "رفع ملفات Cloud-sync"
+  ],
+  "Copies and downloads of Plasma": [
+   "عمليات النسخ والتنزيل في Plasma"
+  ],
+  "Your own scripts": [
+   "نصوصك البرمجية"
+  ],
+  "In the popup:": [
+   "في النافذة المنبثقة:"
+  ],
+  "The video card": [
+   "بطاقة الرسوميات"
+  ],
+  "Programs:": [
+   "البرامج:"
+  ],
+  "Names separated by commas. While one of them runs, the ring turns: they do not say how much is left.": [
+   "الأسماء تفصل بينها فواصل. أثناء تشغيل أحدها، تدور الحلقة: فهي لا توضح المدة المتبقية."
+  ],
+  "Like %1? Support me ☕": [
+   "هل يعجبك %1؟ ادعمنا ☕"
+  ],
+  "%1 job at work": [
+   "لا مهام قيد التنفيذ",
+   "مهمة واحدة قيد التنفيذ",
+   "مهمتان قيد التنفيذ",
+   "%1 مهام قيد التنفيذ",
+   "%1 مهمة قيد التنفيذ",
+   "%1 مهمة قيد التنفيذ"
+  ],
+  "%1 job waiting": [
+   "لا مهام في الانتظار",
+   "مهمة واحدة في الانتظار",
+   "مهمتان في الانتظار",
+   "%1 مهام في الانتظار",
+   "%1 مهمة في الانتظار",
+   "%1 مهمة في الانتظار"
+  ],
+  "%1 has a problem": [
+   "واجه %1 مشكلة"
+  ],
+  "%1 has finished": [
+   "انتهى %1"
+  ],
+  "It worked for %1": [
+   "استغرق العمل %1"
+  ],
+  "Forget the finished jobs": [
+   "نسيان المهام المكتملة"
+  ],
+  "Working for %1": [
+   "يعمل منذ %1"
+  ],
+  "%1 at the same time": [
+   "%1 في نفس الوقت"
+  ],
+  "%1 of %2 images": [
+   "%1 من %2 صورة"
+  ],
+  "%1 failed": [
+   "فشل %1"
+  ],
+  "Stopping…": [
+   "جاري الإيقاف…"
+  ],
+  "Open": [
+   "فتح"
+  ],
+  "Start": [
+   "بدء"
+  ],
+  "%1 videos waiting in the queue": [
+   "%1 فيديو في طابور الانتظار"
+  ],
+  "%1 of %2": [
+   "%1 من %2"
+  ],
+  "Checking the files": [
+   "جاري فحص الملفات"
+  ],
+  "Getting ready": [
+   "جاري الاستعداد"
+  ],
+  "Waiting": [
+   "قيد الانتظار"
+  ],
+  "Remove from the list": [
+   "إزالة من القائمة"
+  ]
+ }
+}

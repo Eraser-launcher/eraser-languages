@@ -1,0 +1,485 @@
+{
+ "language": "ru",
+ "revision": 5,
+ "texts": {
+  "General": [
+   "Общие"
+  ],
+  "What to check": [
+   "Что проверять"
+  ],
+  "Your own checks": [
+   "Ваши собственные проверки"
+  ],
+  "Language": [
+   "Язык"
+  ],
+  "Copy of the settings": [
+   "Копия настроек"
+  ],
+  "muted": [
+   "отключено"
+  ],
+  "Sure?": [
+   "Уверены?"
+  ],
+  "Messages": [
+   "Сообщения"
+  ],
+  "Stop muting": [
+   "Включить обратно"
+  ],
+  "Mute for a day": [
+   "Отключить на день"
+  ],
+  "Mute until it is fine": [
+   "Отключить до устранения"
+  ],
+  "Cloud": [
+   "Облако"
+  ],
+  "Disks": [
+   "Диски"
+  ],
+  "Scheduled jobs": [
+   "Запланированные задачи"
+  ],
+  "System": [
+   "Система"
+  ],
+  "To look at": [
+   "Требующие внимания"
+  ],
+  "Reading…": [
+   "Чтение…"
+  ],
+  "No messages.": [
+   "Нет сообщений."
+  ],
+  "Checked %1": [
+   "Проверено %1"
+  ],
+  "Show only the problems": [
+   "Показывать только проблемы"
+  ],
+  "Every check is switched off in the settings.": [
+   "Все проверки отключены в настройках."
+  ],
+  "Back": [
+   "Назад"
+  ],
+  "Copy": [
+   "Копировать"
+  ],
+  "Check now": [
+   "Проверить сейчас"
+  ],
+  "Settings": [
+   "Параметры"
+  ],
+  "Keep open": [
+   "Не закрывать"
+  ],
+  "today at %1": [
+   "сегодня в %1"
+  ],
+  "yesterday at %1": [
+   "вчера в %1"
+  ],
+  "tomorrow at %1": [
+   "завтра в %1"
+  ],
+  "on %1 at %2": [
+   "%1 в %2"
+  ],
+  "%1 min": [
+   "%1 мин"
+  ],
+  "%1 d %2 h": [
+   "%1 д %2 ч"
+  ],
+  "%1 h %2 min": [
+   "%1 ч %2 мин"
+  ],
+  "Chosen by me": [
+   "На выбор"
+  ],
+  "Neon": [
+   "Неон"
+  ],
+  "Of the Plasma theme": [
+   "Из темы Plasma"
+  ],
+  "All fine": [
+   "Всё в порядке"
+  ],
+  "Attention": [
+   "Внимание"
+  ],
+  "Problem": [
+   "Проблема"
+  ],
+  "fine · attention · problem": [
+   "всё в порядке · внимание · проблема"
+  ],
+  "What is switched off is not checked at all. New jobs and disks appear by themselves.": [
+   "Отключенное не проверяется вообще. Новые задачи и диски появляются автоматически."
+  ],
+  "Where should the settings be saved?": [
+   "Куда сохранить настройки?"
+  ],
+  "Settings saved.": [
+   "Настройки сохранены."
+  ],
+  "The settings could not be saved.": [
+   "Не удалось сохранить настройки."
+  ],
+  "Choose the settings to load": [
+   "Выберите настройки для загрузки"
+  ],
+  "This file does not hold settings of this widget.": [
+   "Этот файл не содержит настроек данного виджета."
+  ],
+  "Settings loaded: the widget already uses them.": [
+   "Настройки загружены: виджет уже использует их."
+  ],
+  "A file with all the settings of this widget, to find them again after a reinstall or on another computer. What you changed in the other pages must be applied first.": [
+   "Файл со всеми настройками этого виджета, чтобы восстановить их после переустановки или на другом компьютере. Изменения, сделанные на других страницах, нужно применить перед сохранением."
+  ],
+  "Save to a file…": [
+   "Сохранить в файл…"
+  ],
+  "Load from a file…": [
+   "Загрузить из файла…"
+  ],
+  "Add your own checks: a name and a command. If it ends with 0 the light is green, with 1 yellow, with anything else red. The first line it writes is shown in the list. It runs at every check, for 20 seconds at most.": [
+   "Добавьте свою проверку: имя и команду. Если она завершается с кодом 0 — индикатор зелёный, с кодом 1 — жёлтый, с любым другим — красный. Первая выведенная ею строка отображается в списке. Она запускается при каждой проверке, максимум на 20 секунд."
+  ],
+  "Name": [
+   "Имя"
+  ],
+  "Command": [
+   "Команда"
+  ],
+  "Remove": [
+   "Удалить"
+  ],
+  "Add": [
+   "Добавить"
+  ],
+  "Example: is the Internet there?": [
+   "Пример: есть ли интернет?"
+  ],
+  "In the panel:": [
+   "На панели:"
+  ],
+  "A shield": [
+   "Щит"
+  ],
+  "A traffic light": [
+   "Светофор"
+  ],
+  "Light and words": [
+   "Индикатор и текст"
+  ],
+  "Write how many problems there are": [
+   "Писать количество проблем"
+  ],
+  "The light beats when something is broken": [
+   "Индикатор пульсирует при поломке"
+  ],
+  "Colors:": [
+   "Цвета:"
+  ],
+  "In the list:": [
+   "В списке:"
+  ],
+  "Check every:": [
+   "Проверять каждые:"
+  ],
+  "minutes": [
+   "минут"
+  ],
+  "Notifications:": [
+   "Уведомления:"
+  ],
+  "Never": [
+   "Никогда"
+  ],
+  "When something breaks": [
+   "При поломках"
+  ],
+  "When something needs attention too": [
+   "Также при появлении предупреждений"
+  ],
+  "When to turn on the light": [
+   "Условия включения индикатора"
+  ],
+  "Disk almost full:": [
+   "Диск почти заполнен:"
+  ],
+  "% attention,": [
+   "% — внимание,"
+  ],
+  "% problem": [
+   "% — проблема"
+  ],
+  "Updates waiting:": [
+   "Доступные обновления:"
+  ],
+  "or more (0 = never)": [
+   "или более (0 = никогда)"
+  ],
+  "Processor from:": [
+   "Процессор от:"
+  ],
+  "Video card from:": [
+   "Видеокарта от:"
+  ],
+  "Memory in use from:": [
+   "Используемая память от:"
+  ],
+  "Configuration files:": [
+   "Файлы конфигурации:"
+  ],
+  "Attention when there are new versions to compare (.pacnew)": [
+   "Предупреждать о наличии новых версий для сравнения (.pacnew)"
+  ],
+  "The service is overloaded: try again in a while.": [
+   "Служба перегружена: повторите попытку позже."
+  ],
+  "The key is not valid.": [
+   "Ключ недействителен."
+  ],
+  "The key is missing.": [
+   "Ключ отсутствует."
+  ],
+  "The credit is over.": [
+   "Кредит исчерпан."
+  ],
+  "The limit of this key is reached: try again later.": [
+   "Достигнут лимит этого ключа: повторите попытку позже."
+  ],
+  "No answer: check the connection.": [
+   "Нет ответа: проверьте подключение."
+  ],
+  "It did not work: try again, or with another service.": [
+   "Не удалось выполнить: повторите попытку или воспользуйтесь другой службой."
+  ],
+  "%1 added. Texts still in English: %2.": [
+   "Добавлено: %1. Текстов на английском: %2."
+  ],
+  "%1 is ready: choose it above.": [
+   "%1 готов: выберите его выше."
+  ],
+  "Where should the language be saved?": [
+   "Где следует сохранить язык?"
+  ],
+  "Language saved.": [
+   "Язык сохранен."
+  ],
+  "Language:": [
+   "Язык:"
+  ],
+  "Same as Plasma (%1)": [
+   "Как в Plasma (%1)"
+  ],
+  "Get new and corrected translations from GitHub": [
+   "Получить новые и исправленные переводы с GitHub"
+  ],
+  "Look for them now": [
+   "Проверить сейчас"
+  ],
+  "The translations are up to date.": [
+   "Переводы актуальны."
+  ],
+  "Updated: %1": [
+   "Обновлено: %1"
+  ],
+  "Add a language": [
+   "Добавить язык"
+  ],
+  "New language:": [
+   "Новый язык:"
+  ],
+  "Translated by:": [
+   "Переводит:"
+  ],
+  "Your key:": [
+   "Ваш ключ:"
+  ],
+  "Change the key…": [
+   "Изменить ключ…"
+  ],
+  "Enter the key…": [
+   "Введите ключ…"
+  ],
+  "API key of %1:": [
+   "API-ключ для %1:"
+  ],
+  "Key saved in the keyring.": [
+   "Ключ сохранен в связке ключей."
+  ],
+  "There is no keyring: the key is in a file only you can read.": [
+   "Связки ключей нет: ключ хранится в файле, который можете прочитать только вы."
+  ],
+  "Forget the key": [
+   "Забыть ключ"
+  ],
+  "Get one": [
+   "Получить"
+  ],
+  "Translate and add": [
+   "Перевести и добавить"
+  ],
+  "The texts of the widget go to the service you choose, with your key: any cost is yours. The language stays on this computer.": [
+   "Тексты виджета отправляются в выбранную службу с использованием вашего ключа; все расходы ложатся на вас. Язык остается на этом компьютере."
+  ],
+  "%1 (texts in English: %2)": [
+   "%1 (тексты на английском: %2)"
+  ],
+  "Complete": [
+   "Дополнить"
+  ],
+  "The buttons of this window stay in the language of Plasma.": [
+   "Кнопки этого окна остаются на языке Plasma."
+  ],
+  "Like %1? Support me ☕": [
+   "Нравится %1? Поддержите меня ☕"
+  ],
+  "Checking…": [
+   "Проверка…"
+  ],
+  "%1 thing to look at": [
+   "Нужно обратить внимание: %1",
+   "Нужно обратить внимание: %1",
+   "Нужно обратить внимание: %1"
+  ],
+  "Last run %1": [
+   "Последний запуск: %1"
+  ],
+  "Never run yet": [
+   "Еще не запускалось"
+  ],
+  "Working now": [
+   "Работает"
+  ],
+  "Failed": [
+   "Ошибка"
+  ],
+  "Failed %1": [
+   "Ошибка: %1"
+  ],
+  "No next run planned": [
+   "Следующий запуск не запланирован"
+  ],
+  "%1\nNext run %2": [
+   "%1\nСледующий запуск: %2"
+  ],
+  "Run now": [
+   "Запустить сейчас"
+  ],
+  "System services": [
+   "Системные службы"
+  ],
+  "Your programs in the background": [
+   "Фоновые программы"
+  ],
+  "Restart": [
+   "Перезапустить"
+  ],
+  "Forget the error": [
+   "Забыть ошибку"
+  ],
+  "Failed: %1": [
+   "Ошибка: %1"
+  ],
+  "It does not answer": [
+   "Не отвечает"
+  ],
+  "Open Cloud-sync": [
+   "Открыть Cloud-sync"
+  ],
+  "Connected": [
+   "Подключено"
+  ],
+  "Not connected": [
+   "Не подключено"
+  ],
+  "Connected, %1 free": [
+   "Подключено, свободно: %1"
+  ],
+  "Connect again": [
+   "Подключить снова"
+  ],
+  "Open": [
+   "Открыть"
+  ],
+  "What takes up space": [
+   "Что занимает место"
+  ],
+  "%1% full, %2 free": [
+   "Заполнено на %1%, свободно: %2"
+  ],
+  "Healthy": [
+   "Исправен"
+  ],
+  "Healthy, %1 °C": [
+   "Исправен, %1 °C"
+  ],
+  "It says it is failing: save your files": [
+   "Диск сообщает о скором отказе: сохраните файлы"
+  ],
+  "%1 bad sectors": [
+   "Сбойных секторов: %1"
+  ],
+  "Update": [
+   "Обновить"
+  ],
+  "Updates": [
+   "Обновления"
+  ],
+  "%1 waiting": [
+   "Ожидают: %1"
+  ],
+  "Up to date": [
+   "Установлены последние обновления"
+  ],
+  "Not needed": [
+   "Не требуется"
+  ],
+  "The system was updated: restart the computer": [
+   "Система обновлена: перезагрузите компьютер"
+  ],
+  "Configuration files to compare": [
+   "Файлы конфигурации для сравнения"
+  ],
+  "%1 new versions (.pacnew)": [
+   "Новых версий (.pacnew): %1"
+  ],
+  "None": [
+   "Нет"
+  ],
+  "Memory": [
+   "Память"
+  ],
+  "%1% in use, %2 free": [
+   "Используется %1%, свободно: %2"
+  ],
+  "Processor temperature": [
+   "Температура процессора"
+  ],
+  "%1 °C": [
+   "%1 °C"
+  ],
+  "Video card temperature": [
+   "Температура видеокарты"
+  ],
+  "Error %1": [
+   "Ошибка %1"
+  ],
+  "I could not check: %1": [
+   "Не удалось проверить: %1"
+  ]
+ }
+}

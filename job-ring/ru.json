@@ -1,0 +1,411 @@
+{
+ "language": "ru",
+ "revision": 5,
+ "texts": {
+  "General": [
+   "Общие"
+  ],
+  "What to follow": [
+   "За чем следить"
+  ],
+  "Language": [
+   "Язык"
+  ],
+  "Copy of the settings": [
+   "Копия настроек"
+  ],
+  "Check now": [
+   "Проверить сейчас"
+  ],
+  "Settings": [
+   "Параметры"
+  ],
+  "Keep open": [
+   "Не закрывать"
+  ],
+  "paused": [
+   "приостановлено"
+  ],
+  "stopped by an error": [
+   "остановлено из-за ошибки"
+  ],
+  "waiting": [
+   "ожидание"
+  ],
+  "%1 left": [
+   "осталось %1"
+  ],
+  "Sure?": [
+   "Уверены?"
+  ],
+  "%1 video made today": [
+   "Сегодня создан %1 видеоролик",
+   "Сегодня создано %1 видеоролика",
+   "Сегодня создано %1 видеороликов"
+  ],
+  "Nothing in progress": [
+   "Ничего не выполняется"
+  ],
+  "The long jobs appear here by themselves.": [
+   "Долгие задачи появляются здесь автоматически."
+  ],
+  "Finished": [
+   "Завершено"
+  ],
+  "Video card": [
+   "Видеокарта"
+  ],
+  "Power": [
+   "Мощность"
+  ],
+  "Automatic": [
+   "Автоматически"
+  ],
+  "Maximum": [
+   "Максимально"
+  ],
+  "How much of the computer Soul Spark and Officina use": [
+   "Насколько сильно Soul Spark и Officina используют компьютер"
+  ],
+  "Continue": [
+   "Продолжить"
+  ],
+  "Pause": [
+   "Приостановить"
+  ],
+  "Stop": [
+   "Остановить"
+  ],
+  "Plasma": [
+   "Plasma"
+  ],
+  "today at %1": [
+   "сегодня в %1"
+  ],
+  "yesterday at %1": [
+   "вчера в %1"
+  ],
+  "tomorrow at %1": [
+   "завтра в %1"
+  ],
+  "on %1 at %2": [
+   "%1 в %2"
+  ],
+  "%1 min": [
+   "%1 мин"
+  ],
+  "%1 d %2 h": [
+   "%1 д %2 ч"
+  ],
+  "%1 h %2 min": [
+   "%1 ч %2 мин"
+  ],
+  "Chosen by me": [
+   "Мой выбор"
+  ],
+  "Neon": [
+   "Неон"
+  ],
+  "Of the Plasma theme": [
+   "Из темы Plasma"
+  ],
+  "All fine": [
+   "Всё в порядке"
+  ],
+  "Attention": [
+   "Внимание"
+  ],
+  "Problem": [
+   "Проблема"
+  ],
+  "fine · attention · problem": [
+   "норма · внимание · проблема"
+  ],
+  "Where should the settings be saved?": [
+   "Где сохранить настройки?"
+  ],
+  "Settings saved.": [
+   "Настройки сохранены."
+  ],
+  "The settings could not be saved.": [
+   "Не удалось сохранить настройки."
+  ],
+  "Choose the settings to load": [
+   "Выберите настройки для загрузки"
+  ],
+  "This file does not hold settings of this widget.": [
+   "Этот файл не содержит настроек этого виджета."
+  ],
+  "Settings loaded: the widget already uses them.": [
+   "Настройки загружены: виджет уже использует их."
+  ],
+  "A file with all the settings of this widget, to find them again after a reinstall or on another computer. What you changed in the other pages must be applied first.": [
+   "Файл со всеми настройками этого виджета, чтобы восстановить их после переустановки или на другом компьютере. Изменения на других страницах должны быть применены предварительно."
+  ],
+  "Save to a file…": [
+   "Сохранить в файл…"
+  ],
+  "Load from a file…": [
+   "Загрузить из файла…"
+  ],
+  "Preview:": [
+   "Предпросмотр:"
+  ],
+  "In the middle:": [
+   "В центре:"
+  ],
+  "How many jobs": [
+   "Сколько задач"
+  ],
+  "Nothing": [
+   "Ничего"
+  ],
+  "The icon of the job": [
+   "Значок задачи"
+  ],
+  "The percentage": [
+   "Процент"
+  ],
+  "With more jobs, the ring shows:": [
+   "При наличии нескольких задач кольцо отображает:"
+  ],
+  "The average": [
+   "Среднее"
+  ],
+  "The one closest to the end": [
+   "Ближайшую к завершению"
+  ],
+  "Thickness:": [
+   "Толщина:"
+  ],
+  "Colors:": [
+   "Цвета:"
+  ],
+  "Write the name of the job and the time left next to it": [
+   "Писать рядом название задачи и оставшееся время"
+  ],
+  "Disappear from the panel when there is nothing in progress": [
+   "Скрывать с панели при отсутствии активных задач"
+  ],
+  "When a job ends:": [
+   "По завершении задачи:"
+  ],
+  "Send a notification": [
+   "Отправить уведомление"
+  ],
+  "Only if it lasted at least:": [
+   "Только если она длилась не менее:"
+  ],
+  "minutes": [
+   "минут"
+  ],
+  "Finished jobs to remember:": [
+   "Хранить завершенные задачи:"
+  ],
+  "Look every:": [
+   "Проверять каждые:"
+  ],
+  "seconds with something at work,": [
+   "сек. при наличии активных задач,"
+  ],
+  "otherwise": [
+   "иначе"
+  ],
+  "The service is overloaded: try again in a while.": [
+   "Служба перегружена: повторите попытку позже."
+  ],
+  "The key is not valid.": [
+   "Ключ недействителен."
+  ],
+  "The key is missing.": [
+   "Ключ отсутствует."
+  ],
+  "The credit is over.": [
+   "Кредит исчерпан."
+  ],
+  "The limit of this key is reached: try again later.": [
+   "Достигнут лимит этого ключа: повторите попытку позже."
+  ],
+  "No answer: check the connection.": [
+   "Нет ответа: проверьте подключение."
+  ],
+  "It did not work: try again, or with another service.": [
+   "Не удалось выполнить: повторите попытку или воспользуйтесь другой службой."
+  ],
+  "%1 added. Texts still in English: %2.": [
+   "Добавлено: %1. Текстов на английском: %2."
+  ],
+  "%1 is ready: choose it above.": [
+   "%1 готов: выберите его выше."
+  ],
+  "Where should the language be saved?": [
+   "Где следует сохранить язык?"
+  ],
+  "Language saved.": [
+   "Язык сохранен."
+  ],
+  "Language:": [
+   "Язык:"
+  ],
+  "Same as Plasma (%1)": [
+   "Как в Plasma (%1)"
+  ],
+  "Get new and corrected translations from GitHub": [
+   "Получить новые и исправленные переводы с GitHub"
+  ],
+  "Look for them now": [
+   "Проверить сейчас"
+  ],
+  "The translations are up to date.": [
+   "Переводы актуальны."
+  ],
+  "Updated: %1": [
+   "Обновлено: %1"
+  ],
+  "Add a language": [
+   "Добавить язык"
+  ],
+  "New language:": [
+   "Новый язык:"
+  ],
+  "Translated by:": [
+   "Переводит:"
+  ],
+  "Your key:": [
+   "Ваш ключ:"
+  ],
+  "Change the key…": [
+   "Изменить ключ…"
+  ],
+  "Enter the key…": [
+   "Введите ключ…"
+  ],
+  "API key of %1:": [
+   "API-ключ для %1:"
+  ],
+  "Key saved in the keyring.": [
+   "Ключ сохранен в связке ключей."
+  ],
+  "There is no keyring: the key is in a file only you can read.": [
+   "Связки ключей нет: ключ хранится в файле, который можете прочитать только вы."
+  ],
+  "Forget the key": [
+   "Забыть ключ"
+  ],
+  "Get one": [
+   "Получить"
+  ],
+  "Translate and add": [
+   "Перевести и добавить"
+  ],
+  "The texts of the widget go to the service you choose, with your key: any cost is yours. The language stays on this computer.": [
+   "Тексты виджета отправляются в выбранную службу с использованием вашего ключа; все расходы ложатся на вас. Язык остается на этом компьютере."
+  ],
+  "%1 (texts in English: %2)": [
+   "%1 (тексты на английском: %2)"
+  ],
+  "Complete": [
+   "Дополнить"
+  ],
+  "Remove": [
+   "Удалить"
+  ],
+  "The buttons of this window stay in the language of Plasma.": [
+   "Кнопки этого окна остаются на языке Plasma."
+  ],
+  "Follow:": [
+   "Следить за:"
+  ],
+  "The videos of Soul Spark": [
+   "Видеоролики Soul Spark"
+  ],
+  "The images of Officina": [
+   "Изображения Officina"
+  ],
+  "The uploads of Cloud-sync": [
+   "Загрузки Cloud-sync"
+  ],
+  "Copies and downloads of Plasma": [
+   "Копирование и скачивание в Plasma"
+  ],
+  "Your own scripts": [
+   "Ваши собственные скрипты"
+  ],
+  "In the popup:": [
+   "Во всплывающем окне:"
+  ],
+  "The video card": [
+   "Видеокарта"
+  ],
+  "Programs:": [
+   "Программы:"
+  ],
+  "Names separated by commas. While one of them runs, the ring turns: they do not say how much is left.": [
+   "Имена через запятую. Пока выполняется одно из них, кольцо вращается: оставшееся время не отображается."
+  ],
+  "Like %1? Support me ☕": [
+   "Нравится %1? Поддержите меня ☕"
+  ],
+  "%1 job at work": [
+   "Выполняется %1 задача",
+   "Выполняется %1 задачи",
+   "Выполняется %1 задач"
+  ],
+  "%1 job waiting": [
+   "Ожидает %1 задача",
+   "Ожидает %1 задачи",
+   "Ожидает %1 задач"
+  ],
+  "%1 has a problem": [
+   "Ошибка у %1"
+  ],
+  "%1 has finished": [
+   "%1 завершено"
+  ],
+  "It worked for %1": [
+   "Время работы: %1"
+  ],
+  "Forget the finished jobs": [
+   "Очистить завершенные задачи"
+  ],
+  "Working for %1": [
+   "Работает уже %1"
+  ],
+  "%1 at the same time": [
+   "%1 одновременно"
+  ],
+  "%1 of %2 images": [
+   "Изображений: %1 из %2"
+  ],
+  "%1 failed": [
+   "Сбой: %1"
+  ],
+  "Stopping…": [
+   "Остановка…"
+  ],
+  "Open": [
+   "Открыть"
+  ],
+  "Start": [
+   "Запустить"
+  ],
+  "%1 videos waiting in the queue": [
+   "Видео в очереди: %1"
+  ],
+  "%1 of %2": [
+   "%1 из %2"
+  ],
+  "Checking the files": [
+   "Проверка файлов"
+  ],
+  "Getting ready": [
+   "Подготовка"
+  ],
+  "Waiting": [
+   "Ожидание"
+  ],
+  "Remove from the list": [
+   "Удалить из списка"
+  ]
+ }
+}

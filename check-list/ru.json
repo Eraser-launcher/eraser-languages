@@ -1,0 +1,359 @@
+{
+ "language": "ru",
+ "revision": 5,
+ "texts": {
+  "Files": [
+   "Файлы"
+  ],
+  "Appearance and clicks": [
+   "Внешний вид и нажатия"
+  ],
+  "Language": [
+   "Язык"
+  ],
+  "Copy of the settings": [
+   "Копия настроек"
+  ],
+  "Check now": [
+   "Проверить сейчас"
+  ],
+  "Settings": [
+   "Параметры"
+  ],
+  "Keep open": [
+   "Не закрывать"
+  ],
+  "It works": [
+   "Работает"
+  ],
+  "It does not work…": [
+   "Не работает…"
+  ],
+  "To try again": [
+   "Попробовать снова"
+  ],
+  "Tomorrow": [
+   "Завтра"
+  ],
+  "In a week": [
+   "Через неделю"
+  ],
+  "Bring back now": [
+   "Вернуть сейчас"
+  ],
+  "Copy": [
+   "Копировать"
+  ],
+  "What happened? (optional)": [
+   "Что произошло? (необязательно)"
+  ],
+  "Save": [
+   "Сохранить"
+  ],
+  "Later": [
+   "Позже"
+  ],
+  "Other": [
+   "Другое"
+  ],
+  "Outcomes": [
+   "Результаты"
+  ],
+  "Undo the last change": [
+   "Отменить последнее изменение"
+  ],
+  "Open the file": [
+   "Открыть файл"
+  ],
+  "Search…": [
+   "Поиск…"
+  ],
+  "I cannot read %1": [
+   "Не удается прочитать %1"
+  ],
+  "Nothing found": [
+   "Ничего не найдено"
+  ],
+  "A Markdown file with a list: every line that starts with a dash becomes a thing to do.": [
+   "Файл Markdown со списком: каждая строка, начинающаяся с дефиса, становится задачей."
+  ],
+  "Choose…": [
+   "Выбрать…"
+  ],
+  "No outcomes yet": [
+   "Результатов пока нет"
+  ],
+  "Add to «%1»…": [
+   "Добавить в «%1»…"
+  ],
+  "Add…": [
+   "Добавить…"
+  ],
+  "Add": [
+   "Добавить"
+  ],
+  "today at %1": [
+   "сегодня в %1"
+  ],
+  "yesterday at %1": [
+   "вчера в %1"
+  ],
+  "tomorrow at %1": [
+   "завтра в %1"
+  ],
+  "on %1 at %2": [
+   "%1 в %2"
+  ],
+  "%1 min": [
+   "%1 мин"
+  ],
+  "%1 d %2 h": [
+   "%1 д %2 ч"
+  ],
+  "%1 h %2 min": [
+   "%1 ч %2 мин"
+  ],
+  "Chosen by me": [
+   "По моему выбору"
+  ],
+  "Neon": [
+   "Неон"
+  ],
+  "Of the Plasma theme": [
+   "Из темы Plasma"
+  ],
+  "All fine": [
+   "Все в порядке"
+  ],
+  "Attention": [
+   "Внимание"
+  ],
+  "Problem": [
+   "Проблема"
+  ],
+  "fine · attention · problem": [
+   "нормально · внимание · проблема"
+  ],
+  "Where should the settings be saved?": [
+   "Где следует сохранить настройки?"
+  ],
+  "Settings saved.": [
+   "Настройки сохранены."
+  ],
+  "The settings could not be saved.": [
+   "Не удалось сохранить настройки."
+  ],
+  "Choose the settings to load": [
+   "Выберите настройки для загрузки"
+  ],
+  "This file does not hold settings of this widget.": [
+   "Этот файл не содержит настроек этого виджета."
+  ],
+  "Settings loaded: the widget already uses them.": [
+   "Настройки загружены: виджет уже использует их."
+  ],
+  "A file with all the settings of this widget, to find them again after a reinstall or on another computer. What you changed in the other pages must be applied first.": [
+   "Файл со всеми настройками этого виджета, чтобы восстановить их после переустановки или на другом компьютере. Изменения, внесенные на других страницах, должны быть предварительно применены."
+  ],
+  "Save to a file…": [
+   "Сохранить в файл…"
+  ],
+  "Load from a file…": [
+   "Загрузить из файла…"
+  ],
+  "Choose a Markdown file": [
+   "Выберите файл Markdown"
+  ],
+  "Text files": [
+   "Текстовые файлы"
+  ],
+  "Every line that starts with a dash is a thing to do. Words in bold at the start are its title.": [
+   "Каждая строка, начинающаяся с дефиса, является задачей. Слова жирным шрифтом в начале служат её заголовком."
+  ],
+  "I cannot read this file.": [
+   "Не удается прочитать этот файл."
+  ],
+  "Remove from the widget (the file stays)": [
+   "Удалить из виджета (файл останется)"
+  ],
+  "Add a file…": [
+   "Добавить файл…"
+  ],
+  "Icon:": [
+   "Значок:"
+  ],
+  "Back to the usual icon": [
+   "Вернуть обычный значок"
+  ],
+  "Write on the icon how many things are left": [
+   "Показывать на значке количество оставшихся задач"
+  ],
+  "Colors:": [
+   "Цвета:"
+  ],
+  "Put together:": [
+   "Группировать:"
+  ],
+  "Nothing, as in the file": [
+   "Никак, как в файле"
+  ],
+  "The sections of the file": [
+   "Разделы файла"
+  ],
+  "The things of the same program": [
+   "Задачи одной программы"
+  ],
+  "What does not work at the top": [
+   "Вверху — то, что не работает"
+  ],
+  "Show what is already ticked too": [
+   "Показывать также отмеченные"
+  ],
+  "When it works:": [
+   "При успешном выполнении:"
+  ],
+  "Cross it out": [
+   "Зачеркнуть"
+  ],
+  "Remove the line from the file": [
+   "Удалить строку из файла"
+  ],
+  "Tick it: [x]": [
+   "Отметить: [x]"
+  ],
+  "When it does not, write:": [
+   "При сбое записать:"
+  ],
+  "NOT WORKING": [
+   "НЕ РАБОТАЕТ"
+  ],
+  "Read the file again every:": [
+   "Перечитывать файл каждые:"
+  ],
+  "seconds": [
+   "секунд"
+  ],
+  "The service is overloaded: try again in a while.": [
+   "Служба перегружена: повторите попытку позже."
+  ],
+  "The key is not valid.": [
+   "Ключ недействителен."
+  ],
+  "The key is missing.": [
+   "Ключ отсутствует."
+  ],
+  "The credit is over.": [
+   "Кредит исчерпан."
+  ],
+  "The limit of this key is reached: try again later.": [
+   "Достигнут лимит этого ключа: повторите попытку позже."
+  ],
+  "No answer: check the connection.": [
+   "Нет ответа: проверьте подключение."
+  ],
+  "It did not work: try again, or with another service.": [
+   "Не удалось выполнить: повторите попытку или воспользуйтесь другой службой."
+  ],
+  "%1 added. Texts still in English: %2.": [
+   "Добавлено: %1. Текстов на английском: %2."
+  ],
+  "%1 is ready: choose it above.": [
+   "%1 готов: выберите его выше."
+  ],
+  "Where should the language be saved?": [
+   "Где следует сохранить язык?"
+  ],
+  "Language saved.": [
+   "Язык сохранен."
+  ],
+  "Language:": [
+   "Язык:"
+  ],
+  "Same as Plasma (%1)": [
+   "Как в Plasma (%1)"
+  ],
+  "Get new and corrected translations from GitHub": [
+   "Получить новые и исправленные переводы с GitHub"
+  ],
+  "Look for them now": [
+   "Проверить сейчас"
+  ],
+  "The translations are up to date.": [
+   "Переводы актуальны."
+  ],
+  "Updated: %1": [
+   "Обновлено: %1"
+  ],
+  "Add a language": [
+   "Добавить язык"
+  ],
+  "New language:": [
+   "Новый язык:"
+  ],
+  "Translated by:": [
+   "Переводит:"
+  ],
+  "Your key:": [
+   "Ваш ключ:"
+  ],
+  "Change the key…": [
+   "Изменить ключ…"
+  ],
+  "Enter the key…": [
+   "Введите ключ…"
+  ],
+  "API key of %1:": [
+   "API-ключ для %1:"
+  ],
+  "Key saved in the keyring.": [
+   "Ключ сохранен в связке ключей."
+  ],
+  "There is no keyring: the key is in a file only you can read.": [
+   "Связки ключей нет: ключ хранится в файле, который можете прочитать только вы."
+  ],
+  "Forget the key": [
+   "Забыть ключ"
+  ],
+  "Get one": [
+   "Получить"
+  ],
+  "Translate and add": [
+   "Перевести и добавить"
+  ],
+  "The texts of the widget go to the service you choose, with your key: any cost is yours. The language stays on this computer.": [
+   "Тексты виджета отправляются в выбранную службу с использованием вашего ключа; все расходы ложатся на вас. Язык остается на этом компьютере."
+  ],
+  "%1 (texts in English: %2)": [
+   "%1 (тексты на английском: %2)"
+  ],
+  "Complete": [
+   "Дополнить"
+  ],
+  "Remove": [
+   "Удалить"
+  ],
+  "The buttons of this window stay in the language of Plasma.": [
+   "Кнопки этого окна остаются на языке Plasma."
+  ],
+  "Like %1? Support me ☕": [
+   "Нравится %1? Поддержите меня ☕"
+  ],
+  "Choose a file": [
+   "Выберите файл"
+  ],
+  "%1 thing to do": [
+   "%1 задача",
+   "%1 задачи",
+   "%1 задач"
+  ],
+  "Nothing left to do": [
+   "Больше ничего не осталось"
+  ],
+  "The file changed in the meantime: nothing was written. Look at it again.": [
+   "Файл был изменен тем временем: ничего не записано. Просмотрите его снова."
+  ],
+  "I could not write the file.": [
+   "Не удалось записать файл."
+  ]
+ }
+}

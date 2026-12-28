@@ -1,0 +1,405 @@
+{
+ "language": "ja",
+ "revision": 5,
+ "texts": {
+  "General": [
+   "一般"
+  ],
+  "What to follow": [
+   "監視する項目"
+  ],
+  "Language": [
+   "言語"
+  ],
+  "Copy of the settings": [
+   "設定のコピー"
+  ],
+  "Check now": [
+   "今すぐ確認"
+  ],
+  "Settings": [
+   "設定"
+  ],
+  "Keep open": [
+   "開いたままにする"
+  ],
+  "paused": [
+   "一時停止中"
+  ],
+  "stopped by an error": [
+   "エラーで停止しました"
+  ],
+  "waiting": [
+   "待機中"
+  ],
+  "%1 left": [
+   "残り %1"
+  ],
+  "Sure?": [
+   "よろしいですか？"
+  ],
+  "%1 video made today": [
+   "本日作成されたビデオ %1 件"
+  ],
+  "Nothing in progress": [
+   "進行中の処理はありません"
+  ],
+  "The long jobs appear here by themselves.": [
+   "長時間のジョブがここへ自動的に表示されます。"
+  ],
+  "Finished": [
+   "完了"
+  ],
+  "Video card": [
+   "ビデオカード"
+  ],
+  "Power": [
+   "パワー"
+  ],
+  "Automatic": [
+   "自動"
+  ],
+  "Maximum": [
+   "最高"
+  ],
+  "How much of the computer Soul Spark and Officina use": [
+   "Soul Spark と Officina が使用するコンピューターのリソース量"
+  ],
+  "Continue": [
+   "再開"
+  ],
+  "Pause": [
+   "一時停止"
+  ],
+  "Stop": [
+   "停止"
+  ],
+  "Plasma": [
+   "Plasma"
+  ],
+  "today at %1": [
+   "本日の %1"
+  ],
+  "yesterday at %1": [
+   "昨日の %1"
+  ],
+  "tomorrow at %1": [
+   "明日の %1"
+  ],
+  "on %1 at %2": [
+   "%1 %2"
+  ],
+  "%1 min": [
+   "%1 分"
+  ],
+  "%1 d %2 h": [
+   "%1 日 %2 時間"
+  ],
+  "%1 h %2 min": [
+   "%1 時間 %2 分"
+  ],
+  "Chosen by me": [
+   "カスタム"
+  ],
+  "Neon": [
+   "ネオン"
+  ],
+  "Of the Plasma theme": [
+   "Plasma テーマに従う"
+  ],
+  "All fine": [
+   "正常"
+  ],
+  "Attention": [
+   "注意"
+  ],
+  "Problem": [
+   "問題"
+  ],
+  "fine · attention · problem": [
+   "正常 · 注意 · 問題"
+  ],
+  "Where should the settings be saved?": [
+   "設定を保存する場所を指定してください:"
+  ],
+  "Settings saved.": [
+   "設定を保存しました。"
+  ],
+  "The settings could not be saved.": [
+   "設定を保存できませんでした。"
+  ],
+  "Choose the settings to load": [
+   "読み込む設定を選択してください"
+  ],
+  "This file does not hold settings of this widget.": [
+   "このファイルにはこのウィジェットの設定が含まれていません。"
+  ],
+  "Settings loaded: the widget already uses them.": [
+   "設定を読み込みました: ウィジェットはすでにこれらを使用しています。"
+  ],
+  "A file with all the settings of this widget, to find them again after a reinstall or on another computer. What you changed in the other pages must be applied first.": [
+   "再インストール後や別のコンピューターで復元するための、このウィジェットのすべての設定が含まれるファイルです。他のページで変更した内容は、事前に適用しておく必要があります。"
+  ],
+  "Save to a file…": [
+   "ファイルに保存…"
+  ],
+  "Load from a file…": [
+   "ファイルから読み込み…"
+  ],
+  "Preview:": [
+   "プレビュー:"
+  ],
+  "In the middle:": [
+   "中央:"
+  ],
+  "How many jobs": [
+   "ジョブの数"
+  ],
+  "Nothing": [
+   "なし"
+  ],
+  "The icon of the job": [
+   "ジョブのアイコン"
+  ],
+  "The percentage": [
+   "パーセンテージ"
+  ],
+  "With more jobs, the ring shows:": [
+   "複数のジョブがある場合、リングに表示する内容:"
+  ],
+  "The average": [
+   "平均"
+  ],
+  "The one closest to the end": [
+   "最も完了に近いもの"
+  ],
+  "Thickness:": [
+   "太さ:"
+  ],
+  "Colors:": [
+   "色:"
+  ],
+  "Write the name of the job and the time left next to it": [
+   "ジョブ名と残り時間を横に表示する"
+  ],
+  "Disappear from the panel when there is nothing in progress": [
+   "進行中の処理がないときはパネルから非表示にする"
+  ],
+  "When a job ends:": [
+   "ジョブが完了したとき:"
+  ],
+  "Send a notification": [
+   "通知を送信する"
+  ],
+  "Only if it lasted at least:": [
+   "次の時間以上かかった場合のみ:"
+  ],
+  "minutes": [
+   "分"
+  ],
+  "Finished jobs to remember:": [
+   "記憶する完了済みジョブ:"
+  ],
+  "Look every:": [
+   "確認間隔:"
+  ],
+  "seconds with something at work,": [
+   "秒（処理中のとき）、"
+  ],
+  "otherwise": [
+   "そうでない場合"
+  ],
+  "The service is overloaded: try again in a while.": [
+   "サービスが混雑しています。しばらくしてからもう一度お試しください。"
+  ],
+  "The key is not valid.": [
+   "キーが無効です。"
+  ],
+  "The key is missing.": [
+   "キーがありません。"
+  ],
+  "The credit is over.": [
+   "クレジットが終了しました。"
+  ],
+  "The limit of this key is reached: try again later.": [
+   "このキーの制限に達しました。後で再度お試しください。"
+  ],
+  "No answer: check the connection.": [
+   "応答がありません。接続を確認してください。"
+  ],
+  "It did not work: try again, or with another service.": [
+   "機能しませんでした。もう一度試すか、別のサービスを使用してください。"
+  ],
+  "%1 added. Texts still in English: %2.": [
+   "%1 が追加されました。まだ英語のテキスト: %2。"
+  ],
+  "%1 is ready: choose it above.": [
+   "%1 の準備ができました: 上から選択してください。"
+  ],
+  "Where should the language be saved?": [
+   "言語をどこに保存しますか？"
+  ],
+  "Language saved.": [
+   "言語が保存されました。"
+  ],
+  "Language:": [
+   "言語:"
+  ],
+  "Same as Plasma (%1)": [
+   "Plasma と同じ (%1)"
+  ],
+  "Get new and corrected translations from GitHub": [
+   "GitHubから新しい修正された翻訳を取得する"
+  ],
+  "Look for them now": [
+   "今すぐ確認する"
+  ],
+  "The translations are up to date.": [
+   "翻訳は最新の状態です。"
+  ],
+  "Updated: %1": [
+   "更新日: %1"
+  ],
+  "Add a language": [
+   "言語を追加"
+  ],
+  "New language:": [
+   "新しい言語:"
+  ],
+  "Translated by:": [
+   "翻訳者:"
+  ],
+  "Your key:": [
+   "あなたのキー:"
+  ],
+  "Change the key…": [
+   "キーを変更…"
+  ],
+  "Enter the key…": [
+   "キーを入力…"
+  ],
+  "API key of %1:": [
+   "%1 のAPIキー:"
+  ],
+  "Key saved in the keyring.": [
+   "キーがキーリングに保存されました。"
+  ],
+  "There is no keyring: the key is in a file only you can read.": [
+   "キーリングがありません。キーはあなただけが読み取れるファイルに保存されます。"
+  ],
+  "Forget the key": [
+   "キーを忘れる"
+  ],
+  "Get one": [
+   "取得する"
+  ],
+  "Translate and add": [
+   "翻訳して追加"
+  ],
+  "The texts of the widget go to the service you choose, with your key: any cost is yours. The language stays on this computer.": [
+   "ウィジェットのテキストは選択したサービスに送信され、キーが使用されます。費用はお客様の負担となります。言語はこのコンピューター内に保存されます。"
+  ],
+  "%1 (texts in English: %2)": [
+   "%1 (英語テキスト: %2)"
+  ],
+  "Complete": [
+   "残りを翻訳"
+  ],
+  "Remove": [
+   "削除"
+  ],
+  "The buttons of this window stay in the language of Plasma.": [
+   "このウィンドウのボタンは Plasma の言語のままになります。"
+  ],
+  "Follow:": [
+   "監視対象:"
+  ],
+  "The videos of Soul Spark": [
+   "Soul Spark のビデオ"
+  ],
+  "The images of Officina": [
+   "Officina の画像"
+  ],
+  "The uploads of Cloud-sync": [
+   "Cloud-sync のアップロード"
+  ],
+  "Copies and downloads of Plasma": [
+   "Plasma のコピーとダウンロード"
+  ],
+  "Your own scripts": [
+   "自作のスクリプト"
+  ],
+  "In the popup:": [
+   "ポップアップ内:"
+  ],
+  "The video card": [
+   "ビデオカード"
+  ],
+  "Programs:": [
+   "プログラム:"
+  ],
+  "Names separated by commas. While one of them runs, the ring turns: they do not say how much is left.": [
+   "カンマ区切りで名前を入力します。実行中のプログラムがある間はリングが回転しますが、残り時間は表示されません。"
+  ],
+  "Like %1? Support me ☕": [
+   "%1 がお気に入りですか？支援する ☕"
+  ],
+  "%1 job at work": [
+   "実行中のジョブ: %1"
+  ],
+  "%1 job waiting": [
+   "待機中のジョブ: %1"
+  ],
+  "%1 has a problem": [
+   "%1 で問題が発生しました"
+  ],
+  "%1 has finished": [
+   "%1 が完了しました"
+  ],
+  "It worked for %1": [
+   "所要時間: %1"
+  ],
+  "Forget the finished jobs": [
+   "完了したジョブをクリア"
+  ],
+  "Working for %1": [
+   "実行時間: %1"
+  ],
+  "%1 at the same time": [
+   "%1 件同時"
+  ],
+  "%1 of %2 images": [
+   "%2 枚中 %1 枚の画像"
+  ],
+  "%1 failed": [
+   "%1 は失敗しました"
+  ],
+  "Stopping…": [
+   "停止中…"
+  ],
+  "Open": [
+   "開く"
+  ],
+  "Start": [
+   "開始"
+  ],
+  "%1 videos waiting in the queue": [
+   "待機中の動画: %1"
+  ],
+  "%1 of %2": [
+   "%1 / %2"
+  ],
+  "Checking the files": [
+   "ファイルを確認中"
+  ],
+  "Getting ready": [
+   "準備中"
+  ],
+  "Waiting": [
+   "待機中"
+  ],
+  "Remove from the list": [
+   "リストから削除"
+  ]
+ }
+}

@@ -1,0 +1,358 @@
+{
+ "language": "it",
+ "revision": 3,
+ "texts": {
+  "Files": [
+   "File"
+  ],
+  "Appearance and clicks": [
+   "Aspetto e clic"
+  ],
+  "Language": [
+   "Lingua"
+  ],
+  "Copy of the settings": [
+   "Copia delle impostazioni"
+  ],
+  "Check now": [
+   "Controlla ora"
+  ],
+  "Settings": [
+   "Impostazioni"
+  ],
+  "Keep open": [
+   "Tieni aperto"
+  ],
+  "It works": [
+   "Funziona"
+  ],
+  "It does not work…": [
+   "Non va…"
+  ],
+  "To try again": [
+   "Da riprovare"
+  ],
+  "Tomorrow": [
+   "Domani"
+  ],
+  "In a week": [
+   "Tra una settimana"
+  ],
+  "Bring back now": [
+   "Riportala qui ora"
+  ],
+  "Copy": [
+   "Copia"
+  ],
+  "What happened? (optional)": [
+   "Cosa è successo? (facoltativo)"
+  ],
+  "Save": [
+   "Salva"
+  ],
+  "Later": [
+   "Più tardi"
+  ],
+  "Other": [
+   "Altro"
+  ],
+  "Outcomes": [
+   "Esiti"
+  ],
+  "Undo the last change": [
+   "Annulla l'ultima modifica"
+  ],
+  "Open the file": [
+   "Apri il file"
+  ],
+  "Search…": [
+   "Cerca…"
+  ],
+  "I cannot read %1": [
+   "Non riesco a leggere %1"
+  ],
+  "Nothing found": [
+   "Nessun risultato"
+  ],
+  "A Markdown file with a list: every line that starts with a dash becomes a thing to do.": [
+   "Un file Markdown con un elenco: ogni riga che inizia con un trattino diventa una cosa da fare."
+  ],
+  "Choose…": [
+   "Scegli…"
+  ],
+  "No outcomes yet": [
+   "Ancora nessun esito"
+  ],
+  "Add to «%1»…": [
+   "Aggiungi a «%1»…"
+  ],
+  "Add…": [
+   "Aggiungi…"
+  ],
+  "Add": [
+   "Aggiungi"
+  ],
+  "today at %1": [
+   "oggi alle %1"
+  ],
+  "yesterday at %1": [
+   "ieri alle %1"
+  ],
+  "tomorrow at %1": [
+   "domani alle %1"
+  ],
+  "on %1 at %2": [
+   "il %1 alle %2"
+  ],
+  "%1 min": [
+   "%1 min"
+  ],
+  "%1 d %2 h": [
+   "%1 g %2 h"
+  ],
+  "%1 h %2 min": [
+   "%1 h %2 min"
+  ],
+  "Chosen by me": [
+   "Scelti da me"
+  ],
+  "Neon": [
+   "Neon"
+  ],
+  "Of the Plasma theme": [
+   "Del tema di Plasma"
+  ],
+  "All fine": [
+   "Tutto a posto"
+  ],
+  "Attention": [
+   "Attenzione"
+  ],
+  "Problem": [
+   "Problema"
+  ],
+  "fine · attention · problem": [
+   "a posto · attenzione · problema"
+  ],
+  "Where should the settings be saved?": [
+   "Dove salvo le impostazioni?"
+  ],
+  "Settings saved.": [
+   "Impostazioni salvate."
+  ],
+  "The settings could not be saved.": [
+   "Non sono riuscito a salvare le impostazioni."
+  ],
+  "Choose the settings to load": [
+   "Scegli le impostazioni da caricare"
+  ],
+  "This file does not hold settings of this widget.": [
+   "Questo file non contiene impostazioni di questo widget."
+  ],
+  "Settings loaded: the widget already uses them.": [
+   "Impostazioni caricate: il widget le usa già."
+  ],
+  "A file with all the settings of this widget, to find them again after a reinstall or on another computer. What you changed in the other pages must be applied first.": [
+   "Un file con tutte le impostazioni di questo widget, per ritrovarle dopo una reinstallazione o su un altro computer. Prima applica ciò che hai cambiato nelle altre pagine."
+  ],
+  "Save to a file…": [
+   "Salva in un file…"
+  ],
+  "Load from a file…": [
+   "Carica da un file…"
+  ],
+  "Choose a Markdown file": [
+   "Scegli un file Markdown"
+  ],
+  "Text files": [
+   "File di testo"
+  ],
+  "Every line that starts with a dash is a thing to do. Words in bold at the start are its title.": [
+   "Ogni riga che inizia con un trattino è una cosa da fare. Le parole in grassetto all'inizio sono il suo titolo."
+  ],
+  "I cannot read this file.": [
+   "Non riesco a leggere questo file."
+  ],
+  "Remove from the widget (the file stays)": [
+   "Togli dal widget (il file resta)"
+  ],
+  "Add a file…": [
+   "Aggiungi un file…"
+  ],
+  "Icon:": [
+   "Icona:"
+  ],
+  "Back to the usual icon": [
+   "Rimetti l'icona di sempre"
+  ],
+  "Write on the icon how many things are left": [
+   "Scrivi sull'icona quante cose restano"
+  ],
+  "Colors:": [
+   "Colori:"
+  ],
+  "Put together:": [
+   "Raggruppa:"
+  ],
+  "Nothing, as in the file": [
+   "Niente, come nel file"
+  ],
+  "The sections of the file": [
+   "Le sezioni del file"
+  ],
+  "The things of the same program": [
+   "Le cose dello stesso programma"
+  ],
+  "What does not work at the top": [
+   "In cima ciò che non va"
+  ],
+  "Show what is already ticked too": [
+   "Mostra anche ciò che è già spuntato"
+  ],
+  "When it works:": [
+   "Quando funziona:"
+  ],
+  "Cross it out": [
+   "Sbarrala"
+  ],
+  "Remove the line from the file": [
+   "Togli la riga dal file"
+  ],
+  "Tick it: [x]": [
+   "Spuntala: [x]"
+  ],
+  "When it does not, write:": [
+   "Quando non va, scrivi:"
+  ],
+  "NOT WORKING": [
+   "NON VA"
+  ],
+  "Read the file again every:": [
+   "Rileggi il file ogni:"
+  ],
+  "seconds": [
+   "secondi"
+  ],
+  "The service is overloaded: try again in a while.": [
+   "Il servizio è sovraccarico: riprova tra un po'."
+  ],
+  "The key is not valid.": [
+   "La chiave non è valida."
+  ],
+  "The key is missing.": [
+   "Manca la chiave."
+  ],
+  "The credit is over.": [
+   "Il credito è finito."
+  ],
+  "The limit of this key is reached: try again later.": [
+   "Questa chiave ha raggiunto il limite: riprova più tardi."
+  ],
+  "No answer: check the connection.": [
+   "Nessuna risposta: controlla la connessione."
+  ],
+  "It did not work: try again, or with another service.": [
+   "Non ha funzionato: riprova, o prova con un altro servizio."
+  ],
+  "%1 added. Texts still in English: %2.": [
+   "%1 aggiunta. Testi ancora in inglese: %2."
+  ],
+  "%1 is ready: choose it above.": [
+   "%1 è pronta: sceglila qui sopra."
+  ],
+  "Where should the language be saved?": [
+   "Dove salvo la lingua?"
+  ],
+  "Language saved.": [
+   "Lingua salvata."
+  ],
+  "Language:": [
+   "Lingua:"
+  ],
+  "Same as Plasma (%1)": [
+   "La stessa di Plasma (%1)"
+  ],
+  "Get new and corrected translations from GitHub": [
+   "Prendi da GitHub le traduzioni nuove e corrette"
+  ],
+  "Look for them now": [
+   "Cerca adesso"
+  ],
+  "The translations are up to date.": [
+   "Le traduzioni sono aggiornate."
+  ],
+  "Updated: %1": [
+   "Aggiornate: %1"
+  ],
+  "Add a language": [
+   "Aggiungi una lingua"
+  ],
+  "New language:": [
+   "Lingua nuova:"
+  ],
+  "Translated by:": [
+   "Tradotta da:"
+  ],
+  "Your key:": [
+   "La tua chiave:"
+  ],
+  "Change the key…": [
+   "Cambia la chiave…"
+  ],
+  "Enter the key…": [
+   "Inserisci la chiave…"
+  ],
+  "API key of %1:": [
+   "Chiave API di %1:"
+  ],
+  "Key saved in the keyring.": [
+   "Chiave salvata nel portachiavi."
+  ],
+  "There is no keyring: the key is in a file only you can read.": [
+   "Non c'è un portachiavi: la chiave è in un file che puoi leggere solo tu."
+  ],
+  "Forget the key": [
+   "Dimentica la chiave"
+  ],
+  "Get one": [
+   "Procurane una"
+  ],
+  "Translate and add": [
+   "Traduci e aggiungi"
+  ],
+  "The texts of the widget go to the service you choose, with your key: any cost is yours. The language stays on this computer.": [
+   "I testi del widget vanno al servizio che scegli, con la tua chiave: gli eventuali costi sono tuoi. La lingua resta su questo computer."
+  ],
+  "%1 (texts in English: %2)": [
+   "%1 (testi in inglese: %2)"
+  ],
+  "Complete": [
+   "Completa"
+  ],
+  "Remove": [
+   "Togli"
+  ],
+  "The buttons of this window stay in the language of Plasma.": [
+   "I pulsanti di questa finestra restano nella lingua di Plasma."
+  ],
+  "Like %1? Support me ☕": [
+   "Ti piace %1? Sostienimi ☕"
+  ],
+  "Choose a file": [
+   "Scegli un file"
+  ],
+  "%1 thing to do": [
+   "%1 cosa da fare",
+   "%1 cose da fare"
+  ],
+  "Nothing left to do": [
+   "Non resta niente da fare"
+  ],
+  "The file changed in the meantime: nothing was written. Look at it again.": [
+   "Nel frattempo il file è cambiato: non ho scritto niente. Riguardalo."
+  ],
+  "I could not write the file.": [
+   "Non sono riuscito a scrivere il file."
+  ]
+ }
+}

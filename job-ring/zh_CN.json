@@ -1,0 +1,405 @@
+{
+ "language": "zh_CN",
+ "revision": 5,
+ "texts": {
+  "General": [
+   "常规"
+  ],
+  "What to follow": [
+   "跟踪内容"
+  ],
+  "Language": [
+   "语言"
+  ],
+  "Copy of the settings": [
+   "设置副本"
+  ],
+  "Check now": [
+   "立即检查"
+  ],
+  "Settings": [
+   "设置"
+  ],
+  "Keep open": [
+   "保持打开"
+  ],
+  "paused": [
+   "已暂停"
+  ],
+  "stopped by an error": [
+   "因错误停止"
+  ],
+  "waiting": [
+   "等待中"
+  ],
+  "%1 left": [
+   "剩余 %1"
+  ],
+  "Sure?": [
+   "确定？"
+  ],
+  "%1 video made today": [
+   "今天制作了 %1 个视频"
+  ],
+  "Nothing in progress": [
+   "没有进行中的任务"
+  ],
+  "The long jobs appear here by themselves.": [
+   "长期任务将自动显示在这里。"
+  ],
+  "Finished": [
+   "已完成"
+  ],
+  "Video card": [
+   "显卡"
+  ],
+  "Power": [
+   "性能"
+  ],
+  "Automatic": [
+   "自动"
+  ],
+  "Maximum": [
+   "最高"
+  ],
+  "How much of the computer Soul Spark and Officina use": [
+   "Soul Spark 和 Officina 对电脑资源的占用量"
+  ],
+  "Continue": [
+   "继续"
+  ],
+  "Pause": [
+   "暂停"
+  ],
+  "Stop": [
+   "停止"
+  ],
+  "Plasma": [
+   "Plasma"
+  ],
+  "today at %1": [
+   "今天 %1"
+  ],
+  "yesterday at %1": [
+   "昨天 %1"
+  ],
+  "tomorrow at %1": [
+   "明天 %1"
+  ],
+  "on %1 at %2": [
+   "%1 %2"
+  ],
+  "%1 min": [
+   "%1 分钟"
+  ],
+  "%1 d %2 h": [
+   "%1 天 %2 小时"
+  ],
+  "%1 h %2 min": [
+   "%1 小时 %2 分钟"
+  ],
+  "Chosen by me": [
+   "自定义"
+  ],
+  "Neon": [
+   "霓虹"
+  ],
+  "Of the Plasma theme": [
+   "跟随 Plasma 主题"
+  ],
+  "All fine": [
+   "正常"
+  ],
+  "Attention": [
+   "注意"
+  ],
+  "Problem": [
+   "问题"
+  ],
+  "fine · attention · problem": [
+   "正常 · 注意 · 问题"
+  ],
+  "Where should the settings be saved?": [
+   "设置应保存到哪里？"
+  ],
+  "Settings saved.": [
+   "设置已保存。"
+  ],
+  "The settings could not be saved.": [
+   "无法保存设置。"
+  ],
+  "Choose the settings to load": [
+   "选择要加载的设置"
+  ],
+  "This file does not hold settings of this widget.": [
+   "此文件不包含此小部件的设置。"
+  ],
+  "Settings loaded: the widget already uses them.": [
+   "设置已加载：小部件已在使用它们。"
+  ],
+  "A file with all the settings of this widget, to find them again after a reinstall or on another computer. What you changed in the other pages must be applied first.": [
+   "包含此小部件所有设置的文件，以便在重新安装或在另一台电脑上恢复。必须先应用在其他页面中更改的内容。"
+  ],
+  "Save to a file…": [
+   "保存到文件…"
+  ],
+  "Load from a file…": [
+   "从文件加载…"
+  ],
+  "Preview:": [
+   "预览："
+  ],
+  "In the middle:": [
+   "居中显示："
+  ],
+  "How many jobs": [
+   "任务数量"
+  ],
+  "Nothing": [
+   "无"
+  ],
+  "The icon of the job": [
+   "任务图标"
+  ],
+  "The percentage": [
+   "百分比"
+  ],
+  "With more jobs, the ring shows:": [
+   "当有多个任务时，圆环显示："
+  ],
+  "The average": [
+   "平均值"
+  ],
+  "The one closest to the end": [
+   "最接近完成的一个"
+  ],
+  "Thickness:": [
+   "粗细："
+  ],
+  "Colors:": [
+   "颜色："
+  ],
+  "Write the name of the job and the time left next to it": [
+   "在旁边显示任务名称和剩余时间"
+  ],
+  "Disappear from the panel when there is nothing in progress": [
+   "没有进行中的任务时从面板中隐藏"
+  ],
+  "When a job ends:": [
+   "当任务结束时："
+  ],
+  "Send a notification": [
+   "发送通知"
+  ],
+  "Only if it lasted at least:": [
+   "仅当持续时间至少达到："
+  ],
+  "minutes": [
+   "分钟"
+  ],
+  "Finished jobs to remember:": [
+   "记住的已完成任务数："
+  ],
+  "Look every:": [
+   "检查间隔："
+  ],
+  "seconds with something at work,": [
+   "有任务进行时（秒），"
+  ],
+  "otherwise": [
+   "否则"
+  ],
+  "The service is overloaded: try again in a while.": [
+   "服务负载过高：请稍后重试。"
+  ],
+  "The key is not valid.": [
+   "密钥无效。"
+  ],
+  "The key is missing.": [
+   "缺少密钥。"
+  ],
+  "The credit is over.": [
+   "额度已用完。"
+  ],
+  "The limit of this key is reached: try again later.": [
+   "此密钥已达到使用限制：请稍后重试。"
+  ],
+  "No answer: check the connection.": [
+   "无响应：请检查网络连接。"
+  ],
+  "It did not work: try again, or with another service.": [
+   "操作失败：请重试，或更换其他服务。"
+  ],
+  "%1 added. Texts still in English: %2.": [
+   "已添加 %1。仍为英文的文本：%2。"
+  ],
+  "%1 is ready: choose it above.": [
+   "%1 已就绪：请在上方选择。"
+  ],
+  "Where should the language be saved?": [
+   "语言文件应保存到哪里？"
+  ],
+  "Language saved.": [
+   "语言已保存。"
+  ],
+  "Language:": [
+   "语言："
+  ],
+  "Same as Plasma (%1)": [
+   "同 Plasma 相同 (%1)"
+  ],
+  "Get new and corrected translations from GitHub": [
+   "从 GitHub 获取最新及更正的翻译"
+  ],
+  "Look for them now": [
+   "立即检查"
+  ],
+  "The translations are up to date.": [
+   "翻译已是最新。"
+  ],
+  "Updated: %1": [
+   "已更新：%1"
+  ],
+  "Add a language": [
+   "添加语言"
+  ],
+  "New language:": [
+   "新语言："
+  ],
+  "Translated by:": [
+   "翻译者："
+  ],
+  "Your key:": [
+   "您的密钥："
+  ],
+  "Change the key…": [
+   "更改密钥…"
+  ],
+  "Enter the key…": [
+   "输入密钥…"
+  ],
+  "API key of %1:": [
+   "%1 的 API 密钥："
+  ],
+  "Key saved in the keyring.": [
+   "密钥已保存在密钥环中。"
+  ],
+  "There is no keyring: the key is in a file only you can read.": [
+   "未找到密钥环：密钥已保存在仅您可读的文件中。"
+  ],
+  "Forget the key": [
+   "清除密钥"
+  ],
+  "Get one": [
+   "获取密钥"
+  ],
+  "Translate and add": [
+   "翻译并添加"
+  ],
+  "The texts of the widget go to the service you choose, with your key: any cost is yours. The language stays on this computer.": [
+   "小组件的文本将使用您的密钥发送至您选择的服务，由此产生的所有费用由您承担。语言文件将保留在此计算机上。"
+  ],
+  "%1 (texts in English: %2)": [
+   "%1（英文文本：%2）"
+  ],
+  "Complete": [
+   "补全"
+  ],
+  "Remove": [
+   "移除"
+  ],
+  "The buttons of this window stay in the language of Plasma.": [
+   "此窗口的按钮将保持 Plasma 的语言。"
+  ],
+  "Follow:": [
+   "跟踪："
+  ],
+  "The videos of Soul Spark": [
+   "Soul Spark 的视频"
+  ],
+  "The images of Officina": [
+   "Officina 的图像"
+  ],
+  "The uploads of Cloud-sync": [
+   "Cloud-sync 的上传"
+  ],
+  "Copies and downloads of Plasma": [
+   "Plasma 的复制与下载"
+  ],
+  "Your own scripts": [
+   "您自己的脚本"
+  ],
+  "In the popup:": [
+   "在弹窗中："
+  ],
+  "The video card": [
+   "显卡"
+  ],
+  "Programs:": [
+   "程序："
+  ],
+  "Names separated by commas. While one of them runs, the ring turns: they do not say how much is left.": [
+   "以逗号分隔的名称。只要其中一个正在运行，圆环就会转动：它们不会显示剩余进度。"
+  ],
+  "Like %1? Support me ☕": [
+   "喜欢 %1？支持我 ☕"
+  ],
+  "%1 job at work": [
+   "正在进行 %1 个任务"
+  ],
+  "%1 job waiting": [
+   "等待 %1 个任务"
+  ],
+  "%1 has a problem": [
+   "%1 出现问题"
+  ],
+  "%1 has finished": [
+   "%1 已完成"
+  ],
+  "It worked for %1": [
+   "共运行 %1"
+  ],
+  "Forget the finished jobs": [
+   "清除已完成的任务"
+  ],
+  "Working for %1": [
+   "已运行 %1"
+  ],
+  "%1 at the same time": [
+   "同时处理 %1 个"
+  ],
+  "%1 of %2 images": [
+   "%2 张图像已完成 %1 张"
+  ],
+  "%1 failed": [
+   "%1 失败"
+  ],
+  "Stopping…": [
+   "正在停止…"
+  ],
+  "Open": [
+   "打开"
+  ],
+  "Start": [
+   "开始"
+  ],
+  "%1 videos waiting in the queue": [
+   "队列中还有 %1 个视频等待处理"
+  ],
+  "%1 of %2": [
+   "%1 / %2"
+  ],
+  "Checking the files": [
+   "正在检查文件"
+  ],
+  "Getting ready": [
+   "正在准备"
+  ],
+  "Waiting": [
+   "正在等待"
+  ],
+  "Remove from the list": [
+   "从列表中移除"
+  ]
+ }
+}

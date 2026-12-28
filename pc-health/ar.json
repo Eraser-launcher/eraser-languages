@@ -1,0 +1,488 @@
+{
+ "language": "ar",
+ "revision": 5,
+ "texts": {
+  "General": [
+   "عام"
+  ],
+  "What to check": [
+   "ما المراد التحقق منه"
+  ],
+  "Your own checks": [
+   "عمليات التحقق الخاصة بك"
+  ],
+  "Language": [
+   "اللغة"
+  ],
+  "Copy of the settings": [
+   "نسخة من الإعدادات"
+  ],
+  "muted": [
+   "صامت"
+  ],
+  "Sure?": [
+   "أمتأكد؟"
+  ],
+  "Messages": [
+   "الرسائل"
+  ],
+  "Stop muting": [
+   "إلغاء كتم الصوت"
+  ],
+  "Mute for a day": [
+   "كتم ليوم واحد"
+  ],
+  "Mute until it is fine": [
+   "كتم حتى يصبح كل شيء على ما يرام"
+  ],
+  "Cloud": [
+   "السحابة"
+  ],
+  "Disks": [
+   "الأقراص"
+  ],
+  "Scheduled jobs": [
+   "المهام المجدولة"
+  ],
+  "System": [
+   "النظام"
+  ],
+  "To look at": [
+   "للنظر إليه"
+  ],
+  "Reading…": [
+   "جاري القراءة…"
+  ],
+  "No messages.": [
+   "لا توجد رسائل."
+  ],
+  "Checked %1": [
+   "تم التحقق من %1"
+  ],
+  "Show only the problems": [
+   "إظهار المشاكل فقط"
+  ],
+  "Every check is switched off in the settings.": [
+   "تم إيقاف تشغيل كل عمليات التحقق في الإعدادات."
+  ],
+  "Back": [
+   "رجوع"
+  ],
+  "Copy": [
+   "نسخ"
+  ],
+  "Check now": [
+   "تحقق الآن"
+  ],
+  "Settings": [
+   "الإعدادات"
+  ],
+  "Keep open": [
+   "إبقاء مفتوحاً"
+  ],
+  "today at %1": [
+   "اليوم في %1"
+  ],
+  "yesterday at %1": [
+   "أمس في %1"
+  ],
+  "tomorrow at %1": [
+   "غداً في %1"
+  ],
+  "on %1 at %2": [
+   "في %1 عند %2"
+  ],
+  "%1 min": [
+   "دقيقة %1"
+  ],
+  "%1 d %2 h": [
+   "%1 يوم %2 ساعة"
+  ],
+  "%1 h %2 min": [
+   "%1 ساعة %2 دقيقة"
+  ],
+  "Chosen by me": [
+   "محدد من قبلي"
+  ],
+  "Neon": [
+   "نيون"
+  ],
+  "Of the Plasma theme": [
+   "من سمة Plasma"
+  ],
+  "All fine": [
+   "كل شيء على ما يرام"
+  ],
+  "Attention": [
+   "انتباه"
+  ],
+  "Problem": [
+   "مشكلة"
+  ],
+  "fine · attention · problem": [
+   "سليم · انتباه · مشكلة"
+  ],
+  "What is switched off is not checked at all. New jobs and disks appear by themselves.": [
+   "ما تم إيقاف تشغيله لا يتم التحقق منه على الإطلاق. تظهر المهام والأقراص الجديدة تلقائياً."
+  ],
+  "Where should the settings be saved?": [
+   "أين يجب حفظ الإعدادات؟"
+  ],
+  "Settings saved.": [
+   "تم حفظ الإعدادات."
+  ],
+  "The settings could not be saved.": [
+   "تعذر حفظ الإعدادات."
+  ],
+  "Choose the settings to load": [
+   "اختر الإعدادات لتحميلها"
+  ],
+  "This file does not hold settings of this widget.": [
+   "لا يحتوي هذا الملف على إعدادات لهذه الأداة."
+  ],
+  "Settings loaded: the widget already uses them.": [
+   "تم تحميل الإعدادات: الأداة تستخدمها بالفعل."
+  ],
+  "A file with all the settings of this widget, to find them again after a reinstall or on another computer. What you changed in the other pages must be applied first.": [
+   "ملف يحتوي على جميع إعدادات هذه الأداة، لاستعادتها بعد إعادة التثبيت أو على حاسوب آخر. يجب تطبيق التغييرات التي أجريتها في الصفحات الأخرى أولاً."
+  ],
+  "Save to a file…": [
+   "حفظ إلى ملف…"
+  ],
+  "Load from a file…": [
+   "تحميل من ملف…"
+  ],
+  "Add your own checks: a name and a command. If it ends with 0 the light is green, with 1 yellow, with anything else red. The first line it writes is shown in the list. It runs at every check, for 20 seconds at most.": [
+   "أضف عمليات التحقق الخاصة بك: اسم وأمر. إذا انتهى الأمر بـ 0 فالضوء أخضر، وبـ 1 أصفر، وبأي شيء آخر أحمر. يُعرض أول سطر يكتبه الأمر في القائمة. يعمل مع كل تحقق، لمدة 20 ثانية كحد أقصى."
+  ],
+  "Name": [
+   "الاسم"
+  ],
+  "Command": [
+   "الأمر"
+  ],
+  "Remove": [
+   "إزالة"
+  ],
+  "Add": [
+   "إضافة"
+  ],
+  "Example: is the Internet there?": [
+   "مثال: هل الإنترنت متصل؟"
+  ],
+  "In the panel:": [
+   "في اللوحة:"
+  ],
+  "A shield": [
+   "درع"
+  ],
+  "A traffic light": [
+   "إشارة مرور"
+  ],
+  "Light and words": [
+   "ضوء وكلمات"
+  ],
+  "Write how many problems there are": [
+   "اكتب عدد المشاكل الموجودة"
+  ],
+  "The light beats when something is broken": [
+   "ينبض الضوء عندما يكون هناك شيء معطل"
+  ],
+  "Colors:": [
+   "الألوان:"
+  ],
+  "In the list:": [
+   "في القائمة:"
+  ],
+  "Check every:": [
+   "التحقق كل:"
+  ],
+  "minutes": [
+   "دقائق"
+  ],
+  "Notifications:": [
+   "الإشعارات:"
+  ],
+  "Never": [
+   "أبداً"
+  ],
+  "When something breaks": [
+   "عندما يتعطل شيء ما"
+  ],
+  "When something needs attention too": [
+   "عندما يحتاج شيء ما إلى الانتباه أيضاً"
+  ],
+  "When to turn on the light": [
+   "متى يتم إضاءة الضوء"
+  ],
+  "Disk almost full:": [
+   "القرص ممتلئ تقريبا:"
+  ],
+  "% attention,": [
+   "% انتباه،"
+  ],
+  "% problem": [
+   "% مشكلة"
+  ],
+  "Updates waiting:": [
+   "التحديثات المنتظرة:"
+  ],
+  "or more (0 = never)": [
+   "أو أكثر (0 = أبداً)"
+  ],
+  "Processor from:": [
+   "المعالج من:"
+  ],
+  "Video card from:": [
+   "بطاقة الرسوميات من:"
+  ],
+  "Memory in use from:": [
+   "الذاكرة المستخدمة من:"
+  ],
+  "Configuration files:": [
+   "ملفات التكوين:"
+  ],
+  "Attention when there are new versions to compare (.pacnew)": [
+   "التنبيه عند توفر إصدارات جديدة للمقارنة (.pacnew)"
+  ],
+  "The service is overloaded: try again in a while.": [
+   "الخدمة مشغولة جداً: حاول مرة أخرى لاحقاً."
+  ],
+  "The key is not valid.": [
+   "المفتاح غير صالح."
+  ],
+  "The key is missing.": [
+   "المفتاح مفقود."
+  ],
+  "The credit is over.": [
+   "انتهى الرصيد."
+  ],
+  "The limit of this key is reached: try again later.": [
+   "تم بلوغ الحد الأقصى لهذا المفتاح: حاول مرة أخرى لاحقاً."
+  ],
+  "No answer: check the connection.": [
+   "لا توجد استجابة: تحقق من الاتصال."
+  ],
+  "It did not work: try again, or with another service.": [
+   "لم ينجح الأمر: حاول مرة أخرى، أو استخدم خدمة أخرى."
+  ],
+  "%1 added. Texts still in English: %2.": [
+   "تمت إضافة %1. النصوص التي لا تزال بالإنجليزية: %2."
+  ],
+  "%1 is ready: choose it above.": [
+   "%1 جاهز: اختره أعلاه."
+  ],
+  "Where should the language be saved?": [
+   "أين تريد حفظ اللغة؟"
+  ],
+  "Language saved.": [
+   "تم حفظ اللغة."
+  ],
+  "Language:": [
+   "اللغة:"
+  ],
+  "Same as Plasma (%1)": [
+   "نفس لغة Plasma (%1)"
+  ],
+  "Get new and corrected translations from GitHub": [
+   "احصل على ترجمات جديدة ومصححة من GitHub"
+  ],
+  "Look for them now": [
+   "البحث عنها الآن"
+  ],
+  "The translations are up to date.": [
+   "الترجمات محدثة."
+  ],
+  "Updated: %1": [
+   "المحدث: %1"
+  ],
+  "Add a language": [
+   "إضافة لغة"
+  ],
+  "New language:": [
+   "لغة جديدة:"
+  ],
+  "Translated by:": [
+   "ترجمة:"
+  ],
+  "Your key:": [
+   "مفتاحك:"
+  ],
+  "Change the key…": [
+   "تغيير المفتاح…"
+  ],
+  "Enter the key…": [
+   "أدخل المفتاح…"
+  ],
+  "API key of %1:": [
+   "مفتاح API الخاص بـ %1:"
+  ],
+  "Key saved in the keyring.": [
+   "تم حفظ المفتاح في سلسلة المفاتيح."
+  ],
+  "There is no keyring: the key is in a file only you can read.": [
+   "لا توجد سلسلة مفاتيح: تم حفظ المفتاح في ملف لا يمكن لأحد سواك قراءته."
+  ],
+  "Forget the key": [
+   "نسيان المفتاح"
+  ],
+  "Get one": [
+   "احصل على واحد"
+  ],
+  "Translate and add": [
+   "ترجمة وإضافة"
+  ],
+  "The texts of the widget go to the service you choose, with your key: any cost is yours. The language stays on this computer.": [
+   "تُرسل نصوص الويجت إلى الخدمة التي تختارها باستخدام مفتاحك: وأي تكلفة تقع على عاتقك. تبقى اللغة على هذا الحاسوب."
+  ],
+  "%1 (texts in English: %2)": [
+   "%1 (النصوص بالإنجليزية: %2)"
+  ],
+  "Complete": [
+   "إكمال"
+  ],
+  "The buttons of this window stay in the language of Plasma.": [
+   "ستظل أزرار هذه النافذة بلغة Plasma."
+  ],
+  "Like %1? Support me ☕": [
+   "هل يعجبك %1؟ ادعمني ☕"
+  ],
+  "Checking…": [
+   "جاري التحقق…"
+  ],
+  "%1 thing to look at": [
+   "لا شيء يحتاج إلى النظر",
+   "شيء واحد يحتاج إلى النظر",
+   "شيئان يحتاجان إلى النظر",
+   "%1 أشياء تحتاج إلى النظر",
+   "%1 شيئاً يحتاج إلى النظر",
+   "%1 شيء يحتاج إلى النظر"
+  ],
+  "Last run %1": [
+   "آخر تشغيل %1"
+  ],
+  "Never run yet": [
+   "لم يتم التشغيل بعد"
+  ],
+  "Working now": [
+   "يعمل الآن"
+  ],
+  "Failed": [
+   "فشل"
+  ],
+  "Failed %1": [
+   "فشل %1"
+  ],
+  "No next run planned": [
+   "لا يوجد تشغيل قادم مخطط"
+  ],
+  "%1\nNext run %2": [
+   "%1\nالتشغيل القادم %2"
+  ],
+  "Run now": [
+   "تشغيل الآن"
+  ],
+  "System services": [
+   "خدمات النظام"
+  ],
+  "Your programs in the background": [
+   "برامجك في الخلفية"
+  ],
+  "Restart": [
+   "إعادة تشغيل"
+  ],
+  "Forget the error": [
+   "تجاهل الخطأ"
+  ],
+  "Failed: %1": [
+   "فشل: %1"
+  ],
+  "It does not answer": [
+   "لا يستجيب"
+  ],
+  "Open Cloud-sync": [
+   "فتح Cloud-sync"
+  ],
+  "Connected": [
+   "متصل"
+  ],
+  "Not connected": [
+   "غير متصل"
+  ],
+  "Connected, %1 free": [
+   "متصل، %1 مساحة فارغة"
+  ],
+  "Connect again": [
+   "الاتصال مجدداً"
+  ],
+  "Open": [
+   "فتح"
+  ],
+  "What takes up space": [
+   "ما يستهلك المساحة"
+  ],
+  "%1% full, %2 free": [
+   "ممتلئ بنسبة %1%، والمساحة الحرة %2"
+  ],
+  "Healthy": [
+   "سليم"
+  ],
+  "Healthy, %1 °C": [
+   "سليم، %1 °س"
+  ],
+  "It says it is failing: save your files": [
+   "يُشير إلى وجود خلل: احفظ ملفاتك"
+  ],
+  "%1 bad sectors": [
+   "%1 قطاعات تالفة"
+  ],
+  "Update": [
+   "تحديث"
+  ],
+  "Updates": [
+   "التحديثات"
+  ],
+  "%1 waiting": [
+   "%1 في الانتظار"
+  ],
+  "Up to date": [
+   "مُحدّث"
+  ],
+  "Not needed": [
+   "غير مطلوب"
+  ],
+  "The system was updated: restart the computer": [
+   "تم تحديث النظام: أعد تشغيل الحاسوب"
+  ],
+  "Configuration files to compare": [
+   "ملفات تكوين للمقارنة"
+  ],
+  "%1 new versions (.pacnew)": [
+   "%1 إصدارات جديدة (.pacnew)"
+  ],
+  "None": [
+   "لا يوجد"
+  ],
+  "Memory": [
+   "الذاكرة"
+  ],
+  "%1% in use, %2 free": [
+   "مُستخدَم %1%، ومتاح %2"
+  ],
+  "Processor temperature": [
+   "حرارة المعالج"
+  ],
+  "%1 °C": [
+   "%1 °س"
+  ],
+  "Video card temperature": [
+   "حرارة بطاقة الرسوميات"
+  ],
+  "Error %1": [
+   "خطأ %1"
+  ],
+  "I could not check: %1": [
+   "تعذر التحقق: %1"
+  ]
+ }
+}

@@ -1,0 +1,358 @@
+{
+ "language": "pt",
+ "revision": 5,
+ "texts": {
+  "Files": [
+   "Ficheiros"
+  ],
+  "Appearance and clicks": [
+   "Aparência e cliques"
+  ],
+  "Language": [
+   "Idioma"
+  ],
+  "Copy of the settings": [
+   "Cópia das definições"
+  ],
+  "Check now": [
+   "Verificar agora"
+  ],
+  "Settings": [
+   "Definições"
+  ],
+  "Keep open": [
+   "Manter aberto"
+  ],
+  "It works": [
+   "Funciona"
+  ],
+  "It does not work…": [
+   "Não funciona…"
+  ],
+  "To try again": [
+   "Para tentar novamente"
+  ],
+  "Tomorrow": [
+   "Amanhã"
+  ],
+  "In a week": [
+   "Daqui a uma semana"
+  ],
+  "Bring back now": [
+   "Trazer de volta agora"
+  ],
+  "Copy": [
+   "Copiar"
+  ],
+  "What happened? (optional)": [
+   "O que aconteceu? (opcional)"
+  ],
+  "Save": [
+   "Guardar"
+  ],
+  "Later": [
+   "Mais tarde"
+  ],
+  "Other": [
+   "Outro"
+  ],
+  "Outcomes": [
+   "Resultados"
+  ],
+  "Undo the last change": [
+   "Desfazer a última alteração"
+  ],
+  "Open the file": [
+   "Abrir o ficheiro"
+  ],
+  "Search…": [
+   "Procurar…"
+  ],
+  "I cannot read %1": [
+   "Não é possível ler %1"
+  ],
+  "Nothing found": [
+   "Nada encontrado"
+  ],
+  "A Markdown file with a list: every line that starts with a dash becomes a thing to do.": [
+   "Um ficheiro Markdown com uma lista: cada linha que começa com um hífen torna-se numa tarefa a fazer."
+  ],
+  "Choose…": [
+   "Escolher…"
+  ],
+  "No outcomes yet": [
+   "Ainda sem resultados"
+  ],
+  "Add to «%1»…": [
+   "Adicionar a «%1»…"
+  ],
+  "Add…": [
+   "Adicionar…"
+  ],
+  "Add": [
+   "Adicionar"
+  ],
+  "today at %1": [
+   "hoje às %1"
+  ],
+  "yesterday at %1": [
+   "ontem às %1"
+  ],
+  "tomorrow at %1": [
+   "amanhã às %1"
+  ],
+  "on %1 at %2": [
+   "em %1 às %2"
+  ],
+  "%1 min": [
+   "%1 min"
+  ],
+  "%1 d %2 h": [
+   "%1 d %2 h"
+  ],
+  "%1 h %2 min": [
+   "%1 h %2 min"
+  ],
+  "Chosen by me": [
+   "Escolhido por mim"
+  ],
+  "Neon": [
+   "Neon"
+  ],
+  "Of the Plasma theme": [
+   "Do tema do Plasma"
+  ],
+  "All fine": [
+   "Tudo bem"
+  ],
+  "Attention": [
+   "Atenção"
+  ],
+  "Problem": [
+   "Problema"
+  ],
+  "fine · attention · problem": [
+   "bem · atenção · problema"
+  ],
+  "Where should the settings be saved?": [
+   "Onde devem ser guardadas as definições?"
+  ],
+  "Settings saved.": [
+   "Definições guardadas."
+  ],
+  "The settings could not be saved.": [
+   "Não foi possível guardar as definições."
+  ],
+  "Choose the settings to load": [
+   "Escolher as definições a carregar"
+  ],
+  "This file does not hold settings of this widget.": [
+   "Este ficheiro não contém definições deste elemento gráfico."
+  ],
+  "Settings loaded: the widget already uses them.": [
+   "Definições carregadas: o elemento gráfico já as está a utilizar."
+  ],
+  "A file with all the settings of this widget, to find them again after a reinstall or on another computer. What you changed in the other pages must be applied first.": [
+   "Um ficheiro com todas as definições deste elemento gráfico, para as recuperar após uma reinstalação ou noutro computador. O que alterou nas outras páginas deve ser aplicado primeiro."
+  ],
+  "Save to a file…": [
+   "Guardar num ficheiro…"
+  ],
+  "Load from a file…": [
+   "Carregar de um ficheiro…"
+  ],
+  "Choose a Markdown file": [
+   "Escolher um ficheiro Markdown"
+  ],
+  "Text files": [
+   "Ficheiros de texto"
+  ],
+  "Every line that starts with a dash is a thing to do. Words in bold at the start are its title.": [
+   "Cada linha que começa com um hífen é uma tarefa a fazer. Palavras a negrito no início são o seu título."
+  ],
+  "I cannot read this file.": [
+   "Não é possível ler este ficheiro."
+  ],
+  "Remove from the widget (the file stays)": [
+   "Remover do elemento gráfico (o ficheiro permanece)"
+  ],
+  "Add a file…": [
+   "Adicionar um ficheiro…"
+  ],
+  "Icon:": [
+   "Ícone:"
+  ],
+  "Back to the usual icon": [
+   "Voltar ao ícone habitual"
+  ],
+  "Write on the icon how many things are left": [
+   "Escrever no ícone quantas coisas faltam"
+  ],
+  "Colors:": [
+   "Cores:"
+  ],
+  "Put together:": [
+   "Agrupar:"
+  ],
+  "Nothing, as in the file": [
+   "Nada, tal como no ficheiro"
+  ],
+  "The sections of the file": [
+   "As secções do ficheiro"
+  ],
+  "The things of the same program": [
+   "As coisas do mesmo programa"
+  ],
+  "What does not work at the top": [
+   "No topo, o que não funciona"
+  ],
+  "Show what is already ticked too": [
+   "Mostrar também o que já está assinalado"
+  ],
+  "When it works:": [
+   "Quando funciona:"
+  ],
+  "Cross it out": [
+   "Riscar"
+  ],
+  "Remove the line from the file": [
+   "Remover a linha do ficheiro"
+  ],
+  "Tick it: [x]": [
+   "Assinalar: [x]"
+  ],
+  "When it does not, write:": [
+   "Quando não funciona, escrever:"
+  ],
+  "NOT WORKING": [
+   "NÃO FUNCIONA"
+  ],
+  "Read the file again every:": [
+   "Ler o ficheiro novamente a cada:"
+  ],
+  "seconds": [
+   "segundos"
+  ],
+  "The service is overloaded: try again in a while.": [
+   "O serviço está sobrecarregado: tente novamente mais tarde."
+  ],
+  "The key is not valid.": [
+   "A chave não é válida."
+  ],
+  "The key is missing.": [
+   "A chave está em falta."
+  ],
+  "The credit is over.": [
+   "O crédito terminou."
+  ],
+  "The limit of this key is reached: try again later.": [
+   "O limite desta chave foi atingido: tente novamente mais tarde."
+  ],
+  "No answer: check the connection.": [
+   "Sem resposta: verifique a ligação."
+  ],
+  "It did not work: try again, or with another service.": [
+   "Não funcionou: tente novamente, ou com outro serviço."
+  ],
+  "%1 added. Texts still in English: %2.": [
+   "%1 adicionado. Textos ainda em inglês: %2."
+  ],
+  "%1 is ready: choose it above.": [
+   "%1 está pronto: escolha-o acima."
+  ],
+  "Where should the language be saved?": [
+   "Onde deve o idioma ser guardado?"
+  ],
+  "Language saved.": [
+   "Idioma guardado."
+  ],
+  "Language:": [
+   "Idioma:"
+  ],
+  "Same as Plasma (%1)": [
+   "O mesmo do Plasma (%1)"
+  ],
+  "Get new and corrected translations from GitHub": [
+   "Obter traduções novas e corrigidas do GitHub"
+  ],
+  "Look for them now": [
+   "Procurar agora"
+  ],
+  "The translations are up to date.": [
+   "As traduções estão atualizadas."
+  ],
+  "Updated: %1": [
+   "Atualizado: %1"
+  ],
+  "Add a language": [
+   "Adicionar um idioma"
+  ],
+  "New language:": [
+   "Novo idioma:"
+  ],
+  "Translated by:": [
+   "Traduzido por:"
+  ],
+  "Your key:": [
+   "A sua chave:"
+  ],
+  "Change the key…": [
+   "Alterar a chave…"
+  ],
+  "Enter the key…": [
+   "Introduzir a chave…"
+  ],
+  "API key of %1:": [
+   "Chave API de %1:"
+  ],
+  "Key saved in the keyring.": [
+   "Chave guardada no chaveiro."
+  ],
+  "There is no keyring: the key is in a file only you can read.": [
+   "Não existe nenhum chaveiro: a chave está num ficheiro que só você pode ler."
+  ],
+  "Forget the key": [
+   "Esquecer a chave"
+  ],
+  "Get one": [
+   "Obter uma"
+  ],
+  "Translate and add": [
+   "Traduzir e adicionar"
+  ],
+  "The texts of the widget go to the service you choose, with your key: any cost is yours. The language stays on this computer.": [
+   "Os textos do widget vão para o serviço que escolher, com a sua chave: quaisquer custos são seus. O idioma permanece neste computador."
+  ],
+  "%1 (texts in English: %2)": [
+   "%1 (textos em inglês: %2)"
+  ],
+  "Complete": [
+   "Completar"
+  ],
+  "Remove": [
+   "Remover"
+  ],
+  "The buttons of this window stay in the language of Plasma.": [
+   "Os botões desta janela mantêm-se no idioma do Plasma."
+  ],
+  "Like %1? Support me ☕": [
+   "Gosta do %1? Apoie-me ☕"
+  ],
+  "Choose a file": [
+   "Escolher um ficheiro"
+  ],
+  "%1 thing to do": [
+   "%1 coisa para fazer",
+   "%1 coisas para fazer"
+  ],
+  "Nothing left to do": [
+   "Nada mais por fazer"
+  ],
+  "The file changed in the meantime: nothing was written. Look at it again.": [
+   "O ficheiro foi alterado entretanto: nada foi escrito. Reveja-o."
+  ],
+  "I could not write the file.": [
+   "Não foi possível escrever no ficheiro."
+  ]
+ }
+}
