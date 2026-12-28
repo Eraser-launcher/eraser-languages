@@ -1,0 +1,1272 @@
+{
+ "language": "ru",
+ "revision": 3,
+ "texts": {
+  "no settings to save": [
+   "нет настроек для сохранения"
+  ],
+  "cannot read {name}: {e}": [
+   "не удается прочитать {name}: {e}"
+  ],
+  "{name} is not a copy of the settings of Eraser Launcher": [
+   "{name} не является копией настроек Eraser Launcher"
+  ],
+  "the copy comes from a newer version: update Eraser Launcher": [
+   "копия создана в более новой версии: обновите Eraser Launcher"
+  ],
+  "the copy is damaged ({p}: {e})": [
+   "копия повреждена ({p}: {e})"
+  ],
+  "rclone is missing: connect a cloud with Cloud-sync": [
+   "отсутствует rclone: подключите облако через Cloud-sync"
+  ],
+  "the cloud does not answer": [
+   "облако не отвечает"
+  ],
+  "rclone failed": [
+   "ошибка rclone"
+  ],
+  "Copy of the settings of the Eraser apps": [
+   "Копия настроек приложений Eraser"
+  ],
+  "writes the copy to a file": [
+   "записывает копию в файл"
+  ],
+  "ids of the apps to leave out, separated by commas": [
+   "идентификаторы пропускаемых приложений через запятую"
+  ],
+  "puts back the settings of the copy": [
+   "восстанавливает настройки из копии"
+  ],
+  "only says what would change": [
+   "только показывает, что изменится"
+  ],
+  "I would restore": [
+   "Я бы восстановил"
+  ],
+  "open, to be closed first": [
+   "открыто, сначала нужно закрыть"
+  ],
+  "restoring": [
+   "восстановление"
+  ],
+  "{x}: {id} ({file} files)": [
+   "{x}: {id} (файлов: {file})"
+  ],
+  "how it was before: {prima}": [
+   "как было раньше: {prima}"
+  ],
+  "error: {e}": [
+   "ошибка: {e}"
+  ],
+  "Close": [
+   "Закрыть"
+  ],
+  "Maximize / restore": [
+   "Развернуть / восстановить"
+  ],
+  "Minimize": [
+   "Свернуть"
+  ],
+  "Linux only, for now": [
+   "Пока только для Linux"
+  ],
+  "Windows version coming": [
+   "Версия для Windows скоро появится"
+  ],
+  "{id}: there is no version for Windows": [
+   "{id}: нет версии для Windows"
+  ],
+  "cannot read the releases of {ORG}: access is needed (an account invited to the organization)": [
+   "не удается прочитать релизы {ORG}: требуется доступ (аккаунт, приглашенный в организацию)"
+  ],
+  "the release {tag} does not have the installer for Windows yet": [
+   "для релиза {tag} еще нет установщика для Windows"
+  ],
+  "downloading {setup} ({tag})…": [
+   "загрузка {setup} ({tag})…"
+  ],
+  "download failed: {x}": [
+   "сбой загрузки: {x}"
+  ],
+  "the fingerprint of the installer is not the one in SHA256SUMS: it is not started": [
+   "контрольная сумма установщика не совпадает с SHA256SUMS: запуск отменен"
+  ],
+  "SHA-256 fingerprint checked": [
+   "Хэш SHA-256 проверен"
+  ],
+  "installing (for your user, without administrator rights)…": [
+   "установка (для текущего пользователя, без прав администратора)…"
+  ],
+  "the installer ended with code {returncode}": [
+   "установщик завершился с кодом {returncode}"
+  ],
+  "{x} {x2} installed": [
+   "{x} {x2} установлено"
+  ],
+  "{id}: only the Windows apps can be removed from here": [
+   "{id}: отсюда можно удалять только приложения для Windows"
+  ],
+  "{x} is not installed.": [
+   "{x} не установлено."
+  ],
+  "uninstaller not found: remove the app from Settings → Apps": [
+   "деинсталлятор не найден: удалите приложение в Параметры → Приложения"
+  ],
+  "the uninstaller ended with code {returncode}": [
+   "деинсталлятор завершился с кодом {returncode}"
+  ],
+  "{x} removed (your files and videos stay)": [
+   "{x} удалено (ваши файлы и видео сохранены)"
+  ],
+  "invitation accepted: you are now in the {ORG} organization": [
+   "приглашение принято: вы теперь в организации {ORG}"
+  ],
+  "it did not work from here: accept it at https://github.com/orgs/{ORG}/invitation ({x})": [
+   "не удалось сделать это отсюда: примите приглашение на https://github.com/orgs/{ORG}/invitation ({x})"
+  ],
+  "GitHub user not found: {utente}": [
+   "пользователь GitHub не найден: {utente}"
+  ],
+  "invitation to {utente} failed (already a member, or already invited?) {x}": [
+   "не удалось пригласить {utente} (уже участник или уже приглашен?) {x}"
+  ],
+  "invitation sent to {utente}: they find it in the GitHub email or in their Eraser Launcher": [
+   "приглашение отправлено {utente}: оно придет на email GitHub или в Eraser Launcher"
+  ],
+  "Connect your GitHub account first.": [
+   "Сначала подключите свой аккаунт GitHub."
+  ],
+  "You are already in the {ORG} organization.": [
+   "Вы уже состоять в организации {ORG}."
+  ],
+  "You already have an invitation waiting: accept it.": [
+   "У вас уже есть ожидающее приглашение: примите его."
+  ],
+  "Your request has already been sent: wait for the invitation.": [
+   "Ваш запрос уже отправлен: дожидайтесь приглашения."
+  ],
+  "Request failed: {x}": [
+   "Сбой запроса: {x}"
+  ],
+  "Request sent: when Eraser invites you, «Accept the invitation» appears in the launcher.": [
+   "Запрос отправлен: когда Eraser пригласит вас, в лаунчере появится кнопка «Принять приглашение»."
+  ],
+  "use: --rispondi NUMBER invita|rifiuta": [
+   "использование: --rispondi НОМЕР invita|rifiuta"
+  ],
+  "Only an administrator of {ORG} can answer.": [
+   "Только администратор {ORG} может ответить."
+  ],
+  "Request {num} not found (already closed?).": [
+   "Запрос {num} не найден (уже закрыт?)."
+  ],
+  "Request of {chi} closed.": [
+   "Запрос от {chi} закрыт."
+  ],
+  "the downloaded file is not a Windows program": [
+   "загруженный файл не является программой Windows"
+  ],
+  "download failed: {e}": [
+   "сбой загрузки: {e}"
+  ],
+  "installer started: the launcher opens again, updated": [
+   "установщик запущен: лаунчер снова открывается, обновленный"
+  ],
+  "Only an administrator of {ORG} can invite.": [
+   "Только администратор {ORG} может приглашать."
+  ],
+  "unknown command: {cmd}": [
+   "неизвестная команда: {cmd}"
+  ],
+  "Checks for updates of the Eraser apps": [
+   "Проверка обновлений приложений Eraser"
+  ],
+  "program not found": [
+   "программа не найдена"
+  ],
+  "the app does not answer": [
+   "приложение не отвечает"
+  ],
+  "the app gave an answer I do not understand": [
+   "приложение вернуло непонятный ответ"
+  ],
+  "no published version": [
+   "нет опубликованной версии"
+  ],
+  "GitHub does not answer": [
+   "GitHub не отвечает"
+  ],
+  "GitHub gave an answer I do not understand": [
+   "GitHub вернул непонятный ответ"
+  ],
+  "Get new and corrected translations from GitHub": [
+   "Получить новые и исправленные переводы с GitHub"
+  ],
+  "Look for them now": [
+   "Проверить сейчас"
+  ],
+  "Add a language": [
+   "Добавить язык"
+  ],
+  "New language:": [
+   "Новый язык:"
+  ],
+  "Translated by:": [
+   "Переводит:"
+  ],
+  "Forget the key": [
+   "Забыть ключ"
+  ],
+  "Get one": [
+   "Получить"
+  ],
+  "Your key:": [
+   "Ваш ключ:"
+  ],
+  "Translate and add": [
+   "Перевести и добавить"
+  ],
+  "The texts of the app go to the service you choose, with your key: any cost is yours. The language stays on this computer.": [
+   "Тексты приложения отправляются в выбранный вами сервис с вашим ключом: все расходы за ваш счёт. Язык остаётся на этом компьютере."
+  ],
+  "Change the key…": [
+   "Изменить ключ…"
+  ],
+  "Enter the key…": [
+   "Введите ключ…"
+  ],
+  "%1 (texts in English: %2)": [
+   "%1 (тексты на английском: %2)"
+  ],
+  "Complete": [
+   "Дополнить"
+  ],
+  "Save to a file…": [
+   "Сохранить в файл…"
+  ],
+  "Remove": [
+   "Удалить"
+  ],
+  "The key is not valid.": [
+   "Ключ недействителен."
+  ],
+  "The service is overloaded: try again in a while.": [
+   "Служба перегружена: повторите попытку позже."
+  ],
+  "The credit is over.": [
+   "Кредит исчерпан."
+  ],
+  "The key is missing.": [
+   "Ключ отсутствует."
+  ],
+  "The limit of this key is reached: try again later.": [
+   "Достигнут лимит этого ключа: повторите попытку позже."
+  ],
+  "It did not work: try again, or with another service.": [
+   "Не удалось выполнить: повторите попытку или воспользуйтесь другой службой."
+  ],
+  "No answer: check the connection.": [
+   "Нет ответа: проверьте подключение."
+  ],
+  "Working…": [
+   "Выполняется…"
+  ],
+  "Updated: %1": [
+   "Обновлено: %1"
+  ],
+  "The translations are up to date.": [
+   "Переводы актуальны."
+  ],
+  "%1 added. Texts still in English: %2.": [
+   "Добавлено: %1. Текстов на английском: %2."
+  ],
+  "%1 is ready: choose it above.": [
+   "%1 готов: выберите его выше."
+  ],
+  "API key of %1:": [
+   "API-ключ для %1:"
+  ],
+  "Key saved in the keyring.": [
+   "Ключ сохранен в связке ключей."
+  ],
+  "There is no keyring: the key is in a file only you can read.": [
+   "Связки ключей нет: ключ хранится в файле, который можете прочитать только вы."
+  ],
+  "Where should the language be saved?": [
+   "Где следует сохранить язык?"
+  ],
+  "Language": [
+   "Язык"
+  ],
+  "Language saved.": [
+   "Язык сохранен."
+  ],
+  "UP TO DATE": [
+   "АКТУАЛЬНО"
+  ],
+  "INSTALLED": [
+   "УСТАНОВЛЕНО"
+  ],
+  "UPDATE READY": [
+   "ЕСТЬ ОБНОВЛЕНИЕ"
+  ],
+  "AVAILABLE": [
+   "ДОСТУПНО"
+  ],
+  "NO ACCESS": [
+   "НЕТ ДОСТУПА"
+  ],
+  "SIGN IN NEEDED": [
+   "ТРЕБУЕТСЯ ВХОД"
+  ],
+  "NOT SUPPORTED": [
+   "НЕ ПОДДЕРЖИВАЕТСЯ"
+  ],
+  "ALL": [
+   "ВСЕ"
+  ],
+  "APPS": [
+   "ПРИЛОЖЕНИЯ"
+  ],
+  "No app to show.": [
+   "Нет приложений для отображения."
+  ],
+  "Nothing here yet.": [
+   "Здесь пока ничего нет."
+  ],
+  "INSTALLED APPS": [
+   "УСТАНОВЛЕННЫЕ"
+  ],
+  "No app installed.": [
+   "Нет установленных приложений."
+  ],
+  "No updates: everything is at the latest version.": [
+   "Нет обновлений: установлены самые свежие версии."
+  ],
+  "UPDATES": [
+   "ОБНОВЛЕНИЯ"
+  ],
+  "TO INSTALL": [
+   "К УСТАНОВКЕ"
+  ],
+  "You have already installed everything you can.": [
+   "Вы уже установили всё, что возможно."
+  ],
+  "Update {nome} to {x} to change its settings from here": [
+   "Обновите {nome} до версии {x}, чтобы менять настройки отсюда"
+  ],
+  "Drag the card to move it where you want": [
+   "Перетащите карточку в нужное место"
+  ],
+  "public": [
+   "публичный"
+  ],
+  "LATEST": [
+   "ПОСЛЕДНЯЯ"
+  ],
+  "WHAT'S NEW": [
+   "НОВОЕ"
+  ],
+  "What changes in the latest versions": [
+   "Что изменилось в последних версиях"
+  ],
+  "REMOVE": [
+   "УДАЛИТЬ"
+  ],
+  "More": [
+   "Ещё"
+  ],
+  "An invitation to the {ORG} organization is needed": [
+   "Требуется приглашение в организацию {ORG}"
+  ],
+  "Connect your GitHub account first": [
+   "Сначала подключите свою учетную запись GitHub"
+  ],
+  "New version ready to install": [
+   "Готова к установке новая версия"
+  ],
+  "Not installed yet": [
+   "Еще не установлено"
+  ],
+  "Checking for updates is off": [
+   "Проверка обновлений отключена"
+  ],
+  "All good": [
+   "Всё в порядке"
+  ],
+  "Installed": [
+   "Установлено"
+  ],
+  "⬆ UPDATE": [
+   "⬆ ОБНОВИТЬ"
+  ],
+  "⬇ INSTALL": [
+   "⬇ УСТАНОВИТЬ"
+  ],
+  "▶ OPEN": [
+   "▶ ОТКРЫТЬ"
+  ],
+  "✓ INSTALLED": [
+   "✓ УСТАНОВЛЕНО"
+  ],
+  "✓ UP TO DATE": [
+   "✓ АКТУАЛЬНО"
+  ],
+  "NOT AVAILABLE": [
+   "НЕДОСТУПНО"
+  ],
+  "Opens {x}": [
+   "Открывает {x}"
+  ],
+  "▶  Open": [
+   "▶  Открыть"
+  ],
+  "↻  Reinstall": [
+   "↻  Переустановить"
+  ],
+  "✕  Remove": [
+   "✕  Удалить"
+  ],
+  "ⓘ  How to remove it": [
+   "ⓘ  Как удалить"
+  ],
+  "✦  What's new": [
+   "✦  Что нового"
+  ],
+  "⌂  Page on GitHub": [
+   "⌂  Страница на GitHub"
+  ],
+  "↕  Put the cards back in automatic order": [
+   "↕  Вернуть карточки в автопорядок"
+  ],
+  "⚙  App settings": [
+   "⚙  Настройки приложения"
+  ],
+  "Reading…": [
+   "Чтение…"
+  ],
+  "Open all the settings…": [
+   "Открыть все настройки…"
+  ],
+  "Cannot read them: {errore}": [
+   "Не удается прочитать: {errore}"
+  ],
+  "CANCEL": [
+   "ОТМЕНА"
+  ],
+  "YES": [
+   "ДА"
+  ],
+  "OPEN": [
+   "ОТКРЫТЬ"
+  ],
+  "Launcher settings": [
+   "Настройки Launcher"
+  ],
+  "No app to open": [
+   "Нет приложений для открытия"
+  ],
+  "CHECK FOR UPDATES": [
+   "ПРОВЕРИТЬ ОБНОВЛЕНИЯ"
+  ],
+  "LAUNCHER": [
+   "ЗАПУСК"
+  ],
+  "Open the Eraser Launcher window": [
+   "Открыть окно Eraser Launcher"
+  ],
+  "CHECKING…": [
+   "ПРОВЕРКА…"
+  ],
+  "Asking GitHub for the latest versions": [
+   "Запрос последних версий с GitHub"
+  ],
+  "Looks for new versions of the apps and of the launcher": [
+   "Проверка наличия новых версий приложений и лаунчера"
+  ],
+  "What's new in {nome}": [
+   "Что нового в {nome}"
+  ],
+  "Reading from GitHub…": [
+   "Чтение с GitHub…"
+  ],
+  "ALL ON GITHUB": [
+   "ВСЁ НА GITHUB"
+  ],
+  "CLOSE": [
+   "ЗАКРЫТЬ"
+  ],
+  "installed": [
+   "установлено"
+  ],
+  "to install": [
+   "установить"
+  ],
+  "No notes for this version.": [
+   "Нет заметок для этой версии."
+  ],
+  "Administrator password": [
+   "Пароль администратора"
+  ],
+  "Eraser Launcher has to install or remove system packages.\n": [
+   "Eraser Launcher должен установить или удалить системные пакеты.\n"
+  ],
+  "Type your password (the one for sudo).": [
+   "Введите ваш пароль (как для sudo)."
+  ],
+  "password": [
+   "пароль"
+  ],
+  "CONFIRM": [
+   "ПОДТВЕРДИТЬ"
+  ],
+  "Check and tell me": [
+   "Проверять и сообщать"
+  ],
+  "Never check": [
+   "Никогда не проверять"
+  ],
+  "Update by itself": [
+   "Обновлять автоматически"
+  ],
+  "every 10 minutes": [
+   "каждые 10 минут"
+  ],
+  "every 30 minutes": [
+   "каждые 30 минут"
+  ],
+  "every hour": [
+   "каждый час"
+  ],
+  "custom…": [
+   "свое…"
+  ],
+  "minutes": [
+   "мин."
+  ],
+  "ALL THE SETTINGS…": [
+   "ВСЕ НАСТРОЙКИ…"
+  ],
+  "Opens {nome} on its settings": [
+   "Открыть {nome} в его настройках"
+  ],
+  "Double click to enter a folder.": [
+   "Двойной щелчок для входа в папку."
+  ],
+  "Folder in {nome}": [
+   "Папка в {nome}"
+  ],
+  "USE THIS FOLDER": [
+   "ИСПОЛЬЗОВАТЬ ЭТУ ПАПКУ"
+  ],
+  "⬑  back": [
+   "⬑  назад"
+  ],
+  "Cannot read it: {errore}": [
+   "Не удается прочитать: {errore}"
+  ],
+  "Choose the copy. The passwords and the sign-ins already there stay as they are, and the current settings are put aside.": [
+   "Выберите копию. Существующие пароли и данные входов останутся без изменений, а текущие настройки будут сохранены отдельно."
+  ],
+  "Restore the settings": [
+   "Восстановить настройки"
+  ],
+  "Choose a copy": [
+   "Выберите копию"
+  ],
+  "FROM A FILE…": [
+   "ИЗ ФАЙЛА…"
+  ],
+  "RESTORE": [
+   "ВОССТАНОВИТЬ"
+  ],
+  "Reading {d}…": [
+   "Чтение {d}…"
+  ],
+  "no copy": [
+   "нет копий"
+  ],
+  "Choose the copy": [
+   "Выберите копию"
+  ],
+  "Copy of the settings (*.json)": [
+   "Копия настроек (*.json)"
+  ],
+  "Looking at what would change…": [
+   "Анализ возможных изменений…"
+  ],
+  "Everything is already the same as in this copy: there is nothing to restore.": [
+   "Всё уже соответствует этой копии: нечего восстанавливать."
+  ],
+  "The settings of these apps change: <b>": [
+   "Настройки следующих приложений изменятся: <b>"
+  ],
+  "<br><span style='color:{YEL}'>First close completely (also next to the clock): {chiuse}. Then choose the copy again; otherwise those stay as they are.</span>": [
+   "<br><span style='color:{YEL}'>Сначала полностью закройте их (также возле часов): {chiuse}. Затем выберите копию снова, иначе они останутся прежними.</span>"
+  ],
+  "Settings not restored": [
+   "Настройки не восстановлены"
+  ],
+  "Nothing to restore": [
+   "Нечего восстанавливать"
+  ],
+  "Settings restored": [
+   "Настройки восстановлены"
+  ],
+  "Done for:": [
+   "Готово для:"
+  ],
+  "Left as they were, because open:": [
+   "Оставлены без изменений, так как запущены:"
+  ],
+  "How it was before: {prima}": [
+   "Как было раньше: {prima}"
+  ],
+  "The settings of all the apps in one file, to find them again after a reinstallation or on another PC. Passwords, keys and sign-ins stay out: you will have to enter those again.": [
+   "Настройки всех приложений в одном файле для восстановления после переустановки или на другом ПК. Пароли, ключи и данные входов не сохраняются — их потребуется ввести заново."
+  ],
+  "In one of my clouds": [
+   "В одно из моих облаков"
+  ],
+  "On this PC": [
+   "На этом ПК"
+  ],
+  "Copy of the app settings": [
+   "Копия настроек приложения"
+  ],
+  "Folder on this PC": [
+   "Папка на этом ПК"
+  ],
+  "BROWSE…": [
+   "ОБЗОР…"
+  ],
+  "Cloud": [
+   "Облако"
+  ],
+  "Folder in the cloud": [
+   "Папка в облаке"
+  ],
+  "One copy a day by itself, if something has changed (the latest {TENUTE} are kept)": [
+   "Автоматически создавать по одной копии в день при наличии изменений (хранится последних: {TENUTE})"
+  ],
+  "SAVE A COPY NOW": [
+   "СОХРАНИТЬ КОПИЮ СЕЙЧАС"
+  ],
+  "RESTORE…": [
+   "ВОССТАНОВИТЬ…"
+  ],
+  "No cloud connected: add one with Cloud-sync": [
+   "Облако не подключено: добавьте через Cloud-sync"
+  ],
+  "Where to save the copies": [
+   "Куда сохранять копии"
+  ],
+  "Saving the copy…": [
+   "Сохранение копии…"
+  ],
+  "✓ {d}: latest copy {x}": [
+   "✓ {d}: последняя копия {x}"
+  ],
+  "Language of the launcher": [
+   "Язык лаунчера"
+  ],
+  "The launcher restarts by itself when you change it. The log of the operations is only in Italian for now.": [
+   "При изменении лаунчер перезапускается автоматически. Журнал операций пока доступен только на итальянском."
+  ],
+  "Language of the system": [
+   "Язык системы"
+  ],
+  "Settings": [
+   "Параметры"
+  ],
+  "Start with the system (hidden next to the clock)": [
+   "Запускать вместе с системой (скрывать в трее)"
+  ],
+  "When I close the window it stays active next to the clock and checks for updates": [
+   "При закрытии окна приложение остается активным в трее и проверяет обновления"
+  ],
+  "This desktop has no area for the icons next to the clock: when closed, the launcher stops": [
+   "В этой системе нет области для значков в трее: при закрытии лаунчер завершит работу"
+  ],
+  "opens and closes the window": [
+   "открывает и закрывает окно"
+  ],
+  "opens a panel with the apps, the settings and the launcher": [
+   "открывает панель с приложениями, настройками и лаунчером"
+  ],
+  "A click on the icon next to the clock": [
+   "Клик по значку в трее"
+  ],
+  "a double click always opens the window": [
+   "двойной клик всегда открывает окно"
+  ],
+  "SECTIONS": [
+   "РАЗДЕЛЫ"
+  ],
+  "When it opens, show": [
+   "При открытии показывать"
+  ],
+  "ALL THE APPS": [
+   "ВСЕ ПРИЛОЖЕНИЯ"
+  ],
+  "changes all the lines below, and applies to the next apps": [
+   "изменяет все строки ниже и применяется к следующим приложениям"
+  ],
+  "needs the administrator password: you get a notice, then update it with one click": [
+   "требуется пароль администратора: вы получите уведомление, а затем обновите его в один клик"
+  ],
+  "updates by itself and restarts when the window is closed": [
+   "обновляется самостоятельно и перезапускается при закрытии окна"
+  ],
+  "COPY": [
+   "КОПИЯ"
+  ],
+  "LANGUAGE": [
+   "ЯЗЫК"
+  ],
+  "SAVE": [
+   "СОХРАНИТЬ"
+  ],
+  "The simplest settings of your apps: the changes apply when you press SAVE.": [
+   "Простые настройки ваших приложений: изменения применяются при нажатии СОХРАНИТЬ."
+  ],
+  "No installed app has settings to change here.": [
+   "У установленных приложений нет настроек для изменения здесь."
+  ],
+  "Connect your GitHub account": [
+   "Подключите аккаунт GitHub"
+  ],
+  "GitHub opens in the browser: sign in (or create a free account) and paste this code (it is already copied).": [
+   "GitHub откроется в браузере: войдите (или создайте бесплатный аккаунт) и вставьте этот код (он уже скопирован)."
+  ],
+  "Asking GitHub for the code…": [
+   "Запрос кода у GitHub…"
+  ],
+  "COPY THE CODE AND OPEN GITHUB AGAIN": [
+   "СКОПИРОВАТЬ КОД И СНОВА ОТКРЫТЬ GITHUB"
+  ],
+  "Paste the code in the GitHub page and authorize: this window closes by itself.\nIf the browser did not open: github.com/login/device": [
+   "Вставьте код на странице GitHub и авторизуйтесь: это окно закроется автоматически.\nЕсли браузер не открылся: github.com/login/device"
+  ],
+  "Cannot start gh: {errorString}": [
+   "Не удалось запустить gh: {errorString}"
+  ],
+  "It did not work. {ultime}\nTry from the terminal: gh auth login": [
+   "Не получилось. {ultime}\nПопробуйте через терминал: gh auth login"
+  ],
+  "the Eraser apps, installed and always up to date": [
+   "приложения Eraser: установлены и всегда актуальны"
+  ],
+  "⏏ DISCONNECT": [
+   "⏏ ОТКЛЮЧИТЬ"
+  ],
+  "Disconnects the GitHub account from this computer": [
+   "Отключает аккаунт GitHub от этого компьютера"
+  ],
+  "⬆ UPDATE ALL": [
+   "⬆ ОБНОВИТЬ ВСЕ"
+  ],
+  "+ INVITE A FRIEND": [
+   "+ ПРИГЛАСИТЬ ДРУГА"
+  ],
+  "Invite a friend to the {ORG} organization: they will see the apps and can install them": [
+   "Пригласите друга в организацию {ORG}: он сможет видеть приложения и устанавливать их"
+  ],
+  "↻ RELOAD": [
+   "↻ ПЕРЕЗАГРУЗИТЬ"
+  ],
+  "⚙ SETTINGS": [
+   "⚙ НАСТРОЙКИ"
+  ],
+  "Start with the system, sections to show and automatic updates, app by app": [
+   "Запуск с системой, отображаемые разделы и автоматические обновления для каждого приложения"
+  ],
+  "▸ LOG": [
+   "▸ ЖУРНАЛ"
+  ],
+  "UNINSTALL": [
+   "УДАЛИТЬ"
+  ],
+  "Removes Eraser Launcher from this computer (the installed apps stay)": [
+   "Удаляет Eraser Launcher с этого компьютера (установленные приложения останутся)"
+  ],
+  "Open Eraser Launcher": [
+   "Открыть Eraser Launcher"
+  ],
+  "Open an app": [
+   "Открыть приложение"
+  ],
+  "Check for updates": [
+   "Проверить обновления"
+  ],
+  "Settings…": [
+   "Настройки…"
+  ],
+  "Quit completely": [
+   "Выйти полностью"
+  ],
+  "all up to date": [
+   "все обновлено"
+  ],
+  "to update:": [
+   "к обновлению:"
+  ],
+  "Settings not saved": [
+   "Настройки не сохранены"
+  ],
+  "Settings saved": [
+   "Настройки сохранены"
+  ],
+  "Settings saved: the new language arrives when you open the launcher again": [
+   "Настройки сохранены: новый язык применится при следующем открытии лаунчера"
+  ],
+  "Copy of the settings failed {d}: {e}": [
+   "Не удалось создать копию настроек {d}: {e}"
+  ],
+  ": open Eraser Launcher and press UPDATE.": [
+   ": откройте Eraser Launcher и нажмите ОБНОВИТЬ."
+  ],
+  "Updates ready": [
+   "Доступны обновления"
+  ],
+  "Update waiting": [
+   "Ожидание обновления"
+  ],
+  "{nome} is open: I update it when you close it.": [
+   "{nome} открыто: оно обновится после закрытия."
+  ],
+  "Automatic update…": [
+   "Автоматическое обновление…"
+  ],
+  "Updated:": [
+   "Обновлено:"
+  ],
+  "(see the log).": [
+   "(см. лог)."
+  ],
+  "Failed:": [
+   "Ошибка:"
+  ],
+  "{nome}: settings saved": [
+   "{nome}: настройки сохранены"
+  ],
+  "{nome}: settings not changed: {errore}": [
+   "{nome}: настройки не изменены: {errore}"
+  ],
+  "{nome}: settings not changed, see the log": [
+   "{nome}: настройки не изменены, см. лог"
+  ],
+  "{nome}: settings not changed": [
+   "{nome}: настройки не изменены"
+  ],
+  "{nome}: saving the settings…": [
+   "{nome}: сохранение настроек…"
+  ],
+  "program not found: try ⋯ → Reinstall": [
+   "программа не найдена: выберите ⋯ → Переустановить"
+  ],
+  "{nome} does not open": [
+   "{nome} не открывается"
+  ],
+  "Opening {nome}…": [
+   "Открытие {nome}…"
+  ],
+  "code {codice}": [
+   "код {codice}"
+  ],
+  "Open Eraser Launcher and look at the log": [
+   "Откройте Eraser Launcher и посмотрите лог"
+  ],
+  "{nome} did not open": [
+   "{nome} не открылось"
+  ],
+  "▾ LOG": [
+   "▾ ЛОГ"
+  ],
+  "ALREADY WORKING": [
+   "УЖЕ РАБОТАЕТ"
+  ],
+  "Already working: try again in a while.": [
+   "Уже работает: попробуйте позже."
+  ],
+  "Cannot read from GitHub: check the connection and the sign-in.": [
+   "Не удалось прочитать с GitHub: проверьте подключение и вход."
+  ],
+  "The check failed": [
+   "Сбой проверки"
+  ],
+  "THE CHECK FAILED": [
+   "СБОЙ ПРОВЕРКИ"
+  ],
+  "Updates available": [
+   "Доступны обновления"
+  ],
+  "TO UPDATE: {upper}": [
+   "ОБНОВИТЬ: {upper}"
+  ],
+  "{brevi} TO UPDATE": [
+   "{brevi} ОБНОВЛЕНИЯ"
+  ],
+  "ALL UP TO DATE": [
+   "ВСЁ АКТУАЛЬНО"
+  ],
+  "Everything is up to date": [
+   "Всё актуально"
+  ],
+  "The apps and the launcher are at the latest version.": [
+   "Установлены последние версии приложений и лаунчера."
+  ],
+  "Asking GitHub…": [
+   "Запрос к GitHub…"
+  ],
+  "SCANNING…": [
+   "СКАНИРОВАНИЕ…"
+  ],
+  "Reading the state failed: see the log": [
+   "Не удалось прочитать состояние: см. лог"
+  ],
+  "eraser-apps --dati: code {codice}": [
+   "eraser-apps --dati: код {codice}"
+  ],
+  "Cards in automatic order": [
+   "Карточки в автоматическом порядке"
+  ],
+  "Order of the cards saved": [
+   "Порядок карточек сохранен"
+  ],
+  "Order not saved: {e}": [
+   "Порядок не сохранен: {e}"
+  ],
+  "connected": [
+   "подключено"
+  ],
+  "○ not connected": [
+   "○ не подключено"
+  ],
+  "⬆ UPDATE ALL ({n_agg})": [
+   "⬆ ОБНОВИТЬ ВСЁ ({n_agg})"
+  ],
+  "No visible app": [
+   "Нет видимых приложений"
+  ],
+  "Ready": [
+   "Готово"
+  ],
+  "{app} APPS  ·  {inst} INSTALLED  ·  {agg} TO UPDATE": [
+   "ПРИЛОЖЕНИЙ: {app}  ·  УСТАНОВЛЕНО: {inst}  ·  ОБНОВЛЕНИЙ: {agg}"
+  ],
+  "GitHub CLI is missing (the «gh» command): install it from the package manager of your distribution (package «github-cli» or «gh»), then press RELOAD.": [
+   "Отсутствует GitHub CLI (команда «gh»): установите его через пакетный менеджер вашего дистрибутива (пакет «github-cli» или «gh»), затем нажмите ОБНОВИТЬ."
+  ],
+  "<b>Welcome!</b> The apps are downloaded with a GitHub account. <b>Do you have one?</b> Press SIGN IN. <b>You don't?</b> Create it (it is free), then come back here and press SIGN IN.": [
+   "<b>Добро пожаловать!</b> Приложения загружаются с аккаунта GitHub. <b>У вас есть аккаунт?</b> Нажмите ВОЙТИ. <b>Нет?</b> Создайте его (это бесплатно), затем вернитесь сюда и нажмите ВОЙТИ."
+  ],
+  "SIGN IN WITH GITHUB": [
+   "ВОЙТИ ЧЕРЕЗ GITHUB"
+  ],
+  "CREATE AN ACCOUNT": [
+   "СОЗДАТЬ АККАУНТ"
+  ],
+  "Request sent as <b style='color:{YEL}'>{utente}</b>: as soon as Eraser invites you, «Accept the invitation» appears here (press RELOAD to check).": [
+   "Запрос отправлен от имени <b style='color:{YEL}'>{utente}</b>: как только Eraser пригласит вас, здесь появится кнопка «Принять приглашение» (для проверки нажмите ОБНОВИТЬ)."
+  ],
+  "You are signed in as <b style='color:{YEL}'>{utente}</b>. To see all the apps ask for access: Eraser gets the request in their launcher.": [
+   "Вы вошли как <b style='color:{YEL}'>{utente}</b>. Чтобы получить доступ ко всем приложениям, запросите его: Eraser получит запрос в своем лаунчере."
+  ],
+  "ASK FOR ACCESS": [
+   "ЗАПРОСИТЬ ДОСТУП"
+  ],
+  "Sending the request…": [
+   "Отправка запроса…"
+  ],
+  "COPY MY NAME": [
+   "СКОПИРОВАТЬ ИМЯ"
+  ],
+  "Copied: {utente}": [
+   "Скопировано: {utente}"
+  ],
+  "<b style='color:{YEL}'>{chi}</b> asks for access to the apps (<a style='color:#00f0ff' href='https://github.com/{chi}'>GitHub profile</a>).": [
+   "<b style='color:{YEL}'>{chi}</b> запрашивает доступ к приложениям (<a style='color:#00f0ff' href='https://github.com/{chi}'>профиль GitHub</a>)."
+  ],
+  "INVITE": [
+   "ПРИГЛАСИТЬ"
+  ],
+  "Inviting…": [
+   "Приглашение…"
+  ],
+  "REFUSE": [
+   "ОТКАЗАТЬ"
+  ],
+  "Refuse the request?": [
+   "Отклонить запрос?"
+  ],
+  "{c} will not get the invitation.": [
+   "{c} не получит приглашение."
+  ],
+  "Closing the request…": [
+   "Закрытие запроса…"
+  ],
+  "ACCEPT THE INVITATION": [
+   "ПРИНЯТЬ ПРИГЛАШЕНИЕ"
+  ],
+  "You have an invitation waiting in the {ORG} organization: accept it to see all the apps.": [
+   "Вас ожидает приглашение в организацию {ORG}: примите его, чтобы увидеть все приложения."
+  ],
+  "Accepting the invitation…": [
+   "Принятие приглашения…"
+  ],
+  "Eraser Launcher {ultima} is available (you have {x}).": [
+   "Доступен Eraser Launcher {ultima} (у вас установлена {x})."
+  ],
+  "UPDATE THE LAUNCHER": [
+   "ОБНОВИТЬ ЛАУНЧЕР"
+  ],
+  "Remove {nome}?": [
+   "Удалить {nome}?"
+  ],
+  "This removes {nome} (program, command and menu entry). Your data and the settings stay; the downloaded code stays in its folder.": [
+   "Это удалит {nome} (программу, команду и элемент меню). Ваши данные и настройки останутся; загруженный код останется в своей папке."
+  ],
+  "Removing…": [
+   "Удаление…"
+  ],
+  "Removing {nome}": [
+   "Удаление {nome}"
+  ],
+  "{nome} touches parts of the system (panel or boot) and cannot be removed from here: follow the instructions in its README on GitHub.": [
+   "{nome} затрагивает элементы системы (панель или загрузку) и не может быть удален отсюда: следуйте инструкциям в его README на GitHub."
+  ],
+  "Reinstall {nome}?": [
+   "Переустановить {nome}?"
+  ],
+  "The latest version is downloaded again and reinstalled.": [
+   "Последняя версия будет загружена заново и переустановлена."
+  ],
+  "REINSTALL": [
+   "ПЕРЕУСТАНОВИТЬ"
+  ],
+  "Installing…": [
+   "Установка…"
+  ],
+  "Reinstalling…": [
+   "Переустановка…"
+  ],
+  "Updating…": [
+   "Обновление…"
+  ],
+  "To be updated:": [
+   "Требуют обновления:"
+  ],
+  "Update everything?": [
+   "Обновить всё?"
+  ],
+  "UPDATE": [
+   "ОБНОВИТЬ"
+  ],
+  "Queued…": [
+   "В очереди…"
+  ],
+  "Updating Eraser Launcher…": [
+   "Обновление Eraser Launcher…"
+  ],
+  "Launcher not updated: see the log": [
+   "Лаунчер не обновлен: см. журнал"
+  ],
+  "▶ downloading {url}": [
+   "▶ загрузка {url}"
+  ],
+  "Downloading the new version of the launcher…": [
+   "Загрузка новой версии лаунчера…"
+  ],
+  "launcher updated: restarting": [
+   "лаунчер обновлен: перезапуск"
+  ],
+  "download failed": [
+   "ошибка загрузки"
+  ],
+  "The update of the launcher failed: see the log": [
+   "Не удалось обновить лаунчер: см. журнал"
+  ],
+  "Invite a friend": [
+   "Пригласить друга"
+  ],
+  "Type the GitHub user name of your friend: they get the invitation to the {ORG} organization (GitHub email and a banner in their Eraser Launcher).": [
+   "Введите имя пользователя вашего друга на GitHub: он получит приглашение в организацию {ORG} (письмо на GitHub и баннер в своем Eraser Launcher)."
+  ],
+  "GitHub user name": [
+   "Имя пользователя GitHub"
+  ],
+  "Inviting {strip}…": [
+   "Приглашение {strip}…"
+  ],
+  "GitHub account connected.": [
+   "Аккаунт GitHub подключен."
+  ],
+  "Sign out?": [
+   "Выйти?"
+  ],
+  "This disconnects {x} from GitHub on this computer. The sign-in is the one of GitHub CLI (gh), not of the browser: the terminal and the updates inside the apps are disconnected too. The installed apps stay.": [
+   "Это отсоединит {x} от GitHub на этом компьютере. Используется авторизация GitHub CLI (gh), а не браузера: терминал и обновления внутри приложений также будут отключены. Установленные приложения останутся."
+  ],
+  "SIGN OUT": [
+   "ВЫЙТИ"
+  ],
+  "the account": [
+   "аккаунт"
+  ],
+  "GitHub account disconnected.": [
+   "Аккаунт GitHub отключен."
+  ],
+  "gh auth logout failed: {errorString}": [
+   "Ошибка gh auth logout: {errorString}"
+  ],
+  "Already working: try again in a while": [
+   "Уже выполняется: попробуйте позже"
+  ],
+  "done, next…": [
+   "готово, далее…"
+  ],
+  "done": [
+   "готово"
+  ],
+  "ended with errors (code {codice})": [
+   "завершено с ошибками (код {codice})"
+  ],
+  "Done": [
+   "Готово"
+  ],
+  "It did not work: see the log": [
+   "Не сработало: см. журнал"
+  ],
+  "Something went wrong: see the log": [
+   "Что-то пошло не так: см. журнал"
+  ],
+  ": the menu entry and the AppImage copies are removed, the folder stays (the *-update commands and the restore use it).": [
+   ": элемент меню и копии AppImage удалены, папка осталась (команды *-update и восстановление используют ее)."
+  ],
+  "This is a development copy (git) in": [
+   "Это копия для разработки (git) в"
+  ],
+  "This removes Eraser Launcher from this computer: program, menu entry and *-update commands. The installed apps and their data stay, and so does the sign-in to GitHub.": [
+   "Это удаляет Eraser Launcher с этого компьютера: программу, элемент меню и команды *-update. Установленные приложения и их данные, а также вход в GitHub сохраняются."
+  ],
+  "Uninstall Eraser Launcher?": [
+   "Удалить Eraser Launcher?"
+  ],
+  "The uninstallation failed": [
+   "Не удалось удалить"
+  ],
+  "Eraser Launcher uninstalled": [
+   "Eraser Launcher удален"
+  ],
+  "Nothing to remove.": [
+   "Нечего удалять."
+  ],
+  "Close?": [
+   "Закрыть?"
+  ],
+  "Eraser Launcher is still working: if you close it, the operation stops.": [
+   "Eraser Launcher все еще работает: если закрыть его, операция остановится."
+  ],
+  "Eraser Launcher stays active": [
+   "Eraser Launcher остается активным"
+  ],
+  "It is here next to the clock and checks for updates. To close it: right click on the icon → Quit completely.": [
+   "Он находится здесь, рядом с часом, и проверяет обновления. Чтобы закрыть его: щелкните правой кнопкой мыши по значку → Выйти полностью."
+  ],
+  "Installs and updates the Eraser apps": [
+   "Установка и обновление приложений Eraser"
+  ],
+  "eraser;app;install;update;": [
+   "eraser;app;install;update;"
+  ],
+  "uninstaller not found: use Settings → Apps → Eraser Launcher": [
+   "программа удаления не найдена: используйте Параметры → Приложения → Eraser Launcher"
+  ],
+  "The Windows uninstaller opens.": [
+   "Открывается средство удаления Windows."
+  ],
+  "command {name}": [
+   "команда {name}"
+  ],
+  "KWin rule of the panel": [
+   "Правило KWin для панели"
+  ],
+  "menu entry ({name})": [
+   "элемент меню ({name})"
+  ],
+  "start with the system": [
+   "запускать вместе с системой"
+  ],
+  "folder {c}": [
+   "папка {c}"
+  ],
+  "nothing to remove": [
+   "нечего удалять"
+  ],
+  "works on: {x}": [
+   "работает на: {x}"
+  ],
+  "new version not checked: GitHub does not answer or you have no access": [
+   "новая версия не проверена: GitHub не отвечает или нет доступа"
+  ],
+  "no access: ask for an invitation to the organization {x}": [
+   "нет доступа: запросите приглашение в организацию {x}"
+  ],
+  "private repository: connect your account first": [
+   "приватный репозиторий: сначала подключите учетную запись"
+  ],
+  "version {x}": [
+   "версия {x}"
+  ],
+  "moves to version {x} of the organization": [
+   "переход на версию {x} организации"
+  ],
+  "Bluetooth keys shared by all the systems of the PC: Linux and Windows, or several Linux": [
+   "Ключи Bluetooth, общие для всех систем ПК: Linux и Windows, или нескольких Linux"
+  ],
+  "Files on demand on every rclone cloud, OneDrive style": [
+   "Файлы по требованию на любом облаке rclone в стиле OneDrive"
+  ],
+  "Plasma 6 widget: the tray icons in the order you want": [
+   "Виджет Plasma 6: значки в трее в нужном порядке"
+  ],
+  "Plasma 6 widget: animated folders of programs in the panel, also locked with a YubiKey": [
+   "Виджет Plasma 6: анимированные папки программ на панели, также с блокировкой YubiKey"
+  ],
+  "Plasma 6 widget: a traffic light for backups, scheduled jobs, clouds, disks and updates": [
+   "Виджет Plasma 6: светофор для резервных копий, запланированных задач, облаков, дисков и обновлений"
+  ],
+  "Plasma 6 widget: a progress ring for video and image queues, copies and uploads": [
+   "Виджет Plasma 6: кольцо выполнения для очередей видео и изображений, копий и выгрузок"
+  ],
+  "Plasma 6 widget: the things to try or to do, from a Markdown file, with one click for the outcome": [
+   "Виджет Plasma 6: дела или задачи из файла Markdown в один клик"
+  ],
+  "Duplicates and tidying of the cloud folders with AI": [
+   "Поиск дубликатов и наведение порядка в облачных папках с помощью ИИ"
+  ],
+  "Audio guides in many languages with Qwen3-TTS (needs NVIDIA)": [
+   "Аудиогиды на многих языках с Qwen3-TTS (требуется NVIDIA)"
+  ],
+  "Animated GRUB/Plymouth boot screen for CachyOS (then: the command cyberboot)": [
+   "Анимированный экран загрузки GRUB/Plymouth для CachyOS (затем: команда cyberboot)"
+  ],
+  "Transcribes folders of audio with VoiceStudio, summary and search with AI": [
+   "Транскрипция аудиопапок с VoiceStudio, краткая выжимка и поиск с помощью ИИ"
+  ],
+  "Opens suspicious links in an isolated browser and says whether to trust them (scams, phishing, viruses)": [
+   "Открытие подозрительных ссылок в изолированном браузере с оценкой безопасности (мошенничество, фишинг, вирусы)"
+  ],
+  "From a still image to a video in a perfect loop (animated wallpapers, stock clips)": [
+   "Из статичного изображения в идеальное зацикленное видео (живые обои, стоковые клипы)"
+  ],
+  "A queue of prompts and images made with Invoke, to animate with Soul Spark (they are installed together)": [
+   "Очередь промптов и изображений, созданных в Invoke, для анимации с Soul Spark (устанавливаются вместе)"
+  ],
+  "KDE WIDGETS": [
+   "ВИДЖЕТЫ KDE"
+  ]
+ }
+}

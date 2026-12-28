@@ -1,0 +1,1272 @@
+{
+ "language": "it",
+ "revision": 2,
+ "texts": {
+  "no settings to save": [
+   "nessuna impostazione da salvare"
+  ],
+  "cannot read {name}: {e}": [
+   "non riesco a leggere {name}: {e}"
+  ],
+  "{name} is not a copy of the settings of Eraser Launcher": [
+   "{name} non è una copia delle impostazioni di Eraser Launcher"
+  ],
+  "the copy comes from a newer version: update Eraser Launcher": [
+   "la copia è di una versione più nuova: aggiorna Eraser Launcher"
+  ],
+  "the copy is damaged ({p}: {e})": [
+   "la copia è rovinata ({p}: {e})"
+  ],
+  "rclone is missing: connect a cloud with Cloud-sync": [
+   "manca rclone: collega un cloud con Cloud-sync"
+  ],
+  "the cloud does not answer": [
+   "il cloud non risponde"
+  ],
+  "rclone failed": [
+   "rclone non è riuscito"
+  ],
+  "Copy of the settings of the Eraser apps": [
+   "Copia delle impostazioni delle app di Eraser"
+  ],
+  "writes the copy to a file": [
+   "scrive la copia in un file"
+  ],
+  "ids of the apps to leave out, separated by commas": [
+   "id delle app da lasciare fuori, separati da virgola"
+  ],
+  "puts back the settings of the copy": [
+   "rimette le impostazioni della copia"
+  ],
+  "only says what would change": [
+   "dice solo cosa cambierebbe"
+  ],
+  "I would restore": [
+   "ripristinerei"
+  ],
+  "open, to be closed first": [
+   "aperta, da chiudere prima"
+  ],
+  "restoring": [
+   "ripristino"
+  ],
+  "{x}: {id} ({file} files)": [
+   "{x}: {id} ({file} file)"
+  ],
+  "how it was before: {prima}": [
+   "com'era prima: {prima}"
+  ],
+  "error: {e}": [
+   "errore: {e}"
+  ],
+  "Close": [
+   "Chiudi"
+  ],
+  "Maximize / restore": [
+   "Ingrandisci / ripristina"
+  ],
+  "Minimize": [
+   "Riduci"
+  ],
+  "Linux only, for now": [
+   "Solo Linux, per ora"
+  ],
+  "Windows version coming": [
+   "Versione per Windows in arrivo"
+  ],
+  "{id}: there is no version for Windows": [
+   "{id}: non c'è una versione per Windows"
+  ],
+  "cannot read the releases of {ORG}: access is needed (an account invited to the organization)": [
+   "non riesco a leggere le release di {ORG}: serve l'accesso (account invitato nell'organizzazione)"
+  ],
+  "the release {tag} does not have the installer for Windows yet": [
+   "nella release {tag} non c'è ancora l'installatore per Windows"
+  ],
+  "downloading {setup} ({tag})…": [
+   "scarico {setup} ({tag})…"
+  ],
+  "download failed: {x}": [
+   "scaricamento non riuscito: {x}"
+  ],
+  "the fingerprint of the installer is not the one in SHA256SUMS: it is not started": [
+   "l'impronta dell'installatore non corrisponde a SHA256SUMS: non lo avvio"
+  ],
+  "SHA-256 fingerprint checked": [
+   "impronta SHA-256 controllata"
+  ],
+  "installing (for your user, without administrator rights)…": [
+   "installo (per il tuo utente, senza permessi da amministratore)…"
+  ],
+  "the installer ended with code {returncode}": [
+   "l'installatore è finito con il codice {returncode}"
+  ],
+  "{x} {x2} installed": [
+   "{x} {x2} installata"
+  ],
+  "{id}: only the Windows apps can be removed from here": [
+   "{id}: da qui si tolgono solo le app per Windows"
+  ],
+  "{x} is not installed.": [
+   "{x} non è installata."
+  ],
+  "uninstaller not found: remove the app from Settings → Apps": [
+   "disinstallatore non trovato: togli l'app da Impostazioni → App"
+  ],
+  "the uninstaller ended with code {returncode}": [
+   "il disinstallatore è finito con il codice {returncode}"
+  ],
+  "{x} removed (your files and videos stay)": [
+   "{x} tolta (i tuoi file e video restano)"
+  ],
+  "invitation accepted: you are now in the {ORG} organization": [
+   "invito accettato: ora sei nell'organizzazione {ORG}"
+  ],
+  "it did not work from here: accept it at https://github.com/orgs/{ORG}/invitation ({x})": [
+   "non riuscito da qui: accettalo da https://github.com/orgs/{ORG}/invitation ({x})"
+  ],
+  "GitHub user not found: {utente}": [
+   "utente GitHub non trovato: {utente}"
+  ],
+  "invitation to {utente} failed (already a member, or already invited?) {x}": [
+   "invito a {utente} non riuscito (già membro o invito già mandato?) {x}"
+  ],
+  "invitation sent to {utente}: they find it in the GitHub email or in their Eraser Launcher": [
+   "invito mandato a {utente}: lo trova nell'email di GitHub o nel suo Eraser Launcher"
+  ],
+  "Connect your GitHub account first.": [
+   "Prima collega il tuo account GitHub."
+  ],
+  "You are already in the {ORG} organization.": [
+   "Sei già nell'organizzazione {ORG}."
+  ],
+  "You already have an invitation waiting: accept it.": [
+   "Hai già un invito in attesa: accettalo."
+  ],
+  "Your request has already been sent: wait for the invitation.": [
+   "La tua richiesta è già stata mandata: aspetta l'invito."
+  ],
+  "Request failed: {x}": [
+   "Richiesta non riuscita: {x}"
+  ],
+  "Request sent: when Eraser invites you, «Accept the invitation» appears in the launcher.": [
+   "Richiesta mandata: quando Eraser ti invita, nel launcher compare «Accetta invito»."
+  ],
+  "use: --rispondi NUMBER invita|rifiuta": [
+   "uso: --rispondi NUMERO invita|rifiuta"
+  ],
+  "Only an administrator of {ORG} can answer.": [
+   "Solo chi amministra {ORG} può rispondere."
+  ],
+  "Request {num} not found (already closed?).": [
+   "Richiesta {num} non trovata (già chiusa?)."
+  ],
+  "Request of {chi} closed.": [
+   "Richiesta di {chi} chiusa."
+  ],
+  "the downloaded file is not a Windows program": [
+   "il file scaricato non è un programma per Windows"
+  ],
+  "download failed: {e}": [
+   "scaricamento non riuscito: {e}"
+  ],
+  "installer started: the launcher opens again, updated": [
+   "installatore avviato: il launcher si riapre aggiornato"
+  ],
+  "Only an administrator of {ORG} can invite.": [
+   "Solo chi amministra {ORG} può invitare."
+  ],
+  "unknown command: {cmd}": [
+   "comando sconosciuto: {cmd}"
+  ],
+  "Checks for updates of the Eraser apps": [
+   "Controlla gli aggiornamenti delle app di Eraser"
+  ],
+  "program not found": [
+   "programma non trovato"
+  ],
+  "the app does not answer": [
+   "l'app non risponde"
+  ],
+  "the app gave an answer I do not understand": [
+   "l'app ha dato una risposta che non capisco"
+  ],
+  "no published version": [
+   "nessuna versione pubblicata"
+  ],
+  "GitHub does not answer": [
+   "GitHub non risponde"
+  ],
+  "GitHub gave an answer I do not understand": [
+   "GitHub ha dato una risposta che non capisco"
+  ],
+  "Get new and corrected translations from GitHub": [
+   "Prendi da GitHub le traduzioni nuove e corrette"
+  ],
+  "Look for them now": [
+   "Cerca adesso"
+  ],
+  "Add a language": [
+   "Aggiungi una lingua"
+  ],
+  "New language:": [
+   "Lingua nuova:"
+  ],
+  "Translated by:": [
+   "Tradotta da:"
+  ],
+  "Forget the key": [
+   "Dimentica la chiave"
+  ],
+  "Get one": [
+   "Procurane una"
+  ],
+  "Your key:": [
+   "La tua chiave:"
+  ],
+  "Translate and add": [
+   "Traduci e aggiungi"
+  ],
+  "The texts of the app go to the service you choose, with your key: any cost is yours. The language stays on this computer.": [
+   "I testi dell'app vanno al servizio che scegli, con la tua chiave: gli eventuali costi sono tuoi. La lingua resta su questo computer."
+  ],
+  "Change the key…": [
+   "Cambia la chiave…"
+  ],
+  "Enter the key…": [
+   "Inserisci la chiave…"
+  ],
+  "%1 (texts in English: %2)": [
+   "%1 (testi in inglese: %2)"
+  ],
+  "Complete": [
+   "Completa"
+  ],
+  "Save to a file…": [
+   "Salva in un file…"
+  ],
+  "Remove": [
+   "Togli"
+  ],
+  "The key is not valid.": [
+   "La chiave non è valida."
+  ],
+  "The service is overloaded: try again in a while.": [
+   "Il servizio è sovraccarico: riprova tra un po'."
+  ],
+  "The credit is over.": [
+   "Il credito è finito."
+  ],
+  "The key is missing.": [
+   "Manca la chiave."
+  ],
+  "The limit of this key is reached: try again later.": [
+   "Questa chiave ha raggiunto il limite: riprova più tardi."
+  ],
+  "It did not work: try again, or with another service.": [
+   "Non ha funzionato: riprova, o prova con un altro servizio."
+  ],
+  "No answer: check the connection.": [
+   "Nessuna risposta: controlla la connessione."
+  ],
+  "Working…": [
+   "Al lavoro…"
+  ],
+  "Updated: %1": [
+   "Aggiornate: %1"
+  ],
+  "The translations are up to date.": [
+   "Le traduzioni sono aggiornate."
+  ],
+  "%1 added. Texts still in English: %2.": [
+   "%1 aggiunta. Testi ancora in inglese: %2."
+  ],
+  "%1 is ready: choose it above.": [
+   "%1 è pronta: sceglila qui sopra."
+  ],
+  "API key of %1:": [
+   "Chiave API di %1:"
+  ],
+  "Key saved in the keyring.": [
+   "Chiave salvata nel portachiavi."
+  ],
+  "There is no keyring: the key is in a file only you can read.": [
+   "Non c'è un portachiavi: la chiave è in un file che puoi leggere solo tu."
+  ],
+  "Where should the language be saved?": [
+   "Dove salvo la lingua?"
+  ],
+  "Language": [
+   "Lingua"
+  ],
+  "Language saved.": [
+   "Lingua salvata."
+  ],
+  "UP TO DATE": [
+   "AGGIORNATA"
+  ],
+  "INSTALLED": [
+   "INSTALLATA"
+  ],
+  "UPDATE READY": [
+   "AGGIORNABILE"
+  ],
+  "AVAILABLE": [
+   "DISPONIBILE"
+  ],
+  "NO ACCESS": [
+   "NO ACCESSO"
+  ],
+  "SIGN IN NEEDED": [
+   "SERVE LOGIN"
+  ],
+  "NOT SUPPORTED": [
+   "NON SUPPORTATA"
+  ],
+  "ALL": [
+   "TUTTE"
+  ],
+  "APPS": [
+   "APP"
+  ],
+  "No app to show.": [
+   "Nessuna app visibile."
+  ],
+  "Nothing here yet.": [
+   "Qui non c'è ancora niente."
+  ],
+  "INSTALLED APPS": [
+   "INSTALLATE"
+  ],
+  "No app installed.": [
+   "Nessuna app installata."
+  ],
+  "No updates: everything is at the latest version.": [
+   "Nessun aggiornamento: è tutto all'ultima versione."
+  ],
+  "UPDATES": [
+   "AGGIORNAMENTI"
+  ],
+  "TO INSTALL": [
+   "DA INSTALLARE"
+  ],
+  "You have already installed everything you can.": [
+   "Hai già installato tutto quello che puoi installare."
+  ],
+  "Update {nome} to {x} to change its settings from here": [
+   "Aggiorna {nome} alla {x} per cambiarne le impostazioni da qui"
+  ],
+  "Drag the card to move it where you want": [
+   "Trascina la scheda per spostarla dove vuoi"
+  ],
+  "public": [
+   "pubblica"
+  ],
+  "LATEST": [
+   "ULTIMA"
+  ],
+  "WHAT'S NEW": [
+   "NOVITÀ"
+  ],
+  "What changes in the latest versions": [
+   "Cosa cambia nelle ultime versioni"
+  ],
+  "REMOVE": [
+   "RIMUOVI"
+  ],
+  "More": [
+   "Altro"
+  ],
+  "An invitation to the {ORG} organization is needed": [
+   "Serve l'invito nell'organizzazione {ORG}"
+  ],
+  "Connect your GitHub account first": [
+   "Collega prima il tuo account GitHub"
+  ],
+  "New version ready to install": [
+   "Versione nuova pronta da installare"
+  ],
+  "Not installed yet": [
+   "Non ancora installata"
+  ],
+  "Checking for updates is off": [
+   "Controllo degli aggiornamenti spento"
+  ],
+  "All good": [
+   "Tutto a posto"
+  ],
+  "Installed": [
+   "Installata"
+  ],
+  "⬆ UPDATE": [
+   "⬆ AGGIORNA"
+  ],
+  "⬇ INSTALL": [
+   "⬇ INSTALLA"
+  ],
+  "▶ OPEN": [
+   "▶ APRI"
+  ],
+  "✓ INSTALLED": [
+   "✓ INSTALLATA"
+  ],
+  "✓ UP TO DATE": [
+   "✓ AGGIORNATA"
+  ],
+  "NOT AVAILABLE": [
+   "NON DISPONIBILE"
+  ],
+  "Opens {x}": [
+   "Apre {x}"
+  ],
+  "▶  Open": [
+   "▶  Apri"
+  ],
+  "↻  Reinstall": [
+   "↻  Reinstalla"
+  ],
+  "✕  Remove": [
+   "✕  Rimuovi"
+  ],
+  "ⓘ  How to remove it": [
+   "ⓘ  Come si toglie"
+  ],
+  "✦  What's new": [
+   "✦  Novità"
+  ],
+  "⌂  Page on GitHub": [
+   "⌂  Pagina su GitHub"
+  ],
+  "↕  Put the cards back in automatic order": [
+   "↕  Rimetti le schede in ordine automatico"
+  ],
+  "⚙  App settings": [
+   "⚙  Impostazioni dell'app"
+  ],
+  "Reading…": [
+   "Leggo…"
+  ],
+  "Open all the settings…": [
+   "Apri tutte le impostazioni…"
+  ],
+  "Cannot read them: {errore}": [
+   "Non riesco a leggerle: {errore}"
+  ],
+  "CANCEL": [
+   "ANNULLA"
+  ],
+  "YES": [
+   "SÌ"
+  ],
+  "OPEN": [
+   "APRI"
+  ],
+  "Launcher settings": [
+   "Impostazioni del launcher"
+  ],
+  "No app to open": [
+   "Nessuna app da aprire"
+  ],
+  "CHECK FOR UPDATES": [
+   "CONTROLLA AGGIORNAMENTI"
+  ],
+  "LAUNCHER": [
+   "LAUNCHER"
+  ],
+  "Open the Eraser Launcher window": [
+   "Apri la finestra di Eraser Launcher"
+  ],
+  "CHECKING…": [
+   "CONTROLLO IN CORSO…"
+  ],
+  "Asking GitHub for the latest versions": [
+   "Sto chiedendo a GitHub le ultime versioni"
+  ],
+  "Looks for new versions of the apps and of the launcher": [
+   "Cerca le versioni nuove delle app e del launcher"
+  ],
+  "What's new in {nome}": [
+   "Novità di {nome}"
+  ],
+  "Reading from GitHub…": [
+   "Leggo da GitHub…"
+  ],
+  "ALL ON GITHUB": [
+   "TUTTE SU GITHUB"
+  ],
+  "CLOSE": [
+   "CHIUDI"
+  ],
+  "installed": [
+   "installata"
+  ],
+  "to install": [
+   "da installare"
+  ],
+  "No notes for this version.": [
+   "Nessuna nota per questa versione."
+  ],
+  "Administrator password": [
+   "Password di amministratore"
+  ],
+  "Eraser Launcher has to install or remove system packages.\n": [
+   "Eraser Launcher deve installare o togliere dei pacchetti di sistema.\n"
+  ],
+  "Type your password (the one for sudo).": [
+   "Scrivi la tua password (quella di sudo)."
+  ],
+  "password": [
+   "password"
+  ],
+  "CONFIRM": [
+   "CONFERMA"
+  ],
+  "Check and tell me": [
+   "Controlla e avvisami"
+  ],
+  "Never check": [
+   "Non controllare mai"
+  ],
+  "Update by itself": [
+   "Aggiorna da solo"
+  ],
+  "every 10 minutes": [
+   "ogni 10 minuti"
+  ],
+  "every 30 minutes": [
+   "ogni 30 minuti"
+  ],
+  "every hour": [
+   "ogni ora"
+  ],
+  "custom…": [
+   "personalizzato…"
+  ],
+  "minutes": [
+   "minuti"
+  ],
+  "ALL THE SETTINGS…": [
+   "TUTTE LE IMPOSTAZIONI…"
+  ],
+  "Opens {nome} on its settings": [
+   "Apre {nome} sulle sue impostazioni"
+  ],
+  "Double click to enter a folder.": [
+   "Doppio clic per entrare in una cartella."
+  ],
+  "Folder in {nome}": [
+   "Cartella in {nome}"
+  ],
+  "USE THIS FOLDER": [
+   "USA QUESTA CARTELLA"
+  ],
+  "⬑  back": [
+   "⬑  indietro"
+  ],
+  "Cannot read it: {errore}": [
+   "Non riesco a leggerla: {errore}"
+  ],
+  "Choose the copy. The passwords and the sign-ins already there stay as they are, and the current settings are put aside.": [
+   "Scegli la copia. Le password e gli accessi che ci sono già restano come sono, e le impostazioni di adesso si mettono da parte."
+  ],
+  "Restore the settings": [
+   "Ripristina le impostazioni"
+  ],
+  "Choose a copy": [
+   "Scegli una copia"
+  ],
+  "FROM A FILE…": [
+   "DA UN FILE…"
+  ],
+  "RESTORE": [
+   "RIPRISTINA"
+  ],
+  "Reading {d}…": [
+   "Leggo {d}…"
+  ],
+  "no copy": [
+   "nessuna copia"
+  ],
+  "Choose the copy": [
+   "Scegli la copia"
+  ],
+  "Copy of the settings (*.json)": [
+   "Copia delle impostazioni (*.json)"
+  ],
+  "Looking at what would change…": [
+   "Guardo cosa cambierebbe…"
+  ],
+  "Everything is already the same as in this copy: there is nothing to restore.": [
+   "È tutto già uguale a questa copia: non c'è niente da ripristinare."
+  ],
+  "The settings of these apps change: <b>": [
+   "Cambiano le impostazioni di: <b>"
+  ],
+  "<br><span style='color:{YEL}'>First close completely (also next to the clock): {chiuse}. Then choose the copy again; otherwise those stay as they are.</span>": [
+   "<br><span style='color:{YEL}'>Prima chiudi del tutto (anche accanto all'orologio): {chiuse}. Poi scegli di nuovo la copia; se no quelle restano come sono.</span>"
+  ],
+  "Settings not restored": [
+   "Impostazioni non ripristinate"
+  ],
+  "Nothing to restore": [
+   "Niente da ripristinare"
+  ],
+  "Settings restored": [
+   "Impostazioni ripristinate"
+  ],
+  "Done for:": [
+   "Fatto per:"
+  ],
+  "Left as they were, because open:": [
+   "Lasciate com'erano, perché aperte:"
+  ],
+  "How it was before: {prima}": [
+   "Com'era prima: {prima}"
+  ],
+  "The settings of all the apps in one file, to find them again after a reinstallation or on another PC. Passwords, keys and sign-ins stay out: you will have to enter those again.": [
+   "Le impostazioni di tutte le app in un file solo, per ritrovarle dopo una reinstallazione o su un altro PC. Restano fuori password, chiavi e accessi: quelli andranno rimessi."
+  ],
+  "In one of my clouds": [
+   "In un mio cloud"
+  ],
+  "On this PC": [
+   "Su questo PC"
+  ],
+  "Copy of the app settings": [
+   "Copia impostazioni app"
+  ],
+  "Folder on this PC": [
+   "Cartella su questo PC"
+  ],
+  "BROWSE…": [
+   "SFOGLIA…"
+  ],
+  "Cloud": [
+   "Cloud"
+  ],
+  "Folder in the cloud": [
+   "Cartella nel cloud"
+  ],
+  "One copy a day by itself, if something has changed (the latest {TENUTE} are kept)": [
+   "Una copia al giorno da sola, se è cambiato qualcosa (ne restano le ultime {TENUTE})"
+  ],
+  "SAVE A COPY NOW": [
+   "SALVA UNA COPIA ORA"
+  ],
+  "RESTORE…": [
+   "RIPRISTINA…"
+  ],
+  "No cloud connected: add one with Cloud-sync": [
+   "Nessun cloud collegato: aggiungine uno con Cloud-sync"
+  ],
+  "Where to save the copies": [
+   "Dove salvare le copie"
+  ],
+  "Saving the copy…": [
+   "Salvo la copia…"
+  ],
+  "✓ {d}: latest copy {x}": [
+   "✓ {d}: ultima copia {x}"
+  ],
+  "Language of the launcher": [
+   "Lingua del launcher"
+  ],
+  "The launcher restarts by itself when you change it. The log of the operations is only in Italian for now.": [
+   "Se la cambi, il launcher si riavvia da solo. Il registro delle operazioni per ora è solo in italiano."
+  ],
+  "Language of the system": [
+   "Lingua del sistema"
+  ],
+  "Settings": [
+   "Impostazioni"
+  ],
+  "Start with the system (hidden next to the clock)": [
+   "Parti all'avvio del sistema (nascosto accanto all'orologio)"
+  ],
+  "When I close the window it stays active next to the clock and checks for updates": [
+   "Quando chiudo la finestra resta attivo accanto all'orologio e controlla gli aggiornamenti"
+  ],
+  "This desktop has no area for the icons next to the clock: when closed, the launcher stops": [
+   "Questo desktop non ha un'area per le icone accanto all'orologio: chiudendo, il launcher si ferma"
+  ],
+  "opens and closes the window": [
+   "apre e richiude la finestra"
+  ],
+  "opens a panel with the apps, the settings and the launcher": [
+   "apre un pannello con le app, le impostazioni e il launcher"
+  ],
+  "A click on the icon next to the clock": [
+   "Un clic sull'icona accanto all'orologio"
+  ],
+  "a double click always opens the window": [
+   "il doppio clic apre sempre la finestra"
+  ],
+  "SECTIONS": [
+   "SEZIONI"
+  ],
+  "When it opens, show": [
+   "All'apertura mostra"
+  ],
+  "ALL THE APPS": [
+   "TUTTE LE APP"
+  ],
+  "changes all the lines below, and applies to the next apps": [
+   "cambia tutte le righe sotto, e vale per le prossime app"
+  ],
+  "needs the administrator password: you get a notice, then update it with one click": [
+   "chiede la password: ti avviso e l'aggiorni con un clic"
+  ],
+  "updates by itself and restarts when the window is closed": [
+   "da solo si aggiorna e si riavvia quando la finestra è chiusa"
+  ],
+  "COPY": [
+   "COPIA"
+  ],
+  "LANGUAGE": [
+   "LINGUA"
+  ],
+  "SAVE": [
+   "SALVA"
+  ],
+  "The simplest settings of your apps: the changes apply when you press SAVE.": [
+   "Le impostazioni più semplici delle tue app: le modifiche valgono quando premi SALVA."
+  ],
+  "No installed app has settings to change here.": [
+   "Nessuna app installata con impostazioni da cambiare qui."
+  ],
+  "Connect your GitHub account": [
+   "Collega il tuo account GitHub"
+  ],
+  "GitHub opens in the browser: sign in (or create a free account) and paste this code (it is already copied).": [
+   "Si apre GitHub nel browser: accedi (o crea un account gratuito) e incolla questo codice (è già copiato)."
+  ],
+  "Asking GitHub for the code…": [
+   "Chiedo il codice a GitHub…"
+  ],
+  "COPY THE CODE AND OPEN GITHUB AGAIN": [
+   "COPIA IL CODICE E RIAPRI GITHUB"
+  ],
+  "Paste the code in the GitHub page and authorize: this window closes by itself.\nIf the browser did not open: github.com/login/device": [
+   "Incolla il codice nella pagina di GitHub e autorizza: questa finestra si chiude da sola.\nSe il browser non si è aperto: github.com/login/device"
+  ],
+  "Cannot start gh: {errorString}": [
+   "Non riesco ad avviare gh: {errorString}"
+  ],
+  "It did not work. {ultime}\nTry from the terminal: gh auth login": [
+   "Non riuscito. {ultime}\nProva dal terminale: gh auth login"
+  ],
+  "the Eraser apps, installed and always up to date": [
+   "le app di Eraser, installate e sempre aggiornate"
+  ],
+  "⏏ DISCONNECT": [
+   "⏏ SCOLLEGA"
+  ],
+  "Disconnects the GitHub account from this computer": [
+   "Scollega l'account GitHub da questo computer"
+  ],
+  "⬆ UPDATE ALL": [
+   "⬆ AGGIORNA TUTTO"
+  ],
+  "+ INVITE A FRIEND": [
+   "+ INVITA UN AMICO"
+  ],
+  "Invite a friend to the {ORG} organization: they will see the apps and can install them": [
+   "Invita un amico nell'organizzazione {ORG}: vedrà e potrà installare le app"
+  ],
+  "↻ RELOAD": [
+   "↻ RICARICA"
+  ],
+  "⚙ SETTINGS": [
+   "⚙ IMPOSTAZIONI"
+  ],
+  "Start with the system, sections to show and automatic updates, app by app": [
+   "Avvio con il sistema, sezioni da mostrare e aggiornamenti automatici, app per app"
+  ],
+  "▸ LOG": [
+   "▸ REGISTRO"
+  ],
+  "UNINSTALL": [
+   "DISINSTALLA"
+  ],
+  "Removes Eraser Launcher from this computer (the installed apps stay)": [
+   "Toglie Eraser Launcher da questo computer (le app installate restano)"
+  ],
+  "Open Eraser Launcher": [
+   "Apri Eraser Launcher"
+  ],
+  "Open an app": [
+   "Apri app"
+  ],
+  "Check for updates": [
+   "Controlla aggiornamenti"
+  ],
+  "Settings…": [
+   "Impostazioni…"
+  ],
+  "Quit completely": [
+   "Chiudi del tutto"
+  ],
+  "all up to date": [
+   "tutto aggiornato"
+  ],
+  "to update:": [
+   "da aggiornare"
+  ],
+  "Settings not saved": [
+   "Impostazioni non salvate"
+  ],
+  "Settings saved": [
+   "Impostazioni salvate"
+  ],
+  "Settings saved: the new language arrives when you open the launcher again": [
+   "Impostazioni salvate: la lingua nuova arriva quando riapri il launcher"
+  ],
+  "Copy of the settings failed {d}: {e}": [
+   "Copia delle impostazioni non riuscita {d}: {e}"
+  ],
+  ": open Eraser Launcher and press UPDATE.": [
+   ": apri Eraser Launcher e premi AGGIORNA."
+  ],
+  "Updates ready": [
+   "Aggiornamenti pronti"
+  ],
+  "Update waiting": [
+   "Aggiornamento in attesa"
+  ],
+  "{nome} is open: I update it when you close it.": [
+   "{nome} è aperta: la aggiorno quando la chiudi."
+  ],
+  "Automatic update…": [
+   "Aggiornamento automatico…"
+  ],
+  "Updated:": [
+   "Aggiornate:"
+  ],
+  "(see the log).": [
+   "(vedi il registro)."
+  ],
+  "Failed:": [
+   "Non riuscite:"
+  ],
+  "{nome}: settings saved": [
+   "{nome}: impostazioni salvate"
+  ],
+  "{nome}: settings not changed: {errore}": [
+   "{nome}: impostazioni non cambiate: {errore}"
+  ],
+  "{nome}: settings not changed, see the log": [
+   "{nome}: impostazioni non cambiate, vedi il registro"
+  ],
+  "{nome}: settings not changed": [
+   "{nome}: impostazioni non cambiate"
+  ],
+  "{nome}: saving the settings…": [
+   "{nome}: salvo le impostazioni…"
+  ],
+  "program not found: try ⋯ → Reinstall": [
+   "programma non trovato: prova con ⋯ → Reinstalla"
+  ],
+  "{nome} does not open": [
+   "{nome} non si apre"
+  ],
+  "Opening {nome}…": [
+   "Apro {nome}…"
+  ],
+  "code {codice}": [
+   "codice {codice}"
+  ],
+  "Open Eraser Launcher and look at the log": [
+   "Apri Eraser Launcher e guarda il registro"
+  ],
+  "{nome} did not open": [
+   "{nome} non si è aperta"
+  ],
+  "▾ LOG": [
+   "▾ REGISTRO"
+  ],
+  "ALREADY WORKING": [
+   "STO GIÀ LAVORANDO"
+  ],
+  "Already working: try again in a while.": [
+   "Sto già lavorando: riprova tra poco."
+  ],
+  "Cannot read from GitHub: check the connection and the sign-in.": [
+   "Non riesco a leggere da GitHub: controlla la rete e l'accesso."
+  ],
+  "The check failed": [
+   "Controllo non riuscito"
+  ],
+  "THE CHECK FAILED": [
+   "CONTROLLO NON RIUSCITO"
+  ],
+  "Updates available": [
+   "Aggiornamenti disponibili"
+  ],
+  "TO UPDATE: {upper}": [
+   "DA AGGIORNARE: {upper}"
+  ],
+  "{brevi} TO UPDATE": [
+   "{brevi} DA AGGIORNARE"
+  ],
+  "ALL UP TO DATE": [
+   "TUTTO AGGIORNATO"
+  ],
+  "Everything is up to date": [
+   "Tutto aggiornato"
+  ],
+  "The apps and the launcher are at the latest version.": [
+   "Le app e il launcher sono all'ultima versione."
+  ],
+  "Asking GitHub…": [
+   "Interrogo GitHub…"
+  ],
+  "SCANNING…": [
+   "SCANSIONE…"
+  ],
+  "Reading the state failed: see the log": [
+   "Lettura dello stato non riuscita: vedi il registro"
+  ],
+  "eraser-apps --dati: code {codice}": [
+   "eraser-apps --dati: codice {codice}"
+  ],
+  "Cards in automatic order": [
+   "Schede in ordine automatico"
+  ],
+  "Order of the cards saved": [
+   "Ordine delle schede salvato"
+  ],
+  "Order not saved: {e}": [
+   "Ordine non salvato: {e}"
+  ],
+  "connected": [
+   "collegato"
+  ],
+  "○ not connected": [
+   "○ non collegato"
+  ],
+  "⬆ UPDATE ALL ({n_agg})": [
+   "⬆ AGGIORNA TUTTO ({n_agg})"
+  ],
+  "No visible app": [
+   "Nessuna app visibile"
+  ],
+  "Ready": [
+   "Pronto"
+  ],
+  "{app} APPS  ·  {inst} INSTALLED  ·  {agg} TO UPDATE": [
+   "{app} APP  ·  {inst} INSTALLATE  ·  {agg} DA AGGIORNARE"
+  ],
+  "GitHub CLI is missing (the «gh» command): install it from the package manager of your distribution (package «github-cli» or «gh»), then press RELOAD.": [
+   "Manca GitHub CLI (il comando «gh»): installalo dal gestore dei pacchetti della tua distro (pacchetto «github-cli» o «gh»), poi premi RICARICA."
+  ],
+  "<b>Welcome!</b> The apps are downloaded with a GitHub account. <b>Do you have one?</b> Press SIGN IN. <b>You don't?</b> Create it (it is free), then come back here and press SIGN IN.": [
+   "<b>Benvenuto!</b> Le app si scaricano con un account GitHub. <b>Ce l'hai già?</b> Premi ACCEDI. <b>Non ce l'hai?</b> Crealo (è gratis), poi torna qui e premi ACCEDI."
+  ],
+  "SIGN IN WITH GITHUB": [
+   "ACCEDI CON GITHUB"
+  ],
+  "CREATE AN ACCOUNT": [
+   "CREA UN ACCOUNT"
+  ],
+  "Request sent as <b style='color:{YEL}'>{utente}</b>: as soon as Eraser invites you, «Accept the invitation» appears here (press RELOAD to check).": [
+   "Richiesta mandata come <b style='color:{YEL}'>{utente}</b>: appena Eraser ti invita, qui compare «Accetta invito» (premi RICARICA per controllare)."
+  ],
+  "You are signed in as <b style='color:{YEL}'>{utente}</b>. To see all the apps ask for access: Eraser gets the request in their launcher.": [
+   "Sei collegato come <b style='color:{YEL}'>{utente}</b>. Per vedere tutte le app chiedi l'accesso: Eraser riceve la richiesta nel suo launcher."
+  ],
+  "ASK FOR ACCESS": [
+   "CHIEDI L'ACCESSO"
+  ],
+  "Sending the request…": [
+   "Mando la richiesta…"
+  ],
+  "COPY MY NAME": [
+   "COPIA IL MIO NOME"
+  ],
+  "Copied: {utente}": [
+   "Copiato: {utente}"
+  ],
+  "<b style='color:{YEL}'>{chi}</b> asks for access to the apps (<a style='color:#00f0ff' href='https://github.com/{chi}'>GitHub profile</a>).": [
+   "<b style='color:{YEL}'>{chi}</b> chiede l'accesso alle app (<a style='color:#00f0ff' href='https://github.com/{chi}'>profilo GitHub</a>)."
+  ],
+  "INVITE": [
+   "INVITA"
+  ],
+  "Inviting…": [
+   "Invito…"
+  ],
+  "REFUSE": [
+   "RIFIUTA"
+  ],
+  "Refuse the request?": [
+   "Rifiutare la richiesta?"
+  ],
+  "{c} will not get the invitation.": [
+   "{c} non riceverà l'invito."
+  ],
+  "Closing the request…": [
+   "Chiudo la richiesta…"
+  ],
+  "ACCEPT THE INVITATION": [
+   "ACCETTA INVITO"
+  ],
+  "You have an invitation waiting in the {ORG} organization: accept it to see all the apps.": [
+   "Hai un invito in attesa nell'organizzazione {ORG}: accettalo per vedere tutte le app."
+  ],
+  "Accepting the invitation…": [
+   "Accetto l'invito…"
+  ],
+  "Eraser Launcher {ultima} is available (you have {x}).": [
+   "Eraser Launcher {ultima} è disponibile (hai la {x})."
+  ],
+  "UPDATE THE LAUNCHER": [
+   "AGGIORNA IL LAUNCHER"
+  ],
+  "Remove {nome}?": [
+   "Rimuovere {nome}?"
+  ],
+  "This removes {nome} (program, command and menu entry). Your data and the settings stay; the downloaded code stays in its folder.": [
+   "Tolgo {nome} (programma, comando e voce del menu). I tuoi dati e le impostazioni restano; il codice scaricato resta nella sua cartella."
+  ],
+  "Removing…": [
+   "Rimozione…"
+  ],
+  "Removing {nome}": [
+   "Togliere {nome}"
+  ],
+  "{nome} touches parts of the system (panel or boot) and cannot be removed from here: follow the instructions in its README on GitHub.": [
+   "{nome} tocca parti del sistema (pannello o avvio) e non si toglie da qui: segui le istruzioni nel suo README su GitHub."
+  ],
+  "Reinstall {nome}?": [
+   "Reinstallare {nome}?"
+  ],
+  "The latest version is downloaded again and reinstalled.": [
+   "Scarico di nuovo l'ultima versione e la reinstallo."
+  ],
+  "REINSTALL": [
+   "REINSTALLA"
+  ],
+  "Installing…": [
+   "Installazione…"
+  ],
+  "Reinstalling…": [
+   "Reinstallazione…"
+  ],
+  "Updating…": [
+   "Aggiornamento…"
+  ],
+  "To be updated:": [
+   "Aggiorno:"
+  ],
+  "Update everything?": [
+   "Aggiornare tutto?"
+  ],
+  "UPDATE": [
+   "AGGIORNA"
+  ],
+  "Queued…": [
+   "In coda…"
+  ],
+  "Updating Eraser Launcher…": [
+   "Aggiorno Eraser Launcher…"
+  ],
+  "Launcher not updated: see the log": [
+   "Launcher non aggiornato: vedi il registro"
+  ],
+  "▶ downloading {url}": [
+   "▶ scarico {url}"
+  ],
+  "Downloading the new version of the launcher…": [
+   "Scarico la nuova versione del launcher…"
+  ],
+  "launcher updated: restarting": [
+   "launcher aggiornato: riavvio"
+  ],
+  "download failed": [
+   "scaricamento non riuscito"
+  ],
+  "The update of the launcher failed: see the log": [
+   "Aggiornamento del launcher non riuscito: vedi il registro"
+  ],
+  "Invite a friend": [
+   "Invita un amico"
+  ],
+  "Type the GitHub user name of your friend: they get the invitation to the {ORG} organization (GitHub email and a banner in their Eraser Launcher).": [
+   "Scrivi il nome utente GitHub del tuo amico: riceve l'invito nell'organizzazione {ORG} (email di GitHub e banner nel suo Eraser Launcher)."
+  ],
+  "GitHub user name": [
+   "nome utente GitHub"
+  ],
+  "Inviting {strip}…": [
+   "Invito {strip}…"
+  ],
+  "GitHub account connected.": [
+   "Account GitHub collegato."
+  ],
+  "Sign out?": [
+   "Uscire dall'account?"
+  ],
+  "This disconnects {x} from GitHub on this computer. The sign-in is the one of GitHub CLI (gh), not of the browser: the terminal and the updates inside the apps are disconnected too. The installed apps stay.": [
+   "Scollega {x} da GitHub su questo computer. L'accesso è quello di GitHub CLI (gh), non del browser: si scollegano anche il terminale e gli aggiornamenti dentro le app. Le app installate restano."
+  ],
+  "SIGN OUT": [
+   "ESCI"
+  ],
+  "the account": [
+   "l'account"
+  ],
+  "GitHub account disconnected.": [
+   "Account GitHub scollegato."
+  ],
+  "gh auth logout failed: {errorString}": [
+   "gh auth logout non riuscito: {errorString}"
+  ],
+  "Already working: try again in a while": [
+   "Sto già lavorando: riprova tra poco"
+  ],
+  "done, next…": [
+   "fatto, avanti…"
+  ],
+  "done": [
+   "fatto"
+  ],
+  "ended with errors (code {codice})": [
+   "finito con errori (codice {codice})"
+  ],
+  "Done": [
+   "Fatto"
+  ],
+  "It did not work: see the log": [
+   "Non riuscito: vedi il registro"
+  ],
+  "Something went wrong: see the log": [
+   "Qualcosa non è andato: vedi il registro"
+  ],
+  ": the menu entry and the AppImage copies are removed, the folder stays (the *-update commands and the restore use it).": [
+   ": tolgo la voce del menu e le copie AppImage, la cartella resta (la usano i comandi *-update e il restore)."
+  ],
+  "This is a development copy (git) in": [
+   "Questa è una copia di sviluppo (git) in"
+  ],
+  "This removes Eraser Launcher from this computer: program, menu entry and *-update commands. The installed apps and their data stay, and so does the sign-in to GitHub.": [
+   "Tolgo Eraser Launcher da questo computer: programma, voce del menu e comandi *-update. Le app installate e i loro dati restano, e anche l'accesso a GitHub."
+  ],
+  "Uninstall Eraser Launcher?": [
+   "Disinstallare Eraser Launcher?"
+  ],
+  "The uninstallation failed": [
+   "Disinstallazione non riuscita"
+  ],
+  "Eraser Launcher uninstalled": [
+   "Eraser Launcher disinstallato"
+  ],
+  "Nothing to remove.": [
+   "Niente da togliere."
+  ],
+  "Close?": [
+   "Chiudere?"
+  ],
+  "Eraser Launcher is still working: if you close it, the operation stops.": [
+   "Eraser Launcher sta ancora lavorando: se chiudi, l'operazione si interrompe."
+  ],
+  "Eraser Launcher stays active": [
+   "Eraser Launcher resta attivo"
+  ],
+  "It is here next to the clock and checks for updates. To close it: right click on the icon → Quit completely.": [
+   "È qui accanto all'orologio e controlla gli aggiornamenti. Per chiuderlo: clic destro sull'icona → Chiudi del tutto."
+  ],
+  "Installs and updates the Eraser apps": [
+   "Installa e aggiorna le app di Eraser"
+  ],
+  "eraser;app;install;update;": [
+   "eraser;app;installa;aggiorna;"
+  ],
+  "uninstaller not found: use Settings → Apps → Eraser Launcher": [
+   "disinstallatore non trovato: usa Impostazioni → App → Eraser Launcher"
+  ],
+  "The Windows uninstaller opens.": [
+   "Si apre il disinstallatore di Windows."
+  ],
+  "command {name}": [
+   "comando {name}"
+  ],
+  "KWin rule of the panel": [
+   "regola di KWin del pannello"
+  ],
+  "menu entry ({name})": [
+   "voce del menu ({name})"
+  ],
+  "start with the system": [
+   "avvio con il sistema"
+  ],
+  "folder {c}": [
+   "cartella {c}"
+  ],
+  "nothing to remove": [
+   "niente da togliere"
+  ],
+  "works on: {x}": [
+   "funziona su: {x}"
+  ],
+  "new version not checked: GitHub does not answer or you have no access": [
+   "versione nuova non controllata: GitHub non risponde o manca l'accesso"
+  ],
+  "no access: ask for an invitation to the organization {x}": [
+   "nessun accesso: chiedi l'invito nell'organizzazione {x}"
+  ],
+  "private repository: connect your account first": [
+   "repository privato: prima collega il tuo account"
+  ],
+  "version {x}": [
+   "versione {x}"
+  ],
+  "moves to version {x} of the organization": [
+   "passa alla versione {x} dell'organizzazione"
+  ],
+  "Bluetooth keys shared by all the systems of the PC: Linux and Windows, or several Linux": [
+   "Chiavi Bluetooth condivise tra tutti i sistemi del PC: Linux e Windows, o più Linux"
+  ],
+  "Files on demand on every rclone cloud, OneDrive style": [
+   "File on demand su ogni cloud rclone, stile OneDrive"
+  ],
+  "Plasma 6 widget: the tray icons in the order you want": [
+   "Widget Plasma 6: icone del vassoio nell'ordine che vuoi"
+  ],
+  "Plasma 6 widget: animated folders of programs in the panel, also locked with a YubiKey": [
+   "Widget Plasma 6: cartelle animate di programmi nella barra, anche con blocco YubiKey"
+  ],
+  "Plasma 6 widget: a traffic light for backups, scheduled jobs, clouds, disks and updates": [
+   "Widget Plasma 6: un semaforo per backup, lavori programmati, cloud, dischi e aggiornamenti"
+  ],
+  "Plasma 6 widget: a progress ring for video and image queues, copies and uploads": [
+   "Widget Plasma 6: anello di avanzamento per code di video e immagini, copie e caricamenti"
+  ],
+  "Plasma 6 widget: the things to try or to do, from a Markdown file, with one click for the outcome": [
+   "Widget Plasma 6: le cose da provare o da fare, da un file Markdown, con un clic per l'esito"
+  ],
+  "Duplicates and tidying of the cloud folders with AI": [
+   "Doppioni e riordino delle cartelle cloud con l'IA"
+  ],
+  "Audio guides in many languages with Qwen3-TTS (needs NVIDIA)": [
+   "Audioguide multilingua con Qwen3-TTS (serve NVIDIA)"
+  ],
+  "Animated GRUB/Plymouth boot screen for CachyOS (then: the command cyberboot)": [
+   "Animazione di avvio GRUB/Plymouth per CachyOS (poi: comando cyberboot)"
+  ],
+  "Transcribes folders of audio with VoiceStudio, summary and search with AI": [
+   "Trascrive cartelle di audio con VoiceStudio, riassunto e ricerca con l'IA"
+  ],
+  "Opens suspicious links in an isolated browser and says whether to trust them (scams, phishing, viruses)": [
+   "Apre i link sospetti in un browser isolato e dice se fidarsi (truffe, phishing, virus)"
+  ],
+  "From a still image to a video in a perfect loop (animated wallpapers, stock clips)": [
+   "Da un'immagine fissa a un video in loop perfetto (sfondi animati, clip stock)"
+  ],
+  "A queue of prompts and images made with Invoke, to animate with Soul Spark (they are installed together)": [
+   "Prompt in coda e immagini generate con Invoke, da animare con Soul Spark (si installa insieme)"
+  ],
+  "KDE WIDGETS": [
+   "APPLET KDE"
+  ]
+ }
+}

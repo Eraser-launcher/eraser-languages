@@ -1,0 +1,1272 @@
+{
+ "language": "zh_CN",
+ "revision": 4,
+ "texts": {
+  "no settings to save": [
+   "没有要保存的设置"
+  ],
+  "cannot read {name}: {e}": [
+   "无法读取 {name}：{e}"
+  ],
+  "{name} is not a copy of the settings of Eraser Launcher": [
+   "{name} 不是 Eraser Launcher 设置的备份"
+  ],
+  "the copy comes from a newer version: update Eraser Launcher": [
+   "备份来自更新的版本：请更新 Eraser Launcher"
+  ],
+  "the copy is damaged ({p}: {e})": [
+   "备份已损坏（{p}：{e}）"
+  ],
+  "rclone is missing: connect a cloud with Cloud-sync": [
+   "缺少 rclone：请通过 Cloud-sync 连接云端"
+  ],
+  "the cloud does not answer": [
+   "云端无响应"
+  ],
+  "rclone failed": [
+   "rclone 运行失败"
+  ],
+  "Copy of the settings of the Eraser apps": [
+   "Eraser 应用的设置备份"
+  ],
+  "writes the copy to a file": [
+   "将备份写入文件"
+  ],
+  "ids of the apps to leave out, separated by commas": [
+   "要排除的应用 ID，以逗号分隔"
+  ],
+  "puts back the settings of the copy": [
+   "还原备份中的设置"
+  ],
+  "only says what would change": [
+   "仅显示将要发生的更改"
+  ],
+  "I would restore": [
+   "我将还原"
+  ],
+  "open, to be closed first": [
+   "已打开，需先关闭"
+  ],
+  "restoring": [
+   "正在还原"
+  ],
+  "{x}: {id} ({file} files)": [
+   "{x}：{id}（{file} 个文件）"
+  ],
+  "how it was before: {prima}": [
+   "更改前：{prima}"
+  ],
+  "error: {e}": [
+   "错误：{e}"
+  ],
+  "Close": [
+   "关闭"
+  ],
+  "Maximize / restore": [
+   "最大化 / 还原"
+  ],
+  "Minimize": [
+   "最小化"
+  ],
+  "Linux only, for now": [
+   "暂仅支持 Linux"
+  ],
+  "Windows version coming": [
+   "Windows 版本即将推出"
+  ],
+  "{id}: there is no version for Windows": [
+   "{id}：暂无 Windows 版本"
+  ],
+  "cannot read the releases of {ORG}: access is needed (an account invited to the organization)": [
+   "无法读取 {ORG} 的发布版本：需要访问权限（账号需受邀加入组织）"
+  ],
+  "the release {tag} does not have the installer for Windows yet": [
+   "发布版本 {tag} 尚无 Windows 安装程序"
+  ],
+  "downloading {setup} ({tag})…": [
+   "正在下载 {setup}（{tag}）…"
+  ],
+  "download failed: {x}": [
+   "下载失败：{x}"
+  ],
+  "the fingerprint of the installer is not the one in SHA256SUMS: it is not started": [
+   "安装程序指纹与 SHA256SUMS 不符：已终止运行"
+  ],
+  "SHA-256 fingerprint checked": [
+   "SHA-256 指纹已验证"
+  ],
+  "installing (for your user, without administrator rights)…": [
+   "正在安装（针对当前用户，无需管理员权限）…"
+  ],
+  "the installer ended with code {returncode}": [
+   "安装程序异常退出，代码：{returncode}"
+  ],
+  "{x} {x2} installed": [
+   "已安装 {x} {x2}"
+  ],
+  "{id}: only the Windows apps can be removed from here": [
+   "{id}：此处仅能移除 Windows 应用"
+  ],
+  "{x} is not installed.": [
+   "{x} 未安装。"
+  ],
+  "uninstaller not found: remove the app from Settings → Apps": [
+   "未找到卸载程序：请在“设置”→“应用”中卸载"
+  ],
+  "the uninstaller ended with code {returncode}": [
+   "卸载程序异常退出，代码：{returncode}"
+  ],
+  "{x} removed (your files and videos stay)": [
+   "已移除 {x}（您的文件和视频将保留）"
+  ],
+  "invitation accepted: you are now in the {ORG} organization": [
+   "已接受邀请：您现在是 {ORG} 组织的成员"
+  ],
+  "it did not work from here: accept it at https://github.com/orgs/{ORG}/invitation ({x})": [
+   "此处操作失败：请访问 https://github.com/orgs/{ORG}/invitation 接受邀请（{x}）"
+  ],
+  "GitHub user not found: {utente}": [
+   "未找到 GitHub 用户：{utente}"
+  ],
+  "invitation to {utente} failed (already a member, or already invited?) {x}": [
+   "向 {utente} 发送邀请失败（已经是成员，或者已经受邀？）{x}"
+  ],
+  "invitation sent to {utente}: they find it in the GitHub email or in their Eraser Launcher": [
+   "已向 {utente} 发送邀请：可在 GitHub 邮件或其 Eraser Launcher 中查看"
+  ],
+  "Connect your GitHub account first.": [
+   "请先连接您的 GitHub 账号。"
+  ],
+  "You are already in the {ORG} organization.": [
+   "您已经是 {ORG} 组织的成员。"
+  ],
+  "You already have an invitation waiting: accept it.": [
+   "您有一个待处理的邀请：请接受。"
+  ],
+  "Your request has already been sent: wait for the invitation.": [
+   "您的请求已发送：请等待邀请。"
+  ],
+  "Request failed: {x}": [
+   "请求失败：{x}"
+  ],
+  "Request sent: when Eraser invites you, «Accept the invitation» appears in the launcher.": [
+   "请求已发送：当 Eraser 邀请您时，启动器中将显示“接受邀请”。"
+  ],
+  "use: --rispondi NUMBER invita|rifiuta": [
+   "用法：--rispondi NUMBER invita|rifiuta"
+  ],
+  "Only an administrator of {ORG} can answer.": [
+   "{ORG} 的管理员才可以回答。"
+  ],
+  "Request {num} not found (already closed?).": [
+   "未找到请求 {num}（可能已关闭？）。"
+  ],
+  "Request of {chi} closed.": [
+   "已关闭 {chi} 的请求。"
+  ],
+  "the downloaded file is not a Windows program": [
+   "下载的文件不是 Windows 程序"
+  ],
+  "download failed: {e}": [
+   "下载失败：{e}"
+  ],
+  "installer started: the launcher opens again, updated": [
+   "安装程序已启动：启动器将重新打开并更新"
+  ],
+  "Only an administrator of {ORG} can invite.": [
+   "{ORG} 的管理员才可以邀请。"
+  ],
+  "unknown command: {cmd}": [
+   "未知命令：{cmd}"
+  ],
+  "Checks for updates of the Eraser apps": [
+   "检查 Eraser 应用的更新"
+  ],
+  "program not found": [
+   "未找到程序"
+  ],
+  "the app does not answer": [
+   "应用无响应"
+  ],
+  "the app gave an answer I do not understand": [
+   "应用返回了无法理解的响应"
+  ],
+  "no published version": [
+   "没有已发布的版本"
+  ],
+  "GitHub does not answer": [
+   "GitHub 无响应"
+  ],
+  "GitHub gave an answer I do not understand": [
+   "GitHub 返回了无法理解的响应"
+  ],
+  "Get new and corrected translations from GitHub": [
+   "从 GitHub 获取最新及更正的翻译"
+  ],
+  "Look for them now": [
+   "立即检查"
+  ],
+  "Add a language": [
+   "添加语言"
+  ],
+  "New language:": [
+   "新语言："
+  ],
+  "Translated by:": [
+   "翻译者："
+  ],
+  "Forget the key": [
+   "清除密钥"
+  ],
+  "Get one": [
+   "获取密钥"
+  ],
+  "Your key:": [
+   "您的密钥："
+  ],
+  "Translate and add": [
+   "翻译并添加"
+  ],
+  "The texts of the app go to the service you choose, with your key: any cost is yours. The language stays on this computer.": [
+   "应用文本将发送至您选择的服务并使用您的密钥：相关费用由您承担。语言将保留在此计算机上。"
+  ],
+  "Change the key…": [
+   "更改密钥…"
+  ],
+  "Enter the key…": [
+   "输入密钥…"
+  ],
+  "%1 (texts in English: %2)": [
+   "%1（英文文本：%2）"
+  ],
+  "Complete": [
+   "补全"
+  ],
+  "Save to a file…": [
+   "保存到文件…"
+  ],
+  "Remove": [
+   "移除"
+  ],
+  "The key is not valid.": [
+   "密钥无效。"
+  ],
+  "The service is overloaded: try again in a while.": [
+   "服务负载过高：请稍后重试。"
+  ],
+  "The credit is over.": [
+   "额度已用完。"
+  ],
+  "The key is missing.": [
+   "缺少密钥。"
+  ],
+  "The limit of this key is reached: try again later.": [
+   "此密钥已达到使用限制：请稍后重试。"
+  ],
+  "It did not work: try again, or with another service.": [
+   "操作失败：请重试，或更换其他服务。"
+  ],
+  "No answer: check the connection.": [
+   "无响应：请检查网络连接。"
+  ],
+  "Working…": [
+   "处理中…"
+  ],
+  "Updated: %1": [
+   "已更新：%1"
+  ],
+  "The translations are up to date.": [
+   "翻译已是最新。"
+  ],
+  "%1 added. Texts still in English: %2.": [
+   "已添加 %1。仍为英文的文本：%2。"
+  ],
+  "%1 is ready: choose it above.": [
+   "%1 已就绪：请在上方选择。"
+  ],
+  "API key of %1:": [
+   "%1 的 API 密钥："
+  ],
+  "Key saved in the keyring.": [
+   "密钥已保存在密钥环中。"
+  ],
+  "There is no keyring: the key is in a file only you can read.": [
+   "未找到密钥环：密钥已保存在仅您可读的文件中。"
+  ],
+  "Where should the language be saved?": [
+   "语言文件应保存到哪里？"
+  ],
+  "Language": [
+   "语言"
+  ],
+  "Language saved.": [
+   "语言已保存。"
+  ],
+  "UP TO DATE": [
+   "已是最新"
+  ],
+  "INSTALLED": [
+   "已安装"
+  ],
+  "UPDATE READY": [
+   "可更新"
+  ],
+  "AVAILABLE": [
+   "可用"
+  ],
+  "NO ACCESS": [
+   "无权限"
+  ],
+  "SIGN IN NEEDED": [
+   "需要登录"
+  ],
+  "NOT SUPPORTED": [
+   "不支持"
+  ],
+  "ALL": [
+   "全部"
+  ],
+  "APPS": [
+   "应用"
+  ],
+  "No app to show.": [
+   "没有可显示的应用。"
+  ],
+  "Nothing here yet.": [
+   "这里空空如也。"
+  ],
+  "INSTALLED APPS": [
+   "已安装的应用"
+  ],
+  "No app installed.": [
+   "未安装应用。"
+  ],
+  "No updates: everything is at the latest version.": [
+   "无更新：所有内容均为最新版本。"
+  ],
+  "UPDATES": [
+   "更新"
+  ],
+  "TO INSTALL": [
+   "待安装"
+  ],
+  "You have already installed everything you can.": [
+   "您已安装了所有可用的应用。"
+  ],
+  "Update {nome} to {x} to change its settings from here": [
+   "将 {nome} 更新至 {x} 以在此处更改其设置"
+  ],
+  "Drag the card to move it where you want": [
+   "拖动卡片将其移动到您想要的位置"
+  ],
+  "public": [
+   "公开"
+  ],
+  "LATEST": [
+   "最新"
+  ],
+  "WHAT'S NEW": [
+   "更新说明"
+  ],
+  "What changes in the latest versions": [
+   "最新版本的更改内容"
+  ],
+  "REMOVE": [
+   "移除"
+  ],
+  "More": [
+   "更多"
+  ],
+  "An invitation to the {ORG} organization is needed": [
+   "需要加入 {ORG} 组织"
+  ],
+  "Connect your GitHub account first": [
+   "请先连接您的 GitHub 账户"
+  ],
+  "New version ready to install": [
+   "新版本已准备好安装"
+  ],
+  "Not installed yet": [
+   "尚未安装"
+  ],
+  "Checking for updates is off": [
+   "检查更新已关闭"
+  ],
+  "All good": [
+   "一切正常"
+  ],
+  "Installed": [
+   "已安装"
+  ],
+  "⬆ UPDATE": [
+   "⬆ 更新"
+  ],
+  "⬇ INSTALL": [
+   "⬇ 安装"
+  ],
+  "▶ OPEN": [
+   "▶ 打开"
+  ],
+  "✓ INSTALLED": [
+   "✓ 已安装"
+  ],
+  "✓ UP TO DATE": [
+   "✓ 已是最新"
+  ],
+  "NOT AVAILABLE": [
+   "不可用"
+  ],
+  "Opens {x}": [
+   "打开 {x}"
+  ],
+  "▶  Open": [
+   "▶  打开"
+  ],
+  "↻  Reinstall": [
+   "↻  重新安装"
+  ],
+  "✕  Remove": [
+   "✕  移除"
+  ],
+  "ⓘ  How to remove it": [
+   "ⓘ  如何移除"
+  ],
+  "✦  What's new": [
+   "✦  更新说明"
+  ],
+  "⌂  Page on GitHub": [
+   "⌂  GitHub 页面"
+  ],
+  "↕  Put the cards back in automatic order": [
+   "↕  将卡片恢复自动排序"
+  ],
+  "⚙  App settings": [
+   "⚙  应用设置"
+  ],
+  "Reading…": [
+   "正在读取…"
+  ],
+  "Open all the settings…": [
+   "打开所有设置…"
+  ],
+  "Cannot read them: {errore}": [
+   "无法读取：{errore}"
+  ],
+  "CANCEL": [
+   "取消"
+  ],
+  "YES": [
+   "是"
+  ],
+  "OPEN": [
+   "打开"
+  ],
+  "Launcher settings": [
+   "启动器设置"
+  ],
+  "No app to open": [
+   "没有可打开的应用"
+  ],
+  "CHECK FOR UPDATES": [
+   "检查更新"
+  ],
+  "LAUNCHER": [
+   "启动器"
+  ],
+  "Open the Eraser Launcher window": [
+   "打开 Eraser Launcher 窗口"
+  ],
+  "CHECKING…": [
+   "正在检查…"
+  ],
+  "Asking GitHub for the latest versions": [
+   "正在向 GitHub 查询最新版本"
+  ],
+  "Looks for new versions of the apps and of the launcher": [
+   "检查应用和启动器的新版本"
+  ],
+  "What's new in {nome}": [
+   "{nome} 的新功能"
+  ],
+  "Reading from GitHub…": [
+   "正在读取 GitHub…"
+  ],
+  "ALL ON GITHUB": [
+   "全部托管于 GITHUB"
+  ],
+  "CLOSE": [
+   "关闭"
+  ],
+  "installed": [
+   "已安装"
+  ],
+  "to install": [
+   "待安装"
+  ],
+  "No notes for this version.": [
+   "此版本暂无说明。"
+  ],
+  "Administrator password": [
+   "管理员密码"
+  ],
+  "Eraser Launcher has to install or remove system packages.\n": [
+   "Eraser Launcher 需要安装或移除系统软件包。\n"
+  ],
+  "Type your password (the one for sudo).": [
+   "请输入你的密码（即 sudo 密码）。"
+  ],
+  "password": [
+   "密码"
+  ],
+  "CONFIRM": [
+   "确认"
+  ],
+  "Check and tell me": [
+   "检查并提醒我"
+  ],
+  "Never check": [
+   "从不检查"
+  ],
+  "Update by itself": [
+   "自动更新"
+  ],
+  "every 10 minutes": [
+   "每 10 分钟"
+  ],
+  "every 30 minutes": [
+   "每 30 分钟"
+  ],
+  "every hour": [
+   "每小时"
+  ],
+  "custom…": [
+   "自定义…"
+  ],
+  "minutes": [
+   "分钟"
+  ],
+  "ALL THE SETTINGS…": [
+   "所有设置…"
+  ],
+  "Opens {nome} on its settings": [
+   "打开 {nome} 的设置"
+  ],
+  "Double click to enter a folder.": [
+   "双击进入文件夹。"
+  ],
+  "Folder in {nome}": [
+   "{nome} 中的文件夹"
+  ],
+  "USE THIS FOLDER": [
+   "使用此文件夹"
+  ],
+  "⬑  back": [
+   "⬑  返回"
+  ],
+  "Cannot read it: {errore}": [
+   "无法读取：{errore}"
+  ],
+  "Choose the copy. The passwords and the sign-ins already there stay as they are, and the current settings are put aside.": [
+   "选择备份。现有的密码和登录状态将保持不变，当前设置将被暂存。"
+  ],
+  "Restore the settings": [
+   "恢复设置"
+  ],
+  "Choose a copy": [
+   "选择备份"
+  ],
+  "FROM A FILE…": [
+   "从文件…"
+  ],
+  "RESTORE": [
+   "恢复"
+  ],
+  "Reading {d}…": [
+   "正在读取 {d}…"
+  ],
+  "no copy": [
+   "无备份"
+  ],
+  "Choose the copy": [
+   "选择备份"
+  ],
+  "Copy of the settings (*.json)": [
+   "应用设置备份 (*.json)"
+  ],
+  "Looking at what would change…": [
+   "正在分析将要发生的更改…"
+  ],
+  "Everything is already the same as in this copy: there is nothing to restore.": [
+   "所有设置已与此备份一致：无需恢复。"
+  ],
+  "The settings of these apps change: <b>": [
+   "以下应用的设置将会更改：<b>"
+  ],
+  "<br><span style='color:{YEL}'>First close completely (also next to the clock): {chiuse}. Then choose the copy again; otherwise those stay as they are.</span>": [
+   "<br><span style='color:{YEL}'>请先完全关闭（包括托盘图标）：{chiuse}。然后重新选择备份，否则这些应用将保持原样。</span>"
+  ],
+  "Settings not restored": [
+   "设置未恢复"
+  ],
+  "Nothing to restore": [
+   "无可恢复项"
+  ],
+  "Settings restored": [
+   "设置已恢复"
+  ],
+  "Done for:": [
+   "已完成："
+  ],
+  "Left as they were, because open:": [
+   "保持原样（因其正在运行）："
+  ],
+  "How it was before: {prima}": [
+   "修改前：{prima}"
+  ],
+  "The settings of all the apps in one file, to find them again after a reinstallation or on another PC. Passwords, keys and sign-ins stay out: you will have to enter those again.": [
+   "将所有应用的设置保存在一个文件中，以便在重新安装或换电脑时找回。密码、密钥和登录信息不会被保存，需要重新输入。"
+  ],
+  "In one of my clouds": [
+   "保存在我的云盘中"
+  ],
+  "On this PC": [
+   "在这台电脑上"
+  ],
+  "Copy of the app settings": [
+   "应用设置备份"
+  ],
+  "Folder on this PC": [
+   "此电脑上的文件夹"
+  ],
+  "BROWSE…": [
+   "浏览…"
+  ],
+  "Cloud": [
+   "云盘"
+  ],
+  "Folder in the cloud": [
+   "云端文件夹"
+  ],
+  "One copy a day by itself, if something has changed (the latest {TENUTE} are kept)": [
+   "每天自动备份一次（如有更改，将保留最近 {TENUTE} 个备份）"
+  ],
+  "SAVE A COPY NOW": [
+   "立即备份"
+  ],
+  "RESTORE…": [
+   "还原…"
+  ],
+  "No cloud connected: add one with Cloud-sync": [
+   "未连接云盘：使用 Cloud-sync 添加一个"
+  ],
+  "Where to save the copies": [
+   "副本保存位置"
+  ],
+  "Saving the copy…": [
+   "正在保存副本…"
+  ],
+  "✓ {d}: latest copy {x}": [
+   "✓ {d}：最新副本 {x}"
+  ],
+  "Language of the launcher": [
+   "启动器语言"
+  ],
+  "The launcher restarts by itself when you change it. The log of the operations is only in Italian for now.": [
+   "更改后启动器将自动重启。操作日志目前仅提供意大利语。"
+  ],
+  "Language of the system": [
+   "系统语言"
+  ],
+  "Settings": [
+   "设置"
+  ],
+  "Start with the system (hidden next to the clock)": [
+   "随系统启动（隐藏在时钟旁）"
+  ],
+  "When I close the window it stays active next to the clock and checks for updates": [
+   "关闭窗口时保持在时钟旁活动并检查更新"
+  ],
+  "This desktop has no area for the icons next to the clock: when closed, the launcher stops": [
+   "此桌面没有时钟旁的图标区域：关闭后，启动器将停止运行"
+  ],
+  "opens and closes the window": [
+   "打开和关闭窗口"
+  ],
+  "opens a panel with the apps, the settings and the launcher": [
+   "打开包含应用、设置和启动器的面板"
+  ],
+  "A click on the icon next to the clock": [
+   "点击时钟旁的图标"
+  ],
+  "a double click always opens the window": [
+   "双击始终打开窗口"
+  ],
+  "SECTIONS": [
+   "分节"
+  ],
+  "When it opens, show": [
+   "打开时显示"
+  ],
+  "ALL THE APPS": [
+   "所有应用"
+  ],
+  "changes all the lines below, and applies to the next apps": [
+   "更改下方所有行，并应用于接下来的应用"
+  ],
+  "needs the administrator password: you get a notice, then update it with one click": [
+   "需要管理员密码：您将收到通知，然后一键更新"
+  ],
+  "updates by itself and restarts when the window is closed": [
+   "自动更新并在关闭窗口时重启"
+  ],
+  "COPY": [
+   "备份"
+  ],
+  "LANGUAGE": [
+   "语言"
+  ],
+  "SAVE": [
+   "保存"
+  ],
+  "The simplest settings of your apps: the changes apply when you press SAVE.": [
+   "应用的最简单设置：更改会在你按下“保存”时生效。"
+  ],
+  "No installed app has settings to change here.": [
+   "没有已安装的应用在此处提供可更改的设置。"
+  ],
+  "Connect your GitHub account": [
+   "连接你的 GitHub 账户"
+  ],
+  "GitHub opens in the browser: sign in (or create a free account) and paste this code (it is already copied).": [
+   "GitHub 将在浏览器中打开：登录（或创建一个免费账户）并粘贴此代码（已自动复制）。"
+  ],
+  "Asking GitHub for the code…": [
+   "正在向 GitHub 请求代码…"
+  ],
+  "COPY THE CODE AND OPEN GITHUB AGAIN": [
+   "复制代码并重新打开 GITHUB"
+  ],
+  "Paste the code in the GitHub page and authorize: this window closes by itself.\nIf the browser did not open: github.com/login/device": [
+   "将代码粘贴到 GitHub 页面并授权：此窗口将自动关闭。\n如果浏览器未打开：github.com/login/device"
+  ],
+  "Cannot start gh: {errorString}": [
+   "无法启动 gh：{errorString}"
+  ],
+  "It did not work. {ultime}\nTry from the terminal: gh auth login": [
+   "出错了。{ultime}\n请尝试从终端运行：gh auth login"
+  ],
+  "the Eraser apps, installed and always up to date": [
+   "Eraser 应用，已安装且保持最新"
+  ],
+  "⏏ DISCONNECT": [
+   "⏏ 断开连接"
+  ],
+  "Disconnects the GitHub account from this computer": [
+   "从这台电脑断开 GitHub 账户"
+  ],
+  "⬆ UPDATE ALL": [
+   "⬆ 全部更新"
+  ],
+  "+ INVITE A FRIEND": [
+   "+ 邀请好友"
+  ],
+  "Invite a friend to the {ORG} organization: they will see the apps and can install them": [
+   "邀请好友加入 {ORG} 组织：他们将看到应用并可以进行安装"
+  ],
+  "↻ RELOAD": [
+   "↻ 重新加载"
+  ],
+  "⚙ SETTINGS": [
+   "⚙ 设置"
+  ],
+  "Start with the system, sections to show and automatic updates, app by app": [
+   "随系统启动、显示分节以及逐个应用的自动更新"
+  ],
+  "▸ LOG": [
+   "▸ 日志"
+  ],
+  "UNINSTALL": [
+   "卸载"
+  ],
+  "Removes Eraser Launcher from this computer (the installed apps stay)": [
+   "从这台电脑移除 Eraser Launcher（已安装的应用保留）"
+  ],
+  "Open Eraser Launcher": [
+   "打开 Eraser Launcher"
+  ],
+  "Open an app": [
+   "打开应用"
+  ],
+  "Check for updates": [
+   "检查更新"
+  ],
+  "Settings…": [
+   "设置…"
+  ],
+  "Quit completely": [
+   "完全退出"
+  ],
+  "all up to date": [
+   "已全部是最新版本"
+  ],
+  "to update:": [
+   "待更新："
+  ],
+  "Settings not saved": [
+   "设置未保存"
+  ],
+  "Settings saved": [
+   "设置已保存"
+  ],
+  "Settings saved: the new language arrives when you open the launcher again": [
+   "设置已保存：重新打开启动器后新语言将生效"
+  ],
+  "Copy of the settings failed {d}: {e}": [
+   "设置备份失败 {d}：{e}"
+  ],
+  ": open Eraser Launcher and press UPDATE.": [
+   "：打开 Eraser Launcher 并点击“更新”。"
+  ],
+  "Updates ready": [
+   "有可用更新"
+  ],
+  "Update waiting": [
+   "等待更新"
+  ],
+  "{nome} is open: I update it when you close it.": [
+   "{nome} 正在运行：我将在你关闭它时进行更新。"
+  ],
+  "Automatic update…": [
+   "正在自动更新…"
+  ],
+  "Updated:": [
+   "已更新："
+  ],
+  "(see the log).": [
+   "（请查看日志）。"
+  ],
+  "Failed:": [
+   "失败："
+  ],
+  "{nome}: settings saved": [
+   "{nome}：设置已保存"
+  ],
+  "{nome}: settings not changed: {errore}": [
+   "{nome}：设置未更改：{errore}"
+  ],
+  "{nome}: settings not changed, see the log": [
+   "{nome}：设置未更改，请查看日志"
+  ],
+  "{nome}: settings not changed": [
+   "{nome}：设置未更改"
+  ],
+  "{nome}: saving the settings…": [
+   "{nome}：正在保存设置…"
+  ],
+  "program not found: try ⋯ → Reinstall": [
+   "未找到程序：请尝试 ⋯ → 重新安装"
+  ],
+  "{nome} does not open": [
+   "{nome} 无法打开"
+  ],
+  "Opening {nome}…": [
+   "正在打开 {nome}…"
+  ],
+  "code {codice}": [
+   "代码 {codice}"
+  ],
+  "Open Eraser Launcher and look at the log": [
+   "打开 Eraser Launcher 并查看日志"
+  ],
+  "{nome} did not open": [
+   "{nome} 未能打开"
+  ],
+  "▾ LOG": [
+   "▾ 日志"
+  ],
+  "ALREADY WORKING": [
+   "正在运行"
+  ],
+  "Already working: try again in a while.": [
+   "已经在运行：请稍后再试。"
+  ],
+  "Cannot read from GitHub: check the connection and the sign-in.": [
+   "无法读取 GitHub：请检查连接和登录状态。"
+  ],
+  "The check failed": [
+   "检查失败"
+  ],
+  "THE CHECK FAILED": [
+   "检查失败"
+  ],
+  "Updates available": [
+   "有可用更新"
+  ],
+  "TO UPDATE: {upper}": [
+   "待更新：{upper}"
+  ],
+  "{brevi} TO UPDATE": [
+   "有 {brevi} 个待更新"
+  ],
+  "ALL UP TO DATE": [
+   "已是最新"
+  ],
+  "Everything is up to date": [
+   "一切已是最新"
+  ],
+  "The apps and the launcher are at the latest version.": [
+   "应用和启动器均已是最新版本。"
+  ],
+  "Asking GitHub…": [
+   "正在向 GitHub 请求…"
+  ],
+  "SCANNING…": [
+   "正在扫描…"
+  ],
+  "Reading the state failed: see the log": [
+   "读取状态失败：请查看日志"
+  ],
+  "eraser-apps --dati: code {codice}": [
+   "eraser-apps --dati：代码 {codice}"
+  ],
+  "Cards in automatic order": [
+   "卡片自动排序"
+  ],
+  "Order of the cards saved": [
+   "卡片顺序已保存"
+  ],
+  "Order not saved: {e}": [
+   "顺序未保存：{e}"
+  ],
+  "connected": [
+   "已连接"
+  ],
+  "○ not connected": [
+   "○ 未连接"
+  ],
+  "⬆ UPDATE ALL ({n_agg})": [
+   "⬆ 全部更新（{n_agg}）"
+  ],
+  "No visible app": [
+   "没有可见的应用"
+  ],
+  "Ready": [
+   "就绪"
+  ],
+  "{app} APPS  ·  {inst} INSTALLED  ·  {agg} TO UPDATE": [
+   "{app} 个应用  ·  已安装 {inst} 个  ·  待更新 {agg} 个"
+  ],
+  "GitHub CLI is missing (the «gh» command): install it from the package manager of your distribution (package «github-cli» or «gh»), then press RELOAD.": [
+   "缺少 GitHub CLI（即 «gh» 命令）：请从你的发行版包管理器中安装（软件包 «github-cli» 或 «gh»），然后点击重新加载。"
+  ],
+  "<b>Welcome!</b> The apps are downloaded with a GitHub account. <b>Do you have one?</b> Press SIGN IN. <b>You don't?</b> Create it (it is free), then come back here and press SIGN IN.": [
+   "<b>欢迎！</b>应用需要通过 GitHub 账户下载。<b>你有账户吗？</b>请点击登录。<b>没有？</b>请创建一个（免费的），然后回到这里点击登录。"
+  ],
+  "SIGN IN WITH GITHUB": [
+   "使用 GITHUB 登录"
+  ],
+  "CREATE AN ACCOUNT": [
+   "创建账户"
+  ],
+  "Request sent as <b style='color:{YEL}'>{utente}</b>: as soon as Eraser invites you, «Accept the invitation» appears here (press RELOAD to check).": [
+   "请求已以 <b style='color:{YEL}'>{utente}</b> 身份发送：Eraser 邀请你后，此处会显示“接受邀请”（点击重新加载以检查）。"
+  ],
+  "You are signed in as <b style='color:{YEL}'>{utente}</b>. To see all the apps ask for access: Eraser gets the request in their launcher.": [
+   "你已登录为 <b style='color:{YEL}'>{utente}</b>。如需查看所有应用，请请求访问权限：Eraser 会在其启动器中收到请求。"
+  ],
+  "ASK FOR ACCESS": [
+   "请求访问权限"
+  ],
+  "Sending the request…": [
+   "正在发送请求…"
+  ],
+  "COPY MY NAME": [
+   "复制我的名字"
+  ],
+  "Copied: {utente}": [
+   "已复制：{utente}"
+  ],
+  "<b style='color:{YEL}'>{chi}</b> asks for access to the apps (<a style='color:#00f0ff' href='https://github.com/{chi}'>GitHub profile</a>).": [
+   "<b style='color:{YEL}'>{chi}</b> 请求访问应用（<a style='color:#00f0ff' href='https://github.com/{chi}'>GitHub 个人资料</a>）。"
+  ],
+  "INVITE": [
+   "邀请"
+  ],
+  "Inviting…": [
+   "正在邀请…"
+  ],
+  "REFUSE": [
+   "拒绝"
+  ],
+  "Refuse the request?": [
+   "要拒绝此请求吗？"
+  ],
+  "{c} will not get the invitation.": [
+   "{c} 将不会收到邀请。"
+  ],
+  "Closing the request…": [
+   "正在关闭请求…"
+  ],
+  "ACCEPT THE INVITATION": [
+   "接受邀请"
+  ],
+  "You have an invitation waiting in the {ORG} organization: accept it to see all the apps.": [
+   "你在 {ORG} 组织中有一个待处理的邀请：请接受它以查看所有应用。"
+  ],
+  "Accepting the invitation…": [
+   "正在接受邀请…"
+  ],
+  "Eraser Launcher {ultima} is available (you have {x}).": [
+   "Eraser Launcher {ultima} 可用（当前版本为 {x}）。"
+  ],
+  "UPDATE THE LAUNCHER": [
+   "更新启动器"
+  ],
+  "Remove {nome}?": [
+   "移除 {nome}？"
+  ],
+  "This removes {nome} (program, command and menu entry). Your data and the settings stay; the downloaded code stays in its folder.": [
+   "这会移除 {nome}（程序、命令和菜单项）。你的数据和设置将保留；下载的代码将留在其文件夹中。"
+  ],
+  "Removing…": [
+   "正在移除…"
+  ],
+  "Removing {nome}": [
+   "正在移除 {nome}"
+  ],
+  "{nome} touches parts of the system (panel or boot) and cannot be removed from here: follow the instructions in its README on GitHub.": [
+   "({nome}) 涉及系统的一部分（面板或启动项），无法从此处移除：请遵循其 GitHub 上的 README 说明。"
+  ],
+  "Reinstall {nome}?": [
+   "重新安装 {nome}？"
+  ],
+  "The latest version is downloaded again and reinstalled.": [
+   "将重新下载并安装最新版本。"
+  ],
+  "REINSTALL": [
+   "重新安装"
+  ],
+  "Installing…": [
+   "正在安装…"
+  ],
+  "Reinstalling…": [
+   "正在重新安装…"
+  ],
+  "Updating…": [
+   "正在更新…"
+  ],
+  "To be updated:": [
+   "待更新："
+  ],
+  "Update everything?": [
+   "更新全部？"
+  ],
+  "UPDATE": [
+   "更新"
+  ],
+  "Queued…": [
+   "已加入队列…"
+  ],
+  "Updating Eraser Launcher…": [
+   "正在更新 Eraser Launcher…"
+  ],
+  "Launcher not updated: see the log": [
+   "启动器未更新：请查看日志"
+  ],
+  "▶ downloading {url}": [
+   "▶ 正在下载 {url}"
+  ],
+  "Downloading the new version of the launcher…": [
+   "正在下载新版启动器…"
+  ],
+  "launcher updated: restarting": [
+   "启动器已更新：正在重启"
+  ],
+  "download failed": [
+   "下载失败"
+  ],
+  "The update of the launcher failed: see the log": [
+   "启动器更新失败：请查看日志"
+  ],
+  "Invite a friend": [
+   "邀请好友"
+  ],
+  "Type the GitHub user name of your friend: they get the invitation to the {ORG} organization (GitHub email and a banner in their Eraser Launcher).": [
+   "输入你好友的 GitHub 用户名：他们将收到加入 {ORG} 组织的邀请（通过 GitHub 邮箱以及在他们的 Eraser Launcher 中显示的横幅）。"
+  ],
+  "GitHub user name": [
+   "GitHub 用户名"
+  ],
+  "Inviting {strip}…": [
+   "正在邀请 {strip}…"
+  ],
+  "GitHub account connected.": [
+   "GitHub 账号已连接。"
+  ],
+  "Sign out?": [
+   "退出登录？"
+  ],
+  "This disconnects {x} from GitHub on this computer. The sign-in is the one of GitHub CLI (gh), not of the browser: the terminal and the updates inside the apps are disconnected too. The installed apps stay.": [
+   "这将在本计算机上断开 {x} 与 GitHub 的连接。此登录使用的是 GitHub CLI (gh)，而不是浏览器：终端以及应用内部的更新也将被断开连接。已安装的应用将保留。"
+  ],
+  "SIGN OUT": [
+   "退出登录"
+  ],
+  "the account": [
+   "该账号"
+  ],
+  "GitHub account disconnected.": [
+   "GitHub 账号已断开连接。"
+  ],
+  "gh auth logout failed: {errorString}": [
+   "gh auth logout 失败：{errorString}"
+  ],
+  "Already working: try again in a while": [
+   "操作正在进行中：请稍后再试"
+  ],
+  "done, next…": [
+   "完成，下一步…"
+  ],
+  "done": [
+   "已完成"
+  ],
+  "ended with errors (code {codice})": [
+   "结束时出错（代码 {codice}）"
+  ],
+  "Done": [
+   "完成"
+  ],
+  "It did not work: see the log": [
+   "操作未成功：请查看日志"
+  ],
+  "Something went wrong: see the log": [
+   "出错了：请查看日志"
+  ],
+  ": the menu entry and the AppImage copies are removed, the folder stays (the *-update commands and the restore use it).": [
+   "：菜单项和 AppImage 副本将被移除，文件夹保留（*-update 命令和恢复功能会用到它）。"
+  ],
+  "This is a development copy (git) in": [
+   "这是一个开发副本 (git)，位于"
+  ],
+  "This removes Eraser Launcher from this computer: program, menu entry and *-update commands. The installed apps and their data stay, and so does the sign-in to GitHub.": [
+   "这会从本计算机中移除 Eraser Launcher：程序、菜单项以及 *-update 命令。已安装的应用及其数据将会保留，对 GitHub 的登录状态也会保留。"
+  ],
+  "Uninstall Eraser Launcher?": [
+   "卸载 Eraser Launcher？"
+  ],
+  "The uninstallation failed": [
+   "卸载失败"
+  ],
+  "Eraser Launcher uninstalled": [
+   "Eraser Launcher 已卸载"
+  ],
+  "Nothing to remove.": [
+   "没有需要移除的内容。"
+  ],
+  "Close?": [
+   "要关闭吗？"
+  ],
+  "Eraser Launcher is still working: if you close it, the operation stops.": [
+   "Eraser Launcher 仍在运行：如果关闭它，操作将中止。"
+  ],
+  "Eraser Launcher stays active": [
+   "Eraser Launcher 保持活动状态"
+  ],
+  "It is here next to the clock and checks for updates. To close it: right click on the icon → Quit completely.": [
+   "它就在时钟旁边并会检查更新。若要关闭它：右键点击图标 → 完全退出。"
+  ],
+  "Installs and updates the Eraser apps": [
+   "安装和更新 Eraser 应用"
+  ],
+  "eraser;app;install;update;": [
+   "eraser;app;install;update;"
+  ],
+  "uninstaller not found: use Settings → Apps → Eraser Launcher": [
+   "未找到卸载程序：请使用“设置” → “应用” → “Eraser Launcher”"
+  ],
+  "The Windows uninstaller opens.": [
+   "Windows 卸载程序已打开。"
+  ],
+  "command {name}": [
+   "命令 {name}"
+  ],
+  "KWin rule of the panel": [
+   "面板的 KWin 规则"
+  ],
+  "menu entry ({name})": [
+   "菜单项 ({name})"
+  ],
+  "start with the system": [
+   "随系统启动"
+  ],
+  "folder {c}": [
+   "文件夹 {c}"
+  ],
+  "nothing to remove": [
+   "没有可移除的"
+  ],
+  "works on: {x}": [
+   "适用于：{x}"
+  ],
+  "new version not checked: GitHub does not answer or you have no access": [
+   "未检查新版本：GitHub 无响应或无法访问"
+  ],
+  "no access: ask for an invitation to the organization {x}": [
+   "无访问权限：请请求加入组织 {x}"
+  ],
+  "private repository: connect your account first": [
+   "私有仓库：请先连接您的账号"
+  ],
+  "version {x}": [
+   "版本 {x}"
+  ],
+  "moves to version {x} of the organization": [
+   "移动到组织的版本 {x}"
+  ],
+  "Bluetooth keys shared by all the systems of the PC: Linux and Windows, or several Linux": [
+   "PC上所有系统共享的蓝牙密钥：Linux 与 Windows，或多个 Linux"
+  ],
+  "Files on demand on every rclone cloud, OneDrive style": [
+   "每个 rclone 云盘上的按需文件，OneDrive 风格"
+  ],
+  "Plasma 6 widget: the tray icons in the order you want": [
+   "Plasma 6 小部件：按您想要的顺序排列系统托盘图标"
+  ],
+  "Plasma 6 widget: animated folders of programs in the panel, also locked with a YubiKey": [
+   "Plasma 6 widget：面板中的动画程序文件夹，还可通过 YubiKey 锁定"
+  ],
+  "Plasma 6 widget: a traffic light for backups, scheduled jobs, clouds, disks and updates": [
+   "Plasma 6 widget：用于备份、计划任务、云盘、磁盘和更新的红绿灯状态指示"
+  ],
+  "Plasma 6 widget: a progress ring for video and image queues, copies and uploads": [
+   "Plasma 6 widget：视频与图像队列、复制及上传的进度环"
+  ],
+  "Plasma 6 widget: the things to try or to do, from a Markdown file, with one click for the outcome": [
+   "Plasma 6 widget：来自 Markdown 文件的待办或尝试事项，单击即可获取结果"
+  ],
+  "Duplicates and tidying of the cloud folders with AI": [
+   "利用 AI 清理云端文件夹中的重复项"
+  ],
+  "Audio guides in many languages with Qwen3-TTS (needs NVIDIA)": [
+   "使用 Qwen3-TTS 生成多语言语音导览（需要 NVIDIA）"
+  ],
+  "Animated GRUB/Plymouth boot screen for CachyOS (then: the command cyberboot)": [
+   "CachyOS 动画 GRUB/Plymouth 启动画面（随后：运行命令 cyberboot）"
+  ],
+  "Transcribes folders of audio with VoiceStudio, summary and search with AI": [
+   "用 VoiceStudio 转写音频文件夹，并通过 AI 生成摘要和搜索"
+  ],
+  "Opens suspicious links in an isolated browser and says whether to trust them (scams, phishing, viruses)": [
+   "在隔离浏览器中打开可疑链接并判断是否可信（防诈骗、钓鱼、病毒）"
+  ],
+  "From a still image to a video in a perfect loop (animated wallpapers, stock clips)": [
+   "从静态图像制作完美循环的视频（动态壁纸、素材剪辑）"
+  ],
+  "A queue of prompts and images made with Invoke, to animate with Soul Spark (they are installed together)": [
+   "由 Invoke 制作的提示词与图像队列，用 Soul Spark 进行动画处理（两者同时安装）"
+  ],
+  "KDE WIDGETS": [
+   "KDE 小部件"
+  ]
+ }
+}

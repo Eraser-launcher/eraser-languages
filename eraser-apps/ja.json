@@ -1,0 +1,1272 @@
+{
+ "language": "ja",
+ "revision": 3,
+ "texts": {
+  "no settings to save": [
+   "保存する設定がありません"
+  ],
+  "cannot read {name}: {e}": [
+   "{name} を読み込めません: {e}"
+  ],
+  "{name} is not a copy of the settings of Eraser Launcher": [
+   "{name} は Eraser Launcher の設定のコピーではありません"
+  ],
+  "the copy comes from a newer version: update Eraser Launcher": [
+   "このコピーはより新しいバージョンで作られています: Eraser Launcher をアップデートしてください"
+  ],
+  "the copy is damaged ({p}: {e})": [
+   "コピーが破損しています ({p}: {e})"
+  ],
+  "rclone is missing: connect a cloud with Cloud-sync": [
+   "rclone が見つかりません: Cloud-sync でクラウドを接続してください"
+  ],
+  "the cloud does not answer": [
+   "クラウドからの応答がありません"
+  ],
+  "rclone failed": [
+   "rclone が失敗しました"
+  ],
+  "Copy of the settings of the Eraser apps": [
+   "Eraser アプリの設定のコピー"
+  ],
+  "writes the copy to a file": [
+   "コピーをファイルに書き込みます"
+  ],
+  "ids of the apps to leave out, separated by commas": [
+   "除外するアプリの ID（カンマ区切り）"
+  ],
+  "puts back the settings of the copy": [
+   "コピーの設定を復元します"
+  ],
+  "only says what would change": [
+   "変更される内容を表示するのみ"
+  ],
+  "I would restore": [
+   "復元される内容"
+  ],
+  "open, to be closed first": [
+   "起動中です。先に閉じてください"
+  ],
+  "restoring": [
+   "復元中"
+  ],
+  "{x}: {id} ({file} files)": [
+   "{x}: {id} ({file} 個のファイル)"
+  ],
+  "how it was before: {prima}": [
+   "変更前の状態: {prima}"
+  ],
+  "error: {e}": [
+   "エラー: {e}"
+  ],
+  "Close": [
+   "閉じる"
+  ],
+  "Maximize / restore": [
+   "最大化 / 元に戻す"
+  ],
+  "Minimize": [
+   "最小化"
+  ],
+  "Linux only, for now": [
+   "現在は Linux のみ対応"
+  ],
+  "Windows version coming": [
+   "Windows 版は近日公開予定"
+  ],
+  "{id}: there is no version for Windows": [
+   "{id}: Windows 版はありません"
+  ],
+  "cannot read the releases of {ORG}: access is needed (an account invited to the organization)": [
+   "{ORG} のリリースを読み込めません: アクセス権が必要です（組織に招待されたアカウントが必要です）"
+  ],
+  "the release {tag} does not have the installer for Windows yet": [
+   "リリース {tag} にはまだ Windows 用インストーラーがありません"
+  ],
+  "downloading {setup} ({tag})…": [
+   "{setup} ({tag}) をダウンロード中…"
+  ],
+  "download failed: {x}": [
+   "ダウンロード失敗: {x}"
+  ],
+  "the fingerprint of the installer is not the one in SHA256SUMS: it is not started": [
+   "インストーラーのフィンガープリントが SHA256SUMS のものと一致しないため、起動しません"
+  ],
+  "SHA-256 fingerprint checked": [
+   "SHA-256 フィンガープリントを確認済み"
+  ],
+  "installing (for your user, without administrator rights)…": [
+   "インストール中（ユーザー用、管理者権限なし）…"
+  ],
+  "the installer ended with code {returncode}": [
+   "インストールがコード {returncode} で終了しました"
+  ],
+  "{x} {x2} installed": [
+   "{x} {x2} をインストールしました"
+  ],
+  "{id}: only the Windows apps can be removed from here": [
+   "{id}: ここから削除できるのは Windows アプリのみです"
+  ],
+  "{x} is not installed.": [
+   "{x} はインストールされていません。"
+  ],
+  "uninstaller not found: remove the app from Settings → Apps": [
+   "アンインストーラーが見つかりません: 設定 → アプリ からアプリを削除してください"
+  ],
+  "the uninstaller ended with code {returncode}": [
+   "アンインストールがコード {returncode} で終了しました"
+  ],
+  "{x} removed (your files and videos stay)": [
+   "{x} を削除しました（ファイルや動画は保持されます）"
+  ],
+  "invitation accepted: you are now in the {ORG} organization": [
+   "招待が承認されました: {ORG} 組織に参加しました"
+  ],
+  "it did not work from here: accept it at https://github.com/orgs/{ORG}/invitation ({x})": [
+   "ここからの処理に失敗しました。https://github.com/orgs/{ORG}/invitation から承認してください ({x})"
+  ],
+  "GitHub user not found: {utente}": [
+   "GitHub ユーザーが見つかりません: {utente}"
+  ],
+  "invitation to {utente} failed (already a member, or already invited?) {x}": [
+   "{utente} への招待に失敗しました（すでにメンバーであるか、すでに招待されていますか？） {x}"
+  ],
+  "invitation sent to {utente}: they find it in the GitHub email or in their Eraser Launcher": [
+   "{utente} に招待を送信しました: GitHub のメールまたは Eraser Launcher で確認できます"
+  ],
+  "Connect your GitHub account first.": [
+   "まず GitHub アカウントを接続してください。"
+  ],
+  "You are already in the {ORG} organization.": [
+   "すでに {ORG} 組織のメンバーです。"
+  ],
+  "You already have an invitation waiting: accept it.": [
+   "保留中の招待があります: 承認してください。"
+  ],
+  "Your request has already been sent: wait for the invitation.": [
+   "リクエストはすでに送信されています: 招待をお待ちください。"
+  ],
+  "Request failed: {x}": [
+   "リクエスト失敗: {x}"
+  ],
+  "Request sent: when Eraser invites you, «Accept the invitation» appears in the launcher.": [
+   "リクエストを送信しました: Eraser から招待されると、ランチャーに「招待を承認」が表示されます。"
+  ],
+  "use: --rispondi NUMBER invita|rifiuta": [
+   "使い方: --rispondi NUMBER invita|rifiuta"
+  ],
+  "Only an administrator of {ORG} can answer.": [
+   "{ORG} の管理者のみが回答できます。"
+  ],
+  "Request {num} not found (already closed?).": [
+   "リクエスト {num} が見つかりません（すでに終了していますか？）。"
+  ],
+  "Request of {chi} closed.": [
+   "{chi} のリクエストを終了しました。"
+  ],
+  "the downloaded file is not a Windows program": [
+   "ダウンロードされたファイルは Windows プログラムではありません"
+  ],
+  "download failed: {e}": [
+   "ダウンロード失敗: {e}"
+  ],
+  "installer started: the launcher opens again, updated": [
+   "インストールを開始しました: ランチャーがアップデートされて再起動します"
+  ],
+  "Only an administrator of {ORG} can invite.": [
+   "{ORG} の管理者のみが招待できます。"
+  ],
+  "unknown command: {cmd}": [
+   "不明なコマンド: {cmd}"
+  ],
+  "Checks for updates of the Eraser apps": [
+   "Eraser アプリのアップデートを確認"
+  ],
+  "program not found": [
+   "プログラムが見つかりません"
+  ],
+  "the app does not answer": [
+   "アプリからの応答がありません"
+  ],
+  "the app gave an answer I do not understand": [
+   "アプリから理解できない応答がありました"
+  ],
+  "no published version": [
+   "公開されているバージョンがありません"
+  ],
+  "GitHub does not answer": [
+   "GitHubからの応答がありません"
+  ],
+  "GitHub gave an answer I do not understand": [
+   "GitHubから理解できない応答がありました"
+  ],
+  "Get new and corrected translations from GitHub": [
+   "GitHubから新しい修正された翻訳を取得する"
+  ],
+  "Look for them now": [
+   "今すぐ確認する"
+  ],
+  "Add a language": [
+   "言語を追加"
+  ],
+  "New language:": [
+   "新しい言語:"
+  ],
+  "Translated by:": [
+   "翻訳者:"
+  ],
+  "Forget the key": [
+   "キーを忘れる"
+  ],
+  "Get one": [
+   "取得する"
+  ],
+  "Your key:": [
+   "あなたのキー:"
+  ],
+  "Translate and add": [
+   "翻訳して追加"
+  ],
+  "The texts of the app go to the service you choose, with your key: any cost is yours. The language stays on this computer.": [
+   "アプリのテキストは、お使いのキーを使用して選択したサービスに送信されます。費用は自己負担となります。言語はこのコンピューター上に保持されます。"
+  ],
+  "Change the key…": [
+   "キーを変更…"
+  ],
+  "Enter the key…": [
+   "キーを入力…"
+  ],
+  "%1 (texts in English: %2)": [
+   "%1 (英語テキスト: %2)"
+  ],
+  "Complete": [
+   "残りを翻訳"
+  ],
+  "Save to a file…": [
+   "ファイルに保存…"
+  ],
+  "Remove": [
+   "削除"
+  ],
+  "The key is not valid.": [
+   "キーが無効です。"
+  ],
+  "The service is overloaded: try again in a while.": [
+   "サービスが混雑しています。しばらくしてからもう一度お試しください。"
+  ],
+  "The credit is over.": [
+   "クレジットが終了しました。"
+  ],
+  "The key is missing.": [
+   "キーがありません。"
+  ],
+  "The limit of this key is reached: try again later.": [
+   "このキーの制限に達しました。後で再度お試しください。"
+  ],
+  "It did not work: try again, or with another service.": [
+   "機能しませんでした。もう一度試すか、別のサービスを使用してください。"
+  ],
+  "No answer: check the connection.": [
+   "応答がありません。接続を確認してください。"
+  ],
+  "Working…": [
+   "処理中…"
+  ],
+  "Updated: %1": [
+   "更新日: %1"
+  ],
+  "The translations are up to date.": [
+   "翻訳は最新の状態です。"
+  ],
+  "%1 added. Texts still in English: %2.": [
+   "%1 が追加されました。まだ英語のテキスト: %2。"
+  ],
+  "%1 is ready: choose it above.": [
+   "%1 の準備ができました: 上から選択してください。"
+  ],
+  "API key of %1:": [
+   "%1 のAPIキー:"
+  ],
+  "Key saved in the keyring.": [
+   "キーがキーリングに保存されました。"
+  ],
+  "There is no keyring: the key is in a file only you can read.": [
+   "キーリングがありません。キーはあなただけが読み取れるファイルに保存されます。"
+  ],
+  "Where should the language be saved?": [
+   "言語をどこに保存しますか？"
+  ],
+  "Language": [
+   "言語"
+  ],
+  "Language saved.": [
+   "言語が保存されました。"
+  ],
+  "UP TO DATE": [
+   "最新"
+  ],
+  "INSTALLED": [
+   "インストール済み"
+  ],
+  "UPDATE READY": [
+   "アップデートあり"
+  ],
+  "AVAILABLE": [
+   "利用可能"
+  ],
+  "NO ACCESS": [
+   "アクセス不可"
+  ],
+  "SIGN IN NEEDED": [
+   "サインインが必要です"
+  ],
+  "NOT SUPPORTED": [
+   "サポートされていません"
+  ],
+  "ALL": [
+   "すべて"
+  ],
+  "APPS": [
+   "アプリ"
+  ],
+  "No app to show.": [
+   "表示するアプリがありません。"
+  ],
+  "Nothing here yet.": [
+   "まだ何もありません。"
+  ],
+  "INSTALLED APPS": [
+   "インストール済みのアプリ"
+  ],
+  "No app installed.": [
+   "インストールされているアプリはありません。"
+  ],
+  "No updates: everything is at the latest version.": [
+   "アップデートはありません：すべて最新バージョンです。"
+  ],
+  "UPDATES": [
+   "アップデート"
+  ],
+  "TO INSTALL": [
+   "未インストール"
+  ],
+  "You have already installed everything you can.": [
+   "インストール可能なアプリはすべてインストール済みです。"
+  ],
+  "Update {nome} to {x} to change its settings from here": [
+   "ここから設定を変更するには、{nome} を {x} にアップデートしてください"
+  ],
+  "Drag the card to move it where you want": [
+   "カードをドラッグして好きな場所に移動します"
+  ],
+  "public": [
+   "公開"
+  ],
+  "LATEST": [
+   "最新"
+  ],
+  "WHAT'S NEW": [
+   "新機能"
+  ],
+  "What changes in the latest versions": [
+   "最新バージョンの変更点"
+  ],
+  "REMOVE": [
+   "削除"
+  ],
+  "More": [
+   "その他"
+  ],
+  "An invitation to the {ORG} organization is needed": [
+   "{ORG} 組織への招待が必要です"
+  ],
+  "Connect your GitHub account first": [
+   "最初にGitHubアカウントを接続してください"
+  ],
+  "New version ready to install": [
+   "インストール可能な新しいバージョンがあります"
+  ],
+  "Not installed yet": [
+   "未インストール"
+  ],
+  "Checking for updates is off": [
+   "アップデートの確認はオフになっています"
+  ],
+  "All good": [
+   "問題ありません"
+  ],
+  "Installed": [
+   "インストール済み"
+  ],
+  "⬆ UPDATE": [
+   "⬆ アップデート"
+  ],
+  "⬇ INSTALL": [
+   "⬇ インストール"
+  ],
+  "▶ OPEN": [
+   "▶ 開く"
+  ],
+  "✓ INSTALLED": [
+   "✓ インストール済み"
+  ],
+  "✓ UP TO DATE": [
+   "✓ 最新"
+  ],
+  "NOT AVAILABLE": [
+   "利用不可"
+  ],
+  "Opens {x}": [
+   "{x} を開きます"
+  ],
+  "▶  Open": [
+   "▶  開く"
+  ],
+  "↻  Reinstall": [
+   "↻  再インストール"
+  ],
+  "✕  Remove": [
+   "✕  削除"
+  ],
+  "ⓘ  How to remove it": [
+   "ⓘ  削除方法"
+  ],
+  "✦  What's new": [
+   "✦  新機能"
+  ],
+  "⌂  Page on GitHub": [
+   "⌂  GitHubのページ"
+  ],
+  "↕  Put the cards back in automatic order": [
+   "↕  カードを自動並び順に戻す"
+  ],
+  "⚙  App settings": [
+   "⚙  アプリの設定"
+  ],
+  "Reading…": [
+   "読み込み中…"
+  ],
+  "Open all the settings…": [
+   "すべての設定を開く…"
+  ],
+  "Cannot read them: {errore}": [
+   "読み込めません: {errore}"
+  ],
+  "CANCEL": [
+   "キャンセル"
+  ],
+  "YES": [
+   "はい"
+  ],
+  "OPEN": [
+   "開く"
+  ],
+  "Launcher settings": [
+   "ランチャーの設定"
+  ],
+  "No app to open": [
+   "開くアプリがありません"
+  ],
+  "CHECK FOR UPDATES": [
+   "アップデートを確認"
+  ],
+  "LAUNCHER": [
+   "ランチャー"
+  ],
+  "Open the Eraser Launcher window": [
+   "Eraser Launcherウィンドウを開く"
+  ],
+  "CHECKING…": [
+   "確認中…"
+  ],
+  "Asking GitHub for the latest versions": [
+   "GitHubに最新バージョンを確認しています"
+  ],
+  "Looks for new versions of the apps and of the launcher": [
+   "アプリとランチャーの新しいバージョンを確認します"
+  ],
+  "What's new in {nome}": [
+   "{nome}の新機能"
+  ],
+  "Reading from GitHub…": [
+   "GitHubから読み込み中…"
+  ],
+  "ALL ON GITHUB": [
+   "すべての情報 (GitHub)"
+  ],
+  "CLOSE": [
+   "閉じる"
+  ],
+  "installed": [
+   "インストール済み"
+  ],
+  "to install": [
+   "インストール可能"
+  ],
+  "No notes for this version.": [
+   "このバージョンのリリースノートはありません。"
+  ],
+  "Administrator password": [
+   "管理者パスワード"
+  ],
+  "Eraser Launcher has to install or remove system packages.\n": [
+   "Eraser Launcherでシステムパッケージのインストールまたは削除が必要です。\n"
+  ],
+  "Type your password (the one for sudo).": [
+   "パスワードを入力してください (sudo用)。"
+  ],
+  "password": [
+   "パスワード"
+  ],
+  "CONFIRM": [
+   "確認"
+  ],
+  "Check and tell me": [
+   "確認して通知する"
+  ],
+  "Never check": [
+   "確認しない"
+  ],
+  "Update by itself": [
+   "自動的にアップデート"
+  ],
+  "every 10 minutes": [
+   "10分ごと"
+  ],
+  "every 30 minutes": [
+   "30分ごと"
+  ],
+  "every hour": [
+   "1時間ごと"
+  ],
+  "custom…": [
+   "カスタム…"
+  ],
+  "minutes": [
+   "分"
+  ],
+  "ALL THE SETTINGS…": [
+   "すべての設定…"
+  ],
+  "Opens {nome} on its settings": [
+   "{nome}の設定を開く"
+  ],
+  "Double click to enter a folder.": [
+   "ダブルクリックしてフォルダーを開きます。"
+  ],
+  "Folder in {nome}": [
+   "{nome}内のフォルダー"
+  ],
+  "USE THIS FOLDER": [
+   "このフォルダーを使用"
+  ],
+  "⬑  back": [
+   "⬑  戻る"
+  ],
+  "Cannot read it: {errore}": [
+   "読み込めません: {errore}"
+  ],
+  "Choose the copy. The passwords and the sign-ins already there stay as they are, and the current settings are put aside.": [
+   "コピーを選択してください。既存のパスワードやログイン情報はそのまま保持され、現在の設定はバックアップされます。"
+  ],
+  "Restore the settings": [
+   "設定を復元"
+  ],
+  "Choose a copy": [
+   "コピーを選択"
+  ],
+  "FROM A FILE…": [
+   "ファイルから…"
+  ],
+  "RESTORE": [
+   "復元"
+  ],
+  "Reading {d}…": [
+   "{d}を読み込み中…"
+  ],
+  "no copy": [
+   "コピーなし"
+  ],
+  "Choose the copy": [
+   "コピーを選択"
+  ],
+  "Copy of the settings (*.json)": [
+   "設定のコピー (*.json)"
+  ],
+  "Looking at what would change…": [
+   "変更内容を確認中…"
+  ],
+  "Everything is already the same as in this copy: there is nothing to restore.": [
+   "このコピーと内容はすべて同じです。復元する項目はありません。"
+  ],
+  "The settings of these apps change: <b>": [
+   "次のアプリの設定が変更されます: <b>"
+  ],
+  "<br><span style='color:{YEL}'>First close completely (also next to the clock): {chiuse}. Then choose the copy again; otherwise those stay as they are.</span>": [
+   "<br><span style='color:{YEL}'>最初に完全に終了してください (通知領域も): {chiuse}。その後で再度コピーを選択してください。そうしないと現在の状態が維持されます。</span>"
+  ],
+  "Settings not restored": [
+   "設定は復元されませんでした"
+  ],
+  "Nothing to restore": [
+   "復元する項目はありません"
+  ],
+  "Settings restored": [
+   "設定を復元しました"
+  ],
+  "Done for:": [
+   "完了:"
+  ],
+  "Left as they were, because open:": [
+   "起動中のため変更されませんでした:"
+  ],
+  "How it was before: {prima}": [
+   "以前の状態: {prima}"
+  ],
+  "The settings of all the apps in one file, to find them again after a reinstallation or on another PC. Passwords, keys and sign-ins stay out: you will have to enter those again.": [
+   "再インストール時や別のPCへ移行できるよう、全アプリの設定を1つのファイルにまとめます。パスワード、キー、ログイン情報は含まれないため、再入力が必要です。"
+  ],
+  "In one of my clouds": [
+   "クラウドストレージ内"
+  ],
+  "On this PC": [
+   "このPC内"
+  ],
+  "Copy of the app settings": [
+   "アプリ設定のコピー"
+  ],
+  "Folder on this PC": [
+   "このPC内のフォルダー"
+  ],
+  "BROWSE…": [
+   "参照…"
+  ],
+  "Cloud": [
+   "クラウド"
+  ],
+  "Folder in the cloud": [
+   "クラウド内のフォルダー"
+  ],
+  "One copy a day by itself, if something has changed (the latest {TENUTE} are kept)": [
+   "変更がある場合、1日1回自動でコピーを作成 (最新の{TENUTE}個を保持)"
+  ],
+  "SAVE A COPY NOW": [
+   "今すぐコピーを保存"
+  ],
+  "RESTORE…": [
+   "復元…"
+  ],
+  "No cloud connected: add one with Cloud-sync": [
+   "クラウドが接続されていません：Cloud-syncで追加してください"
+  ],
+  "Where to save the copies": [
+   "コピーの保存先"
+  ],
+  "Saving the copy…": [
+   "コピーを保存中…"
+  ],
+  "✓ {d}: latest copy {x}": [
+   "✓ {d}: 最新のコピー {x}"
+  ],
+  "Language of the launcher": [
+   "ランチャーの言語"
+  ],
+  "The launcher restarts by itself when you change it. The log of the operations is only in Italian for now.": [
+   "変更するとランチャーが自動的に再起動します。操作ログは現在のところイタリア語のみです。"
+  ],
+  "Language of the system": [
+   "システムの言語"
+  ],
+  "Settings": [
+   "設定"
+  ],
+  "Start with the system (hidden next to the clock)": [
+   "システム起動時に開始（時計の横に常駐）"
+  ],
+  "When I close the window it stays active next to the clock and checks for updates": [
+   "ウィンドウを閉じても時計の横に常駐し、アップデートを確認する"
+  ],
+  "This desktop has no area for the icons next to the clock: when closed, the launcher stops": [
+   "このデスクトップには時計の横にアイコンを表示するエリアがありません：閉じるとランチャーは終了します"
+  ],
+  "opens and closes the window": [
+   "ウィンドウを開閉する"
+  ],
+  "opens a panel with the apps, the settings and the launcher": [
+   "アプリ、設定、ランチャーのパネルを開く"
+  ],
+  "A click on the icon next to the clock": [
+   "時計の横にあるアイコンをクリック"
+  ],
+  "a double click always opens the window": [
+   "ダブルクリックで常にウィンドウを開く"
+  ],
+  "SECTIONS": [
+   "セクション"
+  ],
+  "When it opens, show": [
+   "起動時に表示"
+  ],
+  "ALL THE APPS": [
+   "すべてのアプリ"
+  ],
+  "changes all the lines below, and applies to the next apps": [
+   "以下のすべての行を変更し、次のアプリに適用します"
+  ],
+  "needs the administrator password: you get a notice, then update it with one click": [
+   "管理者パスワードが必要です：通知が表示されたら、1クリックで更新できます"
+  ],
+  "updates by itself and restarts when the window is closed": [
+   "自動的にアップデートし、ウィンドウを閉じると再起動します"
+  ],
+  "COPY": [
+   "コピー"
+  ],
+  "LANGUAGE": [
+   "言語"
+  ],
+  "SAVE": [
+   "保存"
+  ],
+  "The simplest settings of your apps: the changes apply when you press SAVE.": [
+   "アプリの簡単な設定：変更は「保存」を押すと適用されます。"
+  ],
+  "No installed app has settings to change here.": [
+   "設定を変更できるインストール済みアプリはありません。"
+  ],
+  "Connect your GitHub account": [
+   "GitHubアカウントを接続"
+  ],
+  "GitHub opens in the browser: sign in (or create a free account) and paste this code (it is already copied).": [
+   "ブラウザでGitHubが開きます：サインイン（または無料アカウントを作成）し、このコードを貼り付けてください（すでにコピーされています）。"
+  ],
+  "Asking GitHub for the code…": [
+   "GitHubにコードを要求中…"
+  ],
+  "COPY THE CODE AND OPEN GITHUB AGAIN": [
+   "コードをコピーして再度GitHubを開く"
+  ],
+  "Paste the code in the GitHub page and authorize: this window closes by itself.\nIf the browser did not open: github.com/login/device": [
+   "GitHubのページにコードを貼り付けて認証してください：このウィンドウは自動的に閉じます。\nブラウザが開かなかった場合：github.com/login/device"
+  ],
+  "Cannot start gh: {errorString}": [
+   "ghを起動できません：{errorString}"
+  ],
+  "It did not work. {ultime}\nTry from the terminal: gh auth login": [
+   "失敗しました。{ultime}\n端末から試してください：gh auth login"
+  ],
+  "the Eraser apps, installed and always up to date": [
+   "インストール済みで常に最新のEraserアプリ"
+  ],
+  "⏏ DISCONNECT": [
+   "⏏ 接続解除"
+  ],
+  "Disconnects the GitHub account from this computer": [
+   "このコンピュータからGitHubアカウントの接続を解除します"
+  ],
+  "⬆ UPDATE ALL": [
+   "⬆ すべてアップデート"
+  ],
+  "+ INVITE A FRIEND": [
+   "+ 友人を招待"
+  ],
+  "Invite a friend to the {ORG} organization: they will see the apps and can install them": [
+   "{ORG}組織に友人を招待します：アプリが表示され、インストールできるようになります"
+  ],
+  "↻ RELOAD": [
+   "↻ 再読み込み"
+  ],
+  "⚙ SETTINGS": [
+   "⚙ 設定"
+  ],
+  "Start with the system, sections to show and automatic updates, app by app": [
+   "システム起動時の開始、表示するセクション、アプリごとの自動アップデート"
+  ],
+  "▸ LOG": [
+   "▸ ログ"
+  ],
+  "UNINSTALL": [
+   "アンインストール"
+  ],
+  "Removes Eraser Launcher from this computer (the installed apps stay)": [
+   "このコンピュータからEraser Launcherを削除します（インストール済みのアプリは残ります）"
+  ],
+  "Open Eraser Launcher": [
+   "Eraser Launcherを開く"
+  ],
+  "Open an app": [
+   "アプリを開く"
+  ],
+  "Check for updates": [
+   "アップデートを確認"
+  ],
+  "Settings…": [
+   "設定…"
+  ],
+  "Quit completely": [
+   "完全終了"
+  ],
+  "all up to date": [
+   "すべて最新です"
+  ],
+  "to update:": [
+   "アップデートあり："
+  ],
+  "Settings not saved": [
+   "設定は保存されませんでした"
+  ],
+  "Settings saved": [
+   "設定を保存しました"
+  ],
+  "Settings saved: the new language arrives when you open the launcher again": [
+   "設定を保存しました：ランチャーを再度開くと新しい言語が適用されます"
+  ],
+  "Copy of the settings failed {d}: {e}": [
+   "設定のコピーに失敗しました {d}: {e}"
+  ],
+  ": open Eraser Launcher and press UPDATE.": [
+   ": Eraser Launcherを開いて「アップデート」を押してください。"
+  ],
+  "Updates ready": [
+   "アップデートの準備完了"
+  ],
+  "Update waiting": [
+   "アップデート待ち"
+  ],
+  "{nome} is open: I update it when you close it.": [
+   "{nome}が開いています：閉じたらアップデートします。"
+  ],
+  "Automatic update…": [
+   "自動アップデート中…"
+  ],
+  "Updated:": [
+   "アップデート済み:"
+  ],
+  "(see the log).": [
+   "(ログをご覧ください)。"
+  ],
+  "Failed:": [
+   "失敗:"
+  ],
+  "{nome}: settings saved": [
+   "{nome}: 設定を保存しました"
+  ],
+  "{nome}: settings not changed: {errore}": [
+   "{nome}: 設定は変更されませんでした: {errore}"
+  ],
+  "{nome}: settings not changed, see the log": [
+   "{nome}: 設定は変更されませんでした。ログをご覧ください"
+  ],
+  "{nome}: settings not changed": [
+   "{nome}: 設定は変更されませんでした"
+  ],
+  "{nome}: saving the settings…": [
+   "{nome}: 設定を保存中…"
+  ],
+  "program not found: try ⋯ → Reinstall": [
+   "プログラムが見つかりません: ⋯ → 再インストールをお試しください"
+  ],
+  "{nome} does not open": [
+   "{nome}が開きません"
+  ],
+  "Opening {nome}…": [
+   "{nome}を開いています…"
+  ],
+  "code {codice}": [
+   "コード {codice}"
+  ],
+  "Open Eraser Launcher and look at the log": [
+   "Eraser Launcherを開いてログを確認してください"
+  ],
+  "{nome} did not open": [
+   "{nome}が開きませんでした"
+  ],
+  "▾ LOG": [
+   "▾ ログ"
+  ],
+  "ALREADY WORKING": [
+   "すでに実行中"
+  ],
+  "Already working: try again in a while.": [
+   "すでに実行中です。しばらくしてからもう一度お試しください。"
+  ],
+  "Cannot read from GitHub: check the connection and the sign-in.": [
+   "GitHubから読み込めません: 接続とサインイン状態を確認してください。"
+  ],
+  "The check failed": [
+   "確認に失敗しました"
+  ],
+  "THE CHECK FAILED": [
+   "確認に失敗しました"
+  ],
+  "Updates available": [
+   "利用可能なアップデートがあります"
+  ],
+  "TO UPDATE: {upper}": [
+   "アップデート: {upper}"
+  ],
+  "{brevi} TO UPDATE": [
+   "アップデート ({brevi})"
+  ],
+  "ALL UP TO DATE": [
+   "すべて最新です"
+  ],
+  "Everything is up to date": [
+   "すべて最新の状態です"
+  ],
+  "The apps and the launcher are at the latest version.": [
+   "アプリとランチャーは最新バージョンです。"
+  ],
+  "Asking GitHub…": [
+   "GitHubに問い合わせ中…"
+  ],
+  "SCANNING…": [
+   "スキャン中…"
+  ],
+  "Reading the state failed: see the log": [
+   "状態の読み取りに失敗しました: ログをご覧ください"
+  ],
+  "eraser-apps --dati: code {codice}": [
+   "eraser-apps --dati: コード {codice}"
+  ],
+  "Cards in automatic order": [
+   "カードを自動順序で表示"
+  ],
+  "Order of the cards saved": [
+   "カードの順序を保存しました"
+  ],
+  "Order not saved: {e}": [
+   "順序を保存できませんでした: {e}"
+  ],
+  "connected": [
+   "接続済み"
+  ],
+  "○ not connected": [
+   "○ 未接続"
+  ],
+  "⬆ UPDATE ALL ({n_agg})": [
+   "⬆ すべてアップデート ({n_agg})"
+  ],
+  "No visible app": [
+   "表示中のアプリはありません"
+  ],
+  "Ready": [
+   "準備完了"
+  ],
+  "{app} APPS  ·  {inst} INSTALLED  ·  {agg} TO UPDATE": [
+   "{app} アプリ  ·  {inst} インストール済み  ·  {agg} アップデートあり"
+  ],
+  "GitHub CLI is missing (the «gh» command): install it from the package manager of your distribution (package «github-cli» or «gh»), then press RELOAD.": [
+   "GitHub CLI（「gh」コマンド）が見つかりません。ディストリビューションのパッケージマネージャー（パッケージ名「github-cli」または「gh」）からインストールし、「更新」を押してください。"
+  ],
+  "<b>Welcome!</b> The apps are downloaded with a GitHub account. <b>Do you have one?</b> Press SIGN IN. <b>You don't?</b> Create it (it is free), then come back here and press SIGN IN.": [
+   "<b>ようこそ！</b>アプリはGitHubアカウントを使用してダウンロードされます。<b>アカウントをお持ちですか？</b>「サインイン」を押してください。<b>お持ちでないですか？</b>作成（無料）してから、ここに戻り「サインイン」を押してください。"
+  ],
+  "SIGN IN WITH GITHUB": [
+   "GitHubでサインイン"
+  ],
+  "CREATE AN ACCOUNT": [
+   "アカウントを作成"
+  ],
+  "Request sent as <b style='color:{YEL}'>{utente}</b>: as soon as Eraser invites you, «Accept the invitation» appears here (press RELOAD to check).": [
+   "<b style='color:{YEL}'>{utente}</b>としてリクエストを送信しました。Eraserから招待されると、ここに「招待を承諾」が表示されます（確認するには「更新」を押してください）。"
+  ],
+  "You are signed in as <b style='color:{YEL}'>{utente}</b>. To see all the apps ask for access: Eraser gets the request in their launcher.": [
+   "<b style='color:{YEL}'>{utente}</b>としてサインインしています。すべてのアプリを表示するにはアクセスをリクエストしてください: Eraserのランチャーにリクエストが届きます。"
+  ],
+  "ASK FOR ACCESS": [
+   "アクセスをリクエスト"
+  ],
+  "Sending the request…": [
+   "リクエストを送信中…"
+  ],
+  "COPY MY NAME": [
+   "名前をコピー"
+  ],
+  "Copied: {utente}": [
+   "コピーしました: {utente}"
+  ],
+  "<b style='color:{YEL}'>{chi}</b> asks for access to the apps (<a style='color:#00f0ff' href='https://github.com/{chi}'>GitHub profile</a>).": [
+   "<b style='color:{YEL}'>{chi}</b>さんがアプリへのアクセスを求ています（<a style='color:#00f0ff' href='https://github.com/{chi}'>GitHubプロフィール</a>）。"
+  ],
+  "INVITE": [
+   "招待"
+  ],
+  "Inviting…": [
+   "招待中…"
+  ],
+  "REFUSE": [
+   "拒否"
+  ],
+  "Refuse the request?": [
+   "リクエストを拒否しますか？"
+  ],
+  "{c} will not get the invitation.": [
+   "{c}さんには招待が送信されません。"
+  ],
+  "Closing the request…": [
+   "リクエストを終了中…"
+  ],
+  "ACCEPT THE INVITATION": [
+   "招待を承諾"
+  ],
+  "You have an invitation waiting in the {ORG} organization: accept it to see all the apps.": [
+   "{ORG}組織からの招待が届いています。すべてのアプリを表示するには承諾してください。"
+  ],
+  "Accepting the invitation…": [
+   "招待を承諾中…"
+  ],
+  "Eraser Launcher {ultima} is available (you have {x}).": [
+   "Eraser Launcher {ultima} が利用可能です（現在のバージョン: {x}）。"
+  ],
+  "UPDATE THE LAUNCHER": [
+   "ランチャーをアップデート"
+  ],
+  "Remove {nome}?": [
+   "{nome}を削除しますか？"
+  ],
+  "This removes {nome} (program, command and menu entry). Your data and the settings stay; the downloaded code stays in its folder.": [
+   "これにより、{nome}（プログラム、コマンド、メニュー項目）が削除されます。データと設定、およびダウンロードされたコードはフォルダー内に保持されます。"
+  ],
+  "Removing…": [
+   "削除中…"
+  ],
+  "Removing {nome}": [
+   "{nome}を削除中"
+  ],
+  "{nome} touches parts of the system (panel or boot) and cannot be removed from here: follow the instructions in its README on GitHub.": [
+   "{nome}はシステムの一部（パネルまたはブート）に変更を加えるため、ここからは削除できません。GitHubのREADMEにある手順に従ってください。"
+  ],
+  "Reinstall {nome}?": [
+   "{nome}を再インストールしますか？"
+  ],
+  "The latest version is downloaded again and reinstalled.": [
+   "最新バージョンを再度ダウンロードして再インストールします。"
+  ],
+  "REINSTALL": [
+   "再インストール"
+  ],
+  "Installing…": [
+   "インストール中…"
+  ],
+  "Reinstalling…": [
+   "再インストール中…"
+  ],
+  "Updating…": [
+   "アップデート中…"
+  ],
+  "To be updated:": [
+   "アップデート予定："
+  ],
+  "Update everything?": [
+   "すべてアップデートしますか？"
+  ],
+  "UPDATE": [
+   "アップデート"
+  ],
+  "Queued…": [
+   "待機中…"
+  ],
+  "Updating Eraser Launcher…": [
+   "Eraser Launcherをアップデート中…"
+  ],
+  "Launcher not updated: see the log": [
+   "ランチャーはアップデートされませんでした：ログを確認してください"
+  ],
+  "▶ downloading {url}": [
+   "▶ {url} をダウンロード中"
+  ],
+  "Downloading the new version of the launcher…": [
+   "ランチャーの新しいバージョンをダウンロード中…"
+  ],
+  "launcher updated: restarting": [
+   "ランチャーがアップデートされました：再起動中"
+  ],
+  "download failed": [
+   "ダウンロードに失敗しました"
+  ],
+  "The update of the launcher failed: see the log": [
+   "ランチャーのアップデートに失敗しました：ログを確認してください"
+  ],
+  "Invite a friend": [
+   "友人を招待"
+  ],
+  "Type the GitHub user name of your friend: they get the invitation to the {ORG} organization (GitHub email and a banner in their Eraser Launcher).": [
+   "友人のGitHubユーザー名を入力してください：{ORG}組織への招待が送信されます（GitHubメールおよびEraser Launcher上のバナーに表示されます）。"
+  ],
+  "GitHub user name": [
+   "GitHubユーザー名"
+  ],
+  "Inviting {strip}…": [
+   "{strip}を招待中…"
+  ],
+  "GitHub account connected.": [
+   "GitHubアカウントが接続されました。"
+  ],
+  "Sign out?": [
+   "サインアウトしますか？"
+  ],
+  "This disconnects {x} from GitHub on this computer. The sign-in is the one of GitHub CLI (gh), not of the browser: the terminal and the updates inside the apps are disconnected too. The installed apps stay.": [
+   "これにより、このコンピューター上のGitHubから{x}が切断されます。サインインはブラウザーではなくGitHub CLI（gh）のものであるため、端末およびアプリ内のアップデートも切断されます。インストール済みのアプリはそのまま残ります。"
+  ],
+  "SIGN OUT": [
+   "サインアウト"
+  ],
+  "the account": [
+   "アカウント"
+  ],
+  "GitHub account disconnected.": [
+   "GitHubアカウントが切断されました。"
+  ],
+  "gh auth logout failed: {errorString}": [
+   "gh auth logoutに失敗しました：{errorString}"
+  ],
+  "Already working: try again in a while": [
+   "処理中です：しばらくしてからもう一度お試しください"
+  ],
+  "done, next…": [
+   "完了、次へ…"
+  ],
+  "done": [
+   "完了"
+  ],
+  "ended with errors (code {codice})": [
+   "エラーで終了しました（コード {codice}）"
+  ],
+  "Done": [
+   "完了"
+  ],
+  "It did not work: see the log": [
+   "動作しませんでした：ログを確認してください"
+  ],
+  "Something went wrong: see the log": [
+   "問題が発生しました：ログを確認してください"
+  ],
+  ": the menu entry and the AppImage copies are removed, the folder stays (the *-update commands and the restore use it).": [
+   "：メニュー項目とAppImageのコピーが削除され、フォルダーは残ります（*-updateコマンドおよび復元で使用されます）。"
+  ],
+  "This is a development copy (git) in": [
+   "これは開発用コピー（git）です。場所："
+  ],
+  "This removes Eraser Launcher from this computer: program, menu entry and *-update commands. The installed apps and their data stay, and so does the sign-in to GitHub.": [
+   "これにより、このコンピューターからEraser Launcherが削除されます：プログラム、メニュー項目、および *-update コマンド。インストール済みのアプリとそのデータ、およびGitHubへのサインイン状態は保持されます。"
+  ],
+  "Uninstall Eraser Launcher?": [
+   "Eraser Launcherをアンインストールしますか？"
+  ],
+  "The uninstallation failed": [
+   "アンインストールに失敗しました"
+  ],
+  "Eraser Launcher uninstalled": [
+   "Eraser Launcherがアンインストールされました"
+  ],
+  "Nothing to remove.": [
+   "削除する項目はありません。"
+  ],
+  "Close?": [
+   "閉じますか？"
+  ],
+  "Eraser Launcher is still working: if you close it, the operation stops.": [
+   "Eraser Launcherはまだ実行中です。閉じると処理が停止します。"
+  ],
+  "Eraser Launcher stays active": [
+   "Eraser Launcherをアクティブなままにする"
+  ],
+  "It is here next to the clock and checks for updates. To close it: right click on the icon → Quit completely.": [
+   "時計の横に常駐してアップデートを確認します。閉じるには：アイコンを右クリック → 完全に終了。"
+  ],
+  "Installs and updates the Eraser apps": [
+   "Eraserアプリのインストールとアップデート"
+  ],
+  "eraser;app;install;update;": [
+   "eraser;app;install;update;"
+  ],
+  "uninstaller not found: use Settings → Apps → Eraser Launcher": [
+   "アンインストーラーが見つかりません：「設定」→「アプリ」→「Eraser Launcher」を使用してください"
+  ],
+  "The Windows uninstaller opens.": [
+   "Windowsのアンインストーラーが開きます。"
+  ],
+  "command {name}": [
+   "コマンド {name}"
+  ],
+  "KWin rule of the panel": [
+   "パネルのKWinルール"
+  ],
+  "menu entry ({name})": [
+   "メニュー項目（{name}）"
+  ],
+  "start with the system": [
+   "システムと同時に起動"
+  ],
+  "folder {c}": [
+   "フォルダー {c}"
+  ],
+  "nothing to remove": [
+   "削除する項目がありません"
+  ],
+  "works on: {x}": [
+   "対応環境: {x}"
+  ],
+  "new version not checked: GitHub does not answer or you have no access": [
+   "新しいバージョンの確認に失敗しました: GitHubからの応答がないか、アクセス権がありません"
+  ],
+  "no access: ask for an invitation to the organization {x}": [
+   "アクセス権がありません: 組織 {x} への招待を依頼してください"
+  ],
+  "private repository: connect your account first": [
+   "プライベートリポジトリです: 先にアカウントを連携してください"
+  ],
+  "version {x}": [
+   "バージョン {x}"
+  ],
+  "moves to version {x} of the organization": [
+   "組織のバージョン {x} に移動します"
+  ],
+  "Bluetooth keys shared by all the systems of the PC: Linux and Windows, or several Linux": [
+   "PC上のすべてのシステム（LinuxとWindows、または複数のLinux）でBluetoothキーを共有します"
+  ],
+  "Files on demand on every rclone cloud, OneDrive style": [
+   "OneDrive風に、すべてのrcloneクラウドでファイルをオンデマンドで利用できます"
+  ],
+  "Plasma 6 widget: the tray icons in the order you want": [
+   "Plasma 6ウィジェット: トレイアイコンを好きな並び順にします"
+  ],
+  "Plasma 6 widget: animated folders of programs in the panel, also locked with a YubiKey": [
+   "Plasma 6ウィジェット: パネル内にプログラムのアニメーション付きフォルダーを表示し、YubiKeyでのロックも可能です"
+  ],
+  "Plasma 6 widget: a traffic light for backups, scheduled jobs, clouds, disks and updates": [
+   "Plasma 6ウィジェット: バックアップ、定期ジョブ、クラウド、ディスク、アップデートの状態を信号機のように表示します"
+  ],
+  "Plasma 6 widget: a progress ring for video and image queues, copies and uploads": [
+   "Plasma 6ウィジェット: 動画や画像のキュー、コピー、アップロードの進捗リングを表示します"
+  ],
+  "Plasma 6 widget: the things to try or to do, from a Markdown file, with one click for the outcome": [
+   "Plasma 6ウィジェット: MarkdownファイルからToDoや試したいことを管理し、ワンクリックで完了にできます"
+  ],
+  "Duplicates and tidying of the cloud folders with AI": [
+   "AIによるクラウドフォルダーの重複整理とクリーンアップ"
+  ],
+  "Audio guides in many languages with Qwen3-TTS (needs NVIDIA)": [
+   "Qwen3-TTSを使用した多言語の音声ガイド（NVIDIAが必要）"
+  ],
+  "Animated GRUB/Plymouth boot screen for CachyOS (then: the command cyberboot)": [
+   "CachyOS向けのアニメーション付きGRUB/Plymouth起動画面（コマンド: cyberboot）"
+  ],
+  "Transcribes folders of audio with VoiceStudio, summary and search with AI": [
+   "VoiceStudioで音声フォルダーを文字起こしし、AIによる要約と検索を行います"
+  ],
+  "Opens suspicious links in an isolated browser and says whether to trust them (scams, phishing, viruses)": [
+   "不審なリンクを隔離されたブラウザーで開き、信頼できるか判定します（詐欺、フィッシング、ウイルス対策）"
+  ],
+  "From a still image to a video in a perfect loop (animated wallpapers, stock clips)": [
+   "静止画から完璧なループ動画を作成します（動く壁紙、ストッククリップ）"
+  ],
+  "A queue of prompts and images made with Invoke, to animate with Soul Spark (they are installed together)": [
+   "Invokeで作成したプロンプトと画像のキューをSoul Sparkでアニメーション化します（同時にインストールされます）"
+  ],
+  "KDE WIDGETS": [
+   "KDE WIDGETS"
+  ]
+ }
+}
