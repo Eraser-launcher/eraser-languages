@@ -1,0 +1,534 @@
+{
+ "language": "zh_CN",
+ "revision": 2,
+ "texts": {
+  "Content": [
+   "内容"
+  ],
+  "Appearance and effects": [
+   "外观和效果"
+  ],
+  "Lock": [
+   "锁定"
+  ],
+  "Backup": [
+   "备份"
+  ],
+  "Language": [
+   "语言"
+  ],
+  "Recent files": [
+   "最近的文件"
+  ],
+  "Open windows": [
+   "打开的窗口"
+  ],
+  "Open": [
+   "打开"
+  ],
+  "Open a new window": [
+   "打开新窗口"
+  ],
+  "Minimized": [
+   "已最小化"
+  ],
+  "Maximized": [
+   "已最大化"
+  ],
+  "Keep above others": [
+   "保持在其他窗口上方"
+  ],
+  "Close": [
+   "关闭"
+  ],
+  "Close all windows": [
+   "关闭所有窗口"
+  ],
+  "Hide from the taskbar while open": [
+   "打开时在任务栏中隐藏"
+  ],
+  "Hide from this folder": [
+   "从此文件夹中隐藏"
+  ],
+  "Remove from the folder": [
+   "从文件夹中移除"
+  ],
+  "Configure folder…": [
+   "配置文件夹…"
+  ],
+  "Folder settings": [
+   "文件夹设置"
+  ],
+  "No application with this name.": [
+   "没有以此命名的应用程序。"
+  ],
+  "Plasma has not counted\nthe applications you use yet.": [
+   "Plasma 尚未统计\n您使用的应用程序。"
+  ],
+  "This folder is empty.\nDrag applications onto its icon.": [
+   "此文件夹为空。\n将应用程序拖放到其图标上。"
+  ],
+  "Choose applications…": [
+   "选择应用程序…"
+  ],
+  "Configure…": [
+   "配置…"
+  ],
+  "%2, %1 unread message": [
+   "%2，%1 条未读消息"
+  ],
+  "Not recognized.": [
+   "未识别。"
+  ],
+  "Touch your YubiKey to open.\nIf it is not plugged in, you will be asked for the password.": [
+   "触摸您的 YubiKey 以打开。\n如果未插入，系统将要求您输入密码。"
+  ],
+  "Try again": [
+   "重试"
+  ],
+  "Move up": [
+   "上移"
+  ],
+  "Move down": [
+   "下移"
+  ],
+  "Hidden from the taskbar while open": [
+   "打开时在任务栏中隐藏"
+  ],
+  "Shown in the taskbar while open": [
+   "打开时在任务栏中显示"
+  ],
+  "Remove": [
+   "移除"
+  ],
+  "Still empty": [
+   "依然为空"
+  ],
+  "Click an application on the right to add it.": [
+   "点击右侧的应用程序以将其添加。"
+  ],
+  "Plasma has not counted the applications you use yet.": [
+   "Plasma 尚未统计您使用的应用程序。"
+  ],
+  "Genie lamp": [
+   "神灯"
+  ],
+  "Spring": [
+   "弹簧"
+  ],
+  "Vortex": [
+   "漩涡"
+  ],
+  "Accordion": [
+   "手风琴"
+  ],
+  "Bubble": [
+   "气泡"
+  ],
+  "Stardust": [
+   "星尘"
+  ],
+  "Fade": [
+   "淡入淡出"
+  ],
+  "Jelly": [
+   "果冻"
+  ],
+  "Slide": [
+   "滑动"
+  ],
+  "Surprise me (different every time)": [
+   "给我个惊喜（每次都不同）"
+  ],
+  "None": [
+   "无"
+  ],
+  "Rounded": [
+   "圆角"
+  ],
+  "Round": [
+   "圆形"
+  ],
+  "Square": [
+   "正方形"
+  ],
+  "Try the effect": [
+   "试用效果"
+  ],
+  "Opening effect:": [
+   "打开效果："
+  ],
+  "Closing effect:": [
+   "关闭效果："
+  ],
+  "Same as opening": [
+   "与打开相同"
+  ],
+  "Duration:": [
+   "持续时间："
+  ],
+  "%1 ms": [
+   "%1 毫秒"
+  ],
+  "Icons pop up one after another": [
+   "图标依次弹出"
+  ],
+  "Opening": [
+   "打开"
+  ],
+  "Position:": [
+   "位置："
+  ],
+  "Among the taskbar icons, draggable like them": [
+   "位于任务栏图标之中，可像它们一样拖动"
+  ],
+  "Opens:": [
+   "触发方式："
+  ],
+  "With a click": [
+   "单击"
+  ],
+  "By pressing and holding": [
+   "按住"
+  ],
+  "By hovering (or with a click)": [
+   "悬停（或单击）"
+  ],
+  "Hold time (milliseconds):": [
+   "按住时间（毫秒）："
+  ],
+  "Closes after the pointer has left:": [
+   "指针离开后关闭："
+  ],
+  "%1 s": [
+   "%1 秒"
+  ],
+  "Never": [
+   "从不"
+  ],
+  "From the keyboard:": [
+   "通过键盘："
+  ],
+  "choose the keys in the “Keyboard Shortcuts” page.\nWith the folder open, type the application's name and press Enter.": [
+   "在“快捷键”页面中选择按键。\n在文件夹打开时，键入应用程序名称并按回车键。"
+  ],
+  "If the application is already open, show its window": [
+   "如果应用程序已打开，则显示其窗口"
+  ],
+  "Opened folder": [
+   "打开的文件夹"
+  ],
+  "Columns:": [
+   "列数："
+  ],
+  "Automatic": [
+   "自动"
+  ],
+  "Icon size:": [
+   "图标大小："
+  ],
+  "%1 px": [
+   "%1 像素"
+  ],
+  "Background opacity:": [
+   "背景不透明度："
+  ],
+  "%1%": [
+   "%1%"
+  ],
+  "Blur what is behind": [
+   "模糊背景"
+  ],
+  "Color:": [
+   "颜色："
+  ],
+  "Folder color": [
+   "文件夹颜色"
+  ],
+  "Theme color": [
+   "主题颜色"
+  ],
+  "Folder shape:": [
+   "文件夹形状："
+  ],
+  "No background": [
+   "无背景"
+  ],
+  "Application shape:": [
+   "应用图标形状："
+  ],
+  "As they are": [
+   "保持原样"
+  ],
+  "Show the folder name": [
+   "显示文件夹名称"
+  ],
+  "Show application names": [
+   "显示应用名称"
+  ],
+  "Mark open applications": [
+   "标记打开的应用"
+  ],
+  "Show unread messages": [
+   "显示未读消息"
+  ],
+  "Where should the backup be saved?": [
+   "备份应保存到哪里？"
+  ],
+  "Magic Folder backup": [
+   "Magic Folder 备份"
+  ],
+  "Saved %1 folder.": [
+   "已保存 %1 个文件夹。"
+  ],
+  "The backup could not be saved.": [
+   "无法保存备份。"
+  ],
+  "Choose the backup to restore": [
+   "选择要恢复的备份"
+  ],
+  "This file is not a Magic Folder backup, or Plasma did not answer.": [
+   "此文件不是 Magic Folder 备份，或者 Plasma 没有响应。"
+  ],
+  "All the folders in this backup are already there.": [
+   "此备份中的所有文件夹已存在。"
+  ],
+  "Added %1 folder.": [
+   "已添加 %1 个文件夹。"
+  ],
+  "The backup is a file with the applications, icon and options of your folders, to get them back after a reinstall or on another computer. Restoring it only adds the missing folders and leaves the others alone.": [
+   "备份是一个包含您的文件夹的应用、图标和选项的文件，以便在重新安装或在另一台计算机上恢复它们。恢复它只会添加缺少的文件夹，而不会影响其他文件夹。"
+  ],
+  "Save this folder…": [
+   "保存此文件夹…"
+  ],
+  "Save all…": [
+   "全部保存…"
+  ],
+  "Restore from a backup…": [
+   "从备份恢复…"
+  ],
+  "Folders that are locked right now are left out of the backup: to save them, unlock them first.": [
+   "当前锁定的文件夹不包含在备份中：要保存它们，请先将其解锁。"
+  ],
+  "The file can be read without the key: mind where you keep it if it contains locked folders.": [
+   "无需密钥即可读取此文件：如果文件包含锁定的文件夹，请注意其存放位置。"
+  ],
+  "Choose an image": [
+   "选择图片"
+  ],
+  "Images": [
+   "图片"
+  ],
+  "Choose a file to put in the folder": [
+   "选择要放入文件夹的文件"
+  ],
+  "Name:": [
+   "名称："
+  ],
+  "Folder": [
+   "文件夹"
+  ],
+  "System icon…": [
+   "系统图标…"
+  ],
+  "Your own image…": [
+   "自定义图片…"
+  ],
+  "Preview of the applications": [
+   "应用预览"
+  ],
+  "This image cannot be read.": [
+   "无法读取此图片。"
+  ],
+  "Contains:": [
+   "包含："
+  ],
+  "Applications I choose": [
+   "我选择的应用"
+  ],
+  "Most used, automatically": [
+   "最常使用（自动）"
+  ],
+  "How many:": [
+   "数量："
+  ],
+  "Show hidden ones again (%1)": [
+   "重新显示隐藏项 (%1)"
+  ],
+  "Hide this folder's open applications from the taskbar": [
+   "在任务栏中隐藏此文件夹中打开的应用"
+  ],
+  "The eye next to each application sets this one by one. Applications also pinned to the taskbar stay visible.": [
+   "每个应用旁边的眼睛图标可用于逐个设置。固定到任务栏的应用仍会保持可见。"
+  ],
+  "In the folder": [
+   "在文件夹中"
+  ],
+  "Add file…": [
+   "添加文件…"
+  ],
+  "Search applications…": [
+   "搜索应用…"
+  ],
+  "The service is overloaded: try again in a while.": [
+   "服务负载过高：请稍后重试。"
+  ],
+  "The key is not valid.": [
+   "密钥无效。"
+  ],
+  "The key is missing.": [
+   "缺少密钥。"
+  ],
+  "The credit is over.": [
+   "额度已用完。"
+  ],
+  "The limit of this key is reached: try again later.": [
+   "此密钥已达到使用限制：请稍后重试。"
+  ],
+  "No answer: check the connection.": [
+   "无响应：请检查网络连接。"
+  ],
+  "It did not work: try again, or with another service.": [
+   "操作失败：请重试，或更换其他服务。"
+  ],
+  "%1 added. Texts still in English: %2.": [
+   "已添加 %1。仍为英文的文本：%2。"
+  ],
+  "%1 is ready: choose it above.": [
+   "%1 已就绪：请在上方选择。"
+  ],
+  "Where should the language be saved?": [
+   "语言文件应保存到哪里？"
+  ],
+  "Language saved.": [
+   "语言已保存。"
+  ],
+  "Language:": [
+   "语言："
+  ],
+  "Same as Plasma (%1)": [
+   "与 Plasma 相同 (%1)"
+  ],
+  "Get new and corrected translations from GitHub": [
+   "从 GitHub 获取最新及更正的翻译"
+  ],
+  "Look for them now": [
+   "立即检查"
+  ],
+  "The translations are up to date.": [
+   "翻译已是最新。"
+  ],
+  "Updated: %1": [
+   "已更新：%1"
+  ],
+  "Add a language": [
+   "添加语言"
+  ],
+  "New language:": [
+   "新语言："
+  ],
+  "Translated by:": [
+   "翻译者："
+  ],
+  "Your key:": [
+   "您的密钥："
+  ],
+  "Change the key…": [
+   "更改密钥…"
+  ],
+  "Enter the key…": [
+   "输入密钥…"
+  ],
+  "API key of %1:": [
+   "%1 的 API 密钥："
+  ],
+  "Key saved in the keyring.": [
+   "密钥已保存在密钥环中。"
+  ],
+  "There is no keyring: the key is in a file only you can read.": [
+   "未找到密钥环：密钥已保存在仅您可读的文件中。"
+  ],
+  "Forget the key": [
+   "清除密钥"
+  ],
+  "Get one": [
+   "获取密钥"
+  ],
+  "Translate and add": [
+   "翻译并添加"
+  ],
+  "The texts of the widget go to the service you choose, with your key: any cost is yours. The language stays on this computer.": [
+   "小组件的文本将使用您的密钥发送至您选择的服务，由此产生的所有费用由您承担。语言文件将保留在此计算机上。"
+  ],
+  "%1 (texts in English: %2)": [
+   "%1（英文文本：%2）"
+  ],
+  "Complete": [
+   "补全"
+  ],
+  "Save to a file…": [
+   "保存到文件…"
+  ],
+  "The buttons of this window stay in the language of Plasma.": [
+   "此窗口的按钮将保持 Plasma 的语言。"
+  ],
+  "Lock:": [
+   "锁定："
+  ],
+  "Ask for the YubiKey (or the password) to open": [
+   "打开时需要 YubiKey（或密码）"
+  ],
+  "Stays unlocked for:": [
+   "保持解锁状态："
+  ],
+  "%1 minute": [
+   "%1 分钟"
+  ],
+  "Locks as soon as you close it": [
+   "关闭时立即锁定"
+  ],
+  "Also lock it when the screen locks or the computer sleeps": [
+   "屏幕锁定或计算机睡眠时也进行锁定"
+  ],
+  "Test the key": [
+   "测试密钥"
+  ],
+  "Touch your YubiKey…": [
+   "触摸您的 YubiKey…"
+  ],
+  "Uses the same sign-in rules as sudo: YubiKey, fingerprint or password. The lock hides the folder from anyone using the computer while you are logged in; the applications can still be started from the menu, and the configuration on disk is not encrypted.": [
+   "使用与 sudo 相同的登录规则：YubiKey、指纹或密码。锁定功能可防止其他人在您登录期间使用计算机时看到该文件夹；应用仍可从菜单启动，且磁盘上的配置未加密。"
+  ],
+  "It works!": [
+   "成功！"
+  ],
+  "Key not recognized.": [
+   "未识别的密钥。"
+  ],
+  "Like Magic Folder? Support me ☕": [
+   "喜欢 Magic Folder 吗？支持我 ☕"
+  ],
+  "Lock now": [
+   "立即锁定"
+  ],
+  "Empty: drag applications here": [
+   "空：将应用拖放到此处"
+  ],
+  "Locked": [
+   "已锁定"
+  ],
+  "Most used applications": [
+   "常用应用"
+  ],
+  "Detach from the icons": [
+   "从图标分离"
+  ],
+  "Delete folder": [
+   "删除文件夹"
+  ],
+  "Password to open the folder:": [
+   "打开文件夹的密码："
+  ]
+ }
+}

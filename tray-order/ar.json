@@ -1,0 +1,320 @@
+{
+ "language": "ar",
+ "revision": 2,
+ "texts": {
+  "General": [
+   "عام"
+  ],
+  "Icons": [
+   "الأيقونات"
+  ],
+  "Hidden icons": [
+   "الأيقونات المخفية"
+  ],
+  "Copy of the settings": [
+   "نسخة من الإعدادات"
+  ],
+  "Language": [
+   "اللغة"
+  ],
+  "Show hidden icons": [
+   "إظهار الأيقونات المخفية"
+  ],
+  "%1 hidden icon": [
+   "%1 أيقونة مخفية",
+   "%1 أيقونة مخفية",
+   "%1 أيقونتان مخفيتان",
+   "%1 أيقونات مخفية",
+   "%1 أيقونة مخفية",
+   "%1 أيقونة مخفية"
+  ],
+  "Configure…": [
+   "ضبط…"
+  ],
+  "No hidden icons": [
+   "لا توجد أيقونات مخفية"
+  ],
+  "Hide (move to hidden icons)": [
+   "إخفاء (نقل إلى الأيقونات المخفية)"
+  ],
+  "Show in panel": [
+   "إظهار في اللوحة"
+  ],
+  "Configure Tray Order…": [
+   "ضبط Tray Order…"
+  ],
+  "Icon size:": [
+   "حجم الأيقونة:"
+  ],
+  "Automatic (follows the panel)": [
+   "تلقائي (حسب اللوحة)"
+  ],
+  "Medium (22 px)": [
+   "متوسط (22 بكسل)"
+  ],
+  "Small (16 px)": [
+   "صغير (16 بكسل)"
+  ],
+  "Extra large (48 px)": [
+   "كبير جداً (48 بكسل)"
+  ],
+  "Large (32 px)": [
+   "كبير (32 بكسل)"
+  ],
+  "Spacing between icons:": [
+   "المسافة بين الأيقونات:"
+  ],
+  "Large": [
+   "كبير"
+  ],
+  "Normal": [
+   "عادي"
+  ],
+  "Small": [
+   "صغير"
+  ],
+  "A fixed size is reduced automatically if the panel is too thin to hold it.": [
+   "يتم تصغير الحجم الثابت تلقائياً إذا كانت اللوحة أضيق من أن تحتويه."
+  ],
+  "On several panels:": [
+   "على عدة لوحات:"
+  ],
+  "Keep every Tray Order the same": [
+   "إبقاء كل نسخ Tray Order متطابقة"
+  ],
+  "The others take the icons, the widgets and the look of this one. From then on, a change made in any of them applies to all.": [
+   "تأخذ النسخ الأخرى أيقونات هذه النسخة وأدواتها ومظهرها. وبعد ذلك، يسري أي تغيير في إحداها على الجميع."
+  ],
+  "Where should the settings be saved?": [
+   "أين يجب حفظ الإعدادات؟"
+  ],
+  "Settings": [
+   "الإعدادات"
+  ],
+  "Settings saved.": [
+   "تم حفظ الإعدادات."
+  ],
+  "The settings could not be saved.": [
+   "تعذر حفظ الإعدادات."
+  ],
+  "Choose the settings to load": [
+   "اختر الإعدادات لتحميلها"
+  ],
+  "This file does not hold settings of this widget.": [
+   "هذا الملف لا يحتوي على إعدادات هذه الوظيفة الإضافية."
+  ],
+  "Settings loaded: the widget already uses them.": [
+   "تم تحميل الإعدادات: الوظيفة الإضافية تستخدمها بالفعل."
+  ],
+  "A file with all the settings of this widget, to find them again after a reinstall or on another computer. What you changed in the other pages must be applied first.": [
+   "ملف يحتوي على جميع إعدادات هذه الأداة، لاستعادتها بعد إعادة التثبيت أو على حاسوب آخر. يجب تطبيق التغييرات التي أجريتها في الصفحات الأخرى أولاً."
+  ],
+  "Save to a file…": [
+   "حفظ إلى ملف…"
+  ],
+  "Load from a file…": [
+   "تحميل من ملف…"
+  ],
+  "The service is overloaded: try again in a while.": [
+   "الخدمة مشغولة جداً: حاول مرة أخرى لاحقاً."
+  ],
+  "The key is not valid.": [
+   "المفتاح غير صالح."
+  ],
+  "The key is missing.": [
+   "المفتاح مفقود."
+  ],
+  "The credit is over.": [
+   "انتهى الرصيد."
+  ],
+  "The limit of this key is reached: try again later.": [
+   "تم بلوغ الحد الأقصى لهذا المفتاح: حاول مرة أخرى لاحقاً."
+  ],
+  "No answer: check the connection.": [
+   "لا توجد استجابة: تحقق من الاتصال."
+  ],
+  "It did not work: try again, or with another service.": [
+   "لم ينجح الأمر: حاول مرة أخرى، أو استخدم خدمة أخرى."
+  ],
+  "%1 added. Texts still in English: %2.": [
+   "تمت إضافة %1. النصوص التي لا تزال بالإنجليزية: %2."
+  ],
+  "%1 is ready: choose it above.": [
+   "%1 جاهز: اختره أعلاه."
+  ],
+  "Where should the language be saved?": [
+   "أين تريد حفظ اللغة؟"
+  ],
+  "Language saved.": [
+   "تم حفظ اللغة."
+  ],
+  "Language:": [
+   "اللغة:"
+  ],
+  "Same as Plasma (%1)": [
+   "نفس لغة بلازما (%1)"
+  ],
+  "Get new and corrected translations from GitHub": [
+   "احصل على ترجمات جديدة ومصححة من GitHub"
+  ],
+  "Look for them now": [
+   "البحث عنها الآن"
+  ],
+  "The translations are up to date.": [
+   "الترجمات محدثة."
+  ],
+  "Updated: %1": [
+   "المحدث: %1"
+  ],
+  "Add a language": [
+   "إضافة لغة"
+  ],
+  "New language:": [
+   "لغة جديدة:"
+  ],
+  "Translated by:": [
+   "ترجمة:"
+  ],
+  "Your key:": [
+   "مفتاحك:"
+  ],
+  "Change the key…": [
+   "تغيير المفتاح…"
+  ],
+  "Enter the key…": [
+   "أدخل المفتاح…"
+  ],
+  "API key of %1:": [
+   "مفتاح API الخاص بـ %1:"
+  ],
+  "Key saved in the keyring.": [
+   "تم حفظ المفتاح في سلسلة المفاتيح."
+  ],
+  "There is no keyring: the key is in a file only you can read.": [
+   "لا توجد سلسلة مفاتيح: تم حفظ المفتاح في ملف لا يمكن لأحد سواك قراءته."
+  ],
+  "Forget the key": [
+   "نسيان المفتاح"
+  ],
+  "Get one": [
+   "احصل على واحد"
+  ],
+  "Translate and add": [
+   "ترجمة وإضافة"
+  ],
+  "The texts of the widget go to the service you choose, with your key: any cost is yours. The language stays on this computer.": [
+   "تُرسل نصوص الويجت إلى الخدمة التي تختارها باستخدام مفتاحك: وأي تكلفة تقع على عاتقك. تبقى اللغة على هذا الحاسوب."
+  ],
+  "%1 (texts in English: %2)": [
+   "%1 (النصوص بالإنجليزية: %2)"
+  ],
+  "Complete": [
+   "إكمال"
+  ],
+  "Remove": [
+   "إزالة"
+  ],
+  "The buttons of this window stay in the language of Plasma.": [
+   "أزرار هذه النافذة تبقى بلغة بلازما."
+  ],
+  "Automatic (hidden when passive)": [
+   "تلقائي (تخفى عندما تكون خاملة)"
+  ],
+  "Always shown": [
+   "معروضة دائماً"
+  ],
+  "In the hidden-icons popup": [
+   "في نافذة الأيقونات المخفية المنبثقة"
+  ],
+  "Never shown": [
+   "لا تُعرض أبداً"
+  ],
+  "Drag the handle (or use the arrows) to change the order. Icons that are not running now are greyed out; they keep their place when the application starts again.": [
+   "اسحب المقبض (أو استخدم الأسهم) لتغيير الترتيب. الأيقونات غير العاملة حالياً تظهر باهتة؛ وتحتفظ بمكانها عند إعادة تشغيل التطبيق."
+  ],
+  "%1 (not running)": [
+   "%1 (لا يعمل)"
+  ],
+  "Plasma widget": [
+   "ودجة بلازما"
+  ],
+  "Plasma widget (not installed)": [
+   "ودجة بلازما (غير مثبتة)"
+  ],
+  "Move up": [
+   "نقل للأعلى"
+  ],
+  "Move down": [
+   "نقل للأسفل"
+  ],
+  "Forget this icon": [
+   "نسيان هذه الأيقونة"
+  ],
+  "Remove this widget": [
+   "أزل هذه الودجة"
+  ],
+  "Plasma widgets": [
+   "ودجات بلازما"
+  ],
+  "Switch on the ones you want among the icons. If Plasma's own system tray is in the panel too, switch them off there, or you will see them twice. Removing a widget also deletes its settings.": [
+   "شغّل ما تريده منها بين الأيقونات. إذا كانت صينية النظام الخاصة ببلازما في اللوحة أيضًا، فأوقفها هناك وإلا ستراها مرتين. إزالة الودجة تحذف إعداداتها أيضًا."
+  ],
+  "Width:": [
+   "العرض:"
+  ],
+  "Adaptive (follows the number of icons)": [
+   "متكيف (حسب عدد الأيقونات)"
+  ],
+  "Narrow (two icons per row)": [
+   "ضيق (أيقونتان في كل صف)"
+  ],
+  "Custom": [
+   "مخصص"
+  ],
+  "Wide (a single row)": [
+   "عريض (صف واحد)"
+  ],
+  "Icons per row:": [
+   "الأيقونات في كل صف:"
+  ],
+  "Show the names": [
+   "أظهر الأسماء"
+  ],
+  "Show the title and the settings button": [
+   "أظهر العنوان وزر الإعدادات"
+  ],
+  "Background:": [
+   "الخلفية:"
+  ],
+  "Custom color": [
+   "لون مخصص"
+  ],
+  "Plasma theme": [
+   "سمة بلازما"
+  ],
+  "Theme color, opacity of your choice": [
+   "لون السمة مع عتامة من اختيارك"
+  ],
+  "Color:": [
+   "اللون:"
+  ],
+  "Opacity:": [
+   "العتامة:"
+  ],
+  "Opening:": [
+   "الفتح:"
+  ],
+  "Open when the pointer stops on the arrow": [
+   "افتح عند توقف المؤشر على السهم"
+  ],
+  "Keep open until the arrow is clicked again": [
+   "أبقه مفتوحًا حتى النقر على السهم مجددًا"
+  ],
+  "Closes when the pointer leaves, after:": [
+   "يُغلق عند ابتعاد المؤشر، بعد:"
+  ],
+  "Like Tray Order? Buy me a 1UP!": [
+   "هل يعجبك Tray Order؟ ادعمني بـ 1UP!"
+  ]
+ }
+}

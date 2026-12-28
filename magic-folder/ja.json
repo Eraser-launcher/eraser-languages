@@ -1,0 +1,534 @@
+{
+ "language": "ja",
+ "revision": 2,
+ "texts": {
+  "Content": [
+   "コンテンツ"
+  ],
+  "Appearance and effects": [
+   "外観と効果"
+  ],
+  "Lock": [
+   "ロック"
+  ],
+  "Backup": [
+   "バックアップ"
+  ],
+  "Language": [
+   "言語"
+  ],
+  "Recent files": [
+   "最近のファイル"
+  ],
+  "Open windows": [
+   "開いているウインドウ"
+  ],
+  "Open": [
+   "開く"
+  ],
+  "Open a new window": [
+   "新しいウインドウを開く"
+  ],
+  "Minimized": [
+   "最小化"
+  ],
+  "Maximized": [
+   "最大化"
+  ],
+  "Keep above others": [
+   "常に手前に表示"
+  ],
+  "Close": [
+   "閉じる"
+  ],
+  "Close all windows": [
+   "すべてのウインドウを閉じる"
+  ],
+  "Hide from the taskbar while open": [
+   "開いている間はタスクバーから隠す"
+  ],
+  "Hide from this folder": [
+   "このフォルダーから隠す"
+  ],
+  "Remove from the folder": [
+   "フォルダーから削除"
+  ],
+  "Configure folder…": [
+   "フォルダーを設定…"
+  ],
+  "Folder settings": [
+   "フォルダーの設定"
+  ],
+  "No application with this name.": [
+   "この名前のアプリケーションはありません。"
+  ],
+  "Plasma has not counted\nthe applications you use yet.": [
+   "Plasmaはまだ使用したアプリケーションを\n集計していません。"
+  ],
+  "This folder is empty.\nDrag applications onto its icon.": [
+   "このフォルダーは空です。\nアプリケーションのアイコンをここにドラッグしてください。"
+  ],
+  "Choose applications…": [
+   "アプリケーションを選択…"
+  ],
+  "Configure…": [
+   "設定…"
+  ],
+  "%2, %1 unread message": [
+   "%2、未読メッセージ %1 件"
+  ],
+  "Not recognized.": [
+   "認識されませんでした。"
+  ],
+  "Touch your YubiKey to open.\nIf it is not plugged in, you will be asked for the password.": [
+   "YubiKeyをタッチして開いてください。\n接続されていない場合は、パスワードの入力が求められます。"
+  ],
+  "Try again": [
+   "もう一度試す"
+  ],
+  "Move up": [
+   "上に移動"
+  ],
+  "Move down": [
+   "下に移動"
+  ],
+  "Hidden from the taskbar while open": [
+   "開いている間はタスクバーから隠す"
+  ],
+  "Shown in the taskbar while open": [
+   "開いている間はタスクバーに表示する"
+  ],
+  "Remove": [
+   "削除"
+  ],
+  "Still empty": [
+   "まだ空です"
+  ],
+  "Click an application on the right to add it.": [
+   "右側のアプリケーションをクリックして追加します。"
+  ],
+  "Plasma has not counted the applications you use yet.": [
+   "Plasmaはまだ使用したアプリケーションを集計していません。"
+  ],
+  "Genie lamp": [
+   "魔法のランプ"
+  ],
+  "Spring": [
+   "スプリング"
+  ],
+  "Vortex": [
+   "ボルテックス"
+  ],
+  "Accordion": [
+   "アコーディオン"
+  ],
+  "Bubble": [
+   "バブル"
+  ],
+  "Stardust": [
+   "スターダスト"
+  ],
+  "Fade": [
+   "フェード"
+  ],
+  "Jelly": [
+   "ジェリー"
+  ],
+  "Slide": [
+   "スライド"
+  ],
+  "Surprise me (different every time)": [
+   "おまかせ (毎回ランダム)"
+  ],
+  "None": [
+   "なし"
+  ],
+  "Rounded": [
+   "角丸"
+  ],
+  "Round": [
+   "円形"
+  ],
+  "Square": [
+   "四角形"
+  ],
+  "Try the effect": [
+   "効果を試す"
+  ],
+  "Opening effect:": [
+   "開くときのエフェクト:"
+  ],
+  "Closing effect:": [
+   "閉じるときのエフェクト:"
+  ],
+  "Same as opening": [
+   "開くときと同じ"
+  ],
+  "Duration:": [
+   "持続時間:"
+  ],
+  "%1 ms": [
+   "%1 ms"
+  ],
+  "Icons pop up one after another": [
+   "アイコンが次々にポップアップする"
+  ],
+  "Opening": [
+   "開くとき"
+  ],
+  "Position:": [
+   "位置:"
+  ],
+  "Among the taskbar icons, draggable like them": [
+   "タスクバーのアイコンの間、他のアイコンと同様にドラッグ可能"
+  ],
+  "Opens:": [
+   "開き方:"
+  ],
+  "With a click": [
+   "クリック"
+  ],
+  "By pressing and holding": [
+   "長押し"
+  ],
+  "By hovering (or with a click)": [
+   "ホバー (またはクリック)"
+  ],
+  "Hold time (milliseconds):": [
+   "長押し時間 (ミリ秒):"
+  ],
+  "Closes after the pointer has left:": [
+   "ポインターが離れた後に閉じる:"
+  ],
+  "%1 s": [
+   "%1 秒"
+  ],
+  "Never": [
+   "しない"
+  ],
+  "From the keyboard:": [
+   "キーボードから:"
+  ],
+  "choose the keys in the “Keyboard Shortcuts” page.\nWith the folder open, type the application's name and press Enter.": [
+   "「キーボードショートカット」ページでキーを選択してください。\nフォルダーが開いている状態で、アプリケーション名を入力してEnterキーを押します。"
+  ],
+  "If the application is already open, show its window": [
+   "アプリケーションがすでに開いている場合はそのウインドウを表示する"
+  ],
+  "Opened folder": [
+   "開いたフォルダー"
+  ],
+  "Columns:": [
+   "列数:"
+  ],
+  "Automatic": [
+   "自動"
+  ],
+  "Icon size:": [
+   "アイコンのサイズ:"
+  ],
+  "%1 px": [
+   "%1 px"
+  ],
+  "Background opacity:": [
+   "背景の不透明度:"
+  ],
+  "%1%": [
+   "%1%"
+  ],
+  "Blur what is behind": [
+   "背後をぼかす"
+  ],
+  "Color:": [
+   "色:"
+  ],
+  "Folder color": [
+   "フォルダーの色"
+  ],
+  "Theme color": [
+   "テーマの色"
+  ],
+  "Folder shape:": [
+   "フォルダーの形状:"
+  ],
+  "No background": [
+   "背景なし"
+  ],
+  "Application shape:": [
+   "アプリの形状:"
+  ],
+  "As they are": [
+   "そのまま"
+  ],
+  "Show the folder name": [
+   "フォルダー名を表示"
+  ],
+  "Show application names": [
+   "アプリ名を表示"
+  ],
+  "Mark open applications": [
+   "起動中のアプリにマークを付ける"
+  ],
+  "Show unread messages": [
+   "未読メッセージ数を表示"
+  ],
+  "Where should the backup be saved?": [
+   "バックアップの保存先:"
+  ],
+  "Magic Folder backup": [
+   "Magic Folder バックアップ"
+  ],
+  "Saved %1 folder.": [
+   "%1 個のフォルダーを保存しました。"
+  ],
+  "The backup could not be saved.": [
+   "バックアップを保存できませんでした。"
+  ],
+  "Choose the backup to restore": [
+   "復元するバックアップを選択"
+  ],
+  "This file is not a Magic Folder backup, or Plasma did not answer.": [
+   "このファイルは Magic Folder のバックアップではないか、Plasma が応答しませんでした。"
+  ],
+  "All the folders in this backup are already there.": [
+   "このバックアップ内のフォルダーはすべてすでに存在しています。"
+  ],
+  "Added %1 folder.": [
+   "%1 個のフォルダーを追加しました。"
+  ],
+  "The backup is a file with the applications, icon and options of your folders, to get them back after a reinstall or on another computer. Restoring it only adds the missing folders and leaves the others alone.": [
+   "バックアップには、再インストール時や別のコンピューターで復元できるように、フォルダーのアプリ、アイコン、オプションが含まれます。復元すると、不足しているフォルダーのみが追加され、既存のフォルダーはそのまま維持されます。"
+  ],
+  "Save this folder…": [
+   "このフォルダーを保存…"
+  ],
+  "Save all…": [
+   "すべて保存…"
+  ],
+  "Restore from a backup…": [
+   "バックアップから復元…"
+  ],
+  "Folders that are locked right now are left out of the backup: to save them, unlock them first.": [
+   "現在ロックされているフォルダーはバックアップから除外されます。保存するには、あらかじめロックを解除してください。"
+  ],
+  "The file can be read without the key: mind where you keep it if it contains locked folders.": [
+   "このファイルはキーなしで読み取ることができます。ロックされたフォルダーが含まれている場合は保管場所に注意してください。"
+  ],
+  "Choose an image": [
+   "画像を選択"
+  ],
+  "Images": [
+   "画像"
+  ],
+  "Choose a file to put in the folder": [
+   "フォルダーに入れるファイルを選択"
+  ],
+  "Name:": [
+   "名前:"
+  ],
+  "Folder": [
+   "フォルダー"
+  ],
+  "System icon…": [
+   "システムアイコン…"
+  ],
+  "Your own image…": [
+   "独自の画像…"
+  ],
+  "Preview of the applications": [
+   "アプリのプレビュー"
+  ],
+  "This image cannot be read.": [
+   "この画像を読み込めません。"
+  ],
+  "Contains:": [
+   "内容:"
+  ],
+  "Applications I choose": [
+   "選択したアプリ"
+  ],
+  "Most used, automatically": [
+   "よく使うアプリ（自動）"
+  ],
+  "How many:": [
+   "数:"
+  ],
+  "Show hidden ones again (%1)": [
+   "非表示にした項目を再び表示 (%1)"
+  ],
+  "Hide this folder's open applications from the taskbar": [
+   "このフォルダーの起動中アプリをタスクバーから隠す"
+  ],
+  "The eye next to each application sets this one by one. Applications also pinned to the taskbar stay visible.": [
+   "各アプリの横にある目のアイコンで個別に設定できます。タスクバーにもピン留めされているアプリは表示されたままになります。"
+  ],
+  "In the folder": [
+   "フォルダー内"
+  ],
+  "Add file…": [
+   "ファイルを追加…"
+  ],
+  "Search applications…": [
+   "アプリを検索…"
+  ],
+  "The service is overloaded: try again in a while.": [
+   "サービスが混雑しています。しばらくしてからもう一度お試しください。"
+  ],
+  "The key is not valid.": [
+   "キーが無効です。"
+  ],
+  "The key is missing.": [
+   "キーがありません。"
+  ],
+  "The credit is over.": [
+   "クレジットが終了しました。"
+  ],
+  "The limit of this key is reached: try again later.": [
+   "このキーの制限に達しました。後で再度お試しください。"
+  ],
+  "No answer: check the connection.": [
+   "応答がありません。接続を確認してください。"
+  ],
+  "It did not work: try again, or with another service.": [
+   "機能しませんでした。もう一度試すか、別のサービスを使用してください。"
+  ],
+  "%1 added. Texts still in English: %2.": [
+   "%1 が追加されました。まだ英語のテキスト: %2。"
+  ],
+  "%1 is ready: choose it above.": [
+   "%1 の準備ができました: 上から選択してください。"
+  ],
+  "Where should the language be saved?": [
+   "言語をどこに保存しますか？"
+  ],
+  "Language saved.": [
+   "言語が保存されました。"
+  ],
+  "Language:": [
+   "言語:"
+  ],
+  "Same as Plasma (%1)": [
+   "Plasma と同じ (%1)"
+  ],
+  "Get new and corrected translations from GitHub": [
+   "GitHubから新しい修正された翻訳を取得する"
+  ],
+  "Look for them now": [
+   "今すぐ確認する"
+  ],
+  "The translations are up to date.": [
+   "翻訳は最新の状態です。"
+  ],
+  "Updated: %1": [
+   "更新日: %1"
+  ],
+  "Add a language": [
+   "言語を追加"
+  ],
+  "New language:": [
+   "新しい言語:"
+  ],
+  "Translated by:": [
+   "翻訳者:"
+  ],
+  "Your key:": [
+   "あなたのキー:"
+  ],
+  "Change the key…": [
+   "キーを変更…"
+  ],
+  "Enter the key…": [
+   "キーを入力…"
+  ],
+  "API key of %1:": [
+   "%1 のAPIキー:"
+  ],
+  "Key saved in the keyring.": [
+   "キーがキーリングに保存されました。"
+  ],
+  "There is no keyring: the key is in a file only you can read.": [
+   "キーリングがありません。キーはあなただけが読み取れるファイルに保存されます。"
+  ],
+  "Forget the key": [
+   "キーを忘れる"
+  ],
+  "Get one": [
+   "取得する"
+  ],
+  "Translate and add": [
+   "翻訳して追加"
+  ],
+  "The texts of the widget go to the service you choose, with your key: any cost is yours. The language stays on this computer.": [
+   "ウィジェットのテキストは選択したサービスに送信され、キーが使用されます。費用はお客様の負担となります。言語はこのコンピューター内に保存されます。"
+  ],
+  "%1 (texts in English: %2)": [
+   "%1 (英語テキスト: %2)"
+  ],
+  "Complete": [
+   "残りを翻訳"
+  ],
+  "Save to a file…": [
+   "ファイルに保存…"
+  ],
+  "The buttons of this window stay in the language of Plasma.": [
+   "このウィンドウのボタンは Plasma の言語を維持します。"
+  ],
+  "Lock:": [
+   "ロック:"
+  ],
+  "Ask for the YubiKey (or the password) to open": [
+   "開くときに YubiKey（またはパスワード）を要求する"
+  ],
+  "Stays unlocked for:": [
+   "ロック解除を維持する時間:"
+  ],
+  "%1 minute": [
+   "%1 分"
+  ],
+  "Locks as soon as you close it": [
+   "閉じるとすぐにロック"
+  ],
+  "Also lock it when the screen locks or the computer sleeps": [
+   "画面ロック時やコンピューターのスリープ時にもロックする"
+  ],
+  "Test the key": [
+   "キーをテスト"
+  ],
+  "Touch your YubiKey…": [
+   "YubiKey にタッチしてください…"
+  ],
+  "Uses the same sign-in rules as sudo: YubiKey, fingerprint or password. The lock hides the folder from anyone using the computer while you are logged in; the applications can still be started from the menu, and the configuration on disk is not encrypted.": [
+   "sudo と同じサインイン規則（YubiKey、指紋、パスワード）を使用します。ロックすると、ログイン中に他の人がコンピューターを使用してもフォルダーが非表示になります。アプリはメニューから起動可能であり、ディスク上の設定は暗号化されません。"
+  ],
+  "It works!": [
+   "動作しています！"
+  ],
+  "Key not recognized.": [
+   "キーが認識されませんでした。"
+  ],
+  "Like Magic Folder? Support me ☕": [
+   "Magic Folder がお気に入りですか？サポートする ☕"
+  ],
+  "Lock now": [
+   "今すぐロック"
+  ],
+  "Empty: drag applications here": [
+   "空: ここにアプリをドラッグ"
+  ],
+  "Locked": [
+   "ロック中"
+  ],
+  "Most used applications": [
+   "よく使うアプリ"
+  ],
+  "Detach from the icons": [
+   "アイコンから切り離す"
+  ],
+  "Delete folder": [
+   "フォルダーを削除"
+  ],
+  "Password to open the folder:": [
+   "フォルダーを開くためのパスワード:"
+  ]
+ }
+}

@@ -1,0 +1,317 @@
+{
+ "language": "ru",
+ "revision": 2,
+ "texts": {
+  "General": [
+   "Общие"
+  ],
+  "Icons": [
+   "Значки"
+  ],
+  "Hidden icons": [
+   "Скрытые значки"
+  ],
+  "Copy of the settings": [
+   "Копия настроек"
+  ],
+  "Language": [
+   "Язык"
+  ],
+  "Show hidden icons": [
+   "Показать скрытые значки"
+  ],
+  "%1 hidden icon": [
+   "%1 скрытый значок",
+   "%1 скрытых значка",
+   "%1 скрытых значков"
+  ],
+  "Configure…": [
+   "Настроить…"
+  ],
+  "No hidden icons": [
+   "Нет скрытых значков"
+  ],
+  "Hide (move to hidden icons)": [
+   "Скрыть (перенести в скрытые значки)"
+  ],
+  "Show in panel": [
+   "Показывать на панели"
+  ],
+  "Configure Tray Order…": [
+   "Настроить Tray Order…"
+  ],
+  "Icon size:": [
+   "Размер значков:"
+  ],
+  "Automatic (follows the panel)": [
+   "Автоматически (как на панели)"
+  ],
+  "Medium (22 px)": [
+   "Средний (22 пикселя)"
+  ],
+  "Small (16 px)": [
+   "Маленький (16 пикселей)"
+  ],
+  "Extra large (48 px)": [
+   "Очень крупный (48 пикселей)"
+  ],
+  "Large (32 px)": [
+   "Крупный (32 пикселя)"
+  ],
+  "Spacing between icons:": [
+   "Интервал между значками:"
+  ],
+  "Large": [
+   "Крупный"
+  ],
+  "Normal": [
+   "Обычный"
+  ],
+  "Small": [
+   "Маленький"
+  ],
+  "A fixed size is reduced automatically if the panel is too thin to hold it.": [
+   "Фиксированный размер автоматически уменьшается, если панель слишком тонкая."
+  ],
+  "On several panels:": [
+   "На нескольких панелях:"
+  ],
+  "Keep every Tray Order the same": [
+   "Держать все Tray Order одинаковыми"
+  ],
+  "The others take the icons, the widgets and the look of this one. From then on, a change made in any of them applies to all.": [
+   "Остальные берут значки, виджеты и вид этого. После этого изменение в любом из них действует для всех."
+  ],
+  "Where should the settings be saved?": [
+   "Где сохранить настройки?"
+  ],
+  "Settings": [
+   "Параметры"
+  ],
+  "Settings saved.": [
+   "Настройки сохранены."
+  ],
+  "The settings could not be saved.": [
+   "Не удалось сохранить настройки."
+  ],
+  "Choose the settings to load": [
+   "Выберите настройки для загрузки"
+  ],
+  "This file does not hold settings of this widget.": [
+   "Этот файл не содержит настроек этого виджета."
+  ],
+  "Settings loaded: the widget already uses them.": [
+   "Настройки загружены: виджет уже использует их."
+  ],
+  "A file with all the settings of this widget, to find them again after a reinstall or on another computer. What you changed in the other pages must be applied first.": [
+   "Файл со всеми настройками этого виджета, чтобы восстановить их после переустановки или на другом компьютере. Изменения на других страницах должны быть применены предварительно."
+  ],
+  "Save to a file…": [
+   "Сохранить в файл…"
+  ],
+  "Load from a file…": [
+   "Загрузить из файла…"
+  ],
+  "The service is overloaded: try again in a while.": [
+   "Служба перегружена: повторите попытку позже."
+  ],
+  "The key is not valid.": [
+   "Ключ недействителен."
+  ],
+  "The key is missing.": [
+   "Ключ отсутствует."
+  ],
+  "The credit is over.": [
+   "Кредит исчерпан."
+  ],
+  "The limit of this key is reached: try again later.": [
+   "Достигнут лимит этого ключа: повторите попытку позже."
+  ],
+  "No answer: check the connection.": [
+   "Нет ответа: проверьте подключение."
+  ],
+  "It did not work: try again, or with another service.": [
+   "Не удалось выполнить: повторите попытку или воспользуйтесь другой службой."
+  ],
+  "%1 added. Texts still in English: %2.": [
+   "Добавлено: %1. Текстов на английском: %2."
+  ],
+  "%1 is ready: choose it above.": [
+   "%1 готов: выберите его выше."
+  ],
+  "Where should the language be saved?": [
+   "Где следует сохранить язык?"
+  ],
+  "Language saved.": [
+   "Язык сохранен."
+  ],
+  "Language:": [
+   "Язык:"
+  ],
+  "Same as Plasma (%1)": [
+   "Как в Plasma (%1)"
+  ],
+  "Get new and corrected translations from GitHub": [
+   "Получить новые и исправленные переводы с GitHub"
+  ],
+  "Look for them now": [
+   "Проверить сейчас"
+  ],
+  "The translations are up to date.": [
+   "Переводы актуальны."
+  ],
+  "Updated: %1": [
+   "Обновлено: %1"
+  ],
+  "Add a language": [
+   "Добавить язык"
+  ],
+  "New language:": [
+   "Новый язык:"
+  ],
+  "Translated by:": [
+   "Переводит:"
+  ],
+  "Your key:": [
+   "Ваш ключ:"
+  ],
+  "Change the key…": [
+   "Изменить ключ…"
+  ],
+  "Enter the key…": [
+   "Введите ключ…"
+  ],
+  "API key of %1:": [
+   "API-ключ для %1:"
+  ],
+  "Key saved in the keyring.": [
+   "Ключ сохранен в связке ключей."
+  ],
+  "There is no keyring: the key is in a file only you can read.": [
+   "Связки ключей нет: ключ хранится в файле, который можете прочитать только вы."
+  ],
+  "Forget the key": [
+   "Забыть ключ"
+  ],
+  "Get one": [
+   "Получить"
+  ],
+  "Translate and add": [
+   "Перевести и добавить"
+  ],
+  "The texts of the widget go to the service you choose, with your key: any cost is yours. The language stays on this computer.": [
+   "Тексты виджета отправляются в выбранную службу с использованием вашего ключа; все расходы ложатся на вас. Язык остается на этом компьютере."
+  ],
+  "%1 (texts in English: %2)": [
+   "%1 (тексты на английском: %2)"
+  ],
+  "Complete": [
+   "Дополнить"
+  ],
+  "Remove": [
+   "Удалить"
+  ],
+  "The buttons of this window stay in the language of Plasma.": [
+   "Кнопки этого окна остаются на языке Plasma."
+  ],
+  "Automatic (hidden when passive)": [
+   "Автоматически (скрывать, если неактивен)"
+  ],
+  "Always shown": [
+   "Всегда показывать"
+  ],
+  "In the hidden-icons popup": [
+   "Во всплывающем окне скрытых значков"
+  ],
+  "Never shown": [
+   "Никогда не показывать"
+  ],
+  "Drag the handle (or use the arrows) to change the order. Icons that are not running now are greyed out; they keep their place when the application starts again.": [
+   "Перетащите за ручку (или используйте стрелки), чтобы изменить порядок. Значки приложений, которые сейчас не запущены, выделены серым цветом; они сохранят своё положение при повторном запуске приложения."
+  ],
+  "%1 (not running)": [
+   "%1 (не запущен)"
+  ],
+  "Plasma widget": [
+   "Виджет Plasma"
+  ],
+  "Plasma widget (not installed)": [
+   "Виджет Plasma (не установлен)"
+  ],
+  "Move up": [
+   "Переместить выше"
+  ],
+  "Move down": [
+   "Переместить ниже"
+  ],
+  "Forget this icon": [
+   "Забыть этот значок"
+  ],
+  "Remove this widget": [
+   "Удалить этот виджет"
+  ],
+  "Plasma widgets": [
+   "Виджеты Plasma"
+  ],
+  "Switch on the ones you want among the icons. If Plasma's own system tray is in the panel too, switch them off there, or you will see them twice. Removing a widget also deletes its settings.": [
+   "Включите те, которые хотите видеть среди значков. Если на панели есть и системный лоток Plasma, отключите их там, иначе они будут показаны дважды. При удалении виджета удаляются и его настройки."
+  ],
+  "Width:": [
+   "Ширина:"
+  ],
+  "Adaptive (follows the number of icons)": [
+   "Адаптивная (по числу значков)"
+  ],
+  "Narrow (two icons per row)": [
+   "Узкая (два значка в ряду)"
+  ],
+  "Custom": [
+   "Своя"
+  ],
+  "Wide (a single row)": [
+   "Широкая (один ряд)"
+  ],
+  "Icons per row:": [
+   "Значков в ряду:"
+  ],
+  "Show the names": [
+   "Показывать названия"
+  ],
+  "Show the title and the settings button": [
+   "Показывать заголовок и кнопку настроек"
+  ],
+  "Background:": [
+   "Фон:"
+  ],
+  "Custom color": [
+   "Свой цвет"
+  ],
+  "Plasma theme": [
+   "Тема Plasma"
+  ],
+  "Theme color, opacity of your choice": [
+   "Цвет темы, непрозрачность на выбор"
+  ],
+  "Color:": [
+   "Цвет:"
+  ],
+  "Opacity:": [
+   "Непрозрачность:"
+  ],
+  "Opening:": [
+   "Открытие:"
+  ],
+  "Open when the pointer stops on the arrow": [
+   "Открывать, когда указатель останавливается на стрелке"
+  ],
+  "Keep open until the arrow is clicked again": [
+   "Не закрывать до повторного нажатия на стрелку"
+  ],
+  "Closes when the pointer leaves, after:": [
+   "Закрывать, когда указатель ушёл, через:"
+  ],
+  "Like Tray Order? Buy me a 1UP!": [
+   "Нравится Tray Order? Купите мне 1UP!"
+  ]
+ }
+}

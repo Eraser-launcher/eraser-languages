@@ -1,0 +1,538 @@
+{
+ "language": "it",
+ "revision": 1,
+ "texts": {
+  "Content": [
+   "Contenuto"
+  ],
+  "Appearance and effects": [
+   "Aspetto ed effetti"
+  ],
+  "Lock": [
+   "Blocco"
+  ],
+  "Backup": [
+   "Copia"
+  ],
+  "Language": [
+   "Lingua"
+  ],
+  "Recent files": [
+   "File recenti"
+  ],
+  "Open windows": [
+   "Finestre aperte"
+  ],
+  "Open": [
+   "Apri"
+  ],
+  "Open a new window": [
+   "Apri una nuova finestra"
+  ],
+  "Minimized": [
+   "Ridotta a icona"
+  ],
+  "Maximized": [
+   "Ingrandita"
+  ],
+  "Keep above others": [
+   "Sempre sopra le altre"
+  ],
+  "Close": [
+   "Chiudi"
+  ],
+  "Close all windows": [
+   "Chiudi tutte le finestre"
+  ],
+  "Hide from the taskbar while open": [
+   "Non mostrarlo nella barra quando è aperto"
+  ],
+  "Hide from this folder": [
+   "Non mostrarlo in questa cartella"
+  ],
+  "Remove from the folder": [
+   "Togli dalla cartella"
+  ],
+  "Configure folder…": [
+   "Configura la cartella…"
+  ],
+  "Folder settings": [
+   "Impostazioni della cartella"
+  ],
+  "No application with this name.": [
+   "Nessun programma con questo nome."
+  ],
+  "Plasma has not counted\nthe applications you use yet.": [
+   "Plasma non ha ancora contato\ni programmi che usi."
+  ],
+  "This folder is empty.\nDrag applications onto its icon.": [
+   "La cartella è vuota.\nTrascina i programmi sulla sua icona."
+  ],
+  "Choose applications…": [
+   "Scegli i programmi…"
+  ],
+  "Configure…": [
+   "Configura…"
+  ],
+  "%2, %1 unread message": [
+   "%2, %1 non letto",
+   "%2, %1 non letti"
+  ],
+  "Not recognized.": [
+   "Non riconosciuto."
+  ],
+  "Touch your YubiKey to open.\nIf it is not plugged in, you will be asked for the password.": [
+   "Tocca la YubiKey per aprire.\nSe non è collegata ti chiedo la password."
+  ],
+  "Try again": [
+   "Riprova"
+  ],
+  "Move up": [
+   "Sposta su"
+  ],
+  "Move down": [
+   "Sposta giù"
+  ],
+  "Hidden from the taskbar while open": [
+   "Da aperto non si vede nella barra"
+  ],
+  "Shown in the taskbar while open": [
+   "Da aperto si vede nella barra"
+  ],
+  "Remove": [
+   "Togli"
+  ],
+  "Still empty": [
+   "Ancora vuota"
+  ],
+  "Click an application on the right to add it.": [
+   "Clicca un programma qui a destra per aggiungerlo."
+  ],
+  "Plasma has not counted the applications you use yet.": [
+   "Plasma non ha ancora contato i programmi che usi."
+  ],
+  "Genie lamp": [
+   "Lampada di Aladino"
+  ],
+  "Spring": [
+   "Molla"
+  ],
+  "Vortex": [
+   "Vortice"
+  ],
+  "Accordion": [
+   "Fisarmonica"
+  ],
+  "Bubble": [
+   "Bolla"
+  ],
+  "Stardust": [
+   "Polvere di stelle"
+  ],
+  "Fade": [
+   "Dissolvenza"
+  ],
+  "Jelly": [
+   "Gelatina"
+  ],
+  "Slide": [
+   "Scivolo"
+  ],
+  "Surprise me (different every time)": [
+   "A sorpresa (ogni volta diverso)"
+  ],
+  "None": [
+   "Nessuno"
+  ],
+  "Rounded": [
+   "Arrotondata"
+  ],
+  "Round": [
+   "Tonda"
+  ],
+  "Square": [
+   "Quadrata"
+  ],
+  "Try the effect": [
+   "Prova l'effetto"
+  ],
+  "Opening effect:": [
+   "Effetto di apertura:"
+  ],
+  "Closing effect:": [
+   "Effetto di chiusura:"
+  ],
+  "Same as opening": [
+   "Come l'apertura"
+  ],
+  "Duration:": [
+   "Durata:"
+  ],
+  "%1 ms": [
+   "%1 ms"
+  ],
+  "Icons pop up one after another": [
+   "Le icone spuntano una dopo l'altra"
+  ],
+  "Opening": [
+   "Apertura"
+  ],
+  "Position:": [
+   "Posizione:"
+  ],
+  "Among the taskbar icons, draggable like them": [
+   "Tra le icone della barra, trascinabile come loro"
+  ],
+  "Opens:": [
+   "Si apre:"
+  ],
+  "With a click": [
+   "Con un clic"
+  ],
+  "By pressing and holding": [
+   "Tenendo premuto"
+  ],
+  "By hovering (or with a click)": [
+   "Passandoci sopra (o con un clic)"
+  ],
+  "Hold time (milliseconds):": [
+   "Pressione (millisecondi):"
+  ],
+  "Closes after the pointer has left:": [
+   "Si chiude dopo che il mouse è uscito:"
+  ],
+  "%1 s": [
+   "%1 s"
+  ],
+  "Never": [
+   "Mai"
+  ],
+  "From the keyboard:": [
+   "Da tastiera:"
+  ],
+  "choose the keys in the “Keyboard Shortcuts” page.\nWith the folder open, type the application's name and press Enter.": [
+   "i tasti si scelgono nella pagina «Scorciatoie da tastiera».\nCon la cartella aperta, scrivi il nome del programma e premi Invio."
+  ],
+  "If the application is already open, show its window": [
+   "Se il programma è già aperto, mostra la sua finestra"
+  ],
+  "Opened folder": [
+   "Cartella aperta"
+  ],
+  "Columns:": [
+   "Colonne:"
+  ],
+  "Automatic": [
+   "Automatico"
+  ],
+  "Icon size:": [
+   "Grandezza icone:"
+  ],
+  "%1 px": [
+   "%1 px"
+  ],
+  "Background opacity:": [
+   "Opacità dello sfondo:"
+  ],
+  "%1%": [
+   "%1%"
+  ],
+  "Blur what is behind": [
+   "Sfoca quello che c'è dietro"
+  ],
+  "Color:": [
+   "Colore:"
+  ],
+  "Folder color": [
+   "Colore della cartella"
+  ],
+  "Theme color": [
+   "Quello del tema"
+  ],
+  "Folder shape:": [
+   "Forma della cartella:"
+  ],
+  "No background": [
+   "Senza sfondo"
+  ],
+  "Application shape:": [
+   "Forma dei programmi:"
+  ],
+  "As they are": [
+   "Come sono"
+  ],
+  "Show the folder name": [
+   "Mostra il nome della cartella"
+  ],
+  "Show application names": [
+   "Mostra i nomi dei programmi"
+  ],
+  "Mark open applications": [
+   "Segna i programmi aperti"
+  ],
+  "Show unread messages": [
+   "Mostra i messaggi non letti"
+  ],
+  "Where should the backup be saved?": [
+   "Dove salvo la copia?"
+  ],
+  "Magic Folder backup": [
+   "Copia di Magic Folder"
+  ],
+  "Saved %1 folder.": [
+   "Salvata %1 cartella.",
+   "Salvate %1 cartelle."
+  ],
+  "The backup could not be saved.": [
+   "Non sono riuscito a salvare la copia."
+  ],
+  "Choose the backup to restore": [
+   "Scegli la copia da riprendere"
+  ],
+  "This file is not a Magic Folder backup, or Plasma did not answer.": [
+   "Questo file non è una copia di Magic Folder, o Plasma non ha risposto."
+  ],
+  "All the folders in this backup are already there.": [
+   "Le cartelle di questa copia ci sono già tutte."
+  ],
+  "Added %1 folder.": [
+   "Aggiunta %1 cartella.",
+   "Aggiunte %1 cartelle."
+  ],
+  "The backup is a file with the applications, icon and options of your folders, to get them back after a reinstall or on another computer. Restoring it only adds the missing folders and leaves the others alone.": [
+   "La copia è un file con programmi, icona e opzioni delle cartelle: serve per ritrovarle dopo una reinstallazione o su un altro PC. Riprenderla aggiunge solo le cartelle che mancano, senza toccare le altre."
+  ],
+  "Save this folder…": [
+   "Salva questa cartella…"
+  ],
+  "Save all…": [
+   "Salva tutte…"
+  ],
+  "Restore from a backup…": [
+   "Riprendi da una copia…"
+  ],
+  "Folders that are locked right now are left out of the backup: to save them, unlock them first.": [
+   "Le cartelle bloccate in questo momento restano fuori dalla copia: per salvarle, sbloccale prima."
+  ],
+  "The file can be read without the key: mind where you keep it if it contains locked folders.": [
+   "Il file si può leggere senza chiave: attenzione a dove lo metti, se contiene cartelle con il blocco."
+  ],
+  "Choose an image": [
+   "Scegli un'immagine"
+  ],
+  "Images": [
+   "Immagini"
+  ],
+  "Choose a file to put in the folder": [
+   "Scegli un file da mettere nella cartella"
+  ],
+  "Name:": [
+   "Nome:"
+  ],
+  "Folder": [
+   "Cartella"
+  ],
+  "System icon…": [
+   "Icona di sistema…"
+  ],
+  "Your own image…": [
+   "Immagine tua…"
+  ],
+  "Preview of the applications": [
+   "Anteprima dei programmi"
+  ],
+  "This image cannot be read.": [
+   "Non riesco a leggere questa immagine."
+  ],
+  "Contains:": [
+   "Contiene:"
+  ],
+  "Applications I choose": [
+   "I programmi che scelgo io"
+  ],
+  "Most used, automatically": [
+   "I più usati, da sola"
+  ],
+  "How many:": [
+   "Quanti:"
+  ],
+  "Show hidden ones again (%1)": [
+   "Mostra di nuovo i nascosti (%1)"
+  ],
+  "Hide this folder's open applications from the taskbar": [
+   "Non mostrare nella barra i programmi aperti di questa cartella"
+  ],
+  "The eye next to each application sets this one by one. Applications also pinned to the taskbar stay visible.": [
+   "L'occhio accanto a ogni programma lo decide uno per uno. I programmi fissati anche nella barra restano visibili."
+  ],
+  "In the folder": [
+   "Nella cartella"
+  ],
+  "Add file…": [
+   "Aggiungi file…"
+  ],
+  "Search applications…": [
+   "Cerca tra i programmi…"
+  ],
+  "The service is overloaded: try again in a while.": [
+   "Il servizio è sovraccarico: riprova tra un po'."
+  ],
+  "The key is not valid.": [
+   "La chiave non è valida."
+  ],
+  "The key is missing.": [
+   "Manca la chiave."
+  ],
+  "The credit is over.": [
+   "Il credito è finito."
+  ],
+  "The limit of this key is reached: try again later.": [
+   "Questa chiave ha raggiunto il limite: riprova più tardi."
+  ],
+  "No answer: check the connection.": [
+   "Nessuna risposta: controlla la connessione."
+  ],
+  "It did not work: try again, or with another service.": [
+   "Non ha funzionato: riprova, o prova con un altro servizio."
+  ],
+  "%1 added. Texts still in English: %2.": [
+   "%1 aggiunta. Testi ancora in inglese: %2."
+  ],
+  "%1 is ready: choose it above.": [
+   "%1 è pronta: sceglila qui sopra."
+  ],
+  "Where should the language be saved?": [
+   "Dove salvo la lingua?"
+  ],
+  "Language saved.": [
+   "Lingua salvata."
+  ],
+  "Language:": [
+   "Lingua:"
+  ],
+  "Same as Plasma (%1)": [
+   "La stessa di Plasma (%1)"
+  ],
+  "Get new and corrected translations from GitHub": [
+   "Prendi da GitHub le traduzioni nuove e corrette"
+  ],
+  "Look for them now": [
+   "Cerca adesso"
+  ],
+  "The translations are up to date.": [
+   "Le traduzioni sono aggiornate."
+  ],
+  "Updated: %1": [
+   "Aggiornate: %1"
+  ],
+  "Add a language": [
+   "Aggiungi una lingua"
+  ],
+  "New language:": [
+   "Lingua nuova:"
+  ],
+  "Translated by:": [
+   "Tradotta da:"
+  ],
+  "Your key:": [
+   "La tua chiave:"
+  ],
+  "Change the key…": [
+   "Cambia la chiave…"
+  ],
+  "Enter the key…": [
+   "Inserisci la chiave…"
+  ],
+  "API key of %1:": [
+   "Chiave API di %1:"
+  ],
+  "Key saved in the keyring.": [
+   "Chiave salvata nel portachiavi."
+  ],
+  "There is no keyring: the key is in a file only you can read.": [
+   "Non c'è un portachiavi: la chiave è in un file che puoi leggere solo tu."
+  ],
+  "Forget the key": [
+   "Dimentica la chiave"
+  ],
+  "Get one": [
+   "Procurane una"
+  ],
+  "Translate and add": [
+   "Traduci e aggiungi"
+  ],
+  "The texts of the widget go to the service you choose, with your key: any cost is yours. The language stays on this computer.": [
+   "I testi del widget vanno al servizio che scegli, con la tua chiave: gli eventuali costi sono tuoi. La lingua resta su questo computer."
+  ],
+  "%1 (texts in English: %2)": [
+   "%1 (testi in inglese: %2)"
+  ],
+  "Complete": [
+   "Completa"
+  ],
+  "Save to a file…": [
+   "Salva in un file…"
+  ],
+  "The buttons of this window stay in the language of Plasma.": [
+   "I pulsanti di questa finestra restano nella lingua di Plasma."
+  ],
+  "Lock:": [
+   "Blocco:"
+  ],
+  "Ask for the YubiKey (or the password) to open": [
+   "Chiedi la YubiKey (o la password) per aprire"
+  ],
+  "Stays unlocked for:": [
+   "Resta sbloccata per:"
+  ],
+  "%1 minute": [
+   "%1 minuto",
+   "%1 minuti"
+  ],
+  "Locks as soon as you close it": [
+   "Si blocca appena la chiudi"
+  ],
+  "Also lock it when the screen locks or the computer sleeps": [
+   "Bloccala anche quando si blocca lo schermo o il PC va in sospensione"
+  ],
+  "Test the key": [
+   "Prova la chiave"
+  ],
+  "Touch your YubiKey…": [
+   "Tocca la YubiKey…"
+  ],
+  "Uses the same sign-in rules as sudo: YubiKey, fingerprint or password. The lock hides the folder from anyone using the computer while you are logged in; the applications can still be started from the menu, and the configuration on disk is not encrypted.": [
+   "Usa le stesse regole di accesso di sudo: YubiKey, impronta o password. Il blocco nasconde la cartella a chi usa il PC con la tua sessione aperta; i programmi restano avviabili dal menu e la configurazione sul disco non è cifrata."
+  ],
+  "It works!": [
+   "Funziona!"
+  ],
+  "Key not recognized.": [
+   "Non riconosciuta."
+  ],
+  "Like Magic Folder? Support me ☕": [
+   "Ti piace Magic Folder? Sostienimi ☕"
+  ],
+  "Lock now": [
+   "Blocca adesso"
+  ],
+  "Empty: drag applications here": [
+   "Vuota: trascina qui i programmi"
+  ],
+  "Locked": [
+   "Bloccata"
+  ],
+  "Most used applications": [
+   "I programmi più usati"
+  ],
+  "Detach from the icons": [
+   "Staccala dalle icone"
+  ],
+  "Delete folder": [
+   "Elimina la cartella"
+  ],
+  "Password to open the folder:": [
+   "Password per aprire la cartella:"
+  ]
+ }
+}

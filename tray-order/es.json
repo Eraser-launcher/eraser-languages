@@ -1,0 +1,316 @@
+{
+ "language": "es",
+ "revision": 2,
+ "texts": {
+  "General": [
+   "General"
+  ],
+  "Icons": [
+   "Iconos"
+  ],
+  "Hidden icons": [
+   "Iconos ocultos"
+  ],
+  "Copy of the settings": [
+   "Copia de la configuración"
+  ],
+  "Language": [
+   "Idioma"
+  ],
+  "Show hidden icons": [
+   "Mostrar iconos ocultos"
+  ],
+  "%1 hidden icon": [
+   "%1 icono oculto",
+   "%1 iconos ocultos"
+  ],
+  "Configure…": [
+   "Configurar…"
+  ],
+  "No hidden icons": [
+   "No hay iconos ocultos"
+  ],
+  "Hide (move to hidden icons)": [
+   "Ocultar (mover a los iconos ocultos)"
+  ],
+  "Show in panel": [
+   "Mostrar en el panel"
+  ],
+  "Configure Tray Order…": [
+   "Configurar Tray Order…"
+  ],
+  "Icon size:": [
+   "Tamaño de icono:"
+  ],
+  "Automatic (follows the panel)": [
+   "Automático (sigue al panel)"
+  ],
+  "Medium (22 px)": [
+   "Mediano (22 px)"
+  ],
+  "Small (16 px)": [
+   "Pequeño (16 px)"
+  ],
+  "Extra large (48 px)": [
+   "Muy grande (48 px)"
+  ],
+  "Large (32 px)": [
+   "Grande (32 px)"
+  ],
+  "Spacing between icons:": [
+   "Espaciado entre iconos:"
+  ],
+  "Large": [
+   "Grande"
+  ],
+  "Normal": [
+   "Normal"
+  ],
+  "Small": [
+   "Pequeño"
+  ],
+  "A fixed size is reduced automatically if the panel is too thin to hold it.": [
+   "Un tamaño fijo se reduce automáticamente si el panel es demasiado estrecho para contenerlo."
+  ],
+  "On several panels:": [
+   "En varios paneles:"
+  ],
+  "Keep every Tray Order the same": [
+   "Mantener iguales todos los Tray Order"
+  ],
+  "The others take the icons, the widgets and the look of this one. From then on, a change made in any of them applies to all.": [
+   "Los demás toman los iconos, los widgets y el aspecto de este. A partir de ahí, un cambio hecho en cualquiera se aplica a todos."
+  ],
+  "Where should the settings be saved?": [
+   "¿Dónde se debe guardar la configuración?"
+  ],
+  "Settings": [
+   "Configuración"
+  ],
+  "Settings saved.": [
+   "Configuración guardada."
+  ],
+  "The settings could not be saved.": [
+   "No se ha podido guardar la configuración."
+  ],
+  "Choose the settings to load": [
+   "Elija la configuración a cargar"
+  ],
+  "This file does not hold settings of this widget.": [
+   "Este archivo no contiene la configuración de este widget."
+  ],
+  "Settings loaded: the widget already uses them.": [
+   "Configuración cargada: el widget ya la está utilizando."
+  ],
+  "A file with all the settings of this widget, to find them again after a reinstall or on another computer. What you changed in the other pages must be applied first.": [
+   "Un archivo con toda la configuración de este widget, para recuperarla tras una reinstalación o en otro equipo. Los cambios realizados en otras páginas deben aplicarse primero."
+  ],
+  "Save to a file…": [
+   "Guardar en un archivo…"
+  ],
+  "Load from a file…": [
+   "Cargar desde un archivo…"
+  ],
+  "The service is overloaded: try again in a while.": [
+   "El servicio está sobrecargado: inténtalo de nuevo en un momento."
+  ],
+  "The key is not valid.": [
+   "La clave no es válida."
+  ],
+  "The key is missing.": [
+   "Falta la clave."
+  ],
+  "The credit is over.": [
+   "El crédito se ha agotado."
+  ],
+  "The limit of this key is reached: try again later.": [
+   "Se ha alcanzado el límite de esta clave: inténtalo más tarde."
+  ],
+  "No answer: check the connection.": [
+   "Sin respuesta: comprueba la conexión."
+  ],
+  "It did not work: try again, or with another service.": [
+   "No ha funcionado: inténtalo de nuevo o prueba con otro servicio."
+  ],
+  "%1 added. Texts still in English: %2.": [
+   "%1 añadido. Textos aún en inglés: %2."
+  ],
+  "%1 is ready: choose it above.": [
+   "%1 está listo: elígelo arriba."
+  ],
+  "Where should the language be saved?": [
+   "¿Dónde se debe guardar el idioma?"
+  ],
+  "Language saved.": [
+   "Idioma guardado."
+  ],
+  "Language:": [
+   "Idioma:"
+  ],
+  "Same as Plasma (%1)": [
+   "Igual que en Plasma (%1)"
+  ],
+  "Get new and corrected translations from GitHub": [
+   "Obtener traducciones nuevas y corregidas de GitHub"
+  ],
+  "Look for them now": [
+   "Buscar ahora"
+  ],
+  "The translations are up to date.": [
+   "Las traducciones están actualizadas."
+  ],
+  "Updated: %1": [
+   "Actualizado: %1"
+  ],
+  "Add a language": [
+   "Añadir un idioma"
+  ],
+  "New language:": [
+   "Nuevo idioma:"
+  ],
+  "Translated by:": [
+   "Traducido por:"
+  ],
+  "Your key:": [
+   "Tu clave:"
+  ],
+  "Change the key…": [
+   "Cambiar la clave…"
+  ],
+  "Enter the key…": [
+   "Introduce la clave…"
+  ],
+  "API key of %1:": [
+   "Clave de API de %1:"
+  ],
+  "Key saved in the keyring.": [
+   "Clave guardada en el depósito de claves."
+  ],
+  "There is no keyring: the key is in a file only you can read.": [
+   "No hay ningún depósito de claves: la clave está en un archivo que solo tú puedes leer."
+  ],
+  "Forget the key": [
+   "Olvidar la clave"
+  ],
+  "Get one": [
+   "Obtener una"
+  ],
+  "Translate and add": [
+   "Traducir y añadir"
+  ],
+  "The texts of the widget go to the service you choose, with your key: any cost is yours. The language stays on this computer.": [
+   "Los textos del widget se envían al servicio que elijas con tu clave: cualquier coste corre por tu cuenta. El idioma permanece en este equipo."
+  ],
+  "%1 (texts in English: %2)": [
+   "%1 (textos en inglés: %2)"
+  ],
+  "Complete": [
+   "Completar"
+  ],
+  "Remove": [
+   "Eliminar"
+  ],
+  "The buttons of this window stay in the language of Plasma.": [
+   "Los botones de esta ventana se mantienen en el idioma de Plasma."
+  ],
+  "Automatic (hidden when passive)": [
+   "Automático (oculto cuando está inactivo)"
+  ],
+  "Always shown": [
+   "Mostrar siempre"
+  ],
+  "In the hidden-icons popup": [
+   "En la ventana emergente de iconos ocultos"
+  ],
+  "Never shown": [
+   "No mostrar nunca"
+  ],
+  "Drag the handle (or use the arrows) to change the order. Icons that are not running now are greyed out; they keep their place when the application starts again.": [
+   "Arrastra el controlador (o usa las flechas) para cambiar el orden. Los iconos que no se están ejecutando aparecen atenuados; mantendrán su posición cuando la aplicación se vuelva a iniciar."
+  ],
+  "%1 (not running)": [
+   "%1 (no se está ejecutando)"
+  ],
+  "Plasma widget": [
+   "Widget de Plasma"
+  ],
+  "Plasma widget (not installed)": [
+   "Widget de Plasma (no instalado)"
+  ],
+  "Move up": [
+   "Subir"
+  ],
+  "Move down": [
+   "Bajar"
+  ],
+  "Forget this icon": [
+   "Olvidar este icono"
+  ],
+  "Remove this widget": [
+   "Quitar este widget"
+  ],
+  "Plasma widgets": [
+   "Widgets de Plasma"
+  ],
+  "Switch on the ones you want among the icons. If Plasma's own system tray is in the panel too, switch them off there, or you will see them twice. Removing a widget also deletes its settings.": [
+   "Activa los que quieras entre los iconos. Si la bandeja del sistema de Plasma también está en el panel, desactívalos allí o los verás dos veces. Al quitar un widget también se borran sus ajustes."
+  ],
+  "Width:": [
+   "Anchura:"
+  ],
+  "Adaptive (follows the number of icons)": [
+   "Adaptable (según el número de iconos)"
+  ],
+  "Narrow (two icons per row)": [
+   "Estrecha (dos iconos por fila)"
+  ],
+  "Custom": [
+   "Personalizada"
+  ],
+  "Wide (a single row)": [
+   "Ancha (una sola fila)"
+  ],
+  "Icons per row:": [
+   "Iconos por fila:"
+  ],
+  "Show the names": [
+   "Mostrar los nombres"
+  ],
+  "Show the title and the settings button": [
+   "Mostrar el título y el botón de ajustes"
+  ],
+  "Background:": [
+   "Fondo:"
+  ],
+  "Custom color": [
+   "Color personalizado"
+  ],
+  "Plasma theme": [
+   "Tema de Plasma"
+  ],
+  "Theme color, opacity of your choice": [
+   "Color del tema, opacidad a elegir"
+  ],
+  "Color:": [
+   "Color:"
+  ],
+  "Opacity:": [
+   "Opacidad:"
+  ],
+  "Opening:": [
+   "Apertura:"
+  ],
+  "Open when the pointer stops on the arrow": [
+   "Abrir cuando el puntero se detenga en la flecha"
+  ],
+  "Keep open until the arrow is clicked again": [
+   "Mantener abierto hasta volver a pulsar la flecha"
+  ],
+  "Closes when the pointer leaves, after:": [
+   "Se cierra cuando el puntero se va, tras:"
+  ],
+  "Like Tray Order? Buy me a 1UP!": [
+   "¿Te gusta Tray Order? ¡Invítame a un 1UP!"
+  ]
+ }
+}

@@ -1,0 +1,315 @@
+{
+ "language": "ja",
+ "revision": 2,
+ "texts": {
+  "General": [
+   "一般"
+  ],
+  "Icons": [
+   "アイコン"
+  ],
+  "Hidden icons": [
+   "隠しアイコン"
+  ],
+  "Copy of the settings": [
+   "設定のコピー"
+  ],
+  "Language": [
+   "言語"
+  ],
+  "Show hidden icons": [
+   "隠しアイコンを表示"
+  ],
+  "%1 hidden icon": [
+   "隠しアイコン %1 個"
+  ],
+  "Configure…": [
+   "設定…"
+  ],
+  "No hidden icons": [
+   "隠しアイコンはありません"
+  ],
+  "Hide (move to hidden icons)": [
+   "非表示にする (隠しアイコンに移動)"
+  ],
+  "Show in panel": [
+   "パネルに表示"
+  ],
+  "Configure Tray Order…": [
+   "Tray Order の設定…"
+  ],
+  "Icon size:": [
+   "アイコンのサイズ:"
+  ],
+  "Automatic (follows the panel)": [
+   "自動 (パネルに従う)"
+  ],
+  "Medium (22 px)": [
+   "中 (22 px)"
+  ],
+  "Small (16 px)": [
+   "小 (16 px)"
+  ],
+  "Extra large (48 px)": [
+   "特大 (48 px)"
+  ],
+  "Large (32 px)": [
+   "大 (32 px)"
+  ],
+  "Spacing between icons:": [
+   "アイコンの間隔:"
+  ],
+  "Large": [
+   "大"
+  ],
+  "Normal": [
+   "標準"
+  ],
+  "Small": [
+   "小"
+  ],
+  "A fixed size is reduced automatically if the panel is too thin to hold it.": [
+   "パネルが狭すぎる場合、固定サイズは自動的に縮小されます。"
+  ],
+  "On several panels:": [
+   "複数のパネルでの使用："
+  ],
+  "Keep every Tray Order the same": [
+   "すべての Tray Order を同じにする"
+  ],
+  "The others take the icons, the widgets and the look of this one. From then on, a change made in any of them applies to all.": [
+   "ほかの Tray Order は、これのアイコン、ウィジェット、外観を引き継ぎます。以後、どれか一つでの変更がすべてに適用されます。"
+  ],
+  "Where should the settings be saved?": [
+   "設定を保存する場所を指定してください:"
+  ],
+  "Settings": [
+   "設定"
+  ],
+  "Settings saved.": [
+   "設定を保存しました。"
+  ],
+  "The settings could not be saved.": [
+   "設定を保存できませんでした。"
+  ],
+  "Choose the settings to load": [
+   "読み込む設定を選択してください"
+  ],
+  "This file does not hold settings of this widget.": [
+   "このファイルにはこのウィジェットの設定が含まれていません。"
+  ],
+  "Settings loaded: the widget already uses them.": [
+   "設定を読み込みました: ウィジェットはすでにこれらを使用しています。"
+  ],
+  "A file with all the settings of this widget, to find them again after a reinstall or on another computer. What you changed in the other pages must be applied first.": [
+   "再インストール後や別のコンピューターで復元するための、このウィジェットのすべての設定が含まれるファイルです。他のページで変更した内容は、事前に適用しておく必要があります。"
+  ],
+  "Save to a file…": [
+   "ファイルに保存…"
+  ],
+  "Load from a file…": [
+   "ファイルから読み込み…"
+  ],
+  "The service is overloaded: try again in a while.": [
+   "サービスが混雑しています。しばらくしてからもう一度お試しください。"
+  ],
+  "The key is not valid.": [
+   "キーが無効です。"
+  ],
+  "The key is missing.": [
+   "キーがありません。"
+  ],
+  "The credit is over.": [
+   "クレジットが終了しました。"
+  ],
+  "The limit of this key is reached: try again later.": [
+   "このキーの制限に達しました。後で再度お試しください。"
+  ],
+  "No answer: check the connection.": [
+   "応答がありません。接続を確認してください。"
+  ],
+  "It did not work: try again, or with another service.": [
+   "機能しませんでした。もう一度試すか、別のサービスを使用してください。"
+  ],
+  "%1 added. Texts still in English: %2.": [
+   "%1 が追加されました。まだ英語のテキスト: %2。"
+  ],
+  "%1 is ready: choose it above.": [
+   "%1 の準備ができました: 上から選択してください。"
+  ],
+  "Where should the language be saved?": [
+   "言語をどこに保存しますか？"
+  ],
+  "Language saved.": [
+   "言語が保存されました。"
+  ],
+  "Language:": [
+   "言語:"
+  ],
+  "Same as Plasma (%1)": [
+   "Plasma と同じ (%1)"
+  ],
+  "Get new and corrected translations from GitHub": [
+   "GitHubから新しい修正された翻訳を取得する"
+  ],
+  "Look for them now": [
+   "今すぐ確認する"
+  ],
+  "The translations are up to date.": [
+   "翻訳は最新の状態です。"
+  ],
+  "Updated: %1": [
+   "更新日: %1"
+  ],
+  "Add a language": [
+   "言語を追加"
+  ],
+  "New language:": [
+   "新しい言語:"
+  ],
+  "Translated by:": [
+   "翻訳者:"
+  ],
+  "Your key:": [
+   "あなたのキー:"
+  ],
+  "Change the key…": [
+   "キーを変更…"
+  ],
+  "Enter the key…": [
+   "キーを入力…"
+  ],
+  "API key of %1:": [
+   "%1 のAPIキー:"
+  ],
+  "Key saved in the keyring.": [
+   "キーがキーリングに保存されました。"
+  ],
+  "There is no keyring: the key is in a file only you can read.": [
+   "キーリングがありません。キーはあなただけが読み取れるファイルに保存されます。"
+  ],
+  "Forget the key": [
+   "キーを忘れる"
+  ],
+  "Get one": [
+   "取得する"
+  ],
+  "Translate and add": [
+   "翻訳して追加"
+  ],
+  "The texts of the widget go to the service you choose, with your key: any cost is yours. The language stays on this computer.": [
+   "ウィジェットのテキストは選択したサービスに送信され、キーが使用されます。費用はお客様の負担となります。言語はこのコンピューター内に保存されます。"
+  ],
+  "%1 (texts in English: %2)": [
+   "%1 (英語テキスト: %2)"
+  ],
+  "Complete": [
+   "残りを翻訳"
+  ],
+  "Remove": [
+   "削除"
+  ],
+  "The buttons of this window stay in the language of Plasma.": [
+   "このウィンドウのボタンは Plasma の言語を維持します。"
+  ],
+  "Automatic (hidden when passive)": [
+   "自動 (非アクティブ時は隠す)"
+  ],
+  "Always shown": [
+   "常に表示"
+  ],
+  "In the hidden-icons popup": [
+   "隠しアイコンポップアップ内"
+  ],
+  "Never shown": [
+   "表示しない"
+  ],
+  "Drag the handle (or use the arrows) to change the order. Icons that are not running now are greyed out; they keep their place when the application starts again.": [
+   "順序を変更するには、ハンドルをドラッグするか矢印を使用します。現在実行中でないアイコンはグレー表示されますが、アプリケーションを再起動したときにその位置が維持されます。"
+  ],
+  "%1 (not running)": [
+   "%1 (実行中ではありません)"
+  ],
+  "Plasma widget": [
+   "Plasma ウィジェット"
+  ],
+  "Plasma widget (not installed)": [
+   "Plasma ウィジェット（未インストール）"
+  ],
+  "Move up": [
+   "上に移動"
+  ],
+  "Move down": [
+   "下に移動"
+  ],
+  "Forget this icon": [
+   "このアイコンを忘れる"
+  ],
+  "Remove this widget": [
+   "このウィジェットを削除"
+  ],
+  "Plasma widgets": [
+   "Plasma ウィジェット"
+  ],
+  "Switch on the ones you want among the icons. If Plasma's own system tray is in the panel too, switch them off there, or you will see them twice. Removing a widget also deletes its settings.": [
+   "アイコンの間に表示したいものをオンにしてください。パネルに Plasma 標準のシステムトレイもある場合は、そちらでオフにしないと二重に表示されます。ウィジェットを削除すると、その設定も削除されます。"
+  ],
+  "Width:": [
+   "幅："
+  ],
+  "Adaptive (follows the number of icons)": [
+   "自動調整（アイコンの数に合わせる）"
+  ],
+  "Narrow (two icons per row)": [
+   "狭い（1 行に 2 個）"
+  ],
+  "Custom": [
+   "カスタム"
+  ],
+  "Wide (a single row)": [
+   "広い（1 行のみ）"
+  ],
+  "Icons per row:": [
+   "1 行のアイコン数："
+  ],
+  "Show the names": [
+   "名前を表示"
+  ],
+  "Show the title and the settings button": [
+   "タイトルと設定ボタンを表示"
+  ],
+  "Background:": [
+   "背景："
+  ],
+  "Custom color": [
+   "カスタムカラー"
+  ],
+  "Plasma theme": [
+   "Plasma テーマ"
+  ],
+  "Theme color, opacity of your choice": [
+   "テーマの色、不透明度を指定"
+  ],
+  "Color:": [
+   "色："
+  ],
+  "Opacity:": [
+   "不透明度："
+  ],
+  "Opening:": [
+   "開き方："
+  ],
+  "Open when the pointer stops on the arrow": [
+   "ポインターが矢印の上で止まったら開く"
+  ],
+  "Keep open until the arrow is clicked again": [
+   "矢印をもう一度クリックするまで開いたままにする"
+  ],
+  "Closes when the pointer leaves, after:": [
+   "ポインターが離れてから閉じるまで："
+  ],
+  "Like Tray Order? Buy me a 1UP!": [
+   "Tray Order が気に入りましたか？1UP を奢る！"
+  ]
+ }
+}

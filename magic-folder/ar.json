@@ -1,0 +1,554 @@
+{
+ "language": "ar",
+ "revision": 2,
+ "texts": {
+  "Content": [
+   "المحتوى"
+  ],
+  "Appearance and effects": [
+   "المظهر والتأثيرات"
+  ],
+  "Lock": [
+   "القفل"
+  ],
+  "Backup": [
+   "نسخ احتياطي"
+  ],
+  "Language": [
+   "اللغة"
+  ],
+  "Recent files": [
+   "الملفات الحديثة"
+  ],
+  "Open windows": [
+   "النوافذ المفتوحة"
+  ],
+  "Open": [
+   "فتح"
+  ],
+  "Open a new window": [
+   "فتح نافذة جديدة"
+  ],
+  "Minimized": [
+   "مصغرة"
+  ],
+  "Maximized": [
+   "مكبرة"
+  ],
+  "Keep above others": [
+   "إبقاء في المقدمة"
+  ],
+  "Close": [
+   "إغلاق"
+  ],
+  "Close all windows": [
+   "إغلاق كل النوافذ"
+  ],
+  "Hide from the taskbar while open": [
+   "الإخفاء من شريط المهام أثناء الفتح"
+  ],
+  "Hide from this folder": [
+   "الإخفاء من هذا المجلد"
+  ],
+  "Remove from the folder": [
+   "الإزالة من المجلد"
+  ],
+  "Configure folder…": [
+   "ضبط المجلد…"
+  ],
+  "Folder settings": [
+   "إعدادات المجلد"
+  ],
+  "No application with this name.": [
+   "لا يوجد تطبيق بهذا الاسم."
+  ],
+  "Plasma has not counted\nthe applications you use yet.": [
+   "لم يحصِ بلازما التطبيقات\nالتي تستخدمها بعد."
+  ],
+  "This folder is empty.\nDrag applications onto its icon.": [
+   "هذا المجلد فارغ.\nاسحب التطبيقات إلى أيقونته."
+  ],
+  "Choose applications…": [
+   "اختر التطبيقات…"
+  ],
+  "Configure…": [
+   "ضبط…"
+  ],
+  "%2, %1 unread message": [
+   "%2، رسالة واحدة غير مقروءة (%1)",
+   "%2، رسالة غير مقروءة (%1)",
+   "%2، رسالتان غير مقروءتين (%1)",
+   "%2، %1 رسائل غير مقروءة",
+   "%2، %1 رسالة غير مقروءة",
+   "%2، %1 رسالة غير مقروءة"
+  ],
+  "Not recognized.": [
+   "غير معروف."
+  ],
+  "Touch your YubiKey to open.\nIf it is not plugged in, you will be asked for the password.": [
+   "اللمس على YubiKey للفتح.\nإذا لم يكن متصلاً، سيُطلب منك كلمة المرور."
+  ],
+  "Try again": [
+   "حاول مجدداً"
+  ],
+  "Move up": [
+   "نقل للأعلى"
+  ],
+  "Move down": [
+   "نقل للأسفل"
+  ],
+  "Hidden from the taskbar while open": [
+   "مخفي من شريط المهام أثناء الفتح"
+  ],
+  "Shown in the taskbar while open": [
+   "معروض في شريط المهام أثناء الفتح"
+  ],
+  "Remove": [
+   "إزالة"
+  ],
+  "Still empty": [
+   "لا يزال فارغاً"
+  ],
+  "Click an application on the right to add it.": [
+   "انقر على تطبيق من القائمة لإضافته."
+  ],
+  "Plasma has not counted the applications you use yet.": [
+   "لم يحصِ بلازما التطبيقات التي تستخدمها بعد."
+  ],
+  "Genie lamp": [
+   "مصباح علاء الدين"
+  ],
+  "Spring": [
+   "زنبرك"
+  ],
+  "Vortex": [
+   "دوامة"
+  ],
+  "Accordion": [
+   "الأكورديون"
+  ],
+  "Bubble": [
+   "فقاعة"
+  ],
+  "Stardust": [
+   "غبار النجوم"
+  ],
+  "Fade": [
+   "تلاشي"
+  ],
+  "Jelly": [
+   "جيلي"
+  ],
+  "Slide": [
+   "انزلاق"
+  ],
+  "Surprise me (different every time)": [
+   "فاجئني (مختلف في كل مرة)"
+  ],
+  "None": [
+   "بدون"
+  ],
+  "Rounded": [
+   "مستدير"
+  ],
+  "Round": [
+   "دائري"
+  ],
+  "Square": [
+   "مربع"
+  ],
+  "Try the effect": [
+   "تجربة التأثير"
+  ],
+  "Opening effect:": [
+   "تأثير الفتح:"
+  ],
+  "Closing effect:": [
+   "تأثير الإغلاق:"
+  ],
+  "Same as opening": [
+   "نفس تأثير الفتح"
+  ],
+  "Duration:": [
+   "المدة:"
+  ],
+  "%1 ms": [
+   "%1 ملي ثانية"
+  ],
+  "Icons pop up one after another": [
+   "تظهر الأيقونات الواحدة تلو الأخرى"
+  ],
+  "Opening": [
+   "الفتح"
+  ],
+  "Position:": [
+   "الموضع:"
+  ],
+  "Among the taskbar icons, draggable like them": [
+   "بين أيقونات شريط المهام، قابلة للسحب مثلها"
+  ],
+  "Opens:": [
+   "يفتح:"
+  ],
+  "With a click": [
+   "بنقرة"
+  ],
+  "By pressing and holding": [
+   "بالضغط والاستمرار"
+  ],
+  "By hovering (or with a click)": [
+   "بالتحويم (أو بنقرة)"
+  ],
+  "Hold time (milliseconds):": [
+   "وقت الاستمرار (بالملي ثانية):"
+  ],
+  "Closes after the pointer has left:": [
+   "يغلق بعد مغادرة المؤشر:"
+  ],
+  "%1 s": [
+   "%1 ثانية"
+  ],
+  "Never": [
+   "أبداً"
+  ],
+  "From the keyboard:": [
+   "من لوحة المفاتيح:"
+  ],
+  "choose the keys in the “Keyboard Shortcuts” page.\nWith the folder open, type the application's name and press Enter.": [
+   "اختر المفاتيح في صفحة \"اختصارات لوحة المفاتيح\".\nعندما يكون المجلد مفتوحاً، اكتب اسم التطبيق واضغط Enter."
+  ],
+  "If the application is already open, show its window": [
+   "إذا كان التطبيق مفتوحاً بالفعل، اعرض نافذته"
+  ],
+  "Opened folder": [
+   "المجلد المفتوح"
+  ],
+  "Columns:": [
+   "الأعمدة:"
+  ],
+  "Automatic": [
+   "تلقائي"
+  ],
+  "Icon size:": [
+   "حجم الأيقونة:"
+  ],
+  "%1 px": [
+   "%1 بكسل"
+  ],
+  "Background opacity:": [
+   "عتامة الخلفية:"
+  ],
+  "%1%": [
+   "%1%"
+  ],
+  "Blur what is behind": [
+   "طمس ما وراءه"
+  ],
+  "Color:": [
+   "اللون:"
+  ],
+  "Folder color": [
+   "لون المجلد"
+  ],
+  "Theme color": [
+   "لون السمات"
+  ],
+  "Folder shape:": [
+   "شكل المجلد:"
+  ],
+  "No background": [
+   "بلا خلفية"
+  ],
+  "Application shape:": [
+   "شكل التطبيق:"
+  ],
+  "As they are": [
+   "كما هي"
+  ],
+  "Show the folder name": [
+   "إظهار اسم المجلد"
+  ],
+  "Show application names": [
+   "إظهار أسماء التطبيقات"
+  ],
+  "Mark open applications": [
+   "تمييز التطبيقات المفتوحة"
+  ],
+  "Show unread messages": [
+   "إظهار الرسائل غير المقروءة"
+  ],
+  "Where should the backup be saved?": [
+   "أين ينبغي حفظ النسخة الاحتياطية؟"
+  ],
+  "Magic Folder backup": [
+   "نسخة Magic Folder الاحتياطية"
+  ],
+  "Saved %1 folder.": [
+   "لم يُحفظ أي مجلد (%1).",
+   "حُفظ مجلد واحد (%1).",
+   "حُفظ مجلدان (%1).",
+   "حُفظت %1 مجلدات.",
+   "حُفظ %1 مجلداً.",
+   "حُفظ %1 مجلد."
+  ],
+  "The backup could not be saved.": [
+   "تعذر حفظ النسخة الاحتياطية."
+  ],
+  "Choose the backup to restore": [
+   "اختر النسخة الاحتياطية المراد استعادتها"
+  ],
+  "This file is not a Magic Folder backup, or Plasma did not answer.": [
+   "هذا الملف ليس نسخة احتياطية لـ Magic Folder، أو لم يستجب Plasma."
+  ],
+  "All the folders in this backup are already there.": [
+   "جميع المجلدات الموجودة في هذه النسخة الاحتياطية موجودة بالفعل هنا."
+  ],
+  "Added %1 folder.": [
+   "لم يُضف أي مجلد (%1).",
+   "أُضيف مجلد واحد (%1).",
+   "أُضيف مجلدان (%1).",
+   "أُضيفَت %1 مجلدات.",
+   "أُضيف %1 مجلداً.",
+   "أُضيف %1 مجلد."
+  ],
+  "The backup is a file with the applications, icon and options of your folders, to get them back after a reinstall or on another computer. Restoring it only adds the missing folders and leaves the others alone.": [
+   "النسخة الاحتياطية هي ملف يحتوي على تطبيقات مجلداتك وأيقوناتها وخياراتها، لاستعادتها بعد إعادة التثبيت أو على جهاز كمبيوتر آخر. تؤدي استعادتها إلى إضافة المجلدات المفقودة فقط وتترك المجلدات الأخرى كما هي."
+  ],
+  "Save this folder…": [
+   "حفظ هذا المجلد…"
+  ],
+  "Save all…": [
+   "حفظ الكل…"
+  ],
+  "Restore from a backup…": [
+   "الاستعادة من نسخة احتياطية…"
+  ],
+  "Folders that are locked right now are left out of the backup: to save them, unlock them first.": [
+   "المجلدات المقفلة حالياً مستبعدة من النسخة الاحتياطية: لحفظها، افتح قفلها أولاً."
+  ],
+  "The file can be read without the key: mind where you keep it if it contains locked folders.": [
+   "يمكن قراءة الملف بدون المفتاح: انتبه جيداً لمكان حفظه إذا كان يحتوي على مجلدات مقفلة."
+  ],
+  "Choose an image": [
+   "اختر صورة"
+  ],
+  "Images": [
+   "الصور"
+  ],
+  "Choose a file to put in the folder": [
+   "اختر ملفاً لوضعه في المجلد"
+  ],
+  "Name:": [
+   "الاسم:"
+  ],
+  "Folder": [
+   "مجلد"
+  ],
+  "System icon…": [
+   "أيقونة النظام…"
+  ],
+  "Your own image…": [
+   "صورتك الخاصة…"
+  ],
+  "Preview of the applications": [
+   "معاينة التطبيقات"
+  ],
+  "This image cannot be read.": [
+   "تعذر قراءة هذه الصورة."
+  ],
+  "Contains:": [
+   "يحتوي على:"
+  ],
+  "Applications I choose": [
+   "التطبيقات التي أختارها"
+  ],
+  "Most used, automatically": [
+   "الأكثر استخداماً، تلقائياً"
+  ],
+  "How many:": [
+   "الكمية:"
+  ],
+  "Show hidden ones again (%1)": [
+   "إظهار المخفية مجدداً (%1)"
+  ],
+  "Hide this folder's open applications from the taskbar": [
+   "إخفاء التطبيقات المفتوحة لهذا المجلد من شريط المهام"
+  ],
+  "The eye next to each application sets this one by one. Applications also pinned to the taskbar stay visible.": [
+   "تتيح لك العين بجوار كل تطبيق ضبط هذا بشكل فردي. تظل التطبيقات المثبتة أيضاً في شريط المهام مرئية."
+  ],
+  "In the folder": [
+   "داخل المجلد"
+  ],
+  "Add file…": [
+   "إضافة ملف…"
+  ],
+  "Search applications…": [
+   "البحث عن التطبيقات…"
+  ],
+  "The service is overloaded: try again in a while.": [
+   "الخدمة مشغولة جداً: حاول مرة أخرى لاحقاً."
+  ],
+  "The key is not valid.": [
+   "المفتاح غير صالح."
+  ],
+  "The key is missing.": [
+   "المفتاح مفقود."
+  ],
+  "The credit is over.": [
+   "انتهى الرصيد."
+  ],
+  "The limit of this key is reached: try again later.": [
+   "تم بلوغ الحد الأقصى لهذا المفتاح: حاول مرة أخرى لاحقاً."
+  ],
+  "No answer: check the connection.": [
+   "لا توجد استجابة: تحقق من الاتصال."
+  ],
+  "It did not work: try again, or with another service.": [
+   "لم ينجح الأمر: حاول مرة أخرى، أو استخدم خدمة أخرى."
+  ],
+  "%1 added. Texts still in English: %2.": [
+   "تمت إضافة %1. النصوص التي لا تزال بالإنجليزية: %2."
+  ],
+  "%1 is ready: choose it above.": [
+   "%1 جاهز: اختره أعلاه."
+  ],
+  "Where should the language be saved?": [
+   "أين تريد حفظ اللغة؟"
+  ],
+  "Language saved.": [
+   "تم حفظ اللغة."
+  ],
+  "Language:": [
+   "اللغة:"
+  ],
+  "Same as Plasma (%1)": [
+   "نفس لغة بلازما (%1)"
+  ],
+  "Get new and corrected translations from GitHub": [
+   "احصل على ترجمات جديدة ومصححة من GitHub"
+  ],
+  "Look for them now": [
+   "البحث عنها الآن"
+  ],
+  "The translations are up to date.": [
+   "الترجمات محدثة."
+  ],
+  "Updated: %1": [
+   "المحدث: %1"
+  ],
+  "Add a language": [
+   "إضافة لغة"
+  ],
+  "New language:": [
+   "لغة جديدة:"
+  ],
+  "Translated by:": [
+   "ترجمة:"
+  ],
+  "Your key:": [
+   "مفتاحك:"
+  ],
+  "Change the key…": [
+   "تغيير المفتاح…"
+  ],
+  "Enter the key…": [
+   "أدخل المفتاح…"
+  ],
+  "API key of %1:": [
+   "مفتاح API الخاص بـ %1:"
+  ],
+  "Key saved in the keyring.": [
+   "تم حفظ المفتاح في سلسلة المفاتيح."
+  ],
+  "There is no keyring: the key is in a file only you can read.": [
+   "لا توجد سلسلة مفاتيح: تم حفظ المفتاح في ملف لا يمكن لأحد سواك قراءته."
+  ],
+  "Forget the key": [
+   "نسيان المفتاح"
+  ],
+  "Get one": [
+   "احصل على واحد"
+  ],
+  "Translate and add": [
+   "ترجمة وإضافة"
+  ],
+  "The texts of the widget go to the service you choose, with your key: any cost is yours. The language stays on this computer.": [
+   "تُرسل نصوص الويجت إلى الخدمة التي تختارها باستخدام مفتاحك: وأي تكلفة تقع على عاتقك. تبقى اللغة على هذا الحاسوب."
+  ],
+  "%1 (texts in English: %2)": [
+   "%1 (النصوص بالإنجليزية: %2)"
+  ],
+  "Complete": [
+   "إكمال"
+  ],
+  "Save to a file…": [
+   "الحفظ إلى ملف…"
+  ],
+  "The buttons of this window stay in the language of Plasma.": [
+   "أزرار هذه النافذة تبقى بلغة بلازما."
+  ],
+  "Lock:": [
+   "القفل:"
+  ],
+  "Ask for the YubiKey (or the password) to open": [
+   "طلب مفتاح YubiKey (أو كلمة المرور) للفتح"
+  ],
+  "Stays unlocked for:": [
+   "يبقى مفتوحاً لمدة:"
+  ],
+  "%1 minute": [
+   "صفر دقائق (%1)",
+   "دقيقة واحدة (%1)",
+   "دقيقتان (%1)",
+   "%1 دقائق",
+   "%1 دقيقة",
+   "%1 دقيقة"
+  ],
+  "Locks as soon as you close it": [
+   "يُقفل بمجرد إغلاقه"
+  ],
+  "Also lock it when the screen locks or the computer sleeps": [
+   "اقفله أيضاً عند قفل الشاشة أو سكون الكمبيوتر"
+  ],
+  "Test the key": [
+   "اختبار المفتاح"
+  ],
+  "Touch your YubiKey…": [
+   "المس مفتاح YubiKey…"
+  ],
+  "Uses the same sign-in rules as sudo: YubiKey, fingerprint or password. The lock hides the folder from anyone using the computer while you are logged in; the applications can still be started from the menu, and the configuration on disk is not encrypted.": [
+   "يستخدم نفس قواعد تسجيل الدخول الخاصة بـ sudo: مفتاح YubiKey، أو بصمة الإصبع، أو كلمة المرور. يخفي القفل المجلد عن أي شخص يستخدم الكمبيوتر أثناء تسجيل دخولك؛ ويمكن مع ذلك تشغيل التطبيقات من القائمة، كما أن التكوينات الموجودة على القرص غير مشفرة."
+  ],
+  "It works!": [
+   "لقد نجح الأمر!"
+  ],
+  "Key not recognized.": [
+   "لم يتم التعرف على المفتاح."
+  ],
+  "Like Magic Folder? Support me ☕": [
+   "هل يعجبك Magic Folder؟ ادعمني ☕"
+  ],
+  "Lock now": [
+   "قفل الآن"
+  ],
+  "Empty: drag applications here": [
+   "فارغ: اسحب التطبيقات هنا"
+  ],
+  "Locked": [
+   "مقفول"
+  ],
+  "Most used applications": [
+   "التطبيقات الأكثر استخداماً"
+  ],
+  "Detach from the icons": [
+   "فصل عن الأيقونات"
+  ],
+  "Delete folder": [
+   "حذف المجلد"
+  ],
+  "Password to open the folder:": [
+   "كلمة مرور فتح المجلد:"
+  ]
+ }
+}

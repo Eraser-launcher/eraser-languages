@@ -1,0 +1,542 @@
+{
+ "language": "ru",
+ "revision": 2,
+ "texts": {
+  "Content": [
+   "Содержимое"
+  ],
+  "Appearance and effects": [
+   "Внешний вид и эффекты"
+  ],
+  "Lock": [
+   "Блокировка"
+  ],
+  "Backup": [
+   "Резервная копия"
+  ],
+  "Language": [
+   "Язык"
+  ],
+  "Recent files": [
+   "Недавние файлы"
+  ],
+  "Open windows": [
+   "Открытые окна"
+  ],
+  "Open": [
+   "Открыть"
+  ],
+  "Open a new window": [
+   "Открыть новое окно"
+  ],
+  "Minimized": [
+   "Свёрнуто"
+  ],
+  "Maximized": [
+   "Развёрнуто"
+  ],
+  "Keep above others": [
+   "Поверх остальных"
+  ],
+  "Close": [
+   "Закрыть"
+  ],
+  "Close all windows": [
+   "Закрыть все окна"
+  ],
+  "Hide from the taskbar while open": [
+   "Скрывать с панели задач в открытом состоянии"
+  ],
+  "Hide from this folder": [
+   "Скрыть из этой папки"
+  ],
+  "Remove from the folder": [
+   "Удалить из папки"
+  ],
+  "Configure folder…": [
+   "Настроить папку…"
+  ],
+  "Folder settings": [
+   "Параметры папки"
+  ],
+  "No application with this name.": [
+   "Нет приложений с таким именем."
+  ],
+  "Plasma has not counted\nthe applications you use yet.": [
+   "Plasma еще не подсчитывала\nиспользуемые вами приложения."
+  ],
+  "This folder is empty.\nDrag applications onto its icon.": [
+   "Эта папка пуста.\nПеретащите в нее значки приложений."
+  ],
+  "Choose applications…": [
+   "Выбрать приложения…"
+  ],
+  "Configure…": [
+   "Настроить…"
+  ],
+  "%2, %1 unread message": [
+   "%2, %1 непрочитанное сообщение",
+   "%2, %1 непрочитанных сообщения",
+   "%2, %1 непрочитанных сообщений"
+  ],
+  "Not recognized.": [
+   "Не распознано."
+  ],
+  "Touch your YubiKey to open.\nIf it is not plugged in, you will be asked for the password.": [
+   "Коснитесь YubiKey для открытия.\nЕсли устройство не подключено, потребуется ввести пароль."
+  ],
+  "Try again": [
+   "Повторить попытку"
+  ],
+  "Move up": [
+   "Переместить выше"
+  ],
+  "Move down": [
+   "Переместить ниже"
+  ],
+  "Hidden from the taskbar while open": [
+   "Скрыто с панели задач в открытом состоянии"
+  ],
+  "Shown in the taskbar while open": [
+   "Отображается на панели задач в открытом состоянии"
+  ],
+  "Remove": [
+   "Удалить"
+  ],
+  "Still empty": [
+   "Все еще пусто"
+  ],
+  "Click an application on the right to add it.": [
+   "Нажмите на приложение справа, чтобы добавить его."
+  ],
+  "Plasma has not counted the applications you use yet.": [
+   "Plasma еще не подсчитывала используемые вами приложения."
+  ],
+  "Genie lamp": [
+   "Лампа джинна"
+  ],
+  "Spring": [
+   "Пружина"
+  ],
+  "Vortex": [
+   "Вихрь"
+  ],
+  "Accordion": [
+   "Гармошка"
+  ],
+  "Bubble": [
+   "Пузырь"
+  ],
+  "Stardust": [
+   "Звездная пыль"
+  ],
+  "Fade": [
+   "Исчезновение"
+  ],
+  "Jelly": [
+   "Желе"
+  ],
+  "Slide": [
+   "Скольжение"
+  ],
+  "Surprise me (different every time)": [
+   "Сюрприз (каждый раз разный)"
+  ],
+  "None": [
+   "Нет"
+  ],
+  "Rounded": [
+   "Скругленные"
+  ],
+  "Round": [
+   "Круглые"
+  ],
+  "Square": [
+   "Квадратные"
+  ],
+  "Try the effect": [
+   "Проверить эффект"
+  ],
+  "Opening effect:": [
+   "Эффект открытия:"
+  ],
+  "Closing effect:": [
+   "Эффект закрытия:"
+  ],
+  "Same as opening": [
+   "Как при открытии"
+  ],
+  "Duration:": [
+   "Длительность:"
+  ],
+  "%1 ms": [
+   "%1 мс"
+  ],
+  "Icons pop up one after another": [
+   "Значки появляются друг за другом"
+  ],
+  "Opening": [
+   "Открытие"
+  ],
+  "Position:": [
+   "Позиция:"
+  ],
+  "Among the taskbar icons, draggable like them": [
+   "Среди значков панели задач, с возможностью перетаскивания"
+  ],
+  "Opens:": [
+   "Способ открытия:"
+  ],
+  "With a click": [
+   "По щелчку"
+  ],
+  "By pressing and holding": [
+   "Удержанием"
+  ],
+  "By hovering (or with a click)": [
+   "При наведении (или по щелчку)"
+  ],
+  "Hold time (milliseconds):": [
+   "Время удержания (в миллисекундах):"
+  ],
+  "Closes after the pointer has left:": [
+   "Закрывать после ухода указателя мыши:"
+  ],
+  "%1 s": [
+   "%1 с"
+  ],
+  "Never": [
+   "Никогда"
+  ],
+  "From the keyboard:": [
+   "С клавиатуры:"
+  ],
+  "choose the keys in the “Keyboard Shortcuts” page.\nWith the folder open, type the application's name and press Enter.": [
+   "выберите клавиши на странице «Комбинации клавиш».\nПри открытой папке введите имя приложения и нажмите Enter."
+  ],
+  "If the application is already open, show its window": [
+   "Если приложение уже открыто, показать его окно"
+  ],
+  "Opened folder": [
+   "Открытая папка"
+  ],
+  "Columns:": [
+   "Столбцы:"
+  ],
+  "Automatic": [
+   "Автоматически"
+  ],
+  "Icon size:": [
+   "Размер значков:"
+  ],
+  "%1 px": [
+   "%1 пикс."
+  ],
+  "Background opacity:": [
+   "Непрозрачность фона:"
+  ],
+  "%1%": [
+   "%1%"
+  ],
+  "Blur what is behind": [
+   "Размывать фон"
+  ],
+  "Color:": [
+   "Цвет:"
+  ],
+  "Folder color": [
+   "Цвет папки"
+  ],
+  "Theme color": [
+   "Цвет темы"
+  ],
+  "Folder shape:": [
+   "Форма папки:"
+  ],
+  "No background": [
+   "Без фона"
+  ],
+  "Application shape:": [
+   "Форма значков:"
+  ],
+  "As they are": [
+   "Как есть"
+  ],
+  "Show the folder name": [
+   "Показывать название папки"
+  ],
+  "Show application names": [
+   "Показывать названия приложений"
+  ],
+  "Mark open applications": [
+   "Отмечать запущенные приложения"
+  ],
+  "Show unread messages": [
+   "Показывать непрочитанные сообщения"
+  ],
+  "Where should the backup be saved?": [
+   "Куда сохранить резервную копию?"
+  ],
+  "Magic Folder backup": [
+   "Резервная копия Magic Folder"
+  ],
+  "Saved %1 folder.": [
+   "Сохранена %1 папка.",
+   "Сохранено %1 папки.",
+   "Сохранено %1 папок."
+  ],
+  "The backup could not be saved.": [
+   "Не удалось сохранить резервную копию."
+  ],
+  "Choose the backup to restore": [
+   "Выберите резервную копию для восстановления"
+  ],
+  "This file is not a Magic Folder backup, or Plasma did not answer.": [
+   "Этот файл не является резервной копией Magic Folder или Plasma не ответила."
+  ],
+  "All the folders in this backup are already there.": [
+   "Все папки из этой резервной копии уже существуют."
+  ],
+  "Added %1 folder.": [
+   "Добавлена %1 папка.",
+   "Добавлено %1 папки.",
+   "Добавлено %1 папок."
+  ],
+  "The backup is a file with the applications, icon and options of your folders, to get them back after a reinstall or on another computer. Restoring it only adds the missing folders and leaves the others alone.": [
+   "Резервная копия содержит приложения, значки и параметры ваших папок, чтобы их можно было вернуть после переустановки или на другом компьютере. Восстановление добавляет только недостающие папки и не затрагивает остальные."
+  ],
+  "Save this folder…": [
+   "Сохранить эту папку…"
+  ],
+  "Save all…": [
+   "Сохранить все…"
+  ],
+  "Restore from a backup…": [
+   "Восстановить из резервной копии…"
+  ],
+  "Folders that are locked right now are left out of the backup: to save them, unlock them first.": [
+   "Заблокированные в данный момент папки не включаются в резервную копию: чтобы сохранить их, сначала разблокируйте их."
+  ],
+  "The file can be read without the key: mind where you keep it if it contains locked folders.": [
+   "Файл можно прочитать без ключа: следите за тем, где вы его храните, если в нем есть заблокированные папки."
+  ],
+  "Choose an image": [
+   "Выберите изображение"
+  ],
+  "Images": [
+   "Изображения"
+  ],
+  "Choose a file to put in the folder": [
+   "Выберите файл для размещения в папке"
+  ],
+  "Name:": [
+   "Имя:"
+  ],
+  "Folder": [
+   "Папка"
+  ],
+  "System icon…": [
+   "Системный значок…"
+  ],
+  "Your own image…": [
+   "Собственное изображение…"
+  ],
+  "Preview of the applications": [
+   "Предпросмотр приложений"
+  ],
+  "This image cannot be read.": [
+   "Не удается прочитать это изображение."
+  ],
+  "Contains:": [
+   "Содержит:"
+  ],
+  "Applications I choose": [
+   "Выбранные мной приложения"
+  ],
+  "Most used, automatically": [
+   "Самые используемые, автоматически"
+  ],
+  "How many:": [
+   "Количество:"
+  ],
+  "Show hidden ones again (%1)": [
+   "Снова показать скрытые (%1)"
+  ],
+  "Hide this folder's open applications from the taskbar": [
+   "Скрывать открытые приложения этой папки на панели задач"
+  ],
+  "The eye next to each application sets this one by one. Applications also pinned to the taskbar stay visible.": [
+   "Глаз рядом с каждым приложением настраивает это индивидуально. Приложения, также закрепленные на панели задач, остаются видимыми."
+  ],
+  "In the folder": [
+   "В папке"
+  ],
+  "Add file…": [
+   "Добавить файл…"
+  ],
+  "Search applications…": [
+   "Поиск приложений…"
+  ],
+  "The service is overloaded: try again in a while.": [
+   "Служба перегружена: повторите попытку позже."
+  ],
+  "The key is not valid.": [
+   "Ключ недействителен."
+  ],
+  "The key is missing.": [
+   "Ключ отсутствует."
+  ],
+  "The credit is over.": [
+   "Кредит исчерпан."
+  ],
+  "The limit of this key is reached: try again later.": [
+   "Достигнут лимит этого ключа: повторите попытку позже."
+  ],
+  "No answer: check the connection.": [
+   "Нет ответа: проверьте подключение."
+  ],
+  "It did not work: try again, or with another service.": [
+   "Не удалось выполнить: повторите попытку или воспользуйтесь другой службой."
+  ],
+  "%1 added. Texts still in English: %2.": [
+   "Добавлено: %1. Текстов на английском: %2."
+  ],
+  "%1 is ready: choose it above.": [
+   "%1 готов: выберите его выше."
+  ],
+  "Where should the language be saved?": [
+   "Где следует сохранить язык?"
+  ],
+  "Language saved.": [
+   "Язык сохранен."
+  ],
+  "Language:": [
+   "Язык:"
+  ],
+  "Same as Plasma (%1)": [
+   "Как в Plasma (%1)"
+  ],
+  "Get new and corrected translations from GitHub": [
+   "Получить новые и исправленные переводы с GitHub"
+  ],
+  "Look for them now": [
+   "Проверить сейчас"
+  ],
+  "The translations are up to date.": [
+   "Переводы актуальны."
+  ],
+  "Updated: %1": [
+   "Обновлено: %1"
+  ],
+  "Add a language": [
+   "Добавить язык"
+  ],
+  "New language:": [
+   "Новый язык:"
+  ],
+  "Translated by:": [
+   "Переводит:"
+  ],
+  "Your key:": [
+   "Ваш ключ:"
+  ],
+  "Change the key…": [
+   "Изменить ключ…"
+  ],
+  "Enter the key…": [
+   "Введите ключ…"
+  ],
+  "API key of %1:": [
+   "API-ключ для %1:"
+  ],
+  "Key saved in the keyring.": [
+   "Ключ сохранен в связке ключей."
+  ],
+  "There is no keyring: the key is in a file only you can read.": [
+   "Связки ключей нет: ключ хранится в файле, который можете прочитать только вы."
+  ],
+  "Forget the key": [
+   "Забыть ключ"
+  ],
+  "Get one": [
+   "Получить"
+  ],
+  "Translate and add": [
+   "Перевести и добавить"
+  ],
+  "The texts of the widget go to the service you choose, with your key: any cost is yours. The language stays on this computer.": [
+   "Тексты виджета отправляются в выбранную службу с использованием вашего ключа; все расходы ложатся на вас. Язык остается на этом компьютере."
+  ],
+  "%1 (texts in English: %2)": [
+   "%1 (тексты на английском: %2)"
+  ],
+  "Complete": [
+   "Дополнить"
+  ],
+  "Save to a file…": [
+   "Сохранить в файл…"
+  ],
+  "The buttons of this window stay in the language of Plasma.": [
+   "Кнопки этого окна остаются на языке Plasma."
+  ],
+  "Lock:": [
+   "Блокировка:"
+  ],
+  "Ask for the YubiKey (or the password) to open": [
+   "Запрашивать YubiKey (или пароль) для открытия"
+  ],
+  "Stays unlocked for:": [
+   "Остается разблокированной:"
+  ],
+  "%1 minute": [
+   "%1 минута",
+   "%1 минуты",
+   "%1 минут"
+  ],
+  "Locks as soon as you close it": [
+   "Блокировать сразу при закрытии"
+  ],
+  "Also lock it when the screen locks or the computer sleeps": [
+   "Также блокировать при блокировке экрана или переходе компьютера в спящий режим"
+  ],
+  "Test the key": [
+   "Проверить ключ"
+  ],
+  "Touch your YubiKey…": [
+   "Коснитесь YubiKey…"
+  ],
+  "Uses the same sign-in rules as sudo: YubiKey, fingerprint or password. The lock hides the folder from anyone using the computer while you are logged in; the applications can still be started from the menu, and the configuration on disk is not encrypted.": [
+   "Использует те же правила входа, что и sudo: YubiKey, отпечаток пальца или пароль. Блокировка скрывает папку от любого, кто пользуется компьютером, пока вы вошли в систему; приложения все еще можно запустить из меню, а конфигурация на диске не шифруется."
+  ],
+  "It works!": [
+   "Работает!"
+  ],
+  "Key not recognized.": [
+   "Ключ не распознан."
+  ],
+  "Like Magic Folder? Support me ☕": [
+   "Нравится Magic Folder? Поддержите меня ☕"
+  ],
+  "Lock now": [
+   "Заблокировать сейчас"
+  ],
+  "Empty: drag applications here": [
+   "Пусто: перетащите приложения сюда"
+  ],
+  "Locked": [
+   "Заблокировано"
+  ],
+  "Most used applications": [
+   "Часто используемые приложения"
+  ],
+  "Detach from the icons": [
+   "Отделить от значков"
+  ],
+  "Delete folder": [
+   "Удалить папку"
+  ],
+  "Password to open the folder:": [
+   "Пароль для открытия папки:"
+  ]
+ }
+}

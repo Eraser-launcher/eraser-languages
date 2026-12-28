@@ -1,0 +1,315 @@
+{
+ "language": "zh_CN",
+ "revision": 2,
+ "texts": {
+  "General": [
+   "常规"
+  ],
+  "Icons": [
+   "图标"
+  ],
+  "Hidden icons": [
+   "隐藏的图标"
+  ],
+  "Copy of the settings": [
+   "设置副本"
+  ],
+  "Language": [
+   "语言"
+  ],
+  "Show hidden icons": [
+   "显示隐藏的图标"
+  ],
+  "%1 hidden icon": [
+   "%1 个隐藏图标"
+  ],
+  "Configure…": [
+   "配置…"
+  ],
+  "No hidden icons": [
+   "没有隐藏的图标"
+  ],
+  "Hide (move to hidden icons)": [
+   "隐藏（移至隐藏图标）"
+  ],
+  "Show in panel": [
+   "在面板中显示"
+  ],
+  "Configure Tray Order…": [
+   "配置 Tray Order…"
+  ],
+  "Icon size:": [
+   "图标大小："
+  ],
+  "Automatic (follows the panel)": [
+   "自动（跟随面板）"
+  ],
+  "Medium (22 px)": [
+   "中 (22 px)"
+  ],
+  "Small (16 px)": [
+   "小 (16 px)"
+  ],
+  "Extra large (48 px)": [
+   "超大 (48 px)"
+  ],
+  "Large (32 px)": [
+   "大 (32 px)"
+  ],
+  "Spacing between icons:": [
+   "图标间距："
+  ],
+  "Large": [
+   "大"
+  ],
+  "Normal": [
+   "正常"
+  ],
+  "Small": [
+   "小"
+  ],
+  "A fixed size is reduced automatically if the panel is too thin to hold it.": [
+   "如果面板太窄而无法容纳，固定大小将自动缩减。"
+  ],
+  "On several panels:": [
+   "在多个面板上："
+  ],
+  "Keep every Tray Order the same": [
+   "让所有 Tray Order 保持一致"
+  ],
+  "The others take the icons, the widgets and the look of this one. From then on, a change made in any of them applies to all.": [
+   "其他的会采用此处的图标、小部件和外观。此后，在任意一个中所做的更改都会应用到全部。"
+  ],
+  "Where should the settings be saved?": [
+   "设置应保存到哪里？"
+  ],
+  "Settings": [
+   "设置"
+  ],
+  "Settings saved.": [
+   "设置已保存。"
+  ],
+  "The settings could not be saved.": [
+   "无法保存设置。"
+  ],
+  "Choose the settings to load": [
+   "选择要加载的设置"
+  ],
+  "This file does not hold settings of this widget.": [
+   "此文件不包含此小部件的设置。"
+  ],
+  "Settings loaded: the widget already uses them.": [
+   "设置已加载：小部件已在使用它们。"
+  ],
+  "A file with all the settings of this widget, to find them again after a reinstall or on another computer. What you changed in the other pages must be applied first.": [
+   "包含此小部件所有设置的文件，以便在重新安装或在另一台电脑上恢复。必须先应用在其他页面中更改的内容。"
+  ],
+  "Save to a file…": [
+   "保存到文件…"
+  ],
+  "Load from a file…": [
+   "从文件加载…"
+  ],
+  "The service is overloaded: try again in a while.": [
+   "服务负载过高：请稍后重试。"
+  ],
+  "The key is not valid.": [
+   "密钥无效。"
+  ],
+  "The key is missing.": [
+   "缺少密钥。"
+  ],
+  "The credit is over.": [
+   "额度已用完。"
+  ],
+  "The limit of this key is reached: try again later.": [
+   "此密钥已达到使用限制：请稍后重试。"
+  ],
+  "No answer: check the connection.": [
+   "无响应：请检查网络连接。"
+  ],
+  "It did not work: try again, or with another service.": [
+   "操作失败：请重试，或更换其他服务。"
+  ],
+  "%1 added. Texts still in English: %2.": [
+   "已添加 %1。仍为英文的文本：%2。"
+  ],
+  "%1 is ready: choose it above.": [
+   "%1 已就绪：请在上方选择。"
+  ],
+  "Where should the language be saved?": [
+   "语言文件应保存到哪里？"
+  ],
+  "Language saved.": [
+   "语言已保存。"
+  ],
+  "Language:": [
+   "语言："
+  ],
+  "Same as Plasma (%1)": [
+   "与 Plasma 相同 (%1)"
+  ],
+  "Get new and corrected translations from GitHub": [
+   "从 GitHub 获取最新及更正的翻译"
+  ],
+  "Look for them now": [
+   "立即检查"
+  ],
+  "The translations are up to date.": [
+   "翻译已是最新。"
+  ],
+  "Updated: %1": [
+   "已更新：%1"
+  ],
+  "Add a language": [
+   "添加语言"
+  ],
+  "New language:": [
+   "新语言："
+  ],
+  "Translated by:": [
+   "翻译者："
+  ],
+  "Your key:": [
+   "您的密钥："
+  ],
+  "Change the key…": [
+   "更改密钥…"
+  ],
+  "Enter the key…": [
+   "输入密钥…"
+  ],
+  "API key of %1:": [
+   "%1 的 API 密钥："
+  ],
+  "Key saved in the keyring.": [
+   "密钥已保存在密钥环中。"
+  ],
+  "There is no keyring: the key is in a file only you can read.": [
+   "未找到密钥环：密钥已保存在仅您可读的文件中。"
+  ],
+  "Forget the key": [
+   "清除密钥"
+  ],
+  "Get one": [
+   "获取密钥"
+  ],
+  "Translate and add": [
+   "翻译并添加"
+  ],
+  "The texts of the widget go to the service you choose, with your key: any cost is yours. The language stays on this computer.": [
+   "小组件的文本将使用您的密钥发送至您选择的服务，由此产生的所有费用由您承担。语言文件将保留在此计算机上。"
+  ],
+  "%1 (texts in English: %2)": [
+   "%1（英文文本：%2）"
+  ],
+  "Complete": [
+   "补全"
+  ],
+  "Remove": [
+   "移除"
+  ],
+  "The buttons of this window stay in the language of Plasma.": [
+   "此窗口的按钮将保持 Plasma 的语言。"
+  ],
+  "Automatic (hidden when passive)": [
+   "自动（闲置时隐藏）"
+  ],
+  "Always shown": [
+   "始终显示"
+  ],
+  "In the hidden-icons popup": [
+   "在隐藏图标弹出窗口中"
+  ],
+  "Never shown": [
+   "从不显示"
+  ],
+  "Drag the handle (or use the arrows) to change the order. Icons that are not running now are greyed out; they keep their place when the application starts again.": [
+   "拖动手柄（或使用箭头）来更改顺序。未运行的应用程序图标呈灰色显示；当应用程序再次启动时，它们将保留其位置。"
+  ],
+  "%1 (not running)": [
+   "%1（未运行）"
+  ],
+  "Plasma widget": [
+   "Plasma 小部件"
+  ],
+  "Plasma widget (not installed)": [
+   "Plasma 小部件（未安装）"
+  ],
+  "Move up": [
+   "上移"
+  ],
+  "Move down": [
+   "下移"
+  ],
+  "Forget this icon": [
+   "忘记此图标"
+  ],
+  "Remove this widget": [
+   "移除此小部件"
+  ],
+  "Plasma widgets": [
+   "Plasma 小部件"
+  ],
+  "Switch on the ones you want among the icons. If Plasma's own system tray is in the panel too, switch them off there, or you will see them twice. Removing a widget also deletes its settings.": [
+   "开启您想在图标中显示的小部件。如果面板中还有 Plasma 自带的系统托盘，请在那里将它们关闭，否则会显示两次。移除小部件也会删除其设置。"
+  ],
+  "Width:": [
+   "宽度："
+  ],
+  "Adaptive (follows the number of icons)": [
+   "自适应（随图标数量变化）"
+  ],
+  "Narrow (two icons per row)": [
+   "窄（每行两个图标）"
+  ],
+  "Custom": [
+   "自定义"
+  ],
+  "Wide (a single row)": [
+   "宽（单行）"
+  ],
+  "Icons per row:": [
+   "每行图标数："
+  ],
+  "Show the names": [
+   "显示名称"
+  ],
+  "Show the title and the settings button": [
+   "显示标题和设置按钮"
+  ],
+  "Background:": [
+   "背景："
+  ],
+  "Custom color": [
+   "自定义颜色"
+  ],
+  "Plasma theme": [
+   "Plasma 主题"
+  ],
+  "Theme color, opacity of your choice": [
+   "主题颜色，自选不透明度"
+  ],
+  "Color:": [
+   "颜色："
+  ],
+  "Opacity:": [
+   "不透明度："
+  ],
+  "Opening:": [
+   "打开方式："
+  ],
+  "Open when the pointer stops on the arrow": [
+   "指针停在箭头上时打开"
+  ],
+  "Keep open until the arrow is clicked again": [
+   "保持打开，直到再次点击箭头"
+  ],
+  "Closes when the pointer leaves, after:": [
+   "指针离开后自动关闭，延迟："
+  ],
+  "Like Tray Order? Buy me a 1UP!": [
+   "喜欢 Tray Order 吗？请买个 1UP 支持我！"
+  ]
+ }
+}
