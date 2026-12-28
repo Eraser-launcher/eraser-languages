@@ -1,0 +1,2868 @@
+{
+ "language": "pt",
+ "revision": 11,
+ "texts": {
+  "Prepare short sentences to turn into audio": [
+   "Prepara frases curtas para transformar em áudio"
+  ],
+  "optional: only these ({LINGUE})": [
+   "opcional: apenas estas ({LINGUE})"
+  ],
+  "PREFIX": [
+   "PREFIXO"
+  ],
+  "only texts starting like this": [
+   "apenas textos que começam assim"
+  ],
+  "redo even already prepared folders (loses manual corrections)": [
+   "refazer mesmo as pastas já preparadas (perde as correções manuais)"
+  ],
+  "{lingua}/{stem}/{i:02d}.txt ({pezzo} chars)": [
+   "{lingua}/{stem}/{i:02d}.txt ({pezzo} car.)"
+  ],
+  "{lingua}/{stem}: {pezzi} files ({x} chars)": [
+   "{lingua}/{stem}: {pezzi} ficheiros ({x} car.)"
+  ],
+  "\nPrepared texts: {fatti} ({file_tot} files)  ->  {frasi_dir}": [
+   "\nTextos preparados: {fatti} ({file_tot} ficheiros)  ->  {frasi_dir}"
+  ],
+  "Already prepared and left as they were: {saltati} (--rifai to redo them)": [
+   "Já preparados e deixados como estavam: {saltati} (--rifai para os refazer)"
+  ],
+  "Very long single sentences (not split; if the audio sounds bad they can be split manually):\n": [
+   "Frases individuais muito longas (não divididas; se o áudio ficar mau, podem ser divididas manualmente):\n"
+  ],
+  "Generate sentence audio with VoiceStudio": [
+   "Gerar áudio das frases com VoiceStudio"
+  ],
+  "regenerate even already done files": [
+   "regenerar mesmo os ficheiros já feitos"
+  ],
+  "NAME": [
+   "NOME"
+  ],
+  "only all: take already ready sentences of that TEST instead of generating them": [
+   "apenas tudo: pega em frases já prontas desse TEST em vez de as gerar"
+  ],
+  "with --da-test: texts not to take from the TEST": [
+   "com --da-test: textos para não apanhar do TEST"
+  ],
+  "do not ask for confirmation for VoiceStudio history": [
+   "não pedir confirmação para o histórico do VoiceStudio"
+  ],
+  "[ERROR] VoiceStudio is not responding on {base}: open it and try again.": [
+   "[ERRO] O VoiceStudio não está a responder em {base}: abre-o e tenta novamente."
+  ],
+  "[ERROR] Invalid engine settings: {e}": [
+   "[ERRO] Definições de motor inválidas: {e}"
+  ],
+  "[ERROR] --da-test is only valid with \"tutto\".": [
+   "[ERRO] --da-test só é válido com \"tutto\"."
+  ],
+  "Nothing to generate: everything is already done (--rifai to redo), or step 1 is missing.": [
+   "Nada a gerar: já está tudo feito (--rifai para refazer), ou falta o passo 1."
+  ],
+  "[ERROR] {e}. Create it in the CREATE VOICE section and choose it as a sample.": [
+   "[ERRO] {e}. Cria-o na secção CRIAR VOZ e escolhe-o como amostra."
+  ],
+  "\nWARNING: each file enters the VoiceStudio history ({x}); this run adds {lavori}.\nOlder unstarred generations are deleted, including audio.": [
+   "\nAVISO: cada ficheiro entra no histórico do VoiceStudio ({x}); esta execução adiciona {lavori}.\nAs gerações mais antigas sem estrela serão apagadas, incluindo o áudio."
+  ],
+  "unknown limit": [
+   "limite desconhecido"
+  ],
+  "Continue? [y/N]": [
+   "Continuar? [s/N]"
+  ],
+  "Cancelled.": [
+   "Cancelado."
+  ],
+  "Folder: {name}": [
+   "Pasta: {name}"
+  ],
+  "From TEST: {copiate} sentences copied": [
+   "Do TEST: {copiate} frases copiadas"
+  ],
+  "Nothing to generate.": [
+   "Nada a gerar."
+  ],
+  "Engine {motore}, voice «{voce}», seed {seed}: {lavori} files": [
+   "Motor {motore}, voz «{voce}», seed {seed}: {lavori} ficheiros"
+  ],
+  "[GPU freed: using {vram}]": [
+   "[GPU libertada: a usar {vram}]"
+  ],
+  "[{n:03d}/{lavori:03d}] {nome} ({testo} chars)…": [
+   "[{n:03d}/{lavori:03d}] {nome} ({testo} car.)…"
+  ],
+  "error:": [
+   "erro:"
+  ],
+  "suspicious ({cps:.1f} char/s), retrying…": [
+   "suspeito ({cps:.1f} car/s), a tentar novamente…"
+  ],
+  "FAILED": [
+   "FALHADO"
+  ],
+  "{nome}  ({x:.1f} char/s)  {testo}": [
+   "{nome}  ({x:.1f} car/s)  {testo}"
+  ],
+  "CHECK REQUIRED ({x:.1f} char/s)": [
+   "VERIFICAÇÃO NECESSÁRIA ({x:.1f} car/s)"
+  ],
+  "ok ({x:.1f} char/s)": [
+   "ok ({x:.1f} car/s)"
+  ],
+  "--- {x} (seed {seed})\n": [
+   "--- {x} (seed {seed})\n"
+  ],
+  "\nFinished in {x:.1f} min. Errors: {errori}. Check required: {sospetti}": [
+   "\nTerminado em {x:.1f} min. Erros: {errori}. Verificação necessária: {sospetti}"
+  ],
+  "(list in {controllo})": [
+   "(lista em {controllo})"
+  ],
+  "Merges the audio of each text into an mp3": [
+   "Une o áudio de cada texto num mp3"
+  ],
+  "all": [
+   "todos"
+  ],
+  "{lingua}/{name} (missing: {x})": [
+   "{lingua}/{name} (em falta: {x})"
+  ],
+  "[ERROR] {w}: format differs from other files": [
+   "[ERRO] {w}: o formato difere dos outros ficheiros"
+  ],
+  ", speed {velocita}": [
+   ", velocidade {velocita}"
+  ],
+  "{lingua}/{name}  ({wavs} files": [
+   "{lingua}/{name}  ({wavs} ficheiros"
+  ],
+  ", {proprie} with custom speed": [
+   ", {proprie} com velocidade própria"
+  ],
+  "MP3 files created: {fatti}": [
+   "Ficheiros MP3 criados: {fatti}"
+  ],
+  "Skipped because incomplete (run step 2 first):\n": [
+   "Ignorados por estarem incompletos (executa primeiro o passo 2):\n"
+  ],
+  "development": [
+   "desenvolvimento"
+  ],
+  "warm female": [
+   "feminino caloroso"
+  ],
+  "professional female": [
+   "feminino profissional"
+  ],
+  "warm male": [
+   "masculino caloroso"
+  ],
+  "professional male": [
+   "masculino profissional"
+  ],
+  "ENTER confirms · ESC cancels · arrows move · Ctrl+U clears · {text} characters": [
+   "ENTER confirma · ESC cancela · setas movem · Ctrl+U limpa · {text} caracteres"
+  ],
+  "ENTER yes": [
+   "ENTER sim"
+  ],
+  "ESC no": [
+   "ESC não"
+  ],
+  "SPACE checks · all/none · ENTER confirms · ESC cancels": [
+   "SPACE marca · todos/nenhum · ENTER confirma · ESC cancela"
+  ],
+  "Home": [
+   "Início"
+  ],
+  "Data": [
+   "Dados"
+  ],
+  "No items chosen: press SPACE on a file or folder.": [
+   "Nenhum item escolhido: prime SPACE num ficheiro ou pasta."
+  ],
+  "Path not found: {p}": [
+   "Caminho não encontrado: {p}"
+  ],
+  "PATH": [
+   "CAMINHO"
+  ],
+  "Type or paste the path to a folder or file.": [
+   "Escreve ou cola o caminho para uma pasta ou ficheiro."
+  ],
+  "CHOOSE FILES TO IMPORT": [
+   "ESCOLHER FICHEIROS A IMPORTAR"
+  ],
+  "USE SELECTION ({scelti})": [
+   "USAR SELECÇÃO ({scelti})"
+  ],
+  "✎ type a path…": [
+   "✎ escreve um caminho…"
+  ],
+  ".. (parent folder)": [
+   ".. (pasta superior)"
+  ],
+  "({altri} other files of unsupported format hidden)": [
+   "({altri} outros ficheiros de formato não suportado ocultos)"
+  ],
+  "and {x} more": [
+   "e mais {x}"
+  ],
+  "Chosen: {x}": [
+   "Escolhido: {x}"
+  ],
+  "none": [
+   "nenhum"
+  ],
+  "SPACE chooses (file or entire folder) · ENTER enters · ◀ up · to all files · x clears · 1-9 quick folders · u uses · ESC cancels": [
+   "SPACE escolhe (ficheiro ou pasta inteira) · ENTER entra · ◀ acima · para todos os ficheiros · x limpa · 1-9 pastas rápidas · u usa · ESC cancela"
+  ],
+  "ERROR: {e}": [
+   "ERRO: {e}"
+  ],
+  "completed": [
+   "concluído"
+  ],
+  "finished with errors": [
+   "terminado com erros"
+  ],
+  "stopped": [
+   "parado"
+  ],
+  "DONE": [
+   "CONCLUÍDO"
+  ],
+  "ERRORS": [
+   "ERROS"
+  ],
+  "IN PROGRESS": [
+   "EM CURSO"
+  ],
+  "STOPPED": [
+   "PARADO"
+  ],
+  "estimated time remaining: {rimasto}": [
+   "tempo estimado restante: {rimasto}"
+  ],
+  "Wait for the current task to finish: the GPU is busy.": [
+   "Aguarda que a tarefa atual termine: a GPU está ocupada."
+  ],
+  "VoiceStudio Python not found: {VS_PY}": [
+   "Python do VoiceStudio não encontrado: {VS_PY}"
+  ],
+  "VoiceDesign model ready (loaded in {x} s).": [
+   "Modelo VoiceDesign pronto (carregado em {x} s)."
+  ],
+  "VoiceDesign failed to start: {x}": [
+   "O VoiceDesign não conseguiu iniciar: {x}"
+  ],
+  "VoiceDesign process closed": [
+   "Processo VoiceDesign fechado"
+  ],
+  "generate ({pending} queued)": [
+   "gerar ({pending} em fila)"
+  ],
+  "loading…": [
+   "a carregar…"
+  ],
+  "off": [
+   "desligado"
+  ],
+  "ready": [
+   "pronto"
+  ],
+  "main": [
+   "principal"
+  ],
+  "CREATE VOICE": [
+   "CRIAR VOZ"
+  ],
+  "A voice is created from a text DESCRIPTION (age, timbre, tone, emotion, rhythm), written in English. The VoiceDesign model reads the TEST SENTENCE with that voice: each proposal is a short audio clip. Listen to them (SPACE), change the description or sentence and regenerate: the model stays loaded, so each proposal arrives in a few seconds and automatically appears in the list.\n\nWhen you like a proposal, ENTER makes it the voice SAMPLE for that language. The sample is the mold: VoiceStudio (Qwen3-TTS Base) copies the timbre, rhythm, and emotion from it for all the sentences in the audio guide. This is why the tone is decided here, just once.\n\nTips: for the sample, use the \"standard sample text\" (about 15 s, with a question and exclamation); the FIXED seed is used to compare two descriptions while keeping everything else the same; high VARIABILITY makes the reading more lively but less predictable. Each language has its own sample: generate the other languages with the same description too.": [
+   "Uma voz é criada a partir de uma DESCRIÇÃO em texto (idade, timbre, tom, emoção, ritmo), escrita em inglês. O modelo VoiceDesign lê a FRASE DE TESTE com essa voz: cada proposta é um pequeno clipe de áudio. Ouve-os (SPACE), muda a descrição ou frase e regenera: o modelo permanece carregado, pelo que cada proposta chega em poucos segundos e aparece automaticamente na lista.\n\nQuando gostares de uma proposta, ENTER torna-a na AMOSTRA de voz para esse idioma. A amostra é o molde: o VoiceStudio (Qwen3-TTS Base) copia o timbre, o ritmo e a emoção dela para todas as frases do audioguia. É por isso que o tom é decidido aqui, apenas uma vez.\n\nDicas: para a amostra, usa o \"texto de amostra standard\" (cerca de 15 s, com uma pergunta e exclamação); o seed FIXO é usado para comparar duas descrições mantendo tudo o resto igual; uma alta VARIABILIDADE torna a leitura mais viva mas menos previsível. Cada idioma tem a sua amostra: gera também os outros idiomas com a mesma descrição."
+  ],
+  "Write a voice description first.": [
+   "Escreve primeiro uma descrição da voz."
+  ],
+  "{quante} proposals queued for «{voce}». They will appear in the list as soon as they are ready.": [
+   "{quante} propostas em fila para «{voce}». Vão aparecer na lista assim que estiverem prontas."
+  ],
+  "(long: for a sample, 10-20 s is better)": [
+   "(longo: para uma amostra, 10-20 s é melhor)"
+  ],
+  "Ready: {voce} · {lingua} #{n} · {x} s · SPACE to listen{avviso}": [
+   "Pronta: {voce} · {lingua} #{n} · {x} s · SPACE para ouvir{avviso}"
+  ],
+  "{lingua} proposal #{n} failed: {x}": [
+   "Proposta {lingua} #{n} falhou: {x}"
+  ],
+  "{lingua} sample for «{voce}»: proposal #{n}. The voice can now be used in TEST.": [
+   "Amostra {lingua} para «{voce}»: proposta #{n}. A voz pode agora ser usada em TEST."
+  ],
+  "This proposal has no creation data (made by crea_voce.py).": [
+   "Esta proposta não tem dados de criação (feita por crea_voce.py)."
+  ],
+  "Description, sentence, seed, and variability copied to the module: edit and regenerate.": [
+   "Descrição, frase, seed e variabilidade copiados para o módulo: edita e regenera."
+  ],
+  "Proposal #{n} deleted.": [
+   "Proposta #{n} apagada."
+  ],
+  "DELETE?": [
+   "APAGAR?"
+  ],
+  "Delete the {lingua} proposal #{n} of «{voce}»?": [
+   "Apagar a proposta {lingua} #{n} de «{voce}»?"
+  ],
+  "New voice «{nome}»: write the description and generate proposals.": [
+   "Nova voz «{nome}»: escreve a descrição e gera propostas."
+  ],
+  "NEW VOICE": [
+   "NOVA VOZ"
+  ],
+  "Voice name (lowercase letters, numbers, _), e.g. guida_calda_2. The current description remains in the module.": [
+   "Nome da voz (letras minúsculas, números, _), ex. guida_calda_2. A descrição atual permanece no módulo."
+  ],
+  "Description «{preset}» loaded into the module.": [
+   "Descrição «{preset}» carregada para o módulo."
+  ],
+  "Default models cannot be deleted.": [
+   "Os modelos predefinidos não podem ser apagados."
+  ],
+  "Delete the description model «{preset}»?": [
+   "Apagar o modelo de descrição «{preset}»?"
+  ],
+  "Description model «{nome}» saved.": [
+   "Modelo de descrição «{nome}» guardado."
+  ],
+  "SAVE DESCRIPTION MODEL": [
+   "GUARDAR MODELO DE DESCRIÇÃO"
+  ],
+  "Model name, e.g. «warm guide with astonishment».": [
+   "Nome do modelo, ex. «guia caloroso com espanto»."
+  ],
+  "VOICE DESCRIPTION (in English)": [
+   "DESCRIÇÃO DA VOZ (em inglês)"
+  ],
+  "Age, gender, timbre (deep, bright, husky…), emotion (warm, smiling, enthusiastic, calm…), style (museum guide, documentary narrator…), pace (relaxed, measured…). The language is added automatically.": [
+   "Idade, género, timbre (deep, bright, husky…), emoção (warm, smiling, enthusiastic, calm…), estilo (museum guide, documentary narrator…), ritmo (relaxed, measured…). O idioma é adicionado automaticamente."
+  ],
+  "audio guide sentence (random)": [
+   "frase do audioguia (aleatória)"
+  ],
+  "standard sample text": [
+   "texto de amostra standard"
+  ],
+  "custom sentence": [
+   "frase personalizada"
+  ],
+  "TEST SENTENCE · {lingua}": [
+   "FRASE DE TESTE · {lingua}"
+  ],
+  "Write the sentences to be read, in the chosen language. For a sample to use in the audio guide: 10-20 seconds, with a question and an exclamation.": [
+   "Escreve as frases a ler, no idioma escolhido. Para uma amostra a usar no audioguia: 10-20 segundos, com uma pergunta e uma exclamação."
+  ],
+  "An integer: with the same seed, description, and sentence, the proposal will be identical.": [
+   "Um número inteiro: com o mesmo seed, descrição e frase, a proposta será idêntica."
+  ],
+  "SEED": [
+   "SEED"
+  ],
+  "VOICE": [
+   "VOZ"
+  ],
+  "Voice name": [
+   "Nome da voz"
+  ],
+  "◀▶ choose an existing voice · ENTER create a new voice": [
+   "◀▶ escolher uma voz existente · ENTER criar uma nova voz"
+  ],
+  "Language": [
+   "Idioma"
+  ],
+  "◀▶ change language: proposals and test sentence follow the language": [
+   "◀▶ alterar idioma: as propostas e a frase de teste seguem o idioma"
+  ],
+  "CREATION INSTRUCTIONS": [
+   "INSTRUÇÕES DE CRIAÇÃO"
+  ],
+  "Description model": [
+   "Modelo de descrição"
+  ],
+  "delete": [
+   "eliminar"
+  ],
+  "◀▶ browse models · ENTER load into description · Del delete a custom model": [
+   "◀▶ explorar modelos · ENTER carregar na descrição · Del eliminar um modelo personalizado"
+  ],
+  "Model preview:": [
+   "Pré-visualização do modelo:"
+  ],
+  "Description": [
+   "Descrição"
+  ],
+  "ENTER edits the description": [
+   "ENTER edita a descrição"
+  ],
+  "Current description:": [
+   "Descrição atual:"
+  ],
+  "Save this description as a model…": [
+   "Guardar esta descrição como modelo…"
+  ],
+  "ENTER: the current description becomes a reusable model": [
+   "ENTER: a descrição atual torna-se um modelo reutilizável"
+  ],
+  "TEST SENTENCE": [
+   "FRASE DE TESTE"
+  ],
+  "Text": [
+   "Texto"
+  ],
+  "other sentence": [
+   "outra frase"
+  ],
+  "◀▶ standard / from audio guide / custom · ENTER write custom · n random sentence": [
+   "◀▶ padrão / da áudio-guia / personalizado · ENTER escrever personalizado · n frase aleatória"
+  ],
+  "Sentence that will be read ({lingua}):": [
+   "Frase que será lida ({lingua}):"
+  ],
+  "GENERATION": [
+   "GERAÇÃO"
+  ],
+  "Proposals at a time": [
+   "Propostas de cada vez"
+  ],
+  "◀▶ 1 to 8": [
+   "◀▶ 1 a 8"
+  ],
+  "Seed": [
+   "Seed"
+  ],
+  "fixed": [
+   "fixo"
+  ],
+  "random": [
+   "aleatório"
+  ],
+  "◀▶ random / fixed · ENTER write number (proposals use seed, seed+1…)": [
+   "◀▶ aleatório / fixo · ENTER escrever número (as propostas utilizam seed, seed+1…)"
+  ],
+  "Variability": [
+   "Variabilidade"
+  ],
+  "◀▶ 0.30-1.50 · higher = more dynamic and unpredictable reading (default 0.90)": [
+   "◀▶ 0.30-1.50 · mais alto = leitura mais dinâmica e imprevisível (predefinição 0.90)"
+  ],
+  "▶ GENERATE {n} PROPOSALS · {upper}": [
+   "▶ GERAR {n} PROPOSTAS · {upper}"
+  ],
+  "ENTER starts: the proposals appear below as soon as they are ready": [
+   "ENTER inicia: as propostas aparecem abaixo assim que estiverem prontas"
+  ],
+  "▶ GENERATE {n} PROPOSALS IN ALL LANGUAGES": [
+   "▶ GERAR {n} PROPOSTAS EM TODOS OS IDIOMAS"
+  ],
+  "ENTER: same description, sample text for each language (or your sentence, if written for that language)": [
+   "ENTER: mesma descrição, texto de amostra para cada idioma (ou a tua frase, se escrita para esse idioma)"
+  ],
+  "VoiceDesign model": [
+   "Modelo VoiceDesign"
+  ],
+  "ENTER": [
+   "ENTER"
+  ],
+  "download the model and free the GPU": [
+   "descarregar o modelo e libertar a GPU"
+  ],
+  "load the model now (about 20 s)": [
+   "carregar o modelo agora (cerca de 20 s)"
+  ],
+  "PROPOSALS · {voce} · {lingua}": [
+   "PROPOSTAS · {voce} · {lingua}"
+  ],
+  "no proposals: choose the description and press GENERATE": [
+   "sem propostas: escolhe a descrição e prime GERAR"
+  ],
+  "generating…": [
+   "a gerar…"
+  ],
+  "failed": [
+   "falhou"
+  ],
+  "SAMPLE": [
+   "AMOSTRA"
+  ],
+  "♪ listening": [
+   "♪ a ouvir"
+  ],
+  "long": [
+   "longa"
+  ],
+  "copy to form": [
+   "copiar para o formulário"
+  ],
+  "SPACE listen · ENTER becomes sample · c copy to form · Del delete": [
+   "SPACE ouvir · ENTER torna-se a amostra · c copiar para o formulário · Del eliminar"
+  ],
+  "   created {when}": [
+   "   criado {when}"
+  ],
+  "Description:": [
+   "Descrição:"
+  ],
+  "seed {x} · variability {x2}": [
+   "seed {x} · variabilidade {x2}"
+  ],
+  "Read text:": [
+   "Texto lido:"
+  ],
+  "HOW IT WORKS": [
+   "COMO FUNCIONA"
+  ],
+  "VOICES": [
+   "VOZES"
+  ],
+  "Saved voices are ready models for the audio guide: a folder in voci/ with a sample for each language. ENTER makes a voice active (used by TEST and PRODUCTION).\n\nk = TEST WITH VOICESTUDIO: makes the real audio guide engine (Qwen3-TTS Base) read the test sentence, cloning the sample. This is the sound the audio guide will have: compare it with the sample. Requires VoiceStudio open (if closed, the script suggests launching it).": [
+   "As vozes guardadas são modelos prontos para a áudio-guia: uma pasta em voci/ com uma amostra para cada idioma. ENTER torna uma voz ativa (utilizada por TEST e PRODUCTION).\n\nk = TESTAR COM O VOICESTUDIO: faz com que o motor real da áudio-guia (Qwen3-TTS Base) leia a frase de teste, clonando a amostra. Este é o som que a áudio-guia terá: compara-o com a amostra. Requer o VoiceStudio aberto (se estiver fechado, o script sugere o seu lançamento)."
+  ],
+  "ready: {name} ({audio:.1f} s, {cps:.1f} char/s)": [
+   "pronta: {name} ({audio:.1f} s, {cps:.1f} car/s)"
+  ],
+  "Test ready: «└ VoiceStudio test #{n}» under the voice · SPACE to listen to it": [
+   "Teste pronto: «└ Teste VoiceStudio #{n}» sob a voz · SPACE para o ouvir"
+  ],
+  "VoiceStudio test · {nome} · {lingua}": [
+   "Teste VoiceStudio · {nome} · {lingua}"
+  ],
+  "Sentence that VoiceStudio will read with the chosen voice (k key on the voice).": [
+   "Frase que o VoiceStudio lerá com a voz escolhida (tecla k na voz)."
+  ],
+  "◀▶ change language": [
+   "◀▶ alterar idioma"
+  ],
+  "Test sentence": [
+   "Frase de teste"
+  ],
+  "ENTER edits the sentence read by the VoiceStudio test": [
+   "ENTER edita a frase lida pelo teste do VoiceStudio"
+  ],
+  "Test sentence:": [
+   "Frase de teste:"
+  ],
+  "SAVED VOICES  ·  ENTER activate · SPACE sample · k VoiceStudio test": [
+   "VOZES GUARDADAS  ·  ENTER ativar · SPACE amostra · k teste VoiceStudio"
+  ],
+  "ACTIVE": [
+   "ATIVA"
+  ],
+  "This voice does not have a sample in this language: create it in CREATE VOICE.": [
+   "Esta voz não tem uma amostra neste idioma: cria-a em CRIAR VOZ."
+  ],
+  "test VoiceStudio": [
+   "testar VoiceStudio"
+  ],
+  "open in CREATE VOICE": [
+   "abrir em CRIAR VOZ"
+  ],
+  "rename": [
+   "mudar o nome"
+  ],
+  "duplicate": [
+   "duplicar"
+  ],
+  "ENTER play · SPACE sample · k test VoiceStudio · e open in CREATE VOICE · r rename · u duplicate · Del delete": [
+   "ENTER reproduzir · SPACE amostra · k testar VoiceStudio · e abrir em CRIAR VOZ · r mudar o nome · u duplicar · Del eliminar"
+  ],
+  "└ test VoiceStudio #{n}": [
+   "└ teste VoiceStudio #{n}"
+  ],
+  "SPACE listen · Del delete": [
+   "SPACE ouvir · Del eliminar"
+  ],
+  "Samples:": [
+   "Amostras:"
+  ],
+  "missing": [
+   "em falta"
+  ],
+  "The «original» voice cannot be renamed.": [
+   "A voz «original» não pode ter o nome alterado."
+  ],
+  "Invalid or already used name.": [
+   "Nome inválido ou já em utilização."
+  ],
+  "«{nome}» is now named «{nuovo}».": [
+   "«{nome}» chama-se agora «{nuovo}»."
+  ],
+  "RENAME VOICE": [
+   "MUDAR NOME DA VOZ"
+  ],
+  "Copy created: «{nuovo}».": [
+   "Cópia criada: «{nuovo}»."
+  ],
+  "DUPLICATE VOICE": [
+   "DUPLICAR VOZ"
+  ],
+  "Name of the copy (proposals included).": [
+   "Nome da cópia (propostas incluídas)."
+  ],
+  "The «original» voice cannot be deleted from here.": [
+   "A voz «original» não pode ser eliminada a partir daqui."
+  ],
+  "«{nome}» moved to voci/_cestino/. Activate another voice.": [
+   "«{nome}» movida para voci/_cestino/. Ativa outra voz."
+  ],
+  "«{nome}» moved to voci/_cestino/ (recoverable).": [
+   "«{nome}» movida para voci/_cestino/ (recuperável)."
+  ],
+  "Move the voice «{nome}» to the trash (voci/_cestino/)? Proposals and samples remain recoverable from there.": [
+   "Mover a voz «{nome}» para o lixo (voci/_cestino/)? As propostas e amostras continuam a poder ser recuperadas a partir daí."
+  ],
+  "SAVED VOICES": [
+   "VOZES GUARDADAS"
+  ],
+  "ON EACH SENTENCE (same in TEST, PRODUCTION and SENTENCES)\nSPACE listen at chosen speed · ◀▶ speed of the sentence only (mp3 updates automatically) · g regenerate with a NEW seed · s regenerate with the SAME seed · e edit text.\nThe previous audio is not lost: it appears below as «version»; SPACE listens to it, ENTER restores it, Del deletes it.\n\nAPPROVED SENTENCES (TEST and PRODUCTION): v checks or unchecks [✓] on an already generated sentence; v on a stop's row checks or unchecks all its sentences together. The mark only applies to the folder where you put it (copying with p from TEST does not pass it to PRODUCTION). A approved sentence does not regenerate, does not change speed or version, is not replaced by «Complete», by p in TEST or by a new start on the same folder, and its text does not change. To change it, remove the checkmark first. The LANGUAGE speed and pauses still affect the final mp3.\n\nGPU MEMORY: f clears VRAM when no job is running. When regenerating with g or s, memory is cleared automatically if it is almost full or if a generation fails (then retries).": [
+   "EM CADA FRASE (igual em TEST, PRODUCTION e SENTENCES)\nSPACE ouvir à velocidade escolhida · ◀▶ velocidade apenas da frase (o mp3 atualiza-se automaticamente) · g regenerar com uma SEED nova · s regenerar com a MESMA seed · e editar texto.\nO áudio anterior não se perde: aparece abaixo como «versão»; SPACE ouve-o, ENTER restaura-o, Del elimina-o.\n\nFRASES APROVADAS (TEST e PRODUCTION): v assinala ou desassinala [✓] numa frase já gerada; v na linha de uma paragem assinala ou desassinala todas as suas frases em conjunto. A marca aplica-se apenas à pasta onde a colocas (copiar com p de TEST não a passa para PRODUCTION). Uma frase aprovada não se regenera, não altera a velocidade nem a versão, não é substituída por «Complete», por p em TEST ou por um novo início na mesma pasta, e o seu texto não se altera. Para a alterar, remove primeiro a marca de verificação. A velocidade do IDIOMA e as pausas continuam a afetar o mp3 final.\n\nMEMÓRIA DA GPU: f liberta a VRAM quando nenhum trabalho está em execução. Ao regenerar com g ou s, a memória é libertada automaticamente se estiver quase cheia ou se a geração falhar (tentando de novo em seguida)."
+  ],
+  "seed {seed}?": [
+   "seed {seed}?"
+  ],
+  "a PRODUCTION": [
+   "uma PRODUCTION"
+  ],
+  "a TEST": [
+   "um TEST"
+  ],
+  "There is no {cosa} yet for this voice: press START first.": [
+   "Ainda não existe {cosa} para esta voz: prime primeiro START."
+  ],
+  "GPU memory almost full: clearing before generating…": [
+   "Memória da GPU quase cheia: a limpar antes de gerar…"
+  ],
+  "Generation failed ({e}): clearing GPU memory and retrying…": [
+   "A geração falhou ({e}): a limpar a memória da GPU e a tentar de novo…"
+  ],
+  "SPACE on the sentence to listen to it": [
+   "SPACE na frase para a ouvir"
+  ],
+  "audio identical to before: does not change with the same seed": [
+   "áudio idêntico ao anterior: não muda com a mesma seed"
+  ],
+  "{lingua}/{testo}/{stem}: {audio:.1f} s, {cps:.1f} char/s (seed {seed})": [
+   "{lingua}/{testo}/{stem}: {audio:.1f} s, {cps:.1f} car/s (seed {seed})"
+  ],
+  "regenerate": [
+   "regenerar"
+  ],
+  "merge": [
+   "unir"
+  ],
+  "Regenerating {lingua}/{testo}/{stem} ({x})": [
+   "A regenerar {lingua}/{testo}/{stem} ({x})"
+  ],
+  "new seed": [
+   "seed nova"
+  ],
+  "same seed": [
+   "mesma seed"
+  ],
+  "Audio not generated yet.": [
+   "Áudio ainda não gerado."
+  ],
+  "here": [
+   "aqui"
+  ],
+  "in the displayed PRODUCTION": [
+   "na PRODUCTION apresentada"
+  ],
+  "Sentence {stem} marked as approved {dove}: remove the checkmark (v) to change it.": [
+   "Frase {stem} marcada como aprovada {dove}: remove a marca de verificação (v) para a alterar."
+  ],
+  "APPROVED, will no longer be touched.": [
+   "APROVADA, não voltará a ser tocada."
+  ],
+  "Sentence {stem}:": [
+   "Frase {stem}:"
+  ],
+  "no longer approved, can be changed again.": [
+   "já não está aprovada, pode ser alterada novamente."
+  ],
+  "Sentence {stem}: speed {nuova:.2f}. SPACE to listen; mp3 updates automatically.": [
+   "Frase {stem}: velocidade {nuova:.2f}. SPACE para ouvir; o mp3 atualiza-se automaticamente."
+  ],
+  "There is no PRODUCTION yet: start it with «Use sentences from a TEST» checked.": [
+   "Ainda não existe nenhuma PRODUCTION: inicia-a com «Usar as frases de um TEST» selecionado."
+  ],
+  "Sentence {stem} copied to the displayed PRODUCTION.": [
+   "Frase {stem} copiada para a PRODUCTION apresentada."
+  ],
+  "In the displayed PRODUCTION this sentence is marked as approved: not replacing it.": [
+   "Na PRODUCTION apresentada esta frase está marcada como aprovada: não vai ser substituída."
+  ],
+  "This exact audio is already present in the displayed PRODUCTION.": [
+   "Este exato áudio já está presente na PRODUCTION apresentada."
+  ],
+  "The text has changed since this audio: regenerate it first (g or s).": [
+   "O texto foi alterado desde este áudio: regenera-o primeiro (g ou s)."
+  ],
+  "SPACE listen · ◀▶ speed · g new seed · s same seed": [
+   "SPACE ouvir · ◀▶ velocidade · g seed nova · s mesma seed"
+  ],
+  "edit": [
+   "editar"
+  ],
+  "ENTER text": [
+   "ENTER texto"
+  ],
+  "and text": [
+   "e texto"
+  ],
+  "in PRODUCTION": [
+   "em PRODUCTION"
+  ],
+  "p switch to PRODUCTION": [
+   "p mudar para PRODUCTION"
+  ],
+  "approve": [
+   "aprovar"
+  ],
+  "v approve": [
+   "v aprovar"
+  ],
+  "SPACE listen · v uncheck «approved» (now the sentence is locked)": [
+   "SPACE ouvir · v remover a marcação «aprovada» (agora a frase está bloqueada)"
+  ],
+  "changed": [
+   "alterada"
+  ],
+  "Sentence {stem} marked as approved: uncheck (v) before changing version.": [
+   "Frase {stem} marcada como aprovada: retira a marca (v) antes de mudar de versão."
+  ],
+  "Sentence {stem}: now using version {v}. The previous one is among the versions.": [
+   "Frase {stem}: a usar agora a versão {v}. A anterior está entre as versões."
+  ],
+  "Delete version {v} of sentence {stem}? This cannot be undone.": [
+   "Eliminar a versão {v} da frase {stem}? Esta ação não pode ser revertida."
+  ],
+  "different text": [
+   "texto diferente"
+  ],
+  "└ version {v}": [
+   "└ versão {v}"
+  ],
+  "unsaved seed": [
+   "seed não guardado"
+  ],
+  "SPACE listen · ENTER use this version · Del delete": [
+   "SPACE ouvir · ENTER usar esta versão · Del eliminar"
+  ],
+  "Previous version. Read text:": [
+   "Versão anterior. Texto lido:"
+  ],
+  "unsaved": [
+   "não guardado"
+  ],
+  "PRODUCTION": [
+   "PRODUCTION"
+  ],
+  "TEST generates only the texts listed in testi_TEST/ (change them in «Test texts»): useful for testing voice, speed, and pauses in a few minutes. Each START TEST creates a new folder in TEST/audio/ (voice, date, and time): previous TESTs remain.": [
+   "TEST gera apenas os textos listados em testi_TEST/ (altera-os em «Test texts»): útil para testar a voz, a velocidade e as pausas em poucos minutos. Cada START TEST cria uma nova pasta em TEST/audio/ (voz, data e hora): os TESTs anteriores permanecem."
+  ],
+  "PRODUCTION generates all texts. Each START PRODUCTION creates a new folder in audio_out/ (voice, date, and time): previous productions remain.\n\nIf sentences turned out well in a TEST, check «Use sentences from a TEST»: they are copied instead of being generated. You can choose the TEST and texts.\n\nIf you interrupt, or add a language, «Complete» only does what is missing in the shown PRODUCTION.\n\nAt the top: duration of each language and total of the shown PRODUCTION. In the results, each language is a group (ENTER opens/closes) with its duration and how many sentences are valid.": [
+   "PRODUCTION gera todos os textos. Cada START PRODUCTION cria uma nova pasta em audio_out/ (voz, data e hora): as produções anteriores permanecem.\n\nSe as frases correram bem num TEST, seleciona «Use sentences from a TEST»: são copiadas em vez de serem geradas. Podes escolher o TEST e os textos.\n\nSe interromperes ou adicionares um idioma, «Complete» faz apenas o que falta na PRODUCTION mostrada.\n\nNo topo: duração de cada idioma e total da PRODUCTION mostrada. Nos resultados, cada idioma é um grupo (ENTER abre/fecha) com a sua duração e quantas frases são válidas."
+  ],
+  "«Shown {x}» chooses which one to listen to and work on. SPACE on an mp3 plays it, ENTER opens its sentences. On a language ◀▶ changes the speed for the whole language. ⚠ = suspicious audio (possibly skipped words or noises).\n\n": [
+   "«Shown {x}» escolhe qual ouvir e em qual trabalhar. SPACE num mp3 reproduz-lo, ENTER abre as respetivas frases. Num idioma ◀▶ altera a velocidade para todo o idioma. ⚠ = áudio suspeito (possivelmente palavras omitidas ou ruídos).\n\n"
+  ],
+  "TEST": [
+   "TEST"
+  ],
+  "Choose at least one language.": [
+   "Escolhe pelo menos um idioma."
+  ],
+  "The voice «{voce}» does not have a sample for: {mancanti}. Create it in CREATE VOICE or remove those languages.": [
+   "A voz «{voce}» não tem um sample para: {mancanti}. Cria-o em CREATE VOICE ou remove esses idiomas."
+  ],
+  "There is nothing for this voice yet: press START first.": [
+   "Ainda não há nada para esta voz:prime primeiro START."
+  ],
+  "{name}: merging mp3s": [
+   "{name}: a juntar mp3s"
+  ],
+  "{name} · voice {voce}": [
+   "{name} · voz {voce}"
+  ],
+  "generate": [
+   "gerar"
+  ],
+  "VOICESTUDIO HISTORY": [
+   "HISTÓRICO DO VOICESTUDIO"
+  ],
+  "This run creates {fare} generations; VoiceStudio keeps {cap} and deletes the oldest ones without a star (including audios, even your tests made in the app).": [
+   "Esta execução cria {fare} gerações; o VoiceStudio guarda {cap} e elimina as mais antigas sem estrela (incluindo áudios, mesmo os teus testes feitos na aplicação)."
+  ],
+  "remove the limit and start": [
+   "remover o limite e iniciar"
+  ],
+  "ENTER start anyway": [
+   "ENTER iniciar na mesma"
+  ],
+  "There is no PRODUCTION to verify yet.": [
+   "Ainda não existe nenhuma PRODUCTION para verificar."
+  ],
+  "Verify with transcription": [
+   "Verificar com transcrição"
+  ],
+  "check": [
+   "verificar"
+  ],
+  "At least one text is needed.": [
+   "É necessário pelo menos um texto."
+  ],
+  "Test texts: {x}": [
+   "Textos de teste: {x}"
+  ],
+  "TEST TEXTS": [
+   "TEST TEXTS"
+  ],
+  "Choose the texts to use in the TEST (apply to all languages).": [
+   "Escolhe os textos a usar no TEST (aplica-se a todos os idiomas)."
+  ],
+  "{x} {t}  ({buone}/{frasi} sentences)": [
+   "{x} {t}  ({buone}/{frasi} frases)"
+  ],
+  "In this TEST there are no usable sentences for the chosen languages.": [
+   "Neste TEST não existem frases utilizáveis para os idiomas escolhidos."
+  ],
+  "{presi} texts out of {trovati} will be taken from the TEST. Copying happens with START PRODUCTION.": [
+   "{presi} textos em {trovati} serão obtidos do TEST. A cópia ocorre com START PRODUCTION."
+  ],
+  "TEXTS TO TAKE FROM THE TEST": [
+   "TEXTOS A RETIRAR DO TEST"
+  ],
+  "Uncheck the texts you are not convinced by: those will be generated again. Copying happens with START PRODUCTION.": [
+   "Retira a marca dos textos de que não estás convicto: esses serão gerados novamente. A cópia ocorre com START PRODUCTION."
+  ],
+  "No saved voice: create one in 1 CREATE VOICE.": [
+   "Nenhuma voz guardada: cria uma em 1 CREATE VOICE."
+  ],
+  "Speed {l}: {nuova:.2f} (applies to TEST and PRODUCTION).": [
+   "Velocidade {l}: {nuova:.2f} (aplica-se a TEST e PRODUCTION)."
+  ],
+  "WHAT TO GENERATE": [
+   "O QUE GERAR"
+  ],
+  "Voice": [
+   "Voz"
+  ],
+  "◀▶ changes the active voice (applies to TEST and PRODUCTION)": [
+   "◀▶ altera a voz ativa (aplica-se a TEST e PRODUCTION)"
+  ],
+  "Engine": [
+   "Motor"
+  ],
+  "◀▶ qwen3-tts (new) / omnivoice (previous one)": [
+   "◀▶ qwen3-tts (novo) / omnivoice (o anterior)"
+  ],
+  "sample missing": [
+   "falta o sample"
+  ],
+  "speed": [
+   "velocidade"
+  ],
+  "SPACE to include/exclude · ◀▶ language speed (mp3s update automatically)": [
+   "SPACE para incluir/excluir · ◀▶ velocidade do idioma (os mp3 atualizam-se automaticamente)"
+  ],
+  "Test texts": [
+   "Textos de teste"
+  ],
+  "ENTER to choose which texts to use in the TEST": [
+   "ENTER para escolher quais os textos a usar no TEST"
+  ],
+  "(VoiceStudio is closed)": [
+   "(O VoiceStudio está fechado)"
+  ],
+  "There is no TEST yet for this voice to take sentences from.": [
+   "Ainda não existe nenhum TEST para esta voz de onde retirar frases."
+  ],
+  "READY SENTENCES": [
+   "FRASES PRONTAS"
+  ],
+  "{x} Use sentences from a TEST": [
+   "{x} Usar frases de um TEST"
+  ],
+  "SPACE: on = ready sentences in the TEST are copied instead of generated": [
+   "SPACE: ligado = as frases prontas no TEST são copiadas em vez de geradas"
+  ],
+  "Which TEST": [
+   "Qual TEST"
+  ],
+  "◀ older TEST · ▶ newer": [
+   "◀ TEST mais antigo · ▶ mais recente"
+  ],
+  "Which texts": [
+   "Quais os textos"
+  ],
+  "all ready ones": [
+   "todos os prontos"
+  ],
+  "{n_esclusi} left out": [
+   "{n_esclusi} excluídos"
+  ],
+  "ENTER to choose which texts to take sentences from": [
+   "ENTER para escolher de quais textos retirar as frases"
+  ],
+  "START": [
+   "START"
+  ],
+  "{dal_test} sentences from TEST ·": [
+   "{dal_test} frases do TEST ·"
+  ],
+  "{genera} to generate": [
+   "{genera} para gerar"
+  ],
+  "New folder: {riepilogo}{chiuso}": [
+   "Nova pasta: {riepilogo}{chiuso}"
+  ],
+  "ENTER to stop immediately": [
+   "ENTER para parar imediatamente"
+  ],
+  "■ STOP JOB": [
+   "■ PARAR TAREFA"
+  ],
+  "▶ START {nome_sez}": [
+   "▶ START {nome_sez}"
+  ],
+  "ENTER to create a new folder (previous ones remain) and merge the mp3s": [
+   "ENTER para criar uma nova pasta (as anteriores permanecem) e juntar os mp3s"
+  ],
+  "the displayed PRODUCTION": [
+   "a PRODUCTION mostrada"
+  ],
+  "the displayed TEST": [
+   "o TEST mostrado"
+  ],
+  "↳ Complete {quale} ({manca} missing or modified sentences)": [
+   "↳ Completa {quale} ({manca} frases em falta ou modificadas)"
+  ],
+  "ENTER to do only what is missing, inside {quale}": [
+   "ENTER para fazer apenas o que falta, dentro de {quale}"
+  ],
+  "Only merge mp3s (after changing speed or pauses)": [
+   "Apenas juntar mp3s (após alterar a velocidade ou as pausas)"
+  ],
+  "ENTER: remake mp3s of {x}, without VoiceStudio": [
+   "ENTER: refazer mp3s de {x}, sem o VoiceStudio"
+  ],
+  "ENTER: transcribe mp3s of the displayed PRODUCTION and report skipped words": [
+   "ENTER: transcrever mp3s da PRODUCTION mostrada e reportar palavras omitidas"
+  ],
+  "Open results folder": [
+   "Abrir pasta de resultados"
+  ],
+  "ENTER to open {cartella} in the file manager": [
+   "ENTER para abrir {cartella} no gestor de ficheiros"
+  ],
+  "RESULTS": [
+   "RESULTADOS"
+  ],
+  "Displayed PRODUCTION": [
+   "PRODUCTION mostrada"
+  ],
+  "Displayed TEST": [
+   "TEST mostrado"
+  ],
+  "◀ older · ▶ newer": [
+   "◀ mais antigo · ▶ mais recente"
+  ],
+  "Open / close all languages": [
+   "Abrir / fechar todos os idiomas"
+  ],
+  "ENTER to open or close all language groups": [
+   "ENTER para abrir ou fechar todos os grupos de idiomas"
+  ],
+  "DURATION · {quale}: {imp}": [
+   "DURADA · {quale}: {imp}"
+  ],
+  "({n_mp3}/{n_testi} mp3)": [
+   "({n_mp3}/{n_testi} mp3)"
+  ],
+  "TOTAL {tot}  ·  {tot_mp3} mp3 of {tot_testi}  ·  approved sentences {tot_valide}/{tot_frasi}": [
+   "TOTAL {tot}  ·  {tot_mp3} mp3 de {tot_testi}  ·  frases aprovadas {tot_valide}/{tot_frasi}"
+  ],
+  "{fatte}/{totale} sentences": [
+   "{fatte}/{totale} frases"
+  ],
+  "duration {dur} · {n_mp3}/{n_testi} mp3": [
+   "duração {dur} · {n_mp3}/{n_testi} mp3"
+  ],
+  "ENTER to open/close texts for this language": [
+   "ENTER para abrir/fechar os textos para este idioma"
+  ],
+  "approved": [
+   "aprovadas"
+  ],
+  "{n_fatte}/{frasi} sentences": [
+   "{n_fatte}/{frasi} frases"
+  ],
+  "updating mp3…": [
+   "a atualizar mp3…"
+  ],
+  "{x} {t}: no sentences generated yet.": [
+   "{x} {t}: ainda nenhuma frase gerada."
+  ],
+  "{x} {t}: APPROVED ({pronte} locked sentences)": [
+   "{x} {t}: APPROVED ({pronte} frases bloqueadas)"
+  ],
+  "{mancano} sentences not yet generated": [
+   "{mancano} frases ainda não geradas"
+  ],
+  "{x} {t}: unchecked all {pronte} sentences.": [
+   "{x} {t}: retirada a marca a todas as {pronte} frases."
+  ],
+  "approve the stop": [
+   "aprovar a paragem"
+  ],
+  "mp3 not created yet.": [
+   "mp3 ainda não criado."
+  ],
+  "SPACE listen to mp3 · ENTER open/close sentences · v approve entire stop": [
+   "SPACE ouvir mp3 · ENTER abrir/fechar frases · v aprovar paragem inteira"
+  ],
+  "nothing for this voice yet": [
+   "ainda nada para esta voz"
+  ],
+  "no date (old)": [
+   "sem data (antigo)"
+  ],
+  "ERROR": [
+   "ERROR"
+  ],
+  "characters": [
+   "carateres"
+  ],
+  "audio: {d:.1f} s · {x:.1f} char/s": [
+   "áudio: {d:.1f} s · {x:.1f} car/s"
+  ],
+  "(presumed: audio made before saving)": [
+   "(suposto: áudio feito antes de guardar)"
+  ],
+  "sentence speed {propria:.2f} × language {lang:.2f} = {x:.2f}": [
+   "velocidade da frase {propria:.2f} × idioma {lang:.2f} = {x:.2f}"
+  ],
+  "speed out of range: listen to it, it may have skipped words or contain noise": [
+   "velocidade fora dos limites: ouve-a, pode ter omitido palavras ou conter ruído"
+  ],
+  "text modified after audio: regenerate it (g or s)": [
+   "texto modificado após o áudio: regenera-o (g ou s)"
+  ],
+  "audio not generated yet": [
+   "áudio ainda não gerado"
+  ],
+  "TEXTS": [
+   "TEXTOS"
+  ],
+  "A TEXT SERIES is a folder containing full texts (testi/), the same texts divided into short sentences (frasi/), TEST texts, and its TESTS and PRODUCTIONS. TEST, PRODUCTION, and SENTENCES always work on the CURRENT series, also displayed at the top of the bar. «principale» is the starting one (testi/ and frasi/ from the data folder).\n\nIMPORTING NEW TEXTS\n1. «File to import»: ENTER opens the browser. SPACE chooses a file or an entire folder (all its .txt .md .docx .odt .pdf files), even more than one. Each file becomes a text; the order is alphabetical by name, so it is best if they start with a number (01_…, 02_…).\n2. Check the new folder name, file language, and languages to translate into.\n3. «IMPORT»: copies the files to progetti/<name>/originali, divides each text into short sentences (one or two full sentences, as before), then translates sentence by sentence: in each language files 01, 02… correspond. Translation uses the local villa site keys if available (it turns on automatically and turns off when finished), otherwise Gemini with the key entered in 7 SETTINGS. When work is finished, the new series becomes the CURRENT one.\n\nIf a translation fails (quota, network), «Complete missing translations» tries again. To go back to previous texts: «Current series» ◀▶ principale. Nothing is deleted.": [
+   "UMA SÉRIE DE TEXTOS é uma pasta que contém textos completos (testi/), os mesmos textos divididos em frases curtas (frasi/), textos do TEST, bem como os respetivos TESTs e PRODUCTIONS. TEST, PRODUCTION e SENTENCES funcionam sempre na série ATUAL, também mostrada no topo da barra. «principale» é a inicial (testi/ e frasi/ da pasta de dados).\n\nIMPORTAR NOVOS TEXTOS\n1. «File to import»: ENTER abre o explorador. SPACE escolhe um ficheiro ou uma pasta inteira (todos os seus ficheiros .txt .md .docx .odt .pdf), mesmo mais do que um. Cada ficheiro torna-se num texto; a ordenação é alfabética por nome, pelo que é recomendável que comecem por um número (01_…, 02_…).\n2. Verifica o nome da nova pasta, o idioma do ficheiro e os idiomas para os quais traduzir.\n3. «IMPORT»: copia os ficheiros para progetti/<name>/originali, divide cada texto em frases curtas (uma ou duas frases completas, tal como antes), depois traduz frase a frase: em cada idioma os ficheiros 01, 02… correspondem. A tradução utiliza as chaves do site da vila local, se disponíveis (ativa-se automaticamente e desativa-se quando concluído), caso contrário usa o Gemini com a chave introduzida em 7 SETTINGS. Quando o trabalho estiver concluído, a nova série torna-se a ATUAL.\n\nSe uma tradução falhar (quota, rede), «Complete missing translations» tenta novamente. Para voltar aos textos anteriores: «Current series» ◀▶ principale. Nada é eliminado."
+  ],
+  "An operation is in progress: wait for it to finish before changing the text series.": [
+   "Está em curso uma operação: aguarda que termine antes de alterar a série de textos."
+  ],
+  "Current text series: «{nome}». TEST, PRODUCTION, and SENTENCES now work on this.": [
+   "Série de textos atual: «{nome}». TEST, PRODUCTION e SENTENCES funcionam agora com base nisto."
+  ],
+  "Translations of «{nome}»": [
+   "Traduções de «{nome}»"
+  ],
+  "translate": [
+   "traduzir"
+  ],
+  "This series already has all languages.": [
+   "Esta série já tem todos os idiomas."
+  ],
+  "ALSO TRANSLATE INTO": [
+   "TRADUZIR TAMBÉM PARA"
+  ],
+  "Checked languages are translated from the original language of the series.": [
+   "Os idiomas selecionados são traduzidos a partir do idioma original da série."
+  ],
+  "Selected {scelti} items: {n} files to import.": [
+   "Selecionados {scelti} itens: {n} ficheiros a importar."
+  ],
+  "First choose the files to import (step 1).": [
+   "Primeiro escolhe os ficheiros a importar (passo 1)."
+  ],
+  "The progetti/{nome} folder already exists: change the name (step 2).": [
+   "A pasta progetti/{nome} já existe: altera o nome (passo 2)."
+  ],
+  "Series «{nome}» ready and CURRENT.": [
+   "Série «{nome}» pronta e ATUAL."
+  ],
+  "Some translations are missing: «Complete missing translations».": [
+   "Algumas traduções estão em falta: «Completar traduções em falta»."
+  ],
+  "Importing «{nome}»": [
+   "A importar «{nome}»"
+  ],
+  "import": [
+   "importar"
+  ],
+  "IMPORT?": [
+   "IMPORTAR?"
+  ],
+  "{files} files → progetti/{nome}. File language: {lingua}.": [
+   "{files} ficheiros → progetti/{nome}. Idioma do ficheiro: {lingua}."
+  ],
+  "No translation.": [
+   "Sem tradução."
+  ],
+  "Translate into: {nl}.": [
+   "Traduzir para: {nl}."
+  ],
+  "Numbers and dates spelled out even in the original language.": [
+   "Números e datas por extenso mesmo no idioma original."
+  ],
+  "Translating using local site keys: if off, it turns on and then turns off again.": [
+   "A traduzir com chaves do site local: se estiver desativado, ativa-se e depois desativa-se novamente."
+  ],
+  "Translating with Gemini (key from SETTINGS).": [
+   "A traduzir com o Gemini (chave das DEFINIÇÕES)."
+  ],
+  "WARNING: no translator available, enter your Gemini key in 7 SETTINGS.": [
+   "AVISO: nenhum tradutor disponível, introduz a tua chave Gemini em 7 DEFINIÇÕES."
+  ],
+  "ENTER import": [
+   "ENTER importar"
+  ],
+  "When finished, the new series becomes the current one.": [
+   "No fim, a nova série torna-se a atual."
+  ],
+  "CURRENT TEXT SERIES": [
+   "SÉRIE DE TEXTOS ATUAL"
+  ],
+  "Current series": [
+   "Série atual"
+  ],
+  "language": [
+   "idioma"
+  ],
+  "languages": [
+   "idiomas"
+  ],
+  "{attuale}  ({n_testi} texts, {stato} {x})": [
+   "{attuale}  ({n_testi} textos, {stato} {x})"
+  ],
+  "◀▶ change the series used by TEST, PRODUCTION and SENTENCES": [
+   "◀▶ altera a série utilizada por TEST, PRODUCTION e FRASES"
+  ],
+  "(audio guide folder)": [
+   "(pasta do áudio-guia)"
+  ],
+  "folder:": [
+   "pasta:"
+  ],
+  "🔒 protected (open)": [
+   "🔒 protegida (aberta)"
+  ],
+  "{x} {t} texts, {f} sentences": [
+   "{x} {t} textos, {f} frases"
+  ],
+  "no text divided into sentences": [
+   "nenhum texto dividido em frases"
+  ],
+  "Complete missing translations ({manca})": [
+   "Completar traduções em falta ({manca})"
+  ],
+  "ENTER retries failed translations": [
+   "ENTER tenta novamente as traduções falhadas"
+  ],
+  "Translate into other languages too…": [
+   "Traduzir também para outros idiomas…"
+  ],
+  "ENTER chooses languages to add to this series": [
+   "ENTER escolhe os idiomas a adicionar a esta série"
+  ],
+  "Open series folder": [
+   "Abrir pasta da série"
+  ],
+  "ENTER opens folder in file manager": [
+   "ENTER abre a pasta no gestor de ficheiros"
+  ],
+  "IMPORT NEW TEXTS → NEW FOLDER": [
+   "IMPORTAR NOVOS TEXTOS → NOVA PASTA"
+  ],
+  "(from {scelti} choices)": [
+   "(de {scelti} opções)"
+  ],
+  "{n_file} files": [
+   "{n_file} ficheiros"
+  ],
+  "none · ENTER to choose": [
+   "nenhum · ENTER para escolher"
+  ],
+  "Texts that will be created, in this order (name ← file):": [
+   "Textos que serão criados, por esta ordem (nome ← ficheiro):"
+  ],
+  "… and {x} more": [
+   "… e mais {x}"
+  ],
+  "No file chosen.": [
+   "Nenhum ficheiro escolhido."
+  ],
+  "1. Files to import": [
+   "1. Ficheiros a importar"
+  ],
+  "clear": [
+   "limpar"
+  ],
+  "ENTER opens browser · Del clears selection": [
+   "ENTER abre o navegador · Del limpa a seleção"
+  ],
+  "NAME OF THE NEW FOLDER": [
+   "NOME DA NOVA PASTA"
+  ],
+  "Only lowercase letters, numbers and _. Becomes progetti/<name>.": [
+   "Apenas letras minúsculas, números e _. Torna-se progetti/<name>."
+  ],
+  "(already exists!)": [
+   "(já existe!)"
+  ],
+  "2. Name of the new folder": [
+   "2. Nome da nova pasta"
+  ],
+  "ENTER writes the name": [
+   "ENTER escreve o nome"
+  ],
+  "File language": [
+   "Idioma do ficheiro"
+  ],
+  "◀▶ language files are written in": [
+   "◀▶ idioma em que os ficheiros estão escritos"
+  ],
+  "{x} translate into {l}": [
+   "{x} traduzir para {l}"
+  ],
+  "SPACE includes/excludes this language": [
+   "SPACE inclui/exclui este idioma"
+  ],
+  "{x} numbers and dates as words also in {lingua}": [
+   "{x} números e datas por extenso também em {lingua}"
+  ],
+  "SPACE: rewrites the original language too, ready for the voice (1806 → eighteen hundred and six); the original stays in originals/": [
+   "SPACE: reescreve também o idioma original, preparado para a voz (1806 → mil oitocentos e seis); o original fica em originals/"
+  ],
+  "sentences: one or two whole ones, two only if together ≤ {pezzo_max_caratteri} characters (SETTINGS)": [
+   "frases: uma ou duas inteiras, duas apenas se juntas ≤ {pezzo_max_caratteri} carateres (DEFINIÇÕES)"
+  ],
+  "▶ 3. IMPORT: split and translate": [
+   "▶ 3. IMPORTAR: dividir e traduzir"
+  ],
+  "ENTER shows a summary and starts; at the end the new series becomes the one in use": [
+   "ENTER mostra um resumo e inicia; no fim, a nova série torna-se a utilizada"
+  ],
+  "SENTENCES": [
+   "FRASES"
+  ],
+  "Each text is divided into files of one or two sentences (frasi/<language>/<text>/). Correct them here: ENTER edits the text; writing the character | splits the file in two at that point. m merges a file with the next one, Del deletes it. «Audio of» chooses whether to listen to and regenerate PRODUCTION or TEST ones shown in their sections.\n\n": [
+   "Cada texto está dividido em ficheiros de uma ou duas frases (frasi/<language>/<text>/). Corrige-os aqui: ENTER edita o texto; escrever o carater | divide o ficheiro em dois nesse ponto. m une um ficheiro ao seguinte, Del elimina-o. «Áudio de» escolhe se queres ouvir e regenerar os de PRODUCTION ou TEST mostrados nas respetivas secções.\n\n"
+  ],
+  "No text in {lingua} in series «{x}»: ◀▶ for another language, or TEXTS section.": [
+   "Nenhum texto em {lingua} na série «{x}»: ◀▶ para outro idioma, ou secção TEXTOS."
+  ],
+  "{lingua}/{nome} re-divided from original.": [
+   "{lingua}/{nome} redividido a partir do original."
+  ],
+  "RE-DIVIDE?": [
+   "REDIVIDIR?"
+  ],
+  "Re-divide {lingua}/{nome} from original text? Manual corrections made to this text will be lost.": [
+   "Redividir {lingua}/{nome} a partir do texto original? As correções manuais feitas a este texto serão perdidas."
+  ],
+  "◀▶ scrolls through texts": [
+   "◀▶ percorre os textos"
+  ],
+  "Listen to TEST mp3": [
+   "Ouvir mp3 de TEST"
+  ],
+  "Not created yet.": [
+   "Ainda não criado."
+  ],
+  "ENTER/SPACE listens": [
+   "ENTER/SPACE ouve"
+  ],
+  "Listen to PRODUCTION mp3": [
+   "Ouvir mp3 de PRODUCTION"
+  ],
+  "Resplit this text from the original": [
+   "Redividir este texto a partir do original"
+  ],
+  "ENTER: recreate the files for this text (corrections will be lost)": [
+   "ENTER: recria os ficheiros para este texto (as correções serão perdidas)"
+  ],
+  "SENTENCES · voice {voce}": [
+   "FRASES · voz {voce}"
+  ],
+  "Audio of": [
+   "Áudio de"
+  ],
+  "◀▶ PRODUCTION / TEST (the one shown in its section)": [
+   "◀▶ PRODUCTION / TEST (o mostrado na sua secção)"
+  ],
+  "merge with the next": [
+   "unir com o seguinte"
+  ],
+  "m merge · Del delete": [
+   "m unir · Del eliminar"
+  ],
+  "This is the last sentence of the text.": [
+   "Esta é a última frase do texto."
+  ],
+  "{stem} merged with {stem2}: it will be regenerated.": [
+   "{stem} unido com {stem2}: será regenerado."
+  ],
+  "{name} deleted (it will not be in the mp3).": [
+   "{name} eliminado (não estará no mp3)."
+  ],
+  "Delete sentence {stem}: «{x}»?": [
+   "Eliminar frase {stem}: «{x}»?"
+  ],
+  "SETTINGS": [
+   "DEFINIÇÕES"
+  ],
+  "Settings save automatically to impostazioni.json as soon as you change a value.\n\nSpeed and pauses apply only to the final mp3s: after changing them, simply use «Only merge mp3s» in TEST, without regenerating. On the speed rows, SPACE gives an immediate preview on the first test text of that language (in the most recent TEST).": [
+   "As definições são guardadas automaticamente em impostazioni.json assim que alteras um valor.\n\nA velocidade e as pausas aplicam-se apenas aos mp3 finais: após alterá-las, basta usar «Apenas reunir os mp3» em TEST, sem regenerar. Nas linhas de velocidade, SPACE dá uma antecipação imediata no primeiro texto de teste desse idioma (no TEST mais recente)."
+  ],
+  "Preview {lingua} at speed {x:.2f}: {t}": [
+   "Pré-visualizar {lingua} à velocidade {x:.2f}: {t}"
+  ],
+  "No TEST audio for {lingua}: launch the TEST first.": [
+   "Sem áudio de TEST para {lingua}: lança primeiro o TEST."
+  ],
+  "A number is required.": [
+   "É necessário um número."
+  ],
+  "Value between {lo} and {hi}.": [
+   "Valor entre {lo} e {hi}."
+  ],
+  "◀▶ change · ENTER enter the value": [
+   "◀▶ altera · ENTER introduz o valor"
+  ],
+  "ENTER modify": [
+   "ENTER modificar"
+  ],
+  "SPACE toggle": [
+   "SPACE alternar"
+  ],
+  "Done.": [
+   "Concluído."
+  ],
+  "RESPLIT EVERYTHING?": [
+   "REDIVIDIR TUDO?"
+  ],
+  "Redo all sentence files from the original texts? All manual corrections will be lost and the changed sentences will need to be regenerated.": [
+   "Refazer todos os ficheiros de frases a partir dos textos originais? Todas as correções manuais serão perdidas e as frases alteradas terão de ser regeneradas."
+  ],
+  "entered": [
+   "introduzida"
+  ],
+  "not entered": [
+   "não introduzida"
+  ],
+  "Gemini key saved in ~/.config/audio-guida-generate/config.json.": [
+   "Chave Gemini guardada em ~/.config/audio-guida-generate/config.json."
+  ],
+  "Gemini key removed.": [
+   "Chave Gemini removida."
+  ],
+  "GEMINI KEY": [
+   "CHAVE GEMINI"
+  ],
+  "Paste your Google AI Studio key. Leave empty to remove it. It is not saved in the repository.": [
+   "Cola a tua chave do Google AI Studio. Deixa vazio para removê-la. Não é guardada no repositório."
+  ],
+  "Gemini model saved.": [
+   "Modelo Gemini guardado."
+  ],
+  "GEMINI MODEL": [
+   "MODELO GEMINI"
+  ],
+  "Model name, for example gemini-3.5-flash-lite. Leave empty for default.": [
+   "Nome do modelo, por exemplo gemini-3.5-flash-lite. Deixa vazio para o predefinido."
+  ],
+  "That path is a file, not a folder.": [
+   "Esse caminho é um ficheiro, não uma pasta."
+  ],
+  "Data folder saved: close (q) and reopen the program to use it.": [
+   "Pasta de dados guardada: fecha (q) e reabre o programa para a usar."
+  ],
+  "DATA FOLDER": [
+   "PASTA DE DADOS"
+  ],
+  "Path to the folder containing texts, voices, TEST and PRODUCTIONS. If it does not exist, it will be created on the next startup. Leave empty for ~/Documenti/Audio-Guida.": [
+   "Caminho para a pasta que contém os textos, vozes, TEST e PRODUCTIONS. Se não existir, será criada no próximo arranque. Deixa vazio para ~/Documenti/Audio-Guida."
+  ],
+  "This takes effect from the next window startup.": [
+   "Isto entra em vigor a partir do próximo arranque da janela."
+  ],
+  "Startup with the system unchanged: {e}": [
+   "Arranque com o sistema inalterado: {e}"
+  ],
+  "VoiceStudio history: {x}.": [
+   "Histórico do VoiceStudio: {x}."
+  ],
+  "no limit": [
+   "sem limite"
+  ],
+  "GENERATION (VoiceStudio)": [
+   "GERAÇÃO (VoiceStudio)"
+  ],
+  "changes the output while keeping the voice identical": [
+   "altera o resultado mantendo a voz idêntica"
+  ],
+  "Effect": [
+   "Efeito"
+  ],
+  "◀▶ raw = clean voice · broadcast = compressed (avoids a breathy voice)": [
+   "◀▶ raw = voz limpa · broadcast = comprimida (evita uma voz sussurrada)"
+  ],
+  "Free GPU every N sentences": [
+   "Libertar GPU a cada N frases"
+  ],
+  "unload models and clear GPU memory": [
+   "descarregar modelos e limpar a memória da GPU"
+  ],
+  "Retries if audio is suspicious": [
+   "Tentar novamente se o áudio for suspeito"
+  ],
+  "how many times to redo a sentence that is too fast or slow": [
+   "quantas vezes refazer uma frase que seja demasiado rápida ou lenta"
+  ],
+  "FINAL MP3s · SPACE on speed = preview": [
+   "MP3 FINAIS · SPACE na velocidade = pré-visualização"
+  ],
+  "Pause between sentences": [
+   "Pausa entre frases"
+  ],
+  "Uniform volume (same volume in all mp3s)": [
+   "Volume uniforme (mesmo volume em todos os mp3)"
+  ],
+  "Speed {l}": [
+   "Velocidade {l}"
+  ],
+  "1.00 = unchanged, 0.92 = 8% slower · SPACE preview": [
+   "1.00 = inalterada, 0.92 = 8% mais lenta · SPACE pré-visualização"
+  ],
+  "SENTENCE DIVISION": [
+   "DIVISÃO DE FRASES"
+  ],
+  "Two sentences together up to (characters)": [
+   "Duas frases juntas até (carateres)"
+  ],
+  "applies only to new divisions": [
+   "aplica-se apenas a novas divisões"
+  ],
+  "Re-divide all texts from originals": [
+   "Voltar a dividir todos os textos a partir dos originais"
+  ],
+  "ENTER: redo sentences/ (loses manual corrections)": [
+   "ENTER: refazer frasi/ (perde as correções manuais)"
+  ],
+  "VOICESTUDIO": [
+   "VOICESTUDIO"
+  ],
+  "Status": [
+   "Estado"
+  ],
+  "closed": [
+   "fechado"
+  ],
+  "open": [
+   "aberto"
+  ],
+  "VoiceStudio is already open.": [
+   "O VoiceStudio já está aberto."
+  ],
+  "ENTER starts VoiceStudio": [
+   "ENTER inicia o VoiceStudio"
+  ],
+  "Free GPU now": [
+   "Libertar GPU agora"
+  ],
+  "ENTER: download VoiceStudio and VoiceDesign models": [
+   "ENTER: transferir os modelos do VoiceStudio e VoiceDesign"
+  ],
+  "History limit": [
+   "Limite do histórico"
+  ],
+  "◀▶ ±100 (0 = no limit) · ENTER applies to VoiceStudio": [
+   "◀▶ ±100 (0 = sem limite) · ENTER aplica ao VoiceStudio"
+  ],
+  "VoiceStudio address": [
+   "Endereço do VoiceStudio"
+  ],
+  "OmniVoice profile": [
+   "Perfil OmniVoice"
+  ],
+  "used only with the omnivoice engine": [
+   "utilizado apenas com o motor omnivoice"
+  ],
+  "OmniVoice steps": [
+   "Passos do OmniVoice"
+  ],
+  "omnivoice engine only": [
+   "apenas motor omnivoice"
+  ],
+  "INSTALLATION": [
+   "INSTALAÇÃO"
+  ],
+  "◀▶ changes the language of the program (from the next start)": [
+   "◀▶ altera o idioma do programa (a partir do próximo arranque)"
+  ],
+  "Data folder": [
+   "Pasta de dados"
+  ],
+  "ENTER chooses another folder (applies from next restart)": [
+   "ENTER escolhe outra pasta (aplica-se a partir do próximo reinício)"
+  ],
+  "{x} System window title bar": [
+   "{x} Barra de título da janela do sistema"
+  ],
+  "in graphic window only: instead of themed buttons · applies from next restart": [
+   "apenas na janela gráfica: em vez de botões com tema · aplica-se a partir do próximo reinício"
+  ],
+  "{x} With ✕ stays next to the clock": [
+   "{x} Com o ✕ fica junto ao relógio"
+  ],
+  "in graphic window only: work continues · to exit: icon → Exit": [
+   "apenas na janela gráfica: o trabalho continua · para sair: ícone → Sair"
+  ],
+  "{x} Start with system": [
+   "{x} Iniciar com o sistema"
+  ],
+  "on login only the icon appears next to the clock": [
+   "ao iniciar sessão, apenas aparece o ícone junto ao relógio"
+  ],
+  "Check VoiceStudio and models": [
+   "Verificar o VoiceStudio e os modelos"
+  ],
+  "all ready": [
+   "tudo pronto"
+  ],
+  "{problemi} to fix": [
+   "{problemi} por corrigir"
+  ],
+  "ENTER checks and, if something is missing, installs it (packages, models, shortcut)": [
+   "ENTER verifica e, se faltar algo, instala-o (pacotes, modelos, atalho)"
+  ],
+  "Version": [
+   "Versão"
+  ],
+  "updates with audio-guida-generate-update": [
+   "atualiza com audio-guida-generate-update"
+  ],
+  "TRANSLATION (TEXTS section)": [
+   "TRADUÇÃO (seção TEXTOS)"
+  ],
+  "Gemini with your key": [
+   "Gemini com a tua chave"
+  ],
+  "Translator in use": [
+   "Tradutor em uso"
+  ],
+  "local villa site": [
+   "site local da vila"
+  ],
+  "the local site is used if available; otherwise Gemini with the key below": [
+   "o site local é utilizado se estiver disponível; caso contrário, o Gemini com a chave abaixo"
+  ],
+  "Gemini key": [
+   "Chave Gemini"
+  ],
+  "ENTER inserts or changes the key (free: aistudio.google.com) · stays only on this PC": [
+   "ENTER insere ou altera a chave (gratuita: aistudio.google.com) · fica apenas neste PC"
+  ],
+  "Gemini model": [
+   "Modelo do Gemini"
+  ],
+  "ENTER changes the model (empty = default)": [
+   "ENTER altera o modelo (vazio = predefinido)"
+  ],
+  "MISCELLANEOUS": [
+   "DIVERSOS"
+  ],
+  "Open the data folder": [
+   "Abrir a pasta de dados"
+  ],
+  "Reload settings from file": [
+   "Recarregar as definições a partir do ficheiro"
+  ],
+  "ENTER: re-reads impostazioni.json (if you edited it manually)": [
+   "ENTER: relee impostazioni.json (se o modificaste manualmente)"
+  ],
+  "Models:": [
+   "Modelos:"
+  ],
+  "Create voice: {x}": [
+   "Criar voz: {x}"
+  ],
+  "TO FIX:": [
+   "POR CORRIGIR:"
+  ],
+  "Welcome. Arrows to move, ? for section help.": [
+   "Bem-vindo. Setas para navegar, ? para a ajuda da seção."
+  ],
+  "Opening protected series…": [
+   "A abrir a série protegida…"
+  ],
+  "Touch the key when it flashes.": [
+   "Toca na chave quando esta piscar."
+  ],
+  "Series «{nome}» not opened: {e}": [
+   "Série «{nome}» não aberta: {e}"
+  ],
+  "🔒 PROTECTED SERIES · {nome}": [
+   "🔒 SÉRIE PROTEGIDA · {nome}"
+  ],
+  "Security key PIN (then touch it when it flashes).": [
+   "PIN da chave de segurança (depois toca-lhe quando piscar)."
+  ],
+  "ESC: stay on the main series.": [
+   "ESC: ficar na série principal."
+  ],
+  "Series password.": [
+   "Palavra-passe da série."
+  ],
+  "VoiceStudio, packages and models: all ready.": [
+   "VoiceStudio, pacotes e modelos: tudo pronto."
+  ],
+  "\n\nInstall it with the installer (install.sh) or with audio-guida-generate-update, then reopen this program.": [
+   "\n\nInstala-o com o instalador (install.sh) ou com o audio-guida-generate-update e, de seguida, reabre este programa."
+  ],
+  "VOICESTUDIO MISSING": [
+   "FALTA O VOICESTUDIO"
+  ],
+  "ENTER ok": [
+   "ENTER ok"
+  ],
+  "ESC close": [
+   "ESC fechar"
+  ],
+  "\n\nOpen it now? Complete its setup (downloads about 10 GB), then come back here and choose 7 SETTINGS › Check VoiceStudio and models.": [
+   "\n\nAbrir agora? Conclui a respetiva configuração (transfere cerca de 10 GB), depois regressa aqui e escolhe 7 DEFINIÇÕES › Verificar o VoiceStudio e os modelos."
+  ],
+  "INITIAL VOICESTUDIO SETUP": [
+   "CONFIGURAÇÃO INICIAL DO VOICESTUDIO"
+  ],
+  "ENTER open": [
+   "ENTER abrir"
+  ],
+  "(models are about 4.3 GB each)": [
+   "(os modelos pesam cerca de 4,3 GB cada)"
+  ],
+  "Preparing VoiceStudio and models": [
+   "A preparar o VoiceStudio e os modelos"
+  ],
+  "prepare": [
+   "preparar"
+  ],
+  "\n\nFix it now{peso}? No password required.": [
+   "\n\nCorrigir agora{peso}? Não é necessária palavra-passe."
+  ],
+  "TO FIX": [
+   "POR CORRIGIR"
+  ],
+  "ENTER fix": [
+   "ENTER corrigir"
+  ],
+  "mp3 {c} not updated: {e}": [
+   "mp3 {c} não atualizado: {e}"
+  ],
+  "mp3 {c} not created yet: some sentences are missing.": [
+   "mp3 {c} ainda não criado: faltam algumas frases."
+  ],
+  "mp3 updated: {c}": [
+   "mp3 atualizado: {c}"
+  ],
+  "mp3 not updated: {e}": [
+   "mp3 não atualizado: {e}"
+  ],
+  "Settings reloaded.": [
+   "Definições recarregadas."
+  ],
+  "Active voice: «{nome}».": [
+   "Voz ativa: «{nome}»."
+  ],
+  "The «original» voice was not created here.": [
+   "A voz «original» não foi criada aqui."
+  ],
+  "«{nome}» opened in CREATE VOICE with its description.": [
+   "«{nome}» aberta em CRIAR VOZ com a respetiva descrição."
+  ],
+  "ESC stop": [
+   "ESC parar"
+  ],
+  "at speed {velocita:.2f}": [
+   "à velocidade {velocita:.2f}"
+  ],
+  "and split: {nuovi}": [
+   "e dividida: {nuovi}"
+  ],
+  "saved": [
+   "guardada"
+  ],
+  ". Regenerate it with g (new seed) or s (same seed).": [
+   ". Regenera-a com g (novo seed) ou s (mesmo seed)."
+  ],
+  "SENTENCE {name}/{name2}/{stem}": [
+   "FRASE {name}/{name2}/{stem}"
+  ],
+  "Correct the text. The | character splits the sentence into two files at that point.": [
+   "Corrige o texto. O carácter | divide a frase em dois ficheiros nesse ponto."
+  ],
+  "VoiceStudio did not accept the new limit: {e}": [
+   "O VoiceStudio não aceitou o novo limite: {e}"
+  ],
+  "Clearing GPU memory…": [
+   "A limpar a memória da GPU…"
+  ],
+  "GPU freed: {vram} in use.": [
+   "GPU libertada: {vram} em uso."
+  ],
+  "VoiceStudio command not found. Open it from the application menu.": [
+   "Comando voicestudio não encontrado. Abre-o a partir do menu de aplicações."
+  ],
+  "Starting VoiceStudio… (this may take a minute)": [
+   "A iniciar o VoiceStudio… (isto pode demorar um minuto)"
+  ],
+  "VoiceStudio is ready.": [
+   "O VoiceStudio está pronto."
+  ],
+  "VoiceStudio is not responding after 4 minutes.": [
+   "O VoiceStudio não está a responder após 4 minutos."
+  ],
+  "There is already a job in progress. Please wait or stop it.": [
+   "Já existe um trabalho em curso. Por favor, aguarda ou para-o."
+  ],
+  "This job requires VoiceStudio. Would you like to start it now? The job will start automatically as soon as it is ready.": [
+   "Este trabalho requer o VoiceStudio. Pretendes iniciá-lo agora? O trabalho começará automaticamente assim que estiver pronto."
+  ],
+  "VOICESTUDIO IS CLOSED": [
+   "O VOICESTUDIO ESTÁ FECHADO"
+  ],
+  "Unloading the VoiceDesign model to free GPU memory…": [
+   "A descarregar o modelo VoiceDesign para libertar memória da GPU…"
+  ],
+  "Started: {title}": [
+   "Iniciado: {title}"
+  ],
+  "voice {name}": [
+   "voz {name}"
+  ],
+  "texts": [
+   "textos"
+  ],
+  "JOB: {title}{prog}": [
+   "TRABALHO: {title}{prog}"
+  ],
+  "(detail not available: {e})": [
+   "(detalhe não disponível: {e})"
+  ],
+  "INFO": [
+   "INFO"
+  ],
+  "WARNING": [
+   "AVISO"
+  ],
+  "↑↓ scroll": [
+   "↑↓ descer/subir"
+  ],
+  "f clear VRAM": [
+   "f limpar VRAM"
+  ],
+  "Tab / \\ section{extra} · ESC stop listening · ? help · q quit": [
+   "Tab / \\ seção{extra} · ESC parar escuta · ? ajuda · q sair"
+  ],
+  "A job is currently running: VRAM will be cleared when it finishes (or stop it).": [
+   "Existe um trabalho em curso: a VRAM será limpa quando terminar (ou para-o)."
+  ],
+  "Playback stopped.": [
+   "Reprodução parada."
+  ],
+  "\n\nKeys: ↑↓ scroll · ◀▶ change a value · SPACE listen/check · ENTER confirm or start · ESC stop listening · Tab forward, \\ backward or 1-7 change section · in TEST and PRODUCTION: v approve (sentence or entire stop), f clear GPU memory · q exit.": [
+   "\n\nTeclas: ↑↓ descer/subir · ◀▶ alterar um valor · SPACE escutar/selecionar · ENTER confirmar ou iniciar · ESC parar a escuta · Tab avançar, \\ recuar ou 1-7 mudar de seção · em TEST e PRODUCTION: v aprovar (frase ou etapa inteira), f limpar memória da GPU · q sair."
+  ],
+  "HELP · {name}": [
+   "AJUDA · {name}"
+  ],
+  "ENTER close": [
+   "ENTER fechar"
+  ],
+  "EXIT?": [
+   "SAIR?"
+  ],
+  "There is a job in progress ({title}). Exiting will stop it.": [
+   "Há um trabalho em curso ({title}). Sair irá interrompê-lo."
+  ],
+  "audio-guida-generate must be opened in a terminal.": [
+   "O audio-guida-generate tem de ser aberto num terminal."
+  ],
+  "Missing program: {c}.": [
+   "Programa em falta: {c}."
+  ],
+  "Internal error: {e}": [
+   "Erro interno: {e}"
+  ],
+  "Rendering error: {e}": [
+   "Erro de composição: {e}"
+  ],
+  "Error: {e}": [
+   "Erro: {e}"
+  ],
+  "to open «{nome}» you need the password or the security key": [
+   "para abrir «{nome}» precisas da palavra-passe ou da chave de segurança"
+  ],
+  "The item is protected and must be unlocked (password or key) before opening.": [
+   "O item está protegido e tem de ser desbloqueado (palavra-passe ou chave) antes de ser aberto."
+  ],
+  "Locked": [
+   "Bloqueada"
+  ],
+  "Dokany installer not found: download it from github.com/dokan-dev/dokany/releases": [
+   "Instalador do Dokany não encontrado: transfere-o de github.com/dokan-dev/dokany/releases"
+  ],
+  "(code {returncode})": [
+   "(código {returncode})"
+  ],
+  "(permission denied?)": [
+   "(permissão negada?)"
+  ],
+  "Dokany not installed": [
+   "O Dokany não está instalado"
+  ],
+  "cppcryptfs is missing": [
+   "O cppcryptfs está em falta"
+  ],
+  "cppcryptfs failed to start": [
+   "O cppcryptfs não conseguiu iniciar"
+  ],
+  "incorrect password": [
+   "palavra-passe incorreta"
+  ],
+  "no message": [
+   "nenhuma mensagem"
+  ],
+  "{cosa} failed (cppcryptfs): {ultima}": [
+   "{cosa} falhou (cppcryptfs): {ultima}"
+  ],
+  "cppcryptfs opened the vault but is not responding": [
+   "O cppcryptfs abriu o cofre mas não está a responder"
+  ],
+  "incorrect recovery key (or from another vault)": [
+   "chave de recuperação incorreta (ou de outro cofre)"
+  ],
+  "cppcryptfs is missing (github.com/bailey27/cppcryptfs): required for protection": [
+   "O cppcryptfs está em falta (github.com/bailey27/cppcryptfs): necessário para proteção"
+  ],
+  "Dokany is missing, the driver required by cppcryptfs to open protected folders": [
+   "O Dokany está em falta, o controlador necessário para o cppcryptfs abrir pastas protegidas"
+  ],
+  "protection is only available on Linux and Windows": [
+   "a proteção só está disponível em Linux e Windows"
+  ],
+  "gocryptfs is missing («gocryptfs» package): required for protection": [
+   "O gocryptfs está em falta (pacote «gocryptfs»): necessário para proteção"
+  ],
+  "FUSE is missing («fuse3» package): required to open protected folders": [
+   "O FUSE está em falta (pacote «fuse3»): necessário para abrir pastas protegidas"
+  ],
+  "«script» is missing («util-linux» package): required to provide the password to gocryptfs": [
+   "«script» está em falta (pacote «util-linux»): necessário para fornecer a palavra-passe ao gocryptfs"
+  ],
+  "no response in time (was the key touched?)": [
+   "sem resposta a tempo (a chave foi tocada?)"
+  ],
+  "touch the security key (it is blinking)": [
+   "toque na chave de segurança (está a piscar)"
+  ],
+  "gocryptfs is requesting a PIN or password that was not provided:": [
+   "O gocryptfs está a pedir um PIN ou palavra-passe que não foi fornecida:"
+  ],
+  "incorrect key PIN (after too many attempts the key will lock)": [
+   "PIN da chave incorreto (após demasiadas tentativas a chave será bloqueada)"
+  ],
+  "{cosa} failed (gocryptfs {codice}): {x}": [
+   "{cosa} falhou (gocryptfs {codice}): {x}"
+  ],
+  "no security key connected (YubiKey, Token2…): connect it and try again": [
+   "nenhuma chave de segurança ligada (YubiKey, Token2…): ligue-a e tente novamente"
+  ],
+  "the selected key is no longer connected: reconnect it and select it again": [
+   "a chave selecionada já não está ligada: volte a ligá-la e selecione-a novamente"
+  ],
+  "multiple security keys are connected: choose which one to use": [
+   "várias chaves de segurança estão ligadas: escolha qual usar"
+  ],
+  "Which key to use? Number:": [
+   "Que chave usar? Número:"
+  ],
+  "no key selected: enter one of the numbers from the list": [
+   "nenhuma chave selecionada: introduza um dos números da lista"
+  ],
+  "the selected key is incorrect (the PIN was not sent to it: no attempt used)": [
+   "a chave selecionada está incorreta (o PIN não lhe foi enviado: nenhuma tentativa utilizada)"
+  ],
+  "unknown protection method: {metodo}": [
+   "método de proteção desconhecido: {metodo}"
+  ],
+  "the password must be at least 8 characters long": [
+   "a palavra-passe deve ter pelo menos 8 caracteres"
+  ],
+  "the password cannot contain a line break": [
+   "a palavra-passe não pode conter uma quebra de linha"
+  ],
+  "on Windows, protection is only supported with a password (cppcryptfs does not support security keys)": [
+   "no Windows, a proteção só é suportada com palavra-passe (o cppcryptfs não suporta chaves de segurança)"
+  ],
+  "on Windows, the password cannot contain these characters: {strani}": [
+   "no Windows, a palavra-passe não pode conter estes caracteres: {strani}"
+  ],
+  "the recovery key must be 64 hexadecimal digits (8 groups of 8, with hyphens)": [
+   "a chave de recuperação deve ter 64 dígitos hexadecimais (8 grupos de 8, com hífens)"
+  ],
+  "vault creation": [
+   "criação de cofre"
+  ],
+  "the vault is missing: {cif} (drive disconnected or folder moved?)": [
+   "o cofre está em falta: {cif} (unidade desligada ou pasta movida?)"
+  ],
+  "the opening folder {mp} is not empty": [
+   "a pasta de abertura {mp} não está vazia"
+  ],
+  "it is protected with a security key: on Windows it only opens with the recovery key": [
+   "está protegido com uma chave de segurança: no Windows só abre com a chave de recuperação"
+  ],
+  "the security key does not open this vault (is it the right one?)": [
+   "a chave de segurança não abre este cofre (é a correta?)"
+  ],
+  "passwords can only be changed in password-protected vaults (for the key: «change method»)": [
+   "as palavras-passe só podem ser alteradas em cofres protegidos por palavra-passe (para a chave: «alterar método»)"
+  ],
+  "password change": [
+   "alteração de palavra-passe"
+  ],
+  "not enough space in {p}: {libero} free, about {serve} needed (you can choose another folder for the vault)": [
+   "espaço insuficiente em {p}: {libero} livres, cerca de {serve} necessários (pode escolher outra pasta para o cofre)"
+  ],
+  "operation cancelled: nothing changed": [
+   "operação cancelada: nada foi alterado"
+  ],
+  "{dst} already exists": [
+   "{dst} já existe"
+  ],
+  "the copy of {src} does not match the original": [
+   "a cópia de {src} não corresponde ao original"
+  ],
+  "it is still in use: close programs that have its files open and try again": [
+   "ainda está em uso: feche os programas que têm os seus ficheiros abertos e tente novamente"
+  ],
+  "«{nome}» is not protected": [
+   "«{nome}» não está protegido"
+  ],
+  "«{nome}» is already protected": [
+   "«{nome}» já está protegido"
+  ],
+  "«{nome}» does not exist": [
+   "«{nome}» não existe"
+  ],
+  "a folder «{name}» already exists in the vault: {cif}": [
+   "já existe uma pasta «{name}» no cofre: {cif}"
+  ],
+  "«{nome}» is not protected (or is not open)": [
+   "«{nome}» não está protegido (ou não está aberto)"
+  ],
+  "only protected items can be hidden": [
+   "apenas itens protegidos podem ser ocultados"
+  ],
+  "{dest} already exists": [
+   "{dest} já existe"
+  ],
+  "the name «{nuovo}» is not available: choose another one": [
+   "o nome «{nuovo}» não está disponível: escolha outro"
+  ],
+  "Stop": [
+   "Parar"
+  ],
+  "Stops without changing anything": [
+   "Para sem alterar nada"
+  ],
+  "copying and checking {nome}  ·  {fatti} of {totale}": [
+   "a copiar e a verificar {nome}  ·  {fatti} de {totale}"
+  ],
+  "stopping…": [
+   "a parar…"
+  ],
+  "choose the key…": [
+   "escolher a chave…"
+  ],
+  "no key connected: connect it and press ↻": [
+   "nenhuma chave ligada: ligue-a e prima ↻"
+  ],
+  "Password": [
+   "Palavra-passe"
+  ],
+  "Security key (YubiKey, Token2…: touch + PIN)": [
+   "Chave de segurança (YubiKey, Token2…: toque + PIN)"
+  ],
+  "at least 8 characters": [
+   "pelo menos 8 caracteres"
+  ],
+  "repeat password": [
+   "repetir palavra-passe"
+  ],
+  "Repeat": [
+   "Repetir"
+  ],
+  "Key": [
+   "Chave"
+  ],
+  "Search for connected keys again": [
+   "Procurar chaves ligadas novamente"
+  ],
+  "Key FIDO2 PIN": [
+   "PIN FIDO2 da chave"
+  ],
+  "The key FIDO2 PIN is required (set it up with Yubico Authenticator or the Token2 app). After «OK» touch the key when it flashes, even multiple times. Opening it will require the key and its PIN.": [
+   "O PIN FIDO2 da chave é necessário (configure-o com o Yubico Authenticator ou a aplicação Token2). Após «OK», toque na chave quando esta piscar, mesmo várias vezes. A abertura exigirá a chave e o respetivo PIN."
+  ],
+  "Hide from the list (reopen with «Open hidden…» by typing the exact name)": [
+   "Ocultar da lista (reabrir com «Abrir oculto…» escrevendo o nome exato)"
+  ],
+  "Cancel": [
+   "Cancelar"
+  ],
+  "The password must have at least 8 characters.": [
+   "A palavra-passe deve ter pelo menos 8 caracteres."
+  ],
+  "The two passwords do not match.": [
+   "As duas palavras-passe não coincidem."
+  ],
+  "Choose the key from the list (if it is not there, connect it and press ↻).": [
+   "Escolha a chave da lista (se não estiver lá, ligue-a e prima ↻)."
+  ],
+  "Type the key FIDO2 PIN (at least 4 characters).": [
+   "Escreva o PIN FIDO2 da chave (pelo menos 4 caracteres)."
+  ],
+  "Recovery key": [
+   "Chave de recuperação"
+  ],
+  "Recovery key · {nome}": [
+   "Chave de recuperação · {nome}"
+  ],
+  "gocryptfs did not show the recovery key: without a password or security key it cannot be reopened.": [
+   "O gocryptfs não mostrou a chave de recuperação: sem uma palavra-passe ou chave de segurança não poderá ser reaberto."
+  ],
+  "Write it on paper and keep it in a safe place. It opens even if you forget the password or lose the security key. <b>It will not be shown again.</b> Anyone who has it can read everything: do not save it in a plain text file.": [
+   "Escreva-a em papel e guarde-a num local seguro. Abre mesmo se se esquecer da palavra-passe ou perder a chave de segurança. <b>Não será mostrada novamente.</b> Quem a tiver pode ler tudo: não a guarde num ficheiro de texto simples."
+  ],
+  "⧉ Copy": [
+   "⧉ Copiar"
+  ],
+  "Copy to clipboard (to print it or save it in a password manager)": [
+   "Copiar para a área de transferência (para imprimir ou guardar num gestor de palavras-passe)"
+  ],
+  "I wrote down the recovery key in a safe place": [
+   "Escrevi a chave de recuperação num local seguro"
+  ],
+  "Close": [
+   "Fechar"
+  ],
+  "Protected": [
+   "Protegido"
+  ],
+  "It is encrypted.": [
+   "Está encriptado."
+  ],
+  "It is protected with a security key, which cannot be used on Windows: it opens with the recovery key.": [
+   "Está protegido com uma chave de segurança, que não pode ser usada no Windows: abre com a chave de recuperação."
+  ],
+  "Choose the security key you used to protect it, enter its PIN, and press «Open»: then touch it when it flashes.": [
+   "Escolha a chave de segurança que usou para o proteger, introduza o seu PIN e prima «Abrir»: depois toque-lhe quando piscar."
+  ],
+  "Enter the password to open it.": [
+   "Introduza a palavra-passe para o abrir."
+  ],
+  "Key PIN": [
+   "PIN da chave"
+  ],
+  "password": [
+   "palavra-passe"
+  ],
+  "I lost the key or the PIN: use the recovery key": [
+   "Perdi a chave ou o PIN: usar a chave de recuperação"
+  ],
+  "I lost the password: use the recovery key": [
+   "Perdi a palavra-passe: usar a chave de recuperação"
+  ],
+  "xxxxxxxx-xxxxxxxx-… (64 digits)": [
+   "xxxxxxxx-xxxxxxxx-… (64 dígitos)"
+  ],
+  "🔓 Open": [
+   "🔓 Abrir"
+  ],
+  "Enter the PIN of the chosen key (at least 4 characters).": [
+   "Introduza o PIN da chave escolhida (pelo menos 4 caracteres)."
+  ],
+  "Opening": [
+   "Abertura"
+  ],
+  "Opened with the recovery key. Set a new password or key immediately from «🔒 Protected»": [
+   "Aberto com a chave de recuperação. Defina uma nova palavra-passe ou chave imediatamente a partir de «🔒 Protegido»"
+  ],
+  "(«Change method or key»).": [
+   "(«Alterar método ou chave»)."
+  ],
+  "(«New recovery key…»).": [
+   "(«Nova chave de recuperação…»)."
+  ],
+  "Exact name:": [
+   "Nome exato:"
+  ],
+  "Open hidden": [
+   "Abrir oculto"
+  ],
+  "Nothing hidden with this name.": [
+   "Nada oculto com este nome."
+  ],
+  "Protected · {nome}": [
+   "Protegido · {nome}"
+  ],
+  "security key (FIDO2) + PIN": [
+   "chave de segurança (FIDO2) + PIN"
+  ],
+  "● protected with {metodo}. It is open now (readable only in memory, by you): it closes again when you close the program, open another one or press «Lock now».": [
+   "● protegido com {metodo}. Está aberto agora (legível apenas na memória, por si): fecha-se novamente quando fecha o programa, abre outro ou prime «Bloquear agora»."
+  ],
+  "Encrypted vault": [
+   "Cofre encriptado"
+  ],
+  "Closes it and makes it unreadable": [
+   "Fecha-o e torna-o ilegível"
+  ],
+  "🔒 Lock now": [
+   "🔒 Bloquear agora"
+  ],
+  "Change password": [
+   "Alterar palavra-passe"
+  ],
+  "Change method or key…": [
+   "Alterar método ou chave…"
+  ],
+  "From password to security key (or vice versa), or another key": [
+   "De palavra-passe para chave de segurança (ou vice-versa), ou outra chave"
+  ],
+  "New recovery key…": [
+   "Nova chave de recuperação…"
+  ],
+  "Recreates the vault with a new password and a new recovery key": [
+   "Recria o cofre com uma nova palavra-passe e uma nova chave de recuperação"
+  ],
+  "● hidden: does not appear in the list; reopen it with «Open hidden…» by typing the exact name.": [
+   "● oculto: não aparece na lista; reabra-o com «Abrir oculto…» escrevendo o nome exato."
+  ],
+  "Show in list": [
+   "Mostrar na lista"
+  ],
+  "🙈 Hide from list and close": [
+   "🙈 Ocultar da lista e fechar"
+  ],
+  "No longer appears in the list: the exact name is required to reopen it": [
+   "Deixa de aparecer na lista: o nome exato é necessário para o reabrir"
+  ],
+  "By protecting it, everything in its folder goes into an encrypted folder (the vault, AES-256): without a password or security key, it is unreadable.": [
+   "Ao protegê-lo, tudo na sua pasta vai para uma pasta encriptada (o cofre, AES-256): sem palavra-passe ou chave de segurança, é ilegível."
+  ],
+  "Vault folder": [
+   "Pasta do cofre"
+  ],
+  "🔒 Protect…": [
+   "🔒 Proteger…"
+  ],
+  "Install Dokany…": [
+   "Instalar o Dokany…"
+  ],
+  "The driver required to open protected folders (requests administrator permission)": [
+   "O controlador necessário para abrir pastas protegidas (pede permissão de administrador)"
+  ],
+  "Unprotect…": [
+   "Desproteger…"
+  ],
+  "Installing Dokany": [
+   "A instalar o Dokany"
+  ],
+  "Dokany installed: you can now protect.": [
+   "Dokany instalado: já pode proteger."
+  ],
+  "Please wait for the current operation to finish.": [
+   "Aguarde que a operação atual termine."
+  ],
+  "Choose how to open it from now on.": [
+   "Escolha como abri-lo a partir de agora."
+  ],
+  "Protect": [
+   "Proteger"
+  ],
+  "Protecting": [
+   "A proteger"
+  ],
+  "Not protected, nothing has changed:\n{e}": [
+   "Não protegido, nada foi alterado:\n{e}"
+  ],
+  "Current password:": [
+   "Palavra-passe atual:"
+  ],
+  "New password": [
+   "Nova palavra-passe"
+  ],
+  "Password changed. The recovery key remains the same.": [
+   "Palavra-passe alterada. A chave de recuperação permanece a mesma."
+  ],
+  "Change method or key": [
+   "Alterar método ou chave"
+  ],
+  "Recreate vault": [
+   "Recriar cofre"
+  ],
+  "The vault will be recreated with the new method (everything is copied, then swapped): you will receive a NEW recovery key, and the old one will no longer work.": [
+   "O cofre será recriado com o novo método (tudo é copiado e depois substituído): vais receber uma NOVA chave de recuperação e a antiga deixará de funcionar."
+  ],
+  "Recreating vault": [
+   "A recriar o cofre"
+  ],
+  "Method not changed:\n{e}": [
+   "Método não alterado:\n{e}"
+  ],
+  "Hide": [
+   "Ocultar"
+  ],
+  "«{nome}» will disappear from the list and close. To reopen it: «Open hidden…» and the EXACT name (including uppercase letters), then password or key.\n\nIf you forget the name, the program will no longer find it. Continue?": [
+   "«{nome}» vai desaparecer da lista e fechar-se. Para reabri-lo: «Abrir oculto…» e o nome EXATO (incluindo letras maiúsculas), depois a palavra-passe ou chave.\n\nSe te esquecerem do nome, o programa deixará de o encontrar. Continuar?"
+  ],
+  "Back in the list.": [
+   "De volta à lista."
+  ],
+  "It will return unencrypted to its folder, and the encrypted vault will be deleted. Continue?": [
+   "Vai voltar a ficar descriptografado na respetiva pasta e o cofre cifrado será eliminado. Continuar?"
+  ],
+  "Unprotect": [
+   "Desproteger"
+  ],
+  "Unprotecting": [
+   "A desproteger"
+  ],
+  "Protection not removed, nothing has changed:\n{e}": [
+   "Proteção não removida, nada foi alterado:\n{e}"
+  ],
+  "Back in the clear.": [
+   "De volta ao formato legível."
+  ],
+  "Starts at system login (hidden in the tray)": [
+   "Inicia no arranque do sistema (oculto na bandeja)"
+  ],
+  "Clicking ✕ minimizes to the tray instead of closing": [
+   "Cliccar em ✕ minimiza para a bandeja em vez de fechar"
+  ],
+  "System window title bar (from next start)": [
+   "Barra de título da janela do sistema (a partir do próximo arranque)"
+  ],
+  "[ERROR] {e}: open it from audio-guide-generate (TEXTS)": [
+   "[ERRO] {e}: abre-o a partir de audio-guide-generate (TEXTS)"
+  ],
+  "English": [
+   "Inglês"
+  ],
+  "French": [
+   "Francês"
+  ],
+  "German": [
+   "Alemão"
+  ],
+  "Italian": [
+   "Italiano"
+  ],
+  "Spanish": [
+   "Espanhol"
+  ],
+  "Russian": [
+   "Russo"
+  ],
+  "[ERROR] impostazioni.json is unreadable: {e}": [
+   "[ERRO] impostazioni.json ilegível: {e}"
+  ],
+  "test = only tests present in testi_TEST/; all = all texts": [
+   "test = apenas testes presentes em testi_TEST/; all = todos os textos"
+  ],
+  "optional: only these languages ({LINGUE})": [
+   "opcional: apenas estes idiomas ({LINGUE})"
+  ],
+  "only texts that start like this, e.g. --solo 05_1 13": [
+   "apenas textos que comecem assim, por ex. --solo 05_1 13"
+  ],
+  "TEST/audio/ (test) or audio_out/ (all) folder to work on": [
+   "pasta TEST/audio/ (test) ou audio_out/ (all) onde trabalhar"
+  ],
+  "[ERROR] Unknown language: {sbagliate}. Valid: {LINGUE}": [
+   "[ERRO] Idioma desconhecido: {sbagliate}. Válidos: {LINGUE}"
+  ],
+  "{name}/{stem} is marked as approved: uncheck to change it": [
+   "{name}/{stem} está marcado como aprovado: desmarca para o alterares"
+  ],
+  "{x:.1f}/{x2:.1f} GB": [
+   "{x:.1f}/{x2:.1f} GB"
+  ],
+  "missing {lingua} sample for voice «{nome_voce}» ({wav})": [
+   "falta a amostra em {lingua} para a voz «{nome_voce}» ({wav})"
+  ],
+  "HTTP {code}: {x}": [
+   "HTTP {code}: {x}"
+  ],
+  "Maximize / restore": [
+   "Maximizar / restaurar"
+  ],
+  "Minimize": [
+   "Minimizar"
+  ],
+  "{nome}: unexpected error": [
+   "{nome}: erro inesperado"
+  ],
+  "Something went wrong, but {nome} remains open.\n\n{breve}\n\nDetails in {registro}": [
+   "Algo correu mal, mas {nome} continua aberto.\n\n{breve}\n\nDetalhes em {registro}"
+  ],
+  "{testo} characters · Ctrl+Enter to confirm": [
+   "{testo} caracteres · Ctrl+ENTER para confirmar"
+  ],
+  "All / none": [
+   "Todos / nenhum"
+  ],
+  "Files to import": [
+   "Ficheiros a importar"
+  ],
+  "Choose the files to import": [
+   "Escolhe os ficheiros a importar"
+  ],
+  "Each file becomes a text, in alphabetical order by name (it is best if they start with a number: 01_…, 02_…). A folder includes all the files it contains.": [
+   "Cada ficheiro torna-se num texto, por ordem alfabética de nome (é melhor que comecem por um número: 01_…, 02_…). Uma pasta inclui todos os ficheiros que contém."
+  ],
+  "Use selection": [
+   "Usar seleção"
+  ],
+  "＋ File…": [
+   "＋ Ficheiro…"
+  ],
+  "＋ Folder…": [
+   "＋ Pasta…"
+  ],
+  "Remove": [
+   "Remover"
+  ],
+  "Texts (*.txt *.md *.docx *.odt *.pdf)": [
+   "Textos (*.txt *.md *.docx *.odt *.pdf)"
+  ],
+  "Folder to import": [
+   "Pasta a importar"
+  ],
+  "You did not choose anything.": [
+   "Não escolheste nada."
+  ],
+  "Item": [
+   "Item"
+  ],
+  "Value": [
+   "Valor"
+  ],
+  "🔒 Protected": [
+   "🔒 Protegido"
+  ],
+  "Protects the current series of texts with a password or security key (encrypted)": [
+   "Protege a série atual de textos com uma palavra-passe ou chave de segurança (cifrada)"
+  ],
+  "Open hidden…": [
+   "Abrir oculto…"
+  ],
+  "Opens a protected series removed from the list: exact name required": [
+   "Abre uma série protegida removida da lista: é necessário o nome exato"
+  ],
+  "⏏ Free GPU": [
+   "⏏ Libertar GPU"
+  ],
+  "Unloads VoiceStudio and VoiceDesign models and clears GPU memory": [
+   "Descarrega os modelos VoiceStudio e VoiceDesign e liberta a memória da GPU"
+  ],
+  "📂 Data folder": [
+   "📂 Pasta de dados"
+  ],
+  "Language…": [
+   "Idioma…"
+  ],
+  "Choose the language of the program, or add one": [
+   "Escolhe o idioma do programa ou adiciona um"
+  ],
+  "filter the list (e.g. 05_1, a word from the sentence…)": [
+   "filtrar a lista (por ex. 05_1, uma palavra da frase…)"
+  ],
+  "Stop the work immediately": [
+   "Parar o trabalho imediatamente"
+  ],
+  "■ Stop": [
+   "■ Parar"
+  ],
+  "Stop listening (ESC)": [
+   "Parar de ouvir (ESC)"
+  ],
+  "■ Stop listening": [
+   "■ Parar de ouvir"
+  ],
+  "Yes": [
+   "Sim"
+  ],
+  "No": [
+   "Não"
+  ],
+  "Error reading section: {e}": [
+   "Erro ao ler a secção: {e}"
+  ],
+  "Click:": [
+   "Clica:"
+  ],
+  "SPACE": [
+   "SPACE"
+  ],
+  "(guide not available: {e})": [
+   "(guia não disponível: {e})"
+  ],
+  "(left arrow ◀)": [
+   "(seta para a esquerda ◀)"
+  ],
+  "(right arrow ▶)": [
+   "(seta para a direita ▶)"
+  ],
+  "Open": [
+   "Abrir"
+  ],
+  "Start": [
+   "Iniciar"
+  ],
+  "(ENTER or double click)": [
+   "(ENTER ou duplo clique)"
+  ],
+  "Listen": [
+   "Ouvir"
+  ],
+  "(SPACE or click on ♪)": [
+   "(SPACE ou clica em ♪)"
+  ],
+  "Del": [
+   "Del"
+  ],
+  "key": [
+   "chave"
+  ],
+  "Stopping job…": [
+   "A parar o trabalho…"
+  ],
+  "\n\nIn the window: double click = ENTER, click on ♪ column = SPACE (listen or check), buttons below the list do what keyboard shortcuts do in the terminal (which also work here). Ctrl+1…7 or sections on the left change section, Ctrl+F filters the list, ESC stops playback.": [
+   "\n\nNa janela: duplo clique = ENTER, clicar na coluna ♪ = SPACE (ouvir ou assinalar), os botões abaixo da lista fazem o mesmo que os atalhos de teclado no terminal (que também funcionam aqui). Ctrl+1…7 ou as secções à esquerda mudam de secção, Ctrl+F filtra a lista, ESC para a reprodução."
+  ],
+  "Guide · {name}": [
+   "Guia · {name}"
+  ],
+  "The active series is the «main» one, which is the data folder: it cannot be protected.\n\nTo protect texts, import them into a series (TEXTS section) and choose it as the active series: then «🔒 Protected» encrypts that series (texts, sentences, TESTS, and PRODUCTIONS).": [
+   "A série ativa é a «principal», que corresponde à pasta de dados: não pode ser protegida.\n\nPara proteger textos, importa-os para uma série (secção TEXTS) e escolhe-a como série ativa: depois, «🔒 Protegido» cifra essa série (textos, frases, TEST e PRODUCTIONS)."
+  ],
+  "Wait for the current job to finish.": [
+   "Aguarda que o trabalho atual termine."
+  ],
+  "Encrypts the texts, sentences, TESTS, and PRODUCTIONS of the series; voices remain in the data folder.": [
+   "Cifra os textos, frases, TEST e PRODUCTIONS da série; as vozes permanecem na pasta de dados."
+  ],
+  "Running in the system tray: click the icon to reopen, right click → Exit to close.": [
+   "A executar na bandeja do sistema: clica no ícone para reabrir, clique com o botão direito → Sair para fechar."
+  ],
+  "A job is currently running ({title}). Exiting will stop it. Exit?": [
+   "Está a correr um trabalho ({title}). Sair irá interrompê-lo. Sair?"
+  ],
+  "Exit?": [
+   "Sair?"
+  ],
+  "Show": [
+   "Mostrar"
+  ],
+  "Settings…": [
+   "Definições…"
+  ],
+  "Exit": [
+   "Sair"
+  ],
+  "No graphic display: use audio-guida-generate in the terminal.": [
+   "Sem ecrã gráfico: usa audio-guida-generate no terminal."
+  ],
+  "Missing program {mancano}.": [
+   "Falta o programa {mancano}."
+  ],
+  "unsupported format: {suffix}": [
+   "formato não suportado: {suffix}"
+  ],
+  "[ERROR] Local site not found in {SITO}": [
+   "[ERRO] Site local não encontrado em {SITO}"
+  ],
+  "Starting local site (needed for translation keys)…": [
+   "A iniciar o site local (necessário para as chaves de tradução)…"
+  ],
+  "[ERROR] Local site failed to start: missing kernel «tun» module. This can happen after a kernel update: restart your PC and try again.": [
+   "[ERRO] O site local não conseguiu iniciar: falta o módulo «tun» do kernel. Isto pode acontecer após uma atualização do kernel: reinicia o teu PC e tenta novamente."
+  ],
+  "[ERROR] Local site failed to start: {x}": [
+   "[ERRO] O site local não conseguiu iniciar: {x}"
+  ],
+  "no translator: enter your Gemini key in SETTINGS": [
+   "sem tradutor: insere a tua chave Gemini em SETTINGS"
+  ],
+  "Gemini · {modello}": [
+   "Gemini · {modello}"
+  ],
+  "Gemini busy ({code}): retrying in {attesa} s": [
+   "Gemini ocupado ({code}): a tentar novamente em {attesa} s"
+  ],
+  "Gemini key rejected or invalid model «{modello}»: {dettaglio}": [
+   "Chave Gemini rejeitada ou modelo «{modello}» inválido: {dettaglio}"
+  ],
+  "Gemini response without text ({e})": [
+   "Resposta do Gemini sem texto ({e})"
+  ],
+  "Gemini is still busy after several attempts.": [
+   "O Gemini continua ocupado após várias tentativas."
+  ],
+  "The site did not respond: {x}": [
+   "O site não respondeu: {x}"
+  ],
+  "Keys paused: retrying in {x} s": [
+   "Chaves em pausa: a tentar novamente em {x} s"
+  ],
+  "No translation key found in the local site.": [
+   "Nenhuma chave de tradução encontrada no site local."
+  ],
+  "Keys are still paused after several attempts.": [
+   "As chaves continuam em pausa após várias tentativas."
+  ],
+  "[ERROR] No translator: enter your Gemini key in SETTINGS (or import already translated texts).": [
+   "[ERRO] Sem tradutor: insere a tua chave Gemini em SETTINGS (ou importa textos já traduzidos)."
+  ],
+  "for reading": [
+   "para leitura"
+  ],
+  "translation": [
+   "tradução"
+  ],
+  "[{i}/{richieste}] {lingua} ({cosa}): {blocco} texts…": [
+   "[{i}/{richieste}] {lingua} ({cosa}): {blocco} textos…"
+  ],
+  "ok ({chiave})": [
+   "ok ({chiave})"
+  ],
+  "{rifare} to redo one by one": [
+   "{rifare} para refazer um a um"
+  ],
+  "{lingua}/{nome}: ok": [
+   "{lingua}/{nome}: ok"
+  ],
+  "{lingua}/{nome}: FAILED (different number of sentences)": [
+   "{lingua}/{nome}: FALHOU (número diferente de frases)"
+  ],
+  "{lingua}/{nome}: FAILED ({e})": [
+   "{lingua}/{nome}: FALHOU ({e})"
+  ],
+  "Local site turned off.": [
+   "Site local desativado."
+  ],
+  "[ERROR] Unknown language: {lingua}": [
+   "[ERRO] Idioma desconhecido: {lingua}"
+  ],
+  "[ERROR] The folder progetti/{nome_prog} already exists or the name is invalid.": [
+   "[ERRO] A pasta progetti/{nome_prog} já existe ou o nome é inválido."
+  ],
+  "[ERROR] No files to import (formats:": [
+   "[ERRO] Nenhum ficheiro a importar (formatos:"
+  ],
+  "New folder: progetti/{nome_prog}": [
+   "Nova pasta: progetti/{nome_prog}"
+  ],
+  "Files found: {files}": [
+   "Ficheiros encontrados: {files}"
+  ],
+  "{name}: NOT READ ({e})": [
+   "{name}: NÃO LIDO ({e})"
+  ],
+  "{name}: empty, skipped": [
+   "{name}: vazio, ignorado"
+  ],
+  "[ERROR] No readable text.": [
+   "[ERRO] Sem texto legível."
+  ],
+  "{nome}: {x} sentences ({testo} characters) from {name}": [
+   "{nome}: {x} frases ({testo} caracteres) de {name}"
+  ],
+  "Split {segmenti} texts into {len} sentences.": [
+   "Textos divididos de {segmenti} em {len} frases."
+  ],
+  "\nReady: progetti/{name}": [
+   "\nPronto: progetti/{name}"
+  ],
+  "WARNING: {mancano} texts without translation ({falliti} failed). In TEXTS use «Complete missing translations».": [
+   "AVISO: {mancano} textos sem tradução ({falliti} falharam). Em TEXTOS, usa «Completar traduções em falta»."
+  ],
+  "[ERROR] progetti/{nome}: {e}": [
+   "[ERRO] progetti/{nome}: {e}"
+  ],
+  "Series: progetti/{name} · {prog} texts missing": [
+   "Série: progetti/{name} · faltam {prog} textos"
+  ],
+  "Imports, splits and translates a series of new texts": [
+   "Importa, divide e traduz uma série de textos novos"
+  ],
+  "import files or folders into a new series": [
+   "importar ficheiros ou pastas para uma nova série"
+  ],
+  "language of the files": [
+   "idioma dos ficheiros"
+  ],
+  "also rewrites the original language with numbers and dates in words": [
+   "também reescreve o idioma original com números e datas por extenso"
+  ],
+  "translates what is missing in a series": [
+   "traduz o que falta numa série"
+  ],
+  "adds languages": [
+   "adiciona idiomas"
+  ],
+  "Language of the system": [
+   "Idioma do sistema"
+  ],
+  "Valid from the next time you open the program.": [
+   "Válido a partir da próxima abertura do programa."
+  ],
+  "The language was not saved:\n{e}": [
+   "O idioma não foi guardado:\n{e}"
+  ],
+  "Get new and corrected translations from GitHub": [
+   "Obter traduções novas e corrigidas do GitHub"
+  ],
+  "Look for them now": [
+   "Procurar agora"
+  ],
+  "Add a language": [
+   "Adicionar um idioma"
+  ],
+  "New language:": [
+   "Novo idioma:"
+  ],
+  "Translated by:": [
+   "Traduzido por:"
+  ],
+  "Forget the key": [
+   "Esquecer a chave"
+  ],
+  "Get one": [
+   "Obter uma"
+  ],
+  "Your key:": [
+   "A sua chave:"
+  ],
+  "Translate and add": [
+   "Traduzir e adicionar"
+  ],
+  "The texts of the app go to the service you choose, with your key: any cost is yours. The language stays on this computer.": [
+   "Os textos da aplicação vão para o serviço que escolher, com a sua chave: qualquer custo é da sua responsabilidade. O idioma permanece neste computador."
+  ],
+  "Change the key…": [
+   "Alterar a chave…"
+  ],
+  "Enter the key…": [
+   "Introduzir a chave…"
+  ],
+  "%1 (texts in English: %2)": [
+   "%1 (textos em inglês: %2)"
+  ],
+  "Complete": [
+   "Completar"
+  ],
+  "Save to a file…": [
+   "Guardar num ficheiro…"
+  ],
+  "The key is not valid.": [
+   "A chave não é válida."
+  ],
+  "The service is overloaded: try again in a while.": [
+   "O serviço está sobrecarregado: tente novamente mais tarde."
+  ],
+  "The credit is over.": [
+   "O crédito terminou."
+  ],
+  "The key is missing.": [
+   "A chave está em falta."
+  ],
+  "The limit of this key is reached: try again later.": [
+   "O limite desta chave foi atingido: tente novamente mais tarde."
+  ],
+  "It did not work: try again, or with another service.": [
+   "Não funcionou: tente novamente, ou com outro serviço."
+  ],
+  "No answer: check the connection.": [
+   "Sem resposta: verifique a ligação."
+  ],
+  "Working…": [
+   "A trabalhar…"
+  ],
+  "Updated: %1": [
+   "Atualizado: %1"
+  ],
+  "The translations are up to date.": [
+   "As traduções estão atualizadas."
+  ],
+  "%1 added. Texts still in English: %2.": [
+   "%1 adicionado. Textos ainda em inglês: %2."
+  ],
+  "%1 is ready: choose it above.": [
+   "%1 está pronto: escolha-o acima."
+  ],
+  "API key of %1:": [
+   "Chave API de %1:"
+  ],
+  "Key saved in the keyring.": [
+   "Chave guardada no chaveiro."
+  ],
+  "There is no keyring: the key is in a file only you can read.": [
+   "Não existe nenhum chaveiro: a chave está num ficheiro que só você pode ler."
+  ],
+  "Where should the language be saved?": [
+   "Onde deve o idioma ser guardado?"
+  ],
+  "Language saved.": [
+   "Idioma guardado."
+  ],
+  "VoiceStudio is not installed (AUR package voicestudio-git)": [
+   "O VoiceStudio não está instalado (pacote AUR voicestudio-git)"
+  ],
+  "VoiceStudio has not completed its initial configuration yet: open it once": [
+   "O VoiceStudio ainda não concluiu a configuração inicial: abre-o uma vez"
+  ],
+  "missing in the VoiceStudio Python environment:": [
+   "em falta no ambiente Python do VoiceStudio:"
+  ],
+  "model {nome} not downloaded ({nome2})": [
+   "modelo {nome} não descarregado ({nome2})"
+  ],
+  "VoiceStudio does not know where the Base model is located": [
+   "O VoiceStudio não sabe onde se encontra o modelo Base"
+  ],
+  "missing program {nome}": [
+   "falta o programa {nome}"
+  ],
+  "Installing Qwen3-TTS packages in the VoiceStudio Python environment…": [
+   "A instalar os pacotes Qwen3-TTS no ambiente Python do VoiceStudio…"
+  ],
+  "ERROR: the VoiceStudio Python environment lacks pip and the uv command is missing": [
+   "ERRO: o ambiente Python do VoiceStudio não tem o pip e falta o comando uv"
+  ],
+  "ERROR: installation of {gruppo} failed": [
+   "ERRO: a instalação de {gruppo} falhou"
+  ],
+  "Downloading model {nome} from Hugging Face ({repo}, about 4.3 GB) to {dest}…": [
+   "A descarregar o modelo {nome} do Hugging Face ({repo}, cerca de 4,3 GB) para {dest}…"
+  ],
+  "Model {nome} ready.": [
+   "Modelo {nome} pronto."
+  ],
+  "Download interrupted (attempt {x} of 3): resuming in 10 s…": [
+   "Descarregamento interrompido (tentativa {x} de 3): a retomar em 10 s…"
+  ],
+  "ERROR: the model {nome} failed to download. Please try again later.": [
+   "ERRO: falha ao descarregar o modelo {nome}. Tenta novamente mais tarde."
+  ],
+  "ERROR: {PREFS} is unreadable; leaving it untouched": [
+   "ERRO: {PREFS} ilegível; a deixar inalterado"
+  ],
+  "VoiceStudio connected to the Base model: if it is open, close and reopen it.": [
+   "VoiceStudio ligado ao modelo Base: se estiver aberto, fecha-o e volta a abri-o."
+  ],
+  "Open VoiceStudio once first: on first launch it downloads its environment (about 10 GB).": [
+   "Primeiro, abre o VoiceStudio uma vez: no primeiro arranque, descarrega o respetivo ambiente (cerca de 10 GB)."
+  ],
+  "TO DO: {testo}": [
+   "A FAZER: {testo}"
+  ],
+  "All ready.": [
+   "Tudo pronto."
+  ],
+  "invalid value for {id}: {testo}": [
+   "valor inválido para {id}: {testo}"
+  ],
+  "unknown option: {a}": [
+   "opção desconhecida: {a}"
+  ],
+  "MULTILINGUAL AUDIO GUIDES": [
+   "AUDIOGUIAS MULTILÍNGUAS"
+  ],
+  "MULTILINGUAL AUDIO GUIDES // QWEN3-TTS // VOICESTUDIO": [
+   "AUDIOGUIAS MULTILÍNGUAS // QWEN3-TTS // VOICESTUDIO"
+  ],
+  "Duration of {name} is unreadable": [
+   "Duração de {name} ilegível"
+  ],
+  "Check audio-guide audio via transcription": [
+   "Verificar áudio do audioguia através de transcrição"
+  ],
+  "only files starting with these prefixes, e.g. 04_2 15": [
+   "apenas ficheiros que comecem com estes prefixos, p. ex. 04_2 15"
+  ],
+  "audio folder": [
+   "pasta de áudio"
+  ],
+  "texts folder (one subfolder per language)": [
+   "pasta de textos (uma subpasta por idioma)"
+  ],
+  "below this score the file is flagged": [
+   "abaixo desta pontuação o ficheiro é sinalizado"
+  ],
+  "\n== {lang}: {files} files": [
+   "\n== {lang}: {files} ficheiros"
+  ],
+  "Audio is MISSING": [
+   "O áudio está EM FALTA"
+  ],
+  "LISTEN ({score:.2f})": [
+   "OUVIR ({score:.2f})"
+  ],
+  "ok ({score:.2f})": [
+   "ok ({score:.2f})"
+  ],
+  "\nChecked: {checked}. To listen: {flagged}. Missing or in error: {errors}.": [
+   "\nVerificados: {checked}. Para ouvir: {flagged}. Em falta ou com erro: {errors}."
+  ],
+  "(nothing)": [
+   "(nada)"
+  ],
+  "text:  {x}\n   audio:  {x2}": [
+   "texto:  {x}\n   áudio:  {x2}"
+  ],
+  "transcript:": [
+   "transcrição:"
+  ],
+  "to redo it: python3 2_genera_audio.py tutto {lang} --solo {name} --cartella {name2} --rifai, then 3_unisci_audio.py with the same choices (without --rifai)": [
+   "para refazer: python3 2_genera_audio.py tutto {lang} --solo {name} --cartella {name2} --rifai, depois 3_unisci_audio.py com as mesmas escolhas (sem --rifai)"
+  ]
+ }
+}

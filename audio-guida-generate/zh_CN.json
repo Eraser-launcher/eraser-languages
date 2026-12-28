@@ -1,0 +1,2868 @@
+{
+ "language": "zh_CN",
+ "revision": 9,
+ "texts": {
+  "Prepare short sentences to turn into audio": [
+   "准备要转化为音频的短句"
+  ],
+  "optional: only these ({LINGUE})": [
+   "可选：仅限这些 ({LINGUE})"
+  ],
+  "PREFIX": [
+   "前缀"
+  ],
+  "only texts starting like this": [
+   "仅限以此开头的文本"
+  ],
+  "redo even already prepared folders (loses manual corrections)": [
+   "重新生成已准备好的文件夹（将丢失手动修改）"
+  ],
+  "{lingua}/{stem}/{i:02d}.txt ({pezzo} chars)": [
+   "{lingua}/{stem}/{i:02d}.txt（{pezzo} 个字符）"
+  ],
+  "{lingua}/{stem}: {pezzi} files ({x} chars)": [
+   "{lingua}/{stem}：{pezzi} 个文件（{x} 个字符）"
+  ],
+  "\nPrepared texts: {fatti} ({file_tot} files)  ->  {frasi_dir}": [
+   "\n已准备的文本：{fatti}（{file_tot} 个文件）  ->  {frasi_dir}"
+  ],
+  "Already prepared and left as they were: {saltati} (--rifai to redo them)": [
+   "已准备好并保持原样：{saltati}（使用 --rifai 重新生成）"
+  ],
+  "Very long single sentences (not split; if the audio sounds bad they can be split manually):\n": [
+   "非常长的单句（不进行拆分；如果音频效果不好，可以手动拆分）：\n"
+  ],
+  "Generate sentence audio with VoiceStudio": [
+   "使用 VoiceStudio 生成句子音频"
+  ],
+  "regenerate even already done files": [
+   "重新生成已完成的文件"
+  ],
+  "NAME": [
+   "名称"
+  ],
+  "only all: take already ready sentences of that TEST instead of generating them": [
+   "仅全部：直接使用该 TEST 中已准备好的句子，而不重新生成"
+  ],
+  "with --da-test: texts not to take from the TEST": [
+   "配合 --da-test 使用：不从 TEST 中获取的文本"
+  ],
+  "do not ask for confirmation for VoiceStudio history": [
+   "不请求确认 VoiceStudio 历史记录"
+  ],
+  "[ERROR] VoiceStudio is not responding on {base}: open it and try again.": [
+   "[错误] VoiceStudio 在 {base} 上无响应：请打开它并重试。"
+  ],
+  "[ERROR] Invalid engine settings: {e}": [
+   "[错误] 引擎设置无效：{e}"
+  ],
+  "[ERROR] --da-test is only valid with \"tutto\".": [
+   "[错误] --da-test 仅在 \"tutto\"（全部）模式下有效。"
+  ],
+  "Nothing to generate: everything is already done (--rifai to redo), or step 1 is missing.": [
+   "无需生成：一切均已完成（使用 --rifai 重新生成），或者缺少第 1 步。"
+  ],
+  "[ERROR] {e}. Create it in the CREATE VOICE section and choose it as a sample.": [
+   "[ERROR] {e}. 请在“创建语音”部分中创建它并将其选为样本。"
+  ],
+  "\nWARNING: each file enters the VoiceStudio history ({x}); this run adds {lavori}.\nOlder unstarred generations are deleted, including audio.": [
+   "\n警告：每个文件都将进入 VoiceStudio 历史记录（{x}）；本次运行将添加 {lavori} 个任务。\n较旧且未加星标的生成内容将被删除，包括音频。"
+  ],
+  "unknown limit": [
+   "未知限制"
+  ],
+  "Continue? [y/N]": [
+   "是否继续？[y/N]"
+  ],
+  "Cancelled.": [
+   "已取消。"
+  ],
+  "Folder: {name}": [
+   "文件夹：{name}"
+  ],
+  "From TEST: {copiate} sentences copied": [
+   "来自 TEST：已复制 {copiate} 个句子"
+  ],
+  "Nothing to generate.": [
+   "无可生成内容。"
+  ],
+  "Engine {motore}, voice «{voce}», seed {seed}: {lavori} files": [
+   "引擎 {motore}，语音“{voce}”，随机种子 {seed}：{lavori} 个文件"
+  ],
+  "[GPU freed: using {vram}]": [
+   "[已释放 GPU：正在使用 {vram}]"
+  ],
+  "[{n:03d}/{lavori:03d}] {nome} ({testo} chars)…": [
+   "[{n:03d}/{lavori:03d}] {nome}（{testo} 个字符）…"
+  ],
+  "error:": [
+   "错误："
+  ],
+  "suspicious ({cps:.1f} char/s), retrying…": [
+   "疑似异常（{cps:.1f} 字符/秒），正在重试…"
+  ],
+  "FAILED": [
+   "失败"
+  ],
+  "{nome}  ({x:.1f} char/s)  {testo}": [
+   "{nome}  （{x:.1f} 字符/秒）  {testo}"
+  ],
+  "CHECK REQUIRED ({x:.1f} char/s)": [
+   "需要检查（{x:.1f} 字符/秒）"
+  ],
+  "ok ({x:.1f} char/s)": [
+   "正常（{x:.1f} 字符/秒）"
+  ],
+  "--- {x} (seed {seed})\n": [
+   "--- {x}（随机种子 {seed}）\n"
+  ],
+  "\nFinished in {x:.1f} min. Errors: {errori}. Check required: {sospetti}": [
+   "\n已完成，耗时 {x:.1f} 分钟。错误：{errori}。需要检查：{sospetti}"
+  ],
+  "(list in {controllo})": [
+   "（列表在 {controllo} 中）"
+  ],
+  "Merges the audio of each text into an mp3": [
+   "将每个文本的音频合并为一个 mp3"
+  ],
+  "all": [
+   "全部"
+  ],
+  "{lingua}/{name} (missing: {x})": [
+   "{lingua}/{name}（缺失：{x}）"
+  ],
+  "[ERROR] {w}: format differs from other files": [
+   "[错误] {w}：格式与其他文件不同"
+  ],
+  ", speed {velocita}": [
+   "，速度 {velocita}"
+  ],
+  "{lingua}/{name}  ({wavs} files": [
+   "{lingua}/{name}  （{wavs} 个文件"
+  ],
+  ", {proprie} with custom speed": [
+   "，{proprie} 个使用自定义速度"
+  ],
+  "MP3 files created: {fatti}": [
+   "已创建的 MP3 文件：{fatti}"
+  ],
+  "Skipped because incomplete (run step 2 first):\n": [
+   "已跳过，因为不完整（请先运行第 2 步）：\n"
+  ],
+  "development": [
+   "开发"
+  ],
+  "warm female": [
+   "温暖女声"
+  ],
+  "professional female": [
+   "专业女声"
+  ],
+  "warm male": [
+   "温暖男声"
+  ],
+  "professional male": [
+   "专业男声"
+  ],
+  "ENTER confirms · ESC cancels · arrows move · Ctrl+U clears · {text} characters": [
+   "ENTER确认 · ESC 取消 · 方向键移动 · Ctrl+U 清空 · {text} 个字符"
+  ],
+  "ENTER yes": [
+   "ENTER是"
+  ],
+  "ESC no": [
+   "ESC 否"
+  ],
+  "SPACE checks · all/none · ENTER confirms · ESC cancels": [
+   "SPACE勾选 · 全选/全不选 · ENTER确认 · ESC 取消"
+  ],
+  "Home": [
+   "主目录"
+  ],
+  "Data": [
+   "数据"
+  ],
+  "No items chosen: press SPACE on a file or folder.": [
+   "未选择任何项目：请在文件或文件夹上按SPACE。"
+  ],
+  "Path not found: {p}": [
+   "找不到路径：{p}"
+  ],
+  "PATH": [
+   "路径"
+  ],
+  "Type or paste the path to a folder or file.": [
+   "键入或粘贴文件夹或文件的路径。"
+  ],
+  "CHOOSE FILES TO IMPORT": [
+   "选择要导入的文件"
+  ],
+  "USE SELECTION ({scelti})": [
+   "使用所选（{scelti}）"
+  ],
+  "✎ type a path…": [
+   "✎ 键入路径…"
+  ],
+  ".. (parent folder)": [
+   "..（上级文件夹）"
+  ],
+  "({altri} other files of unsupported format hidden)": [
+   "（已隐藏 {altri} 个不支持格式的其他文件）"
+  ],
+  "and {x} more": [
+   "以及其他 {x} 个"
+  ],
+  "Chosen: {x}": [
+   "已选择：{x}"
+  ],
+  "none": [
+   "无"
+  ],
+  "SPACE chooses (file or entire folder) · ENTER enters · ◀ up · to all files · x clears · 1-9 quick folders · u uses · ESC cancels": [
+   "SPACE选择（文件或整个文件夹） · ENTER进入 · ◀ 上级 · 选所有文件 · x 清除 · 1-9 快捷文件夹 · u 使用 · ESC 取消"
+  ],
+  "ERROR: {e}": [
+   "错误：{e}"
+  ],
+  "completed": [
+   "已完成"
+  ],
+  "finished with errors": [
+   "完成但有错误"
+  ],
+  "stopped": [
+   "已停止"
+  ],
+  "DONE": [
+   "完成"
+  ],
+  "ERRORS": [
+   "错误"
+  ],
+  "IN PROGRESS": [
+   "进行中"
+  ],
+  "STOPPED": [
+   "已停止"
+  ],
+  "estimated time remaining: {rimasto}": [
+   "预计剩余时间：{rimasto}"
+  ],
+  "Wait for the current task to finish: the GPU is busy.": [
+   "请等待当前任务完成：GPU 正在忙。"
+  ],
+  "VoiceStudio Python not found: {VS_PY}": [
+   "未找到 VoiceStudio Python：{VS_PY}"
+  ],
+  "VoiceDesign model ready (loaded in {x} s).": [
+   "VoiceDesign 模型已就绪（在 {x} 秒内加载）。"
+  ],
+  "VoiceDesign failed to start: {x}": [
+   "VoiceDesign 启动失败：{x}"
+  ],
+  "VoiceDesign process closed": [
+   "VoiceDesign 进程已关闭"
+  ],
+  "generate ({pending} queued)": [
+   "生成（队列中有 {pending} 个）"
+  ],
+  "loading…": [
+   "正在加载…"
+  ],
+  "off": [
+   "关闭"
+  ],
+  "ready": [
+   "就绪"
+  ],
+  "main": [
+   "主"
+  ],
+  "CREATE VOICE": [
+   "创建语音"
+  ],
+  "A voice is created from a text DESCRIPTION (age, timbre, tone, emotion, rhythm), written in English. The VoiceDesign model reads the TEST SENTENCE with that voice: each proposal is a short audio clip. Listen to them (SPACE), change the description or sentence and regenerate: the model stays loaded, so each proposal arrives in a few seconds and automatically appears in the list.\n\nWhen you like a proposal, ENTER makes it the voice SAMPLE for that language. The sample is the mold: VoiceStudio (Qwen3-TTS Base) copies the timbre, rhythm, and emotion from it for all the sentences in the audio guide. This is why the tone is decided here, just once.\n\nTips: for the sample, use the \"standard sample text\" (about 15 s, with a question and exclamation); the FIXED seed is used to compare two descriptions while keeping everything else the same; high VARIABILITY makes the reading more lively but less predictable. Each language has its own sample: generate the other languages with the same description too.": [
+   "声音是通过一段用英语编写的文字描述（年龄、音色、语调、情感、节奏）创建的。VoiceDesign 模型会用该声音朗读测试句子：每个 提案 都是一段短音频剪辑。试听它们（SPACE），更改描述或句子并重新生成：模型会保持加载状态，因此每个 提案 只需几秒钟即可送达并自动出现在列表中。\n\n当你喜欢某个 提案 时，按ENTER即可将其设为该语言的语音 sample。sample 就是模版：VoiceStudio (Qwen3-TTS Base) 会从中复制音色、节奏和情感，用于音频指南中的所有句子。这就是为什么音调在这里只需决定一次。\n\n提示：对于 sample，请使用“standard sample text”（大约 15 秒，包含疑问句和感叹句）；固定（FIXED）的 seed 用于在保持其他一切不变的情况下比较两个描述；高 variability（可变性）会使朗读更生动，但更不可预测。每种语言都有自己的 sample：其他语言也请使用相同的描述进行生成。"
+  ],
+  "Write a voice description first.": [
+   "请先写一段语音描述。"
+  ],
+  "{quante} proposals queued for «{voce}». They will appear in the list as soon as they are ready.": [
+   "已为“{voce}”将 {quante} 个 提案 加入队列。它们准备就绪后会立即显示在列表中。"
+  ],
+  "(long: for a sample, 10-20 s is better)": [
+   "（长：作为 sample，10-20 秒更好）"
+  ],
+  "Ready: {voce} · {lingua} #{n} · {x} s · SPACE to listen{avviso}": [
+   "就绪：{voce} · {lingua} #{n} · {x} 秒 · 按SPACE试听{avviso}"
+  ],
+  "{lingua} proposal #{n} failed: {x}": [
+   "{lingua} 提案 #{n} 失败：{x}"
+  ],
+  "{lingua} sample for «{voce}»: proposal #{n}. The voice can now be used in TEST.": [
+   "“{voce}”的 {lingua} sample：提案 #{n}。现在该语音可以在 TEST 中使用了。"
+  ],
+  "This proposal has no creation data (made by crea_voce.py).": [
+   "此 提案 没有创建数据（由 crea_voce.py 制作）。"
+  ],
+  "Description, sentence, seed, and variability copied to the module: edit and regenerate.": [
+   "描述、句子、seed 和可变性已复制到模块中：请编辑并重新生成。"
+  ],
+  "Proposal #{n} deleted.": [
+   "Proposal #{n} 已删除。"
+  ],
+  "DELETE?": [
+   "删除？"
+  ],
+  "Delete the {lingua} proposal #{n} of «{voce}»?": [
+   "是否删除“{voce}”的 {lingua} 提案 #{n}？"
+  ],
+  "New voice «{nome}»: write the description and generate proposals.": [
+   "新语音“{nome}”：编写描述并生成 提案s。"
+  ],
+  "NEW VOICE": [
+   "新语音"
+  ],
+  "Voice name (lowercase letters, numbers, _), e.g. guida_calda_2. The current description remains in the module.": [
+   "语音名称（小写字母、数字、_），例如 guida_calda_2。当前的描述保留在模块中。"
+  ],
+  "Description «{preset}» loaded into the module.": [
+   "描述“{preset}”已加载到模块中。"
+  ],
+  "Default models cannot be deleted.": [
+   "无法删除默认模型。"
+  ],
+  "Delete the description model «{preset}»?": [
+   "是否删除描述模型“{preset}”？"
+  ],
+  "Description model «{nome}» saved.": [
+   "描述模型“{nome}”已保存。"
+  ],
+  "SAVE DESCRIPTION MODEL": [
+   "保存描述模型"
+  ],
+  "Model name, e.g. «warm guide with astonishment».": [
+   "模型名称，例如“带有惊叹的温暖导游”。"
+  ],
+  "VOICE DESCRIPTION (in English)": [
+   "语音描述（英文）"
+  ],
+  "Age, gender, timbre (deep, bright, husky…), emotion (warm, smiling, enthusiastic, calm…), style (museum guide, documentary narrator…), pace (relaxed, measured…). The language is added automatically.": [
+   "年龄、性别、音色（深沉、明亮、沙哑…）、情感（温暖、微笑、热情、平静…）、风格（博物馆导游、纪录片旁白…）、语速（轻松、适度…）。语言将自动添加。"
+  ],
+  "audio guide sentence (random)": [
+   "语音指南句子（随机）"
+  ],
+  "standard sample text": [
+   "标准 sample 文本"
+  ],
+  "custom sentence": [
+   "自定义句子"
+  ],
+  "TEST SENTENCE · {lingua}": [
+   "测试句子 · {lingua}"
+  ],
+  "Write the sentences to be read, in the chosen language. For a sample to use in the audio guide: 10-20 seconds, with a question and an exclamation.": [
+   "使用所选语言编写要朗读的句子。作为音频指南中使用的 sample：10-20 秒，带有疑问句和感叹句。"
+  ],
+  "An integer: with the same seed, description, and sentence, the proposal will be identical.": [
+   "一个整数：在 seed、描述和句子相同的情况下，生成的 提案 将完全相同。"
+  ],
+  "SEED": [
+   "种子"
+  ],
+  "VOICE": [
+   "语音"
+  ],
+  "Voice name": [
+   "语音名称"
+  ],
+  "◀▶ choose an existing voice · ENTER create a new voice": [
+   "◀▶ 选择现有语音 · ENTER 创建新语音"
+  ],
+  "Language": [
+   "语言"
+  ],
+  "◀▶ change language: proposals and test sentence follow the language": [
+   "◀▶ 更改语言：建议和测试句子将跟随语言"
+  ],
+  "CREATION INSTRUCTIONS": [
+   "创建说明"
+  ],
+  "Description model": [
+   "描述模型"
+  ],
+  "delete": [
+   "删除"
+  ],
+  "◀▶ browse models · ENTER load into description · Del delete a custom model": [
+   "◀▶ 浏览模型 · ENTER 加载到描述 · Del 删除自定义模型"
+  ],
+  "Model preview:": [
+   "模型预览："
+  ],
+  "Description": [
+   "描述"
+  ],
+  "ENTER edits the description": [
+   "ENTER 编辑描述"
+  ],
+  "Current description:": [
+   "当前描述："
+  ],
+  "Save this description as a model…": [
+   "将此描述保存为模型…"
+  ],
+  "ENTER: the current description becomes a reusable model": [
+   "ENTER：当前描述将变为可重复使用的模型"
+  ],
+  "TEST SENTENCE": [
+   "测试句子"
+  ],
+  "Text": [
+   "文本"
+  ],
+  "other sentence": [
+   "其他句子"
+  ],
+  "◀▶ standard / from audio guide / custom · ENTER write custom · n random sentence": [
+   "◀▶ 标准 / 来自语音导览 / 自定义 · ENTER 编写自定义 · n 随机句子"
+  ],
+  "Sentence that will be read ({lingua}):": [
+   "将要朗读的句子（{lingua}）："
+  ],
+  "GENERATION": [
+   "生成"
+  ],
+  "Proposals at a time": [
+   "每次生成的建议数"
+  ],
+  "◀▶ 1 to 8": [
+   "◀▶ 1 到 8"
+  ],
+  "Seed": [
+   "随机种子"
+  ],
+  "fixed": [
+   "固定"
+  ],
+  "random": [
+   "随机"
+  ],
+  "◀▶ random / fixed · ENTER write number (proposals use seed, seed+1…)": [
+   "◀▶ 随机 / 固定 · ENTER 输入数字（建议将使用 seed、seed+1…）"
+  ],
+  "Variability": [
+   "多变性"
+  ],
+  "◀▶ 0.30-1.50 · higher = more dynamic and unpredictable reading (default 0.90)": [
+   "◀▶ 0.30-1.50 · 值越高 = 朗读越生动且不可预测（默认 0.90）"
+  ],
+  "▶ GENERATE {n} PROPOSALS · {upper}": [
+   "▶ 生成 {n} 个建议 · {upper}"
+  ],
+  "ENTER starts: the proposals appear below as soon as they are ready": [
+   "ENTER 开始：建议准备就绪后将显示在下方"
+  ],
+  "▶ GENERATE {n} PROPOSALS IN ALL LANGUAGES": [
+   "▶ 在所有语言中生成 {n} 个建议"
+  ],
+  "ENTER: same description, sample text for each language (or your sentence, if written for that language)": [
+   "ENTER：相同的描述、每种语言的样本文本（或你的句子，如果已为该语言编写）"
+  ],
+  "VoiceDesign model": [
+   "VoiceDesign 模型"
+  ],
+  "ENTER": [
+   "ENTER"
+  ],
+  "download the model and free the GPU": [
+   "下载模型并释放 GPU"
+  ],
+  "load the model now (about 20 s)": [
+   "立即加载模型（约 20 秒）"
+  ],
+  "PROPOSALS · {voce} · {lingua}": [
+   "建议 · {voce} · {lingua}"
+  ],
+  "no proposals: choose the description and press GENERATE": [
+   "无建议：请选择描述并按“生成”"
+  ],
+  "generating…": [
+   "正在生成…"
+  ],
+  "failed": [
+   "失败"
+  ],
+  "SAMPLE": [
+   "样本"
+  ],
+  "♪ listening": [
+   "♪ 正在收听"
+  ],
+  "long": [
+   "长"
+  ],
+  "copy to form": [
+   "复制到表单"
+  ],
+  "SPACE listen · ENTER becomes sample · c copy to form · Del delete": [
+   "SPACE 收听 · ENTER 设为样本 · c 复制到表单 · Del 删除"
+  ],
+  "   created {when}": [
+   "   创建于 {when}"
+  ],
+  "Description:": [
+   "描述："
+  ],
+  "seed {x} · variability {x2}": [
+   "seed {x} · 多变性 {x2}"
+  ],
+  "Read text:": [
+   "朗读文本："
+  ],
+  "HOW IT WORKS": [
+   "使用方法"
+  ],
+  "VOICES": [
+   "语音"
+  ],
+  "Saved voices are ready models for the audio guide: a folder in voci/ with a sample for each language. ENTER makes a voice active (used by TEST and PRODUCTION).\n\nk = TEST WITH VOICESTUDIO: makes the real audio guide engine (Qwen3-TTS Base) read the test sentence, cloning the sample. This is the sound the audio guide will have: compare it with the sample. Requires VoiceStudio open (if closed, the script suggests launching it).": [
+   "保存的语音是语音导览的就绪模型：voci/ 文件夹中包含每种语言的一个样本。ENTER 使语音处于活动状态（供 TEST 和 PRODUCTION 使用）。\n\nk = 使用 VOICESTUDIO 测试：让真正的语音导览引擎（Qwen3-TTS Base）朗读测试句子并克隆样本。这就是语音导览将具有的声音：将其与样本进行比较。需要保持 VoiceStudio 打开（如果已关闭，脚本会建议启动它）。"
+  ],
+  "ready: {name} ({audio:.1f} s, {cps:.1f} char/s)": [
+   "就绪：{name}（{audio:.1f} 秒，{cps:.1f} 字符/秒）"
+  ],
+  "Test ready: «└ VoiceStudio test #{n}» under the voice · SPACE to listen to it": [
+   "测试就绪：语音下方的“└ VoiceStudio 测试 #{n}” · 按 SPACE 收听"
+  ],
+  "VoiceStudio test · {nome} · {lingua}": [
+   "VoiceStudio 测试 · {nome} · {lingua}"
+  ],
+  "Sentence that VoiceStudio will read with the chosen voice (k key on the voice).": [
+   "VoiceStudio 将使用所选语音（语音上的 k 键）朗读的句子。"
+  ],
+  "◀▶ change language": [
+   "◀▶ 更改语言"
+  ],
+  "Test sentence": [
+   "测试句子"
+  ],
+  "ENTER edits the sentence read by the VoiceStudio test": [
+   "ENTER 编辑 VoiceStudio 测试所朗读的句子"
+  ],
+  "Test sentence:": [
+   "测试句子："
+  ],
+  "SAVED VOICES  ·  ENTER activate · SPACE sample · k VoiceStudio test": [
+   "保存的语音  ·  ENTER 激活  ·  SPACE 样本  ·  k VoiceStudio 测试"
+  ],
+  "ACTIVE": [
+   "活动"
+  ],
+  "This voice does not have a sample in this language: create it in CREATE VOICE.": [
+   "此语音在此语言中没有样本：请在“创建语音”中创建它。"
+  ],
+  "test VoiceStudio": [
+   "VoiceStudio 测试"
+  ],
+  "open in CREATE VOICE": [
+   "在“创建语音”中打开"
+  ],
+  "rename": [
+   "重命名"
+  ],
+  "duplicate": [
+   "复制"
+  ],
+  "ENTER play · SPACE sample · k test VoiceStudio · e open in CREATE VOICE · r rename · u duplicate · Del delete": [
+   "ENTER 播放 · SPACE 样本 · k VoiceStudio 测试 · e 在“创建语音”中打开 · r 重命名 · u 复制 · Del 删除"
+  ],
+  "└ test VoiceStudio #{n}": [
+   "└ VoiceStudio 测试 #{n}"
+  ],
+  "SPACE listen · Del delete": [
+   "SPACE 收听 · Del 删除"
+  ],
+  "Samples:": [
+   "样本："
+  ],
+  "missing": [
+   "缺失"
+  ],
+  "The «original» voice cannot be renamed.": [
+   "“original”（原始）语音无法重命名。"
+  ],
+  "Invalid or already used name.": [
+   "无效或已被使用的名称。"
+  ],
+  "«{nome}» is now named «{nuovo}».": [
+   "“{nome}”已重命名为“{nuovo}”。"
+  ],
+  "RENAME VOICE": [
+   "重命名语音"
+  ],
+  "Copy created: «{nuovo}».": [
+   "已创建副本：“{nuovo}”。"
+  ],
+  "DUPLICATE VOICE": [
+   "复制语音"
+  ],
+  "Name of the copy (proposals included).": [
+   "副本名称（包含建议）。"
+  ],
+  "The «original» voice cannot be deleted from here.": [
+   "“original”（原始）语音无法在此处删除。"
+  ],
+  "«{nome}» moved to voci/_cestino/. Activate another voice.": [
+   "“{nome}”已移至 voci/_cestino/。请激活其他语音。"
+  ],
+  "«{nome}» moved to voci/_cestino/ (recoverable).": [
+   "“{nome}”已移至 voci/_cestino/（可恢复）。"
+  ],
+  "Move the voice «{nome}» to the trash (voci/_cestino/)? Proposals and samples remain recoverable from there.": [
+   "将语音“{nome}”移至回收站 (voci/_cestino/)？建议和样本仍可从那里恢复。"
+  ],
+  "SAVED VOICES": [
+   "保存的语音"
+  ],
+  "ON EACH SENTENCE (same in TEST, PRODUCTION and SENTENCES)\nSPACE listen at chosen speed · ◀▶ speed of the sentence only (mp3 updates automatically) · g regenerate with a NEW seed · s regenerate with the SAME seed · e edit text.\nThe previous audio is not lost: it appears below as «version»; SPACE listens to it, ENTER restores it, Del deletes it.\n\nAPPROVED SENTENCES (TEST and PRODUCTION): v checks or unchecks [✓] on an already generated sentence; v on a stop's row checks or unchecks all its sentences together. The mark only applies to the folder where you put it (copying with p from TEST does not pass it to PRODUCTION). A approved sentence does not regenerate, does not change speed or version, is not replaced by «Complete», by p in TEST or by a new start on the same folder, and its text does not change. To change it, remove the checkmark first. The LANGUAGE speed and pauses still affect the final mp3.\n\nGPU MEMORY: f clears VRAM when no job is running. When regenerating with g or s, memory is cleared automatically if it is almost full or if a generation fails (then retries).": [
+   "关于每个句子（在 TEST、PRODUCTION 和 SENTENCES 中相同）\nSPACE 以所选速度收听 · ◀▶ 仅调整该句子的速度（mp3 会自动更新） · g 使用新 seed 重新生成 · s 使用相同 seed 重新生成 · e 编辑文本。\n先前的音频不会丢失：它会显示在下方作为“版本”；SPACE 收听，ENTER 恢复，Del 删除。\n\n已批准的句子（TEST 和 PRODUCTION）：v 用于勾选或取消勾选 [✓] 已生成的句子；在站点行上按 v 可同时勾选或取消勾选其所有句子。该标记仅适用于你放置它的文件夹（使用 p 从 TEST 复制不会将其传递给 PRODUCTION）。已批准的句子不会重新生成、不会更改速度或版本、不会被“完成”、TEST 中的 p 或同一文件夹上的新启动所替换，并且其文本也不会更改。若要更改它，请先取消勾选。语言速度和停顿仍会影响最终的 mp3。\n\nGPU 内存：f 在没有任务运行时清理 VRAM。使用 g 或 s 重新生成时，如果内存几乎已满或生成失败，内存将自动清理（然后重试）。"
+  ],
+  "seed {seed}?": [
+   "seed {seed}？"
+  ],
+  "a PRODUCTION": [
+   "一个 PRODUCTION"
+  ],
+  "a TEST": [
+   "一个 TEST"
+  ],
+  "There is no {cosa} yet for this voice: press START first.": [
+   "此语音尚无 {cosa}：请先按“开始”。"
+  ],
+  "GPU memory almost full: clearing before generating…": [
+   "GPU 内存几乎已满：正在生成前清理…"
+  ],
+  "Generation failed ({e}): clearing GPU memory and retrying…": [
+   "生成失败 ({e})：正在清理 GPU 内存并重试…"
+  ],
+  "SPACE on the sentence to listen to it": [
+   "在句子上按 SPACE 以收听"
+  ],
+  "audio identical to before: does not change with the same seed": [
+   "音频与之前完全相同：使用相同的 seed 不会改变"
+  ],
+  "{lingua}/{testo}/{stem}: {audio:.1f} s, {cps:.1f} char/s (seed {seed})": [
+   "{lingua}/{testo}/{stem}：{audio:.1f} 秒，{cps:.1f} 字符/秒（seed {seed}）"
+  ],
+  "regenerate": [
+   "重新生成"
+  ],
+  "merge": [
+   "合并"
+  ],
+  "Regenerating {lingua}/{testo}/{stem} ({x})": [
+   "正在重新生成 {lingua}/{testo}/{stem} ({x})"
+  ],
+  "new seed": [
+   "新 seed"
+  ],
+  "same seed": [
+   "相同 seed"
+  ],
+  "Audio not generated yet.": [
+   "尚未生成音频。"
+  ],
+  "here": [
+   "此处"
+  ],
+  "in the displayed PRODUCTION": [
+   "在显示的 PRODUCTION 中"
+  ],
+  "Sentence {stem} marked as approved {dove}: remove the checkmark (v) to change it.": [
+   "句子 {stem} 已标记为已批准 {dove}：请移除勾选 (v) 以对其进行更改。"
+  ],
+  "APPROVED, will no longer be touched.": [
+   "已批准，将不再更改。"
+  ],
+  "Sentence {stem}:": [
+   "句子 {stem}："
+  ],
+  "no longer approved, can be changed again.": [
+   "不再批准，可以再次更改。"
+  ],
+  "Sentence {stem}: speed {nuova:.2f}. SPACE to listen; mp3 updates automatically.": [
+   "句子 {stem}：速度 {nuova:.2f}。按 SPACE 收听；mp3 会自动更新。"
+  ],
+  "There is no PRODUCTION yet: start it with «Use sentences from a TEST» checked.": [
+   "尚无 PRODUCTION：请勾选“使用来自 TEST 的句子”将其启动。"
+  ],
+  "Sentence {stem} copied to the displayed PRODUCTION.": [
+   "句子 {stem} 已复制到显示的 PRODUCTION。"
+  ],
+  "In the displayed PRODUCTION this sentence is marked as approved: not replacing it.": [
+   "在显示的 PRODUCTION 中，此句子已被标记为已批准：不予替换。"
+  ],
+  "This exact audio is already present in the displayed PRODUCTION.": [
+   "显示的 PRODUCTION 中已存在此完全相同的音频。"
+  ],
+  "The text has changed since this audio: regenerate it first (g or s).": [
+   "此音频之后的文本已更改：请先重新生成（g 或 s）。"
+  ],
+  "SPACE listen · ◀▶ speed · g new seed · s same seed": [
+   "SPACE 收听 · ◀▶ 速度 · g 新 seed · s 相同 seed"
+  ],
+  "edit": [
+   "编辑"
+  ],
+  "ENTER text": [
+   "ENTER 文本"
+  ],
+  "and text": [
+   "和文本"
+  ],
+  "in PRODUCTION": [
+   "在 PRODUCTION 中"
+  ],
+  "p switch to PRODUCTION": [
+   "p 切换到 PRODUCTION"
+  ],
+  "approve": [
+   "批准"
+  ],
+  "v approve": [
+   "v 批准"
+  ],
+  "SPACE listen · v uncheck «approved» (now the sentence is locked)": [
+   "SPACE 收听 · v 取消勾选“已批准”（现在该句子已被锁定）"
+  ],
+  "changed": [
+   "已修改"
+  ],
+  "Sentence {stem} marked as approved: uncheck (v) before changing version.": [
+   "句子 {stem} 已标记为已批准：更改版本前请取消勾选 (v)。"
+  ],
+  "Sentence {stem}: now using version {v}. The previous one is among the versions.": [
+   "句子 {stem}：现在使用版本 {v}。前一个版本保留在版本列表中。"
+  ],
+  "Delete version {v} of sentence {stem}? This cannot be undone.": [
+   "要删除句子 {stem} 的版本 {v} 吗？此操作无法撤销。"
+  ],
+  "different text": [
+   "不同的文本"
+  ],
+  "└ version {v}": [
+   "└ 版本 {v}"
+  ],
+  "unsaved seed": [
+   "未保存的 seed"
+  ],
+  "SPACE listen · ENTER use this version · Del delete": [
+   "SPACE 听 · ENTER 使用此版本 · Del 删除"
+  ],
+  "Previous version. Read text:": [
+   "上一版本。朗读文本："
+  ],
+  "unsaved": [
+   "未保存"
+  ],
+  "PRODUCTION": [
+   "PRODUCTION"
+  ],
+  "TEST generates only the texts listed in testi_TEST/ (change them in «Test texts»): useful for testing voice, speed, and pauses in a few minutes. Each START TEST creates a new folder in TEST/audio/ (voice, date, and time): previous TESTs remain.": [
+   "TEST 仅生成 testi_TEST/ 中列出的文本（可在“测试文本”中更改）：几分钟内即可用于测试语音、速度和停顿。每次“开始 TEST”都会在 TEST/audio/ 中创建一个新文件夹（包含语音、日期和时间）：先前的 TEST 仍会保留。"
+  ],
+  "PRODUCTION generates all texts. Each START PRODUCTION creates a new folder in audio_out/ (voice, date, and time): previous productions remain.\n\nIf sentences turned out well in a TEST, check «Use sentences from a TEST»: they are copied instead of being generated. You can choose the TEST and texts.\n\nIf you interrupt, or add a language, «Complete» only does what is missing in the shown PRODUCTION.\n\nAt the top: duration of each language and total of the shown PRODUCTION. In the results, each language is a group (ENTER opens/closes) with its duration and how many sentences are valid.": [
+   "PRODUCTION 会生成所有文本。每次“开始 PRODUCTION”都会在 audio_out/ 中创建一个新文件夹（包含语音、日期和时间）：先前的生产版本仍会保留。\n\n如果在 TEST 中的句子效果很好，请勾选“使用来自 TEST 的句子”：它们将被直接复制而不是重新生成。你可以选择 TEST 和文本。\n\n如果你中断了操作，或者添加了一种语言，“完成”将仅补全显示的 PRODUCTION 中缺少的内容。\n\n顶部显示：每种语言的持续时间以及显示的 PRODUCTION 总时长。在结果中，每种语言是一个组（按 ENTER 打开/关闭），带有其时长以及有效句子的数量。"
+  ],
+  "«Shown {x}» chooses which one to listen to and work on. SPACE on an mp3 plays it, ENTER opens its sentences. On a language ◀▶ changes the speed for the whole language. ⚠ = suspicious audio (possibly skipped words or noises).\n\n": [
+   "“显示的 {x}”用于选择要收听和处理的内容。在 mp3 上按 SPACE 可进行播放，按 ENTER 可打开其句子。在语言上按 ◀▶ 可更改整门语言的速度。⚠ = 可疑音频（可能跳词或有噪声）。\n\n"
+  ],
+  "TEST": [
+   "TEST"
+  ],
+  "Choose at least one language.": [
+   "请至少选择一种语言。"
+  ],
+  "The voice «{voce}» does not have a sample for: {mancanti}. Create it in CREATE VOICE or remove those languages.": [
+   "语音“{voce}”缺少以下语言的样本：{mancanti}。请在“创建语音”中创建或移除这些语言。"
+  ],
+  "There is nothing for this voice yet: press START first.": [
+   "此语音暂无内容：请先按“开始”。"
+  ],
+  "{name}: merging mp3s": [
+   "{name}：正在合并 mp3"
+  ],
+  "{name} · voice {voce}": [
+   "{name} · 语音 {voce}"
+  ],
+  "generate": [
+   "生成"
+  ],
+  "VOICESTUDIO HISTORY": [
+   "VOICESTUDIO 历史记录"
+  ],
+  "This run creates {fare} generations; VoiceStudio keeps {cap} and deletes the oldest ones without a star (including audios, even your tests made in the app).": [
+   "此运行将创建 {fare} 个生成结果；VoiceStudio 保留 {cap} 个并删除没有星标的最旧生成结果（包括音频，甚至包括你在应用中进行的测试）。"
+  ],
+  "remove the limit and start": [
+   "取消限制并开始"
+  ],
+  "ENTER start anyway": [
+   "ENTER 仍然开始"
+  ],
+  "There is no PRODUCTION to verify yet.": [
+   "尚无 PRODUCTION 可供验证。"
+  ],
+  "Verify with transcription": [
+   "通过转写验证"
+  ],
+  "check": [
+   "检查"
+  ],
+  "At least one text is needed.": [
+   "至少需要一个文本。"
+  ],
+  "Test texts: {x}": [
+   "测试文本：{x}"
+  ],
+  "TEST TEXTS": [
+   "测试文本"
+  ],
+  "Choose the texts to use in the TEST (apply to all languages).": [
+   "选择要在 TEST 中使用的文本（适用于所有语言）。"
+  ],
+  "{x} {t}  ({buone}/{frasi} sentences)": [
+   "{x} {t}  （{buone}/{frasi} 个句子）"
+  ],
+  "In this TEST there are no usable sentences for the chosen languages.": [
+   "此 TEST 中没有适用于所选语言的可用句子。"
+  ],
+  "{presi} texts out of {trovati} will be taken from the TEST. Copying happens with START PRODUCTION.": [
+   "将从 TEST 中获取 {trovati} 个文本中的 {presi} 个。复制操作将在“开始 PRODUCTION”时进行。"
+  ],
+  "TEXTS TO TAKE FROM THE TEST": [
+   "从 TEST 获取的文本"
+  ],
+  "Uncheck the texts you are not convinced by: those will be generated again. Copying happens with START PRODUCTION.": [
+   "取消勾选你不满意的文本：这些文本将重新生成。复制操作将在“开始 PRODUCTION”时进行。"
+  ],
+  "No saved voice: create one in 1 CREATE VOICE.": [
+   "无保存的语音：请在“1 创建语音”中创建一个。"
+  ],
+  "Speed {l}: {nuova:.2f} (applies to TEST and PRODUCTION).": [
+   "速度 {l}：{nuova:.2f}（适用于 TEST 和 PRODUCTION）。"
+  ],
+  "WHAT TO GENERATE": [
+   "生成内容"
+  ],
+  "Voice": [
+   "语音"
+  ],
+  "◀▶ changes the active voice (applies to TEST and PRODUCTION)": [
+   "◀▶ 更改活动语音（适用于 TEST 和 PRODUCTION）"
+  ],
+  "Engine": [
+   "引擎"
+  ],
+  "◀▶ qwen3-tts (new) / omnivoice (previous one)": [
+   "◀▶ qwen3-tts（新）/ omnivoice（先前的版本）"
+  ],
+  "sample missing": [
+   "缺少样本"
+  ],
+  "speed": [
+   "速度"
+  ],
+  "SPACE to include/exclude · ◀▶ language speed (mp3s update automatically)": [
+   "SPACE 包含/排除 · ◀▶ 语言速度（mp3 会自动更新）"
+  ],
+  "Test texts": [
+   "测试文本"
+  ],
+  "ENTER to choose which texts to use in the TEST": [
+   "ENTER 选择要在 TEST 中使用的文本"
+  ],
+  "(VoiceStudio is closed)": [
+   "（VoiceStudio 已关闭）"
+  ],
+  "There is no TEST yet for this voice to take sentences from.": [
+   "此语音尚无 TEST 可用于获取句子。"
+  ],
+  "READY SENTENCES": [
+   "就绪句子"
+  ],
+  "{x} Use sentences from a TEST": [
+   "{x} 使用来自 TEST 的句子"
+  ],
+  "SPACE: on = ready sentences in the TEST are copied instead of generated": [
+   "SPACE：开启 = 复制 TEST 中的就绪句子，而不是重新生成"
+  ],
+  "Which TEST": [
+   "哪个 TEST"
+  ],
+  "◀ older TEST · ▶ newer": [
+   "◀ 较旧的 TEST · ▶ 较新的 TEST"
+  ],
+  "Which texts": [
+   "哪些文本"
+  ],
+  "all ready ones": [
+   "所有就绪的文本"
+  ],
+  "{n_esclusi} left out": [
+   "已排除 {n_esclusi} 个"
+  ],
+  "ENTER to choose which texts to take sentences from": [
+   "ENTER 选择要从中获取句子的文本"
+  ],
+  "START": [
+   "开始"
+  ],
+  "{dal_test} sentences from TEST ·": [
+   "来自 TEST 的 {dal_test} 个句子 ·"
+  ],
+  "{genera} to generate": [
+   "待生成的 {genera} 个"
+  ],
+  "New folder: {riepilogo}{chiuso}": [
+   "新文件夹：{riepilogo}{chiuso}"
+  ],
+  "ENTER to stop immediately": [
+   "ENTER 立即停止"
+  ],
+  "■ STOP JOB": [
+   "■ 停止任务"
+  ],
+  "▶ START {nome_sez}": [
+   "▶ 开始 {nome_sez}"
+  ],
+  "ENTER to create a new folder (previous ones remain) and merge the mp3s": [
+   "ENTER 创建新文件夹（先前的文件夹保留）并合并 mp3"
+  ],
+  "the displayed PRODUCTION": [
+   "显示的 PRODUCTION"
+  ],
+  "the displayed TEST": [
+   "显示的 TEST"
+  ],
+  "↳ Complete {quale} ({manca} missing or modified sentences)": [
+   "↳ 完成 {quale}（{manca} 个缺失或修改的句子）"
+  ],
+  "ENTER to do only what is missing, inside {quale}": [
+   "ENTER 仅在 {quale} 中执行缺失的部分"
+  ],
+  "Only merge mp3s (after changing speed or pauses)": [
+   "仅合并 mp3（在更改速度或停顿之后）"
+  ],
+  "ENTER: remake mp3s of {x}, without VoiceStudio": [
+   "ENTER：重新制作 {x} 的 mp3，不通过 VoiceStudio"
+  ],
+  "ENTER: transcribe mp3s of the displayed PRODUCTION and report skipped words": [
+   "ENTER：转写显示的 PRODUCTION 的 mp3 并报告跳过的单词"
+  ],
+  "Open results folder": [
+   "打开结果文件夹"
+  ],
+  "ENTER to open {cartella} in the file manager": [
+   "ENTER 在文件管理器中打开 {cartella}"
+  ],
+  "RESULTS": [
+   "结果"
+  ],
+  "Displayed PRODUCTION": [
+   "显示的 PRODUCTION"
+  ],
+  "Displayed TEST": [
+   "显示的 TEST"
+  ],
+  "◀ older · ▶ newer": [
+   "◀ 较旧 · ▶ 较新"
+  ],
+  "Open / close all languages": [
+   "打开/关闭所有语言"
+  ],
+  "ENTER to open or close all language groups": [
+   "ENTER 打开或关闭所有语言组"
+  ],
+  "DURATION · {quale}: {imp}": [
+   "持续时间 · {quale}：{imp}"
+  ],
+  "({n_mp3}/{n_testi} mp3)": [
+   "（{n_mp3}/{n_testi} 个 mp3）"
+  ],
+  "TOTAL {tot}  ·  {tot_mp3} mp3 of {tot_testi}  ·  approved sentences {tot_valide}/{tot_frasi}": [
+   "总计 {tot}  ·  {tot_mp3}/{tot_testi} 个 mp3  ·  有效句子 {tot_valide}/{tot_frasi}"
+  ],
+  "{fatte}/{totale} sentences": [
+   "{fatte}/{totale} 个句子"
+  ],
+  "duration {dur} · {n_mp3}/{n_testi} mp3": [
+   "时长 {dur} · {n_mp3}/{n_testi} 个 mp3"
+  ],
+  "ENTER to open/close texts for this language": [
+   "ENTER 打开/关闭此语言的文本"
+  ],
+  "approved": [
+   "已批准"
+  ],
+  "{n_fatte}/{frasi} sentences": [
+   "{n_fatte}/{frasi} 个句子"
+  ],
+  "updating mp3…": [
+   "正在更新 mp3…"
+  ],
+  "{x} {t}: no sentences generated yet.": [
+   "{x} {t}：尚未生成句子。"
+  ],
+  "{x} {t}: APPROVED ({pronte} locked sentences)": [
+   "{x} {t}：已批准（{pronte} 个锁定句子）"
+  ],
+  "{mancano} sentences not yet generated": [
+   "有 {mancano} 个句子尚未生成"
+  ],
+  "{x} {t}: unchecked all {pronte} sentences.": [
+   "{x} {t}：已取消所有 {pronte} 个句子的勾选。"
+  ],
+  "approve the stop": [
+   "批准此站点"
+  ],
+  "mp3 not created yet.": [
+   "mp3 尚未创建。"
+  ],
+  "SPACE listen to mp3 · ENTER open/close sentences · v approve entire stop": [
+   "SPACE 听 mp3 · ENTER 打开/关闭句子 · v 批准整个站点"
+  ],
+  "nothing for this voice yet": [
+   "此语音暂无内容"
+  ],
+  "no date (old)": [
+   "无日期（旧）"
+  ],
+  "ERROR": [
+   "错误"
+  ],
+  "characters": [
+   "字符"
+  ],
+  "audio: {d:.1f} s · {x:.1f} char/s": [
+   "音频：{d:.1f} 秒 · {x:.1f} 字符/秒"
+  ],
+  "(presumed: audio made before saving)": [
+   "（推测：在保存之前制作的音频）"
+  ],
+  "sentence speed {propria:.2f} × language {lang:.2f} = {x:.2f}": [
+   "句子速度 {propria:.2f} × 语言 {lang:.2f} = {x:.2f}"
+  ],
+  "speed out of range: listen to it, it may have skipped words or contain noise": [
+   "速度超出正常范围：请听一下，可能跳过了单词或包含噪声"
+  ],
+  "text modified after audio: regenerate it (g or s)": [
+   "音频生成后文本已被修改：请重新生成（g 或 s）"
+  ],
+  "audio not generated yet": [
+   "音频尚未生成"
+  ],
+  "TEXTS": [
+   "文本"
+  ],
+  "A TEXT SERIES is a folder containing full texts (testi/), the same texts divided into short sentences (frasi/), TEST texts, and its TESTS and PRODUCTIONS. TEST, PRODUCTION, and SENTENCES always work on the CURRENT series, also displayed at the top of the bar. «principale» is the starting one (testi/ and frasi/ from the data folder).\n\nIMPORTING NEW TEXTS\n1. «File to import»: ENTER opens the browser. SPACE chooses a file or an entire folder (all its .txt .md .docx .odt .pdf files), even more than one. Each file becomes a text; the order is alphabetical by name, so it is best if they start with a number (01_…, 02_…).\n2. Check the new folder name, file language, and languages to translate into.\n3. «IMPORT»: copies the files to progetti/<name>/originali, divides each text into short sentences (one or two full sentences, as before), then translates sentence by sentence: in each language files 01, 02… correspond. Translation uses the local villa site keys if available (it turns on automatically and turns off when finished), otherwise Gemini with the key entered in 7 SETTINGS. When work is finished, the new series becomes the CURRENT one.\n\nIf a translation fails (quota, network), «Complete missing translations» tries again. To go back to previous texts: «Current series» ◀▶ principale. Nothing is deleted.": [
+   "文本系列是一个文件夹，包含完整文本 (testi/)、划分为短句的相同文本 (frasi/)、TEST 文本及其 TEST 和 PRODUCTION。TEST、PRODUCTION 和 SENTENCES 始终对当前的系列生效，该系列也显示在顶部栏中。“principale”是初始系列（来自数据文件夹的 testi/ 和 frasi/）。\n\n导入新文本\n1. “要导入的文件”：ENTER 打开浏览器。SPACE 选择一个文件或整个文件夹（其所有 .txt .md .docx .odt .pdf 文件），甚至多个文件。每个文件成为一个文本；顺序按名称按字母顺序排列，因此最好以数字开头（01_…, 02_…）。\n2. 检查新文件夹名称、文件语言以及要翻译的目标语言。\n3. “导入”：将文件复制到 progetti/<name>/originali，将每个文本分割为短句（如前所述，一到两个完整句子），然后逐句翻译：每种语言中的文件 01、02… 相对应。翻译会使用本地别墅网站密钥（如果可用，会自动启用并在完成后关闭），否则使用在“7 设置”中输入的 Gemini 密钥。工作完成后，新系列将成为当前系列。\n\n如果翻译失败（配额、网络），“完成缺失的翻译”会重试。要返回先前的文本：“当前系列” ◀▶ principale。不会删除任何内容。"
+  ],
+  "An operation is in progress: wait for it to finish before changing the text series.": [
+   "有操作正在进行中：请等待其完成后再更改文本系列。"
+  ],
+  "Current text series: «{nome}». TEST, PRODUCTION, and SENTENCES now work on this.": [
+   "当前文本系列：“{nome}”。TEST、PRODUCTION 和 SENTENCES 现在对此系列生效。"
+  ],
+  "Translations of «{nome}»": [
+   "“{nome}”的翻译"
+  ],
+  "translate": [
+   "翻译"
+  ],
+  "This series already has all languages.": [
+   "此系列已包含所有语言。"
+  ],
+  "ALSO TRANSLATE INTO": [
+   "同时翻译成"
+  ],
+  "Checked languages are translated from the original language of the series.": [
+   "勾选的语言将从系列的原始语言进行翻译。"
+  ],
+  "Selected {scelti} items: {n} files to import.": [
+   "已选择 {scelti} 个项目：有 {n} 个文件要导入。"
+  ],
+  "First choose the files to import (step 1).": [
+   "请先选择要导入的文件（第 1 步）。"
+  ],
+  "The progetti/{nome} folder already exists: change the name (step 2).": [
+   "progetti/{nome} 文件夹已存在：请更改名称（第 2 步）。"
+  ],
+  "Series «{nome}» ready and CURRENT.": [
+   "«{nome}» 系列已准备就绪且为最新。"
+  ],
+  "Some translations are missing: «Complete missing translations».": [
+   "部分翻译缺失：“完成缺失的翻译”。"
+  ],
+  "Importing «{nome}»": [
+   "正在导入 «{nome}»"
+  ],
+  "import": [
+   "导入"
+  ],
+  "IMPORT?": [
+   "导入？"
+  ],
+  "{files} files → progetti/{nome}. File language: {lingua}.": [
+   "{files} 个文件 → progetti/{nome}。文件语言：{lingua}。"
+  ],
+  "No translation.": [
+   "无翻译。"
+  ],
+  "Translate into: {nl}.": [
+   "翻译为：{nl}。"
+  ],
+  "Numbers and dates spelled out even in the original language.": [
+   "即使在原文中也将数字和日期拼写出来。"
+  ],
+  "Translating using local site keys: if off, it turns on and then turns off again.": [
+   "使用本地网站密钥进行翻译：若关闭，则会先开启随后再次关闭。"
+  ],
+  "Translating with Gemini (key from SETTINGS).": [
+   "使用 Gemini 进行翻译（使用来自“设置”的密钥）。"
+  ],
+  "WARNING: no translator available, enter your Gemini key in 7 SETTINGS.": [
+   "警告：没有可用的翻译器，请在 7 设置中输入你的 Gemini 密钥。"
+  ],
+  "ENTER import": [
+   "ENTER 导入"
+  ],
+  "When finished, the new series becomes the current one.": [
+   "完成后，新系列将成为当前系列。"
+  ],
+  "CURRENT TEXT SERIES": [
+   "当前文本系列"
+  ],
+  "Current series": [
+   "当前系列"
+  ],
+  "language": [
+   "语言"
+  ],
+  "languages": [
+   "语言"
+  ],
+  "{attuale}  ({n_testi} texts, {stato} {x})": [
+   "{attuale}  （{n_testi} 个文本，{stato} {x}）"
+  ],
+  "◀▶ change the series used by TEST, PRODUCTION and SENTENCES": [
+   "◀▶ 更改 TEST、PRODUCTION 和“句子”所使用的系列"
+  ],
+  "(audio guide folder)": [
+   "（语音导览文件夹）"
+  ],
+  "folder:": [
+   "文件夹："
+  ],
+  "🔒 protected (open)": [
+   "🔒 受保护（已打开）"
+  ],
+  "{x} {t} texts, {f} sentences": [
+   "{x} {t} 个文本，{f} 个句子"
+  ],
+  "no text divided into sentences": [
+   "没有划分为句子的文本"
+  ],
+  "Complete missing translations ({manca})": [
+   "完成缺失的翻译（{manca}）"
+  ],
+  "ENTER retries failed translations": [
+   "ENTER 重试失败的翻译"
+  ],
+  "Translate into other languages too…": [
+   "同时翻译为其他语言…"
+  ],
+  "ENTER chooses languages to add to this series": [
+   "ENTER 选择要添加到此系列的语言"
+  ],
+  "Open series folder": [
+   "打开系列文件夹"
+  ],
+  "ENTER opens folder in file manager": [
+   "ENTER 在文件管理器中打开文件夹"
+  ],
+  "IMPORT NEW TEXTS → NEW FOLDER": [
+   "导入新文本 → 新文件夹"
+  ],
+  "(from {scelti} choices)": [
+   "（从 {scelti} 个选项中）"
+  ],
+  "{n_file} files": [
+   "{n_file} 个文件"
+  ],
+  "none · ENTER to choose": [
+   "无 · ENTER 以选择"
+  ],
+  "Texts that will be created, in this order (name ← file):": [
+   "将按此顺序创建的文本（名称 ← 文件）："
+  ],
+  "… and {x} more": [
+   "… 以及另外 {x} 个"
+  ],
+  "No file chosen.": [
+   "未选择文件。"
+  ],
+  "1. Files to import": [
+   "1. 要导入的文件"
+  ],
+  "clear": [
+   "清除"
+  ],
+  "ENTER opens browser · Del clears selection": [
+   "ENTER 打开浏览器 · Del 清除选择"
+  ],
+  "NAME OF THE NEW FOLDER": [
+   "新文件夹名称"
+  ],
+  "Only lowercase letters, numbers and _. Becomes progetti/<name>.": [
+   "仅限小写字母、数字和 _。将变为 progetti/<name>。"
+  ],
+  "(already exists!)": [
+   "（已存在！）"
+  ],
+  "2. Name of the new folder": [
+   "2. 新文件夹名称"
+  ],
+  "ENTER writes the name": [
+   "ENTER 写入名称"
+  ],
+  "File language": [
+   "文件语言"
+  ],
+  "◀▶ language files are written in": [
+   "◀▶ 文件的书写语言"
+  ],
+  "{x} translate into {l}": [
+   "{x} 翻译为 {l}"
+  ],
+  "SPACE includes/excludes this language": [
+   "SPACE 包含/排除此语言"
+  ],
+  "{x} numbers and dates as words also in {lingua}": [
+   "{x} 同样在 {lingua} 中将数字和日期写成文字"
+  ],
+  "SPACE: rewrites the original language too, ready for the voice (1806 → eighteen hundred and six); the original stays in originals/": [
+   "SPACE：连同原文语言一起重写，为语音做好准备（1806 → eighteen hundred and six）；原文保留在 originals/ 中"
+  ],
+  "sentences: one or two whole ones, two only if together ≤ {pezzo_max_caratteri} characters (SETTINGS)": [
+   "句子：完整的一句或两句，仅当两者合计 ≤ {pezzo_max_caratteri} 字符时才为两句（设置）"
+  ],
+  "▶ 3. IMPORT: split and translate": [
+   "▶ 3. 导入：拆分并翻译"
+  ],
+  "ENTER shows a summary and starts; at the end the new series becomes the one in use": [
+   "ENTER 显示摘要并开始；结束后新系列将成为正在使用的系列"
+  ],
+  "SENTENCES": [
+   "句子"
+  ],
+  "Each text is divided into files of one or two sentences (frasi/<language>/<text>/). Correct them here: ENTER edits the text; writing the character | splits the file in two at that point. m merges a file with the next one, Del deletes it. «Audio of» chooses whether to listen to and regenerate PRODUCTION or TEST ones shown in their sections.\n\n": [
+   "每个文本都被划分为包含一到两个句子的文件（frasi/<language>/<text>/）。在此处纠正它们：ENTER 编辑文本；写入字符 | 会在该处将文件一分为二。m 将一个文件与下一个文件合并，Del 将其删除。“音频来源”用于选择是聆听并重新生成其各自部分中显示的 PRODUCTION 还是 TEST。\n\n"
+  ],
+  "No text in {lingua} in series «{x}»: ◀▶ for another language, or TEXTS section.": [
+   "系列 «{x}» 中没有 {lingua} 语种的文本：◀▶ 切换其他语言，或前往“文本”部分。"
+  ],
+  "{lingua}/{nome} re-divided from original.": [
+   "{lingua}/{nome} 已根据原文重新划分。"
+  ],
+  "RE-DIVIDE?": [
+   "重新划分？"
+  ],
+  "Re-divide {lingua}/{nome} from original text? Manual corrections made to this text will be lost.": [
+   "从原文重新划分 {lingua}/{nome}？对此文本所做的手动修改将丢失。"
+  ],
+  "◀▶ scrolls through texts": [
+   "◀▶ 翻阅文本"
+  ],
+  "Listen to TEST mp3": [
+   "聆听 TEST mp3"
+  ],
+  "Not created yet.": [
+   "尚未创建。"
+  ],
+  "ENTER/SPACE listens": [
+   "ENTER/SPACE 聆听"
+  ],
+  "Listen to PRODUCTION mp3": [
+   "聆听 PRODUCTION mp3"
+  ],
+  "Resplit this text from the original": [
+   "从原文重新划分此文本"
+  ],
+  "ENTER: recreate the files for this text (corrections will be lost)": [
+   "ENTER：为此文本重新创建文件（修改将丢失）"
+  ],
+  "SENTENCES · voice {voce}": [
+   "句子 · 声音 {voce}"
+  ],
+  "Audio of": [
+   "音频来源"
+  ],
+  "◀▶ PRODUCTION / TEST (the one shown in its section)": [
+   "◀▶ PRODUCTION / TEST（显示在其对应部分中的那一个）"
+  ],
+  "merge with the next": [
+   "与下一句合并"
+  ],
+  "m merge · Del delete": [
+   "m 合并 · Del 删除"
+  ],
+  "This is the last sentence of the text.": [
+   "这是文本的最后一句。"
+  ],
+  "{stem} merged with {stem2}: it will be regenerated.": [
+   "{stem} 已与 {stem2} 合并：将被重新生成。"
+  ],
+  "{name} deleted (it will not be in the mp3).": [
+   "{name} 已删除（将不会包含在 mp3 中）。"
+  ],
+  "Delete sentence {stem}: «{x}»?": [
+   "删除句子 {stem}：«{x}»？"
+  ],
+  "SETTINGS": [
+   "设置"
+  ],
+  "Settings save automatically to impostazioni.json as soon as you change a value.\n\nSpeed and pauses apply only to the final mp3s: after changing them, simply use «Only merge mp3s» in TEST, without regenerating. On the speed rows, SPACE gives an immediate preview on the first test text of that language (in the most recent TEST).": [
+   "更改某个值后，设置会自动保存到 impostazioni.json 中。\n\n速度和停顿仅适用于最终的 mp3：更改它们之后，只需在 TEST 中使用“仅合并 mp3”，无需重新生成。在速度行上，SPACE 可对该语言的第一个测试文本（在最近的 TEST 中）进行即时预览。"
+  ],
+  "Preview {lingua} at speed {x:.2f}: {t}": [
+   "以速度 {x:.2f} 预览 {lingua}：{t}"
+  ],
+  "No TEST audio for {lingua}: launch the TEST first.": [
+   "没有 {lingua} 的 TEST 音频：请先运行 TEST。"
+  ],
+  "A number is required.": [
+   "需要一个数字。"
+  ],
+  "Value between {lo} and {hi}.": [
+   "值介于 {lo} 和 {hi} 之间。"
+  ],
+  "◀▶ change · ENTER enter the value": [
+   "◀▶ 更改 · ENTER 输入值"
+  ],
+  "ENTER modify": [
+   "ENTER 修改"
+  ],
+  "SPACE toggle": [
+   "SPACE 切换"
+  ],
+  "Done.": [
+   "完成。"
+  ],
+  "RESPLIT EVERYTHING?": [
+   "重新划分全部？"
+  ],
+  "Redo all sentence files from the original texts? All manual corrections will be lost and the changed sentences will need to be regenerated.": [
+   "从原文本重新制作所有句子文件？所有手动修改都将丢失，并且更改过的句子需要重新生成。"
+  ],
+  "entered": [
+   "已输入"
+  ],
+  "not entered": [
+   "未输入"
+  ],
+  "Gemini key saved in ~/.config/audio-guida-generate/config.json.": [
+   "Gemini 密钥已保存到 ~/.config/audio-guida-generate/config.json。"
+  ],
+  "Gemini key removed.": [
+   "Gemini 密钥已移除。"
+  ],
+  "GEMINI KEY": [
+   "GEMINI 密钥"
+  ],
+  "Paste your Google AI Studio key. Leave empty to remove it. It is not saved in the repository.": [
+   "粘贴你的 Google AI Studio 密钥。留空以移除。它不会被保存到代码库中。"
+  ],
+  "Gemini model saved.": [
+   "Gemini 模型已保存。"
+  ],
+  "GEMINI MODEL": [
+   "GEMINI 模型"
+  ],
+  "Model name, for example gemini-3.5-flash-lite. Leave empty for default.": [
+   "模型名称，例如 gemini-3.5-flash-lite。留空则使用默认值。"
+  ],
+  "That path is a file, not a folder.": [
+   "该路径是一个文件，而不是文件夹。"
+  ],
+  "Data folder saved: close (q) and reopen the program to use it.": [
+   "数据文件夹已保存：请关闭 (q) 并重新打开程序以使用它。"
+  ],
+  "DATA FOLDER": [
+   "数据文件夹"
+  ],
+  "Path to the folder containing texts, voices, TEST and PRODUCTIONS. If it does not exist, it will be created on the next startup. Leave empty for ~/Documenti/Audio-Guida.": [
+   "包含文本、声音、TEST 和 PRODUCTIONS 的文件夹路径。如果它不存在，将在下次启动时创建。留空则默认为 ~/Documenti/Audio-Guida。"
+  ],
+  "This takes effect from the next window startup.": [
+   "这将在下次窗口启动时生效。"
+  ],
+  "Startup with the system unchanged: {e}": [
+   "系统未更改时的启动：{e}"
+  ],
+  "VoiceStudio history: {x}.": [
+   "VoiceStudio 历史记录：{x}。"
+  ],
+  "no limit": [
+   "无限制"
+  ],
+  "GENERATION (VoiceStudio)": [
+   "生成 (VoiceStudio)"
+  ],
+  "changes the output while keeping the voice identical": [
+   "在保持声音相同的同时更改输出效果"
+  ],
+  "Effect": [
+   "效果"
+  ],
+  "◀▶ raw = clean voice · broadcast = compressed (avoids a breathy voice)": [
+   "◀▶ raw = 纯净声音 · broadcast = 压缩（避免带气声的声音）"
+  ],
+  "Free GPU every N sentences": [
+   "每 N 句释放一次 GPU"
+  ],
+  "unload models and clear GPU memory": [
+   "卸载模型并清空 GPU 内存"
+  ],
+  "Retries if audio is suspicious": [
+   "如果音频可疑则重试"
+  ],
+  "how many times to redo a sentence that is too fast or slow": [
+   "语速过快或过慢的句子要重做几次"
+  ],
+  "FINAL MP3s · SPACE on speed = preview": [
+   "最终 MP3 · 在速度上按 SPACE = 预览"
+  ],
+  "Pause between sentences": [
+   "句间停顿"
+  ],
+  "Uniform volume (same volume in all mp3s)": [
+   "统一音量（所有 mp3 音量相同）"
+  ],
+  "Speed {l}": [
+   "{l} 语速"
+  ],
+  "1.00 = unchanged, 0.92 = 8% slower · SPACE preview": [
+   "1.00 = 不变，0.92 = 慢 8% · SPACE 预览"
+  ],
+  "SENTENCE DIVISION": [
+   "句子划分"
+  ],
+  "Two sentences together up to (characters)": [
+   "两句合并上限（字符数）"
+  ],
+  "applies only to new divisions": [
+   "仅适用于新划分"
+  ],
+  "Re-divide all texts from originals": [
+   "从原始内容重新划分所有文本"
+  ],
+  "ENTER: redo sentences/ (loses manual corrections)": [
+   "ENTER：重新生成句子/（将丢失手动修改）"
+  ],
+  "VOICESTUDIO": [
+   "VOICESTUDIO"
+  ],
+  "Status": [
+   "状态"
+  ],
+  "closed": [
+   "已关闭"
+  ],
+  "open": [
+   "已打开"
+  ],
+  "VoiceStudio is already open.": [
+   "VoiceStudio 已经打开。"
+  ],
+  "ENTER starts VoiceStudio": [
+   "ENTER 启动 VoiceStudio"
+  ],
+  "Free GPU now": [
+   "立即释放 GPU"
+  ],
+  "ENTER: download VoiceStudio and VoiceDesign models": [
+   "ENTER：下载 VoiceStudio 和 VoiceDesign 模型"
+  ],
+  "History limit": [
+   "历史记录上限"
+  ],
+  "◀▶ ±100 (0 = no limit) · ENTER applies to VoiceStudio": [
+   "◀▶ ±100（0 = 无限制）· ENTER 应用于 VoiceStudio"
+  ],
+  "VoiceStudio address": [
+   "VoiceStudio 地址"
+  ],
+  "OmniVoice profile": [
+   "OmniVoice 配置文件"
+  ],
+  "used only with the omnivoice engine": [
+   "仅与 omnivoice 引擎一起使用"
+  ],
+  "OmniVoice steps": [
+   "OmniVoice 步数"
+  ],
+  "omnivoice engine only": [
+   "仅限 omnivoice 引擎"
+  ],
+  "INSTALLATION": [
+   "安装"
+  ],
+  "◀▶ changes the language of the program (from the next start)": [
+   "◀▶ 更改程序语言（从下次启动开始生效）"
+  ],
+  "Data folder": [
+   "数据文件夹"
+  ],
+  "ENTER chooses another folder (applies from next restart)": [
+   "ENTER 选择其他文件夹（从下次重启时生效）"
+  ],
+  "{x} System window title bar": [
+   "{x} 系统窗口标题栏"
+  ],
+  "in graphic window only: instead of themed buttons · applies from next restart": [
+   "仅在图形窗口中：替代主题按钮 · 从下次重启时生效"
+  ],
+  "{x} With ✕ stays next to the clock": [
+   "{x} 带 ✕ 时保留在时钟旁"
+  ],
+  "in graphic window only: work continues · to exit: icon → Exit": [
+   "仅在图形窗口中：工作继续进行 · 退出方式：图标 → 退出"
+  ],
+  "{x} Start with system": [
+   "{x} 随系统启动"
+  ],
+  "on login only the icon appears next to the clock": [
+   "登录时仅在时钟旁显示图标"
+  ],
+  "Check VoiceStudio and models": [
+   "检查 VoiceStudio 和模型"
+  ],
+  "all ready": [
+   "全部就绪"
+  ],
+  "{problemi} to fix": [
+   "有 {problemi} 项需要修复"
+  ],
+  "ENTER checks and, if something is missing, installs it (packages, models, shortcut)": [
+   "ENTER 检查并在缺少内容时进行安装（软件包、模型、快捷方式）"
+  ],
+  "Version": [
+   "版本"
+  ],
+  "updates with audio-guida-generate-update": [
+   "使用 audio-guida-generate-update 进行更新"
+  ],
+  "TRANSLATION (TEXTS section)": [
+   "翻译（文本部分）"
+  ],
+  "Gemini with your key": [
+   "使用你的 Gemini 密钥"
+  ],
+  "Translator in use": [
+   "正在使用的翻译器"
+  ],
+  "local villa site": [
+   "本地别墅站点"
+  ],
+  "the local site is used if available; otherwise Gemini with the key below": [
+   "优先使用本地站点（若可用）；否则使用下方密钥的 Gemini"
+  ],
+  "Gemini key": [
+   "Gemini 密钥"
+  ],
+  "ENTER inserts or changes the key (free: aistudio.google.com) · stays only on this PC": [
+   "ENTER 输入或更改密钥（免费：aistudio.google.com）· 仅保留在此 PC 上"
+  ],
+  "Gemini model": [
+   "Gemini 模型"
+  ],
+  "ENTER changes the model (empty = default)": [
+   "ENTER 更改模型（留空 = 默认）"
+  ],
+  "MISCELLANEOUS": [
+   "其他"
+  ],
+  "Open the data folder": [
+   "打开数据文件夹"
+  ],
+  "Reload settings from file": [
+   "从文件重新加载设置"
+  ],
+  "ENTER: re-reads impostazioni.json (if you edited it manually)": [
+   "ENTER：重新读取 impostazioni.json（如果你手动编辑了它）"
+  ],
+  "Models:": [
+   "模型："
+  ],
+  "Create voice: {x}": [
+   "创建语音：{x}"
+  ],
+  "TO FIX:": [
+   "待修复："
+  ],
+  "Welcome. Arrows to move, ? for section help.": [
+   "欢迎。使用方向键移动，按 ? 查看部分帮助。"
+  ],
+  "Opening protected series…": [
+   "正在打开受保护的系列…"
+  ],
+  "Touch the key when it flashes.": [
+   "闪烁时触摸密钥。"
+  ],
+  "Series «{nome}» not opened: {e}": [
+   "系列 «{nome}» 未打开：{e}"
+  ],
+  "🔒 PROTECTED SERIES · {nome}": [
+   "🔒 受保护的系列 · {nome}"
+  ],
+  "Security key PIN (then touch it when it flashes).": [
+   "安全密钥 PIN（然后在其闪烁时触摸它）。"
+  ],
+  "ESC: stay on the main series.": [
+   "ESC：保留在主系列上。"
+  ],
+  "Series password.": [
+   "系列密码。"
+  ],
+  "VoiceStudio, packages and models: all ready.": [
+   "VoiceStudio、软件包和模型：全部就绪。"
+  ],
+  "\n\nInstall it with the installer (install.sh) or with audio-guida-generate-update, then reopen this program.": [
+   "\n\n请使用安装程序 (install.sh) 或 audio-guida-generate-update 安装它，然后重新打开此程序。"
+  ],
+  "VOICESTUDIO MISSING": [
+   "缺少 VOICESTUDIO"
+  ],
+  "ENTER ok": [
+   "ENTER 确定"
+  ],
+  "ESC close": [
+   "ESC 关闭"
+  ],
+  "\n\nOpen it now? Complete its setup (downloads about 10 GB), then come back here and choose 7 SETTINGS › Check VoiceStudio and models.": [
+   "\n\n现在打开它吗？完成其设置（下载约 10 GB），然后回到此处并选择“7 设置 › 检查 VoiceStudio 和模型”。"
+  ],
+  "INITIAL VOICESTUDIO SETUP": [
+   "VOICESTUDIO 初始设置"
+  ],
+  "ENTER open": [
+   "ENTER 打开"
+  ],
+  "(models are about 4.3 GB each)": [
+   "（每个模型约 4.3 GB）"
+  ],
+  "Preparing VoiceStudio and models": [
+   "正在准备 VoiceStudio 和模型"
+  ],
+  "prepare": [
+   "准备"
+  ],
+  "\n\nFix it now{peso}? No password required.": [
+   "\n\n现在修复它{peso}吗？无需密码。"
+  ],
+  "TO FIX": [
+   "待修复"
+  ],
+  "ENTER fix": [
+   "ENTER 修复"
+  ],
+  "mp3 {c} not updated: {e}": [
+   "mp3 {c} 未更新：{e}"
+  ],
+  "mp3 {c} not created yet: some sentences are missing.": [
+   "mp3 {c} 尚未创建：缺少一些句子。"
+  ],
+  "mp3 updated: {c}": [
+   "mp3 已更新：{c}"
+  ],
+  "mp3 not updated: {e}": [
+   "mp3 未更新：{e}"
+  ],
+  "Settings reloaded.": [
+   "设置已重新加载。"
+  ],
+  "Active voice: «{nome}».": [
+   "活动语音：«{nome}»."
+  ],
+  "The «original» voice was not created here.": [
+   "“原版”语音不是在此处创建的。"
+  ],
+  "«{nome}» opened in CREATE VOICE with its description.": [
+   "«{nome}» 已在“创建语音”中打开，附带其描述。"
+  ],
+  "ESC stop": [
+   "ESC 停止"
+  ],
+  "at speed {velocita:.2f}": [
+   "速度为 {velocita:.2f}"
+  ],
+  "and split: {nuovi}": [
+   "并分割：{nuovi}"
+  ],
+  "saved": [
+   "已保存"
+  ],
+  ". Regenerate it with g (new seed) or s (same seed).": [
+   ". 使用 g（新 seed）或 s（相同 seed）重新生成它。"
+  ],
+  "SENTENCE {name}/{name2}/{stem}": [
+   "句子 {name}/{name2}/{stem}"
+  ],
+  "Correct the text. The | character splits the sentence into two files at that point.": [
+   "更正文本。| 字符会在该位置将句子分割为两个文件。"
+  ],
+  "VoiceStudio did not accept the new limit: {e}": [
+   "VoiceStudio 未接受新限制：{e}"
+  ],
+  "Clearing GPU memory…": [
+   "正在清理 GPU 内存…"
+  ],
+  "GPU freed: {vram} in use.": [
+   "GPU 已释放：已使用 {vram}。"
+  ],
+  "VoiceStudio command not found. Open it from the application menu.": [
+   "未找到 VoiceStudio 命令。请从应用程序菜单中打开它。"
+  ],
+  "Starting VoiceStudio… (this may take a minute)": [
+   "正在启动 VoiceStudio…（这可能需要一分钟）"
+  ],
+  "VoiceStudio is ready.": [
+   "VoiceStudio 已就绪。"
+  ],
+  "VoiceStudio is not responding after 4 minutes.": [
+   "VoiceStudio 在 4 分钟后无响应。"
+  ],
+  "There is already a job in progress. Please wait or stop it.": [
+   "已有任务正在进行中。请等待或停止它。"
+  ],
+  "This job requires VoiceStudio. Would you like to start it now? The job will start automatically as soon as it is ready.": [
+   "此任务需要 VoiceStudio. 现在启动它吗？准备就绪后，任务将自动开始。"
+  ],
+  "VOICESTUDIO IS CLOSED": [
+   "VOICESTUDIO 已关闭"
+  ],
+  "Unloading the VoiceDesign model to free GPU memory…": [
+   "正在卸载 VoiceDesign 模型以释放 GPU 内存…"
+  ],
+  "Started: {title}": [
+   "已启动：{title}"
+  ],
+  "voice {name}": [
+   "语音 {name}"
+  ],
+  "texts": [
+   "文本"
+  ],
+  "JOB: {title}{prog}": [
+   "任务：{title}{prog}"
+  ],
+  "(detail not available: {e})": [
+   "（详情不可用：{e}）"
+  ],
+  "INFO": [
+   "信息"
+  ],
+  "WARNING": [
+   "警告"
+  ],
+  "↑↓ scroll": [
+   "↑↓ 滚动"
+  ],
+  "f clear VRAM": [
+   "f 清除 VRAM"
+  ],
+  "Tab / \\ section{extra} · ESC stop listening · ? help · q quit": [
+   "Tab / \\ 部分{extra} · ESC 停止收听 · ? 帮助 · q 退出"
+  ],
+  "A job is currently running: VRAM will be cleared when it finishes (or stop it).": [
+   "当前有任务正在运行：VRAM 将在任务完成后（或停止时）被清理。"
+  ],
+  "Playback stopped.": [
+   "播放已停止。"
+  ],
+  "\n\nKeys: ↑↓ scroll · ◀▶ change a value · SPACE listen/check · ENTER confirm or start · ESC stop listening · Tab forward, \\ backward or 1-7 change section · in TEST and PRODUCTION: v approve (sentence or entire stop), f clear GPU memory · q exit.": [
+   "\n\n快捷键：↑↓ 滚动 · ◀▶ 更改值 · SPACE 收听/勾选 · ENTER 确认或启动 · ESC 停止收听 · Tab 前进，\\ 后退或 1-7 更改部分 · 在 TEST 和 PRODUCTION 中：v 批准（句子或整个停靠点），f 清除 GPU 内存 · q 退出。"
+  ],
+  "HELP · {name}": [
+   "帮助 · {name}"
+  ],
+  "ENTER close": [
+   "ENTER 关闭"
+  ],
+  "EXIT?": [
+   "要退出吗？"
+  ],
+  "There is a job in progress ({title}). Exiting will stop it.": [
+   "有任务正在进行中 ({title})。退出将使其停止。"
+  ],
+  "audio-guida-generate must be opened in a terminal.": [
+   "必须在终端中打开 audio-guida-generate。"
+  ],
+  "Missing program: {c}.": [
+   "缺少程序：{c}。"
+  ],
+  "Internal error: {e}": [
+   "内部错误：{e}"
+  ],
+  "Rendering error: {e}": [
+   "渲染错误：{e}"
+  ],
+  "Error: {e}": [
+   "错误：{e}"
+  ],
+  "to open «{nome}» you need the password or the security key": [
+   "打开 «{nome}» 需要密码或安全密钥"
+  ],
+  "The item is protected and must be unlocked (password or key) before opening.": [
+   "此项目受保护，打开前必须先解锁（密码或密钥）。"
+  ],
+  "Locked": [
+   "已锁定"
+  ],
+  "Dokany installer not found: download it from github.com/dokan-dev/dokany/releases": [
+   "未找到 Dokany 安装程序：请从 github.com/dokan-dev/dokany/releases 下载"
+  ],
+  "(code {returncode})": [
+   "({returncode} 代码)"
+  ],
+  "(permission denied?)": [
+   "(拒绝访问？)"
+  ],
+  "Dokany not installed": [
+   "未安装 Dokany"
+  ],
+  "cppcryptfs is missing": [
+   "缺少 cppcryptfs"
+  ],
+  "cppcryptfs failed to start": [
+   "cppcryptfs 启动失败"
+  ],
+  "incorrect password": [
+   "密码错误"
+  ],
+  "no message": [
+   "无消息"
+  ],
+  "{cosa} failed (cppcryptfs): {ultima}": [
+   "{cosa} 失败 (cppcryptfs): {ultima}"
+  ],
+  "cppcryptfs opened the vault but is not responding": [
+   "cppcryptfs 已打开保险库但无响应"
+  ],
+  "incorrect recovery key (or from another vault)": [
+   "恢复密钥错误（或属于其他保险库）"
+  ],
+  "cppcryptfs is missing (github.com/bailey27/cppcryptfs): required for protection": [
+   "缺少 cppcryptfs (github.com/bailey27/cppcryptfs)：保护功能所需"
+  ],
+  "Dokany is missing, the driver required by cppcryptfs to open protected folders": [
+   "缺少 Dokany，这是 cppcryptfs 打开受保护文件夹所需的驱动程序"
+  ],
+  "protection is only available on Linux and Windows": [
+   "保护功能仅在 Linux 和 Windows 上可用"
+  ],
+  "gocryptfs is missing («gocryptfs» package): required for protection": [
+   "缺少 gocryptfs（“gocryptfs”软件包）：保护功能所需"
+  ],
+  "FUSE is missing («fuse3» package): required to open protected folders": [
+   "缺少 FUSE（“fuse3”软件包）：打开受保护文件夹所需"
+  ],
+  "«script» is missing («util-linux» package): required to provide the password to gocryptfs": [
+   "缺少 “script”（“util-linux”软件包）：向 gocryptfs 提供密码所需"
+  ],
+  "no response in time (was the key touched?)": [
+   "未及时响应（是否触摸了密钥？）"
+  ],
+  "touch the security key (it is blinking)": [
+   "请触摸安全密钥（正在闪烁）"
+  ],
+  "gocryptfs is requesting a PIN or password that was not provided:": [
+   "gocryptfs 请求未提供的 PIN 或密码："
+  ],
+  "incorrect key PIN (after too many attempts the key will lock)": [
+   "密钥 PIN 错误（尝试次数过多后密钥将被锁定）"
+  ],
+  "{cosa} failed (gocryptfs {codice}): {x}": [
+   "{cosa} 失败 (gocryptfs {codice}): {x}"
+  ],
+  "no security key connected (YubiKey, Token2…): connect it and try again": [
+   "未连接安全密钥 (YubiKey, Token2…)：请连接后重试"
+  ],
+  "the selected key is no longer connected: reconnect it and select it again": [
+   "所选密钥已断开连接：请重新连接并重新选择"
+  ],
+  "multiple security keys are connected: choose which one to use": [
+   "已连接多个安全密钥：请选择要使用的密钥"
+  ],
+  "Which key to use? Number:": [
+   "使用哪个密钥？编号："
+  ],
+  "no key selected: enter one of the numbers from the list": [
+   "未选择密钥：请输入列表中的一个编号"
+  ],
+  "the selected key is incorrect (the PIN was not sent to it: no attempt used)": [
+   "所选密钥不正确（未向其发送 PIN：未消耗尝试次数）"
+  ],
+  "unknown protection method: {metodo}": [
+   "未知保护方法：{metodo}"
+  ],
+  "the password must be at least 8 characters long": [
+   "密码长度必须至少为 8 个字符"
+  ],
+  "the password cannot contain a line break": [
+   "密码不能包含换行符"
+  ],
+  "on Windows, protection is only supported with a password (cppcryptfs does not support security keys)": [
+   "在 Windows 上，仅支持使用密码保护（cppcryptfs 不支持安全密钥）"
+  ],
+  "on Windows, the password cannot contain these characters: {strani}": [
+   "在 Windows 上，密码不能包含这些字符：{strani}"
+  ],
+  "the recovery key must be 64 hexadecimal digits (8 groups of 8, with hyphens)": [
+   "恢复密钥必须是 64 位十六进制数字（8 个一组，每组 8 位，带连字符）"
+  ],
+  "vault creation": [
+   "创建保险库"
+  ],
+  "the vault is missing: {cif} (drive disconnected or folder moved?)": [
+   "保险库丢失：{cif}（驱动器已断开或文件夹已移动？）"
+  ],
+  "the opening folder {mp} is not empty": [
+   "打开文件夹 {mp} 不为空"
+  ],
+  "it is protected with a security key: on Windows it only opens with the recovery key": [
+   "已受安全密钥保护：在 Windows 上只能使用恢复密钥打开"
+  ],
+  "the security key does not open this vault (is it the right one?)": [
+   "安全密钥无法打开此保险库（是正确的密钥吗？）"
+  ],
+  "passwords can only be changed in password-protected vaults (for the key: «change method»)": [
+   "密码只能在密码保护的保险库中更改（对于密钥：使用“更改方法”）"
+  ],
+  "password change": [
+   "更改密码"
+  ],
+  "not enough space in {p}: {libero} free, about {serve} needed (you can choose another folder for the vault)": [
+   "{p} 空间不足：可用 {libero}，约需 {serve}（你可以为保险库选择其他文件夹）"
+  ],
+  "operation cancelled: nothing changed": [
+   "操作已取消：未作任何更改"
+  ],
+  "{dst} already exists": [
+   "{dst} 已存在"
+  ],
+  "the copy of {src} does not match the original": [
+   "{src} 的副本与原件不符"
+  ],
+  "it is still in use: close programs that have its files open and try again": [
+   "仍在占用中：请关闭打开其文件的程序后重试"
+  ],
+  "«{nome}» is not protected": [
+   "“{nome}”未受保护"
+  ],
+  "«{nome}» is already protected": [
+   "“{nome}”已受保护"
+  ],
+  "«{nome}» does not exist": [
+   "“{nome}”不存在"
+  ],
+  "a folder «{name}» already exists in the vault: {cif}": [
+   "保险库中已存在名为“{name}”的文件夹：{cif}"
+  ],
+  "«{nome}» is not protected (or is not open)": [
+   "“{nome}”未受保护（或未打开）"
+  ],
+  "only protected items can be hidden": [
+   "只能隐藏受保护的项目"
+  ],
+  "{dest} already exists": [
+   "{dest} 已存在"
+  ],
+  "the name «{nuovo}» is not available: choose another one": [
+   "名称“{nuovo}”不可用：请选择其他名称"
+  ],
+  "Stop": [
+   "停止"
+  ],
+  "Stops without changing anything": [
+   "停止且不作任何更改"
+  ],
+  "copying and checking {nome}  ·  {fatti} of {totale}": [
+   "正在复制并检查 {nome}  ·  {fatti} / {totale}"
+  ],
+  "stopping…": [
+   "正在停止…"
+  ],
+  "choose the key…": [
+   "选择密钥…"
+  ],
+  "no key connected: connect it and press ↻": [
+   "未连接密钥：请连接并按 ↻"
+  ],
+  "Password": [
+   "密码"
+  ],
+  "Security key (YubiKey, Token2…: touch + PIN)": [
+   "安全密钥 (YubiKey, Token2…：触摸 + PIN)"
+  ],
+  "at least 8 characters": [
+   "至少 8 个字符"
+  ],
+  "repeat password": [
+   "重复密码"
+  ],
+  "Repeat": [
+   "重复"
+  ],
+  "Key": [
+   "密钥"
+  ],
+  "Search for connected keys again": [
+   "重新搜索已连接的密钥"
+  ],
+  "Key FIDO2 PIN": [
+   "密钥 FIDO2 PIN"
+  ],
+  "The key FIDO2 PIN is required (set it up with Yubico Authenticator or the Token2 app). After «OK» touch the key when it flashes, even multiple times. Opening it will require the key and its PIN.": [
+   "需要密钥 FIDO2 PIN（使用 Yubico Authenticator 或 Token2 应用设置）。点击“OK”后，请在密钥闪烁时触摸它，甚至可以多次触摸。打开它需要密钥及其 PIN。"
+  ],
+  "Hide from the list (reopen with «Open hidden…» by typing the exact name)": [
+   "从列表中隐藏（通过输入准确名称使用“打开隐藏…”重新打开）"
+  ],
+  "Cancel": [
+   "取消"
+  ],
+  "The password must have at least 8 characters.": [
+   "密码必须至少包含 8 个字符。"
+  ],
+  "The two passwords do not match.": [
+   "两次输入的密码不一致。"
+  ],
+  "Choose the key from the list (if it is not there, connect it and press ↻).": [
+   "从列表中选择密钥（如果不在列表中，请连接它并按 ↻）。"
+  ],
+  "Type the key FIDO2 PIN (at least 4 characters).": [
+   "输入密钥 FIDO2 PIN（至少 4 个字符）。"
+  ],
+  "Recovery key": [
+   "恢复密钥"
+  ],
+  "Recovery key · {nome}": [
+   "恢复密钥 · {nome}"
+  ],
+  "gocryptfs did not show the recovery key: without a password or security key it cannot be reopened.": [
+   "gocryptfs 未显示恢复密钥：如果没有密码或安全密钥，将无法重新打开。"
+  ],
+  "Write it on paper and keep it in a safe place. It opens even if you forget the password or lose the security key. <b>It will not be shown again.</b> Anyone who has it can read everything: do not save it in a plain text file.": [
+   "请将其写在纸上并妥善保管。即使您忘记密码或丢失安全密钥，它也能打开。<b>它将不再显示。</b>拥有它的人可以读取所有内容：请勿将其保存在纯文本文件中。"
+  ],
+  "⧉ Copy": [
+   "⧉ 复制"
+  ],
+  "Copy to clipboard (to print it or save it in a password manager)": [
+   "复制到剪贴板（用于打印或保存在密码管理器中）"
+  ],
+  "I wrote down the recovery key in a safe place": [
+   "我已将恢复密钥写在安全的地方"
+  ],
+  "Close": [
+   "关闭"
+  ],
+  "Protected": [
+   "受保护"
+  ],
+  "It is encrypted.": [
+   "已加密。"
+  ],
+  "It is protected with a security key, which cannot be used on Windows: it opens with the recovery key.": [
+   "它受安全密钥保护，该密钥无法在 Windows 上使用：请使用恢复密钥打开。"
+  ],
+  "Choose the security key you used to protect it, enter its PIN, and press «Open»: then touch it when it flashes.": [
+   "选择用于保护它的安全密钥，输入其 PIN，然后按“OPEN”：接着在其闪烁时触摸它。"
+  ],
+  "Enter the password to open it.": [
+   "输入密码以打开。"
+  ],
+  "Key PIN": [
+   "密钥 PIN"
+  ],
+  "password": [
+   "密码"
+  ],
+  "I lost the key or the PIN: use the recovery key": [
+   "我丢失了密钥或 PIN：使用恢复密钥"
+  ],
+  "I lost the password: use the recovery key": [
+   "我忘记了密码：使用恢复密钥"
+  ],
+  "xxxxxxxx-xxxxxxxx-… (64 digits)": [
+   "xxxxxxxx-xxxxxxxx-…（64 位数字）"
+  ],
+  "🔓 Open": [
+   "🔓 打开"
+  ],
+  "Enter the PIN of the chosen key (at least 4 characters).": [
+   "输入所选密钥的 PIN（至少 4 个字符）。"
+  ],
+  "Opening": [
+   "打开"
+  ],
+  "Opened with the recovery key. Set a new password or key immediately from «🔒 Protected»": [
+   "已使用恢复密钥打开。请立即从“🔒 Protected”设置新密码或密钥"
+  ],
+  "(«Change method or key»).": [
+   "(“更改方法或密钥”)。"
+  ],
+  "(«New recovery key…»).": [
+   "(“新恢复密钥…”)。"
+  ],
+  "Exact name:": [
+   "准确名称："
+  ],
+  "Open hidden": [
+   "打开隐藏项"
+  ],
+  "Nothing hidden with this name.": [
+   "没有以此名称隐藏的内容。"
+  ],
+  "Protected · {nome}": [
+   "受保护 · {nome}"
+  ],
+  "security key (FIDO2) + PIN": [
+   "安全密钥 (FIDO2) + PIN"
+  ],
+  "● protected with {metodo}. It is open now (readable only in memory, by you): it closes again when you close the program, open another one or press «Lock now».": [
+   "● 使用 {metodo} 保护。现已打开（仅在内存中明文存在，仅对您可见）：关闭程序、打开另一个程序或按“立即锁定”时将再次关闭。"
+  ],
+  "Encrypted vault": [
+   "加密保险库"
+  ],
+  "Closes it and makes it unreadable": [
+   "将其关闭并使其无法读取"
+  ],
+  "🔒 Lock now": [
+   "🔒 立即锁定"
+  ],
+  "Change password": [
+   "更改密码"
+  ],
+  "Change method or key…": [
+   "更改方法或密钥…"
+  ],
+  "From password to security key (or vice versa), or another key": [
+   "从密码更改为安全密钥（反之亦然），或更换其他密钥"
+  ],
+  "New recovery key…": [
+   "新恢复密钥…"
+  ],
+  "Recreates the vault with a new password and a new recovery key": [
+   "使用新密码和新恢复密钥重建保险库"
+  ],
+  "● hidden: does not appear in the list; reopen it with «Open hidden…» by typing the exact name.": [
+   "● 已隐藏：不会显示在列表中；通过输入准确名称使用“打开隐藏…”重新打开它。"
+  ],
+  "Show in list": [
+   "在列表中显示"
+  ],
+  "🙈 Hide from list and close": [
+   "🙈 从列表中隐藏并关闭"
+  ],
+  "No longer appears in the list: the exact name is required to reopen it": [
+   "不再显示在列表中：需要准确名称才能重新打开"
+  ],
+  "By protecting it, everything in its folder goes into an encrypted folder (the vault, AES-256): without a password or security key, it is unreadable.": [
+   "通过保护它，其文件夹中的所有内容都会进入加密文件夹（保险库，AES-256）：如果没有密码或安全密钥，它将无法读取。"
+  ],
+  "Vault folder": [
+   "保险库文件夹"
+  ],
+  "🔒 Protect…": [
+   "🔒 保护…"
+  ],
+  "Install Dokany…": [
+   "安装 Dokany…"
+  ],
+  "The driver required to open protected folders (requests administrator permission)": [
+   "打开受保护文件夹所需的驱动程序（需要管理员权限）"
+  ],
+  "Unprotect…": [
+   "取消保护…"
+  ],
+  "Installing Dokany": [
+   "正在安装 Dokany"
+  ],
+  "Dokany installed: you can now protect.": [
+   "Dokany 已安装：现在可以进行保护。"
+  ],
+  "Please wait for the current operation to finish.": [
+   "请等待当前操作完成。"
+  ],
+  "Choose how to open it from now on.": [
+   "选择从今以后如何打开它。"
+  ],
+  "Protect": [
+   "保护"
+  ],
+  "Protecting": [
+   "正在保护"
+  ],
+  "Not protected, nothing has changed:\n{e}": [
+   "未受保护，未作任何更改：\n{e}"
+  ],
+  "Current password:": [
+   "当前密码："
+  ],
+  "New password": [
+   "新密码"
+  ],
+  "Password changed. The recovery key remains the same.": [
+   "密码已更改。恢复密钥保持不变。"
+  ],
+  "Change method or key": [
+   "更改方法或密钥"
+  ],
+  "Recreate vault": [
+   "重新创建保险库"
+  ],
+  "The vault will be recreated with the new method (everything is copied, then swapped): you will receive a NEW recovery key, and the old one will no longer work.": [
+   "将使用新方法重新创建保险库（复制所有内容然后进行交换）：您将收到一个新恢复密钥，旧密钥将失效。"
+  ],
+  "Recreating vault": [
+   "正在重新创建保险库"
+  ],
+  "Method not changed:\n{e}": [
+   "方法未更改：\n{e}"
+  ],
+  "Hide": [
+   "隐藏"
+  ],
+  "«{nome}» will disappear from the list and close. To reopen it: «Open hidden…» and the EXACT name (including uppercase letters), then password or key.\n\nIf you forget the name, the program will no longer find it. Continue?": [
+   "«{nome}» 将从列表中消失并关闭。若要重新打开：选择「打开隐藏…」并输入准确的名称（包括大小写），然后输入密码或密钥。\n\n如果您忘记了名称，程序将无法再找到它。是否继续？"
+  ],
+  "Back in the list.": [
+   "已返回列表。"
+  ],
+  "It will return unencrypted to its folder, and the encrypted vault will be deleted. Continue?": [
+   "它将以未加密状态返回其文件夹，并且加密的保险库将被删除。是否继续？"
+  ],
+  "Unprotect": [
+   "取消保护"
+  ],
+  "Unprotecting": [
+   "正在取消保护"
+  ],
+  "Protection not removed, nothing has changed:\n{e}": [
+   "保护未移除，没有任何更改：\n{e}"
+  ],
+  "Back in the clear.": [
+   "已恢复明文状态。"
+  ],
+  "Starts at system login (hidden in the tray)": [
+   "在系统登录时启动（隐藏在托盘中）"
+  ],
+  "Clicking ✕ minimizes to the tray instead of closing": [
+   "点击 ✕ 时最小化到托盘而不是关闭"
+  ],
+  "System window title bar (from next start)": [
+   "系统窗口标题栏（从下次启动开始）"
+  ],
+  "[ERROR] {e}: open it from audio-guide-generate (TEXTS)": [
+   "[错误] {e}：请从 audio-guide-generate (TEXTS) 中打开它"
+  ],
+  "English": [
+   "英语"
+  ],
+  "French": [
+   "法语"
+  ],
+  "German": [
+   "德语"
+  ],
+  "Italian": [
+   "意大利语"
+  ],
+  "Spanish": [
+   "西班牙语"
+  ],
+  "Russian": [
+   "俄语"
+  ],
+  "[ERROR] impostazioni.json is unreadable: {e}": [
+   "[错误] impostazioni.json 无法读取：{e}"
+  ],
+  "test = only tests present in testi_TEST/; all = all texts": [
+   "test = 仅 testi_TEST/ 中的测试；all = 所有文本"
+  ],
+  "optional: only these languages ({LINGUE})": [
+   "可选：仅这些语言 ({LINGUE})"
+  ],
+  "only texts that start like this, e.g. --solo 05_1 13": [
+   "仅以此开头的文本，例如 --solo 05_1 13"
+  ],
+  "TEST/audio/ (test) or audio_out/ (all) folder to work on": [
+   "要处理的 TEST/audio/（测试）或 audio_out/（全部）文件夹"
+  ],
+  "[ERROR] Unknown language: {sbagliate}. Valid: {LINGUE}": [
+   "[ERROR] 未知语言：{sbagliate}。有效语言：{LINGUE}"
+  ],
+  "{name}/{stem} is marked as approved: uncheck to change it": [
+   "{name}/{stem} 已标记为已批准：取消勾选以更改它"
+  ],
+  "{x:.1f}/{x2:.1f} GB": [
+   "{x:.1f}/{x2:.1f} GB"
+  ],
+  "missing {lingua} sample for voice «{nome_voce}» ({wav})": [
+   "语音 «{nome_voce}» 缺少 {lingua} 样本 ({wav})"
+  ],
+  "HTTP {code}: {x}": [
+   "HTTP {code}: {x}"
+  ],
+  "Maximize / restore": [
+   "最大化 / 还原"
+  ],
+  "Minimize": [
+   "最小化"
+  ],
+  "{nome}: unexpected error": [
+   "{nome}：发生意外错误"
+  ],
+  "Something went wrong, but {nome} remains open.\n\n{breve}\n\nDetails in {registro}": [
+   "出错了，但 {nome} 保持打开状态。\n\n{breve}\n\n详细信息请参见 {registro}"
+  ],
+  "{testo} characters · Ctrl+Enter to confirm": [
+   "{testo} 个字符 · Ctrl+Enter 确认"
+  ],
+  "All / none": [
+   "全部 / 无"
+  ],
+  "Files to import": [
+   "要导入的文件"
+  ],
+  "Choose the files to import": [
+   "选择要导入的文件"
+  ],
+  "Each file becomes a text, in alphabetical order by name (it is best if they start with a number: 01_…, 02_…). A folder includes all the files it contains.": [
+   "每个文件将成为一个文本，按名称的字母顺序排列（最好以数字开头：01_…, 02_…）。文件夹包含其中的所有文件。"
+  ],
+  "Use selection": [
+   "使用所选内容"
+  ],
+  "＋ File…": [
+   "＋ 文件…"
+  ],
+  "＋ Folder…": [
+   "＋ 文件夹…"
+  ],
+  "Remove": [
+   "移除"
+  ],
+  "Texts (*.txt *.md *.docx *.odt *.pdf)": [
+   "文本 (*.txt *.md *.docx *.odt *.pdf)"
+  ],
+  "Folder to import": [
+   "要导入的文件夹"
+  ],
+  "You did not choose anything.": [
+   "您未选择任何内容。"
+  ],
+  "Item": [
+   "项目"
+  ],
+  "Value": [
+   "值"
+  ],
+  "🔒 Protected": [
+   "🔒 已保护"
+  ],
+  "Protects the current series of texts with a password or security key (encrypted)": [
+   "使用密码或安全密钥保护当前的文本系列（已加密）"
+  ],
+  "Open hidden…": [
+   "打开隐藏…"
+  ],
+  "Opens a protected series removed from the list: exact name required": [
+   "打开已从列表中移除的受保护系列：需要准确的名称"
+  ],
+  "⏏ Free GPU": [
+   "⏏ 释放 GPU"
+  ],
+  "Unloads VoiceStudio and VoiceDesign models and clears GPU memory": [
+   "卸载 VoiceStudio 和 VoiceDesign 模型并清理 GPU 内存"
+  ],
+  "📂 Data folder": [
+   "📂 数据文件夹"
+  ],
+  "Language…": [
+   "语言…"
+  ],
+  "Choose the language of the program, or add one": [
+   "选择程序语言或添加新语言"
+  ],
+  "filter the list (e.g. 05_1, a word from the sentence…)": [
+   "筛选列表（例如 05_1、句子中的某个词…）"
+  ],
+  "Stop the work immediately": [
+   "立即停止工作"
+  ],
+  "■ Stop": [
+   "■ 停止"
+  ],
+  "Stop listening (ESC)": [
+   "停止收听 (ESC)"
+  ],
+  "■ Stop listening": [
+   "■ 停止收听"
+  ],
+  "Yes": [
+   "是"
+  ],
+  "No": [
+   "否"
+  ],
+  "Error reading section: {e}": [
+   "读取部分出错：{e}"
+  ],
+  "Click:": [
+   "点击："
+  ],
+  "SPACE": [
+   "SPACE"
+  ],
+  "(guide not available: {e})": [
+   "（指南不可用：{e}）"
+  ],
+  "(left arrow ◀)": [
+   "（左箭头 ◀）"
+  ],
+  "(right arrow ▶)": [
+   "（右箭头 ▶）"
+  ],
+  "Open": [
+   "打开"
+  ],
+  "Start": [
+   "开始"
+  ],
+  "(ENTER or double click)": [
+   "（ENTER 或双击）"
+  ],
+  "Listen": [
+   "收听"
+  ],
+  "(SPACE or click on ♪)": [
+   "（SPACE 或点击 ♪）"
+  ],
+  "Del": [
+   "Del"
+  ],
+  "key": [
+   "密钥"
+  ],
+  "Stopping job…": [
+   "正在停止任务…"
+  ],
+  "\n\nIn the window: double click = ENTER, click on ♪ column = SPACE (listen or check), buttons below the list do what keyboard shortcuts do in the terminal (which also work here). Ctrl+1…7 or sections on the left change section, Ctrl+F filters the list, ESC stops playback.": [
+   "\n\n在窗口中：双击 = ENTER，点击 ♪ 列 = SPACE（收听或检查），列表下方的按钮执行终端中的键盘快捷键（在此处同样适用）。Ctrl+1…7 或左侧的分区可切换分区，Ctrl+F 筛选列表，ESC 停止播放。"
+  ],
+  "Guide · {name}": [
+   "指南 · {name}"
+  ],
+  "The active series is the «main» one, which is the data folder: it cannot be protected.\n\nTo protect texts, import them into a series (TEXTS section) and choose it as the active series: then «🔒 Protected» encrypts that series (texts, sentences, TESTS, and PRODUCTIONS).": [
+   "活动系列是“主”系列，即数据文件夹：它无法被保护。\n\n若要保护文本，请将其导入某个系列（TEXTS 部分）并将其选为活动系列：然后通过「🔒 已保护」加密该系列（文本、句子、TEST 和 PRODUCTION）。"
+  ],
+  "Wait for the current job to finish.": [
+   "等待当前任务完成。"
+  ],
+  "Encrypts the texts, sentences, TESTS, and PRODUCTIONS of the series; voices remain in the data folder.": [
+   "加密该系列的文本、句子、TEST 和 PRODUCTION；语音仍保留在数据文件夹中。"
+  ],
+  "Running in the system tray: click the icon to reopen, right click → Exit to close.": [
+   "正在系统托盘中运行：点击图标重新打开，右键点击 → 退出以关闭。"
+  ],
+  "A job is currently running ({title}). Exiting will stop it. Exit?": [
+   "当前有任务正在运行 ({title})。退出将终止它。是否退出？"
+  ],
+  "Exit?": [
+   "退出？"
+  ],
+  "Show": [
+   "显示"
+  ],
+  "Settings…": [
+   "设置…"
+  ],
+  "Exit": [
+   "退出"
+  ],
+  "No graphic display: use audio-guida-generate in the terminal.": [
+   "无图形显示：请在终端中使用 audio-guida-generate。"
+  ],
+  "Missing program {mancano}.": [
+   "缺少程序 {mancano}。"
+  ],
+  "unsupported format: {suffix}": [
+   "不支持的格式：{suffix}"
+  ],
+  "[ERROR] Local site not found in {SITO}": [
+   "[ERROR] 在 {SITO} 中未找到本地站点"
+  ],
+  "Starting local site (needed for translation keys)…": [
+   "正在启动本地站点（翻译密钥所需）…"
+  ],
+  "[ERROR] Local site failed to start: missing kernel «tun» module. This can happen after a kernel update: restart your PC and try again.": [
+   "[ERROR] 本地站点启动失败：缺少内核 «tun» 模块。这可能发生在内核更新后：请重启 PC 并重试。"
+  ],
+  "[ERROR] Local site failed to start: {x}": [
+   "[ERROR] 本地站点启动失败：{x}"
+  ],
+  "no translator: enter your Gemini key in SETTINGS": [
+   "无翻译器：请在 SETTINGS 中输入您的 Gemini 密钥"
+  ],
+  "Gemini · {modello}": [
+   "Gemini · {modello}"
+  ],
+  "Gemini busy ({code}): retrying in {attesa} s": [
+   "Gemini 忙碌 ({code})：将在 {attesa} 秒后重试"
+  ],
+  "Gemini key rejected or invalid model «{modello}»: {dettaglio}": [
+   "Gemini 密钥被拒绝或模型 «{modello}» 无效：{dettaglio}"
+  ],
+  "Gemini response without text ({e})": [
+   "Gemini 返回了不含文本的响应 ({e})"
+  ],
+  "Gemini is still busy after several attempts.": [
+   "经过多次尝试，Gemini 仍然忙碌。"
+  ],
+  "The site did not respond: {x}": [
+   "站点无响应：{x}"
+  ],
+  "Keys paused: retrying in {x} s": [
+   "密钥已暂停：将在 {x} 秒后重试"
+  ],
+  "No translation key found in the local site.": [
+   "在本地站点中未找到翻译密钥。"
+  ],
+  "Keys are still paused after several attempts.": [
+   "经过多次尝试，密钥仍处于暂停状态。"
+  ],
+  "[ERROR] No translator: enter your Gemini key in SETTINGS (or import already translated texts).": [
+   "[ERROR] 无翻译器：请在 SETTINGS 中输入您的 Gemini 密钥（或导入已翻译的文本）。"
+  ],
+  "for reading": [
+   "用于朗读"
+  ],
+  "translation": [
+   "翻译"
+  ],
+  "[{i}/{richieste}] {lingua} ({cosa}): {blocco} texts…": [
+   "[{i}/{richieste}] {lingua} ({cosa}): {blocco} 个文本…"
+  ],
+  "ok ({chiave})": [
+   "确定 ({chiave})"
+  ],
+  "{rifare} to redo one by one": [
+   "{rifare} 需逐个重做"
+  ],
+  "{lingua}/{nome}: ok": [
+   "{lingua}/{nome}: 确定"
+  ],
+  "{lingua}/{nome}: FAILED (different number of sentences)": [
+   "{lingua}/{nome}: 失败（句子数量不同）"
+  ],
+  "{lingua}/{nome}: FAILED ({e})": [
+   "{lingua}/{nome}: 失败 ({e})"
+  ],
+  "Local site turned off.": [
+   "本地站点已关闭。"
+  ],
+  "[ERROR] Unknown language: {lingua}": [
+   "[ERROR] 未知语言：{lingua}"
+  ],
+  "[ERROR] The folder progetti/{nome_prog} already exists or the name is invalid.": [
+   "[ERROR] 文件夹 progetti/{nome_prog} 已存在或名称无效。"
+  ],
+  "[ERROR] No files to import (formats:": [
+   "[ERROR] 没有要导入的文件（格式："
+  ],
+  "New folder: progetti/{nome_prog}": [
+   "新文件夹：progetti/{nome_prog}"
+  ],
+  "Files found: {files}": [
+   "找到文件：{files}"
+  ],
+  "{name}: NOT READ ({e})": [
+   "{name}: 未读 ({e})"
+  ],
+  "{name}: empty, skipped": [
+   "{name}: 为空，已跳过"
+  ],
+  "[ERROR] No readable text.": [
+   "[错误] 没有可读文本。"
+  ],
+  "{nome}: {x} sentences ({testo} characters) from {name}": [
+   "{nome}: 来自 {name} 的 {x} 个句子（{testo} 个字符）"
+  ],
+  "Split {segmenti} texts into {len} sentences.": [
+   "已将 {segmenti} 个文本拆分为 {len} 个句子。"
+  ],
+  "\nReady: progetti/{name}": [
+   "\n就绪：progetti/{name}"
+  ],
+  "WARNING: {mancano} texts without translation ({falliti} failed). In TEXTS use «Complete missing translations».": [
+   "警告：{mancano} 个文本缺少翻译（{falliti} 个失败）。请在“文本”中使用“补全缺失的翻译”。"
+  ],
+  "[ERROR] progetti/{nome}: {e}": [
+   "[错误] progetti/{nome}: {e}"
+  ],
+  "Series: progetti/{name} · {prog} texts missing": [
+   "系列：progetti/{name} · 缺少 {prog} 个文本"
+  ],
+  "Imports, splits and translates a series of new texts": [
+   "导入、拆分并翻译一系列新文本"
+  ],
+  "import files or folders into a new series": [
+   "将文件或文件夹导入新系列"
+  ],
+  "language of the files": [
+   "文件语言"
+  ],
+  "also rewrites the original language with numbers and dates in words": [
+   "同时将原语言中的数字和日期改写为文字形式"
+  ],
+  "translates what is missing in a series": [
+   "翻译系列中缺失的内容"
+  ],
+  "adds languages": [
+   "添加语言"
+  ],
+  "Language of the system": [
+   "系统语言"
+  ],
+  "Valid from the next time you open the program.": [
+   "将在下次打开程序时生效。"
+  ],
+  "The language was not saved:\n{e}": [
+   "语言设置保存失败：\n{e}"
+  ],
+  "Get new and corrected translations from GitHub": [
+   "从 GitHub 获取最新及更正的翻译"
+  ],
+  "Look for them now": [
+   "立即检查"
+  ],
+  "Add a language": [
+   "添加语言"
+  ],
+  "New language:": [
+   "新语言："
+  ],
+  "Translated by:": [
+   "翻译者："
+  ],
+  "Forget the key": [
+   "清除密钥"
+  ],
+  "Get one": [
+   "获取密钥"
+  ],
+  "Your key:": [
+   "您的密钥："
+  ],
+  "Translate and add": [
+   "翻译并添加"
+  ],
+  "The texts of the app go to the service you choose, with your key: any cost is yours. The language stays on this computer.": [
+   "应用文本将发送至您选择的服务并使用您的密钥：相关费用由您承担。语言将保留在此计算机上。"
+  ],
+  "Change the key…": [
+   "更改密钥…"
+  ],
+  "Enter the key…": [
+   "输入密钥…"
+  ],
+  "%1 (texts in English: %2)": [
+   "%1（英文文本：%2）"
+  ],
+  "Complete": [
+   "补全"
+  ],
+  "Save to a file…": [
+   "保存到文件…"
+  ],
+  "The key is not valid.": [
+   "密钥无效。"
+  ],
+  "The service is overloaded: try again in a while.": [
+   "服务负载过高：请稍后重试。"
+  ],
+  "The credit is over.": [
+   "额度已用完。"
+  ],
+  "The key is missing.": [
+   "缺少密钥。"
+  ],
+  "The limit of this key is reached: try again later.": [
+   "此密钥已达到使用限制：请稍后重试。"
+  ],
+  "It did not work: try again, or with another service.": [
+   "操作失败：请重试，或更换其他服务。"
+  ],
+  "No answer: check the connection.": [
+   "无响应：请检查网络连接。"
+  ],
+  "Working…": [
+   "处理中…"
+  ],
+  "Updated: %1": [
+   "已更新：%1"
+  ],
+  "The translations are up to date.": [
+   "翻译已是最新。"
+  ],
+  "%1 added. Texts still in English: %2.": [
+   "已添加 %1。仍为英文的文本：%2。"
+  ],
+  "%1 is ready: choose it above.": [
+   "%1 已就绪：请在上方选择。"
+  ],
+  "API key of %1:": [
+   "%1 的 API 密钥："
+  ],
+  "Key saved in the keyring.": [
+   "密钥已保存在密钥环中。"
+  ],
+  "There is no keyring: the key is in a file only you can read.": [
+   "未找到密钥环：密钥已保存在仅您可读的文件中。"
+  ],
+  "Where should the language be saved?": [
+   "语言文件应保存到哪里？"
+  ],
+  "Language saved.": [
+   "语言已保存。"
+  ],
+  "VoiceStudio is not installed (AUR package voicestudio-git)": [
+   "未安装 VoiceStudio（AUR 软件包 voicestudio-git）"
+  ],
+  "VoiceStudio has not completed its initial configuration yet: open it once": [
+   "VoiceStudio 尚未完成初始配置：请打开一次"
+  ],
+  "missing in the VoiceStudio Python environment:": [
+   "VoiceStudio Python 环境中缺少："
+  ],
+  "model {nome} not downloaded ({nome2})": [
+   "模型 {nome} 未下载 ({nome2})"
+  ],
+  "VoiceStudio does not know where the Base model is located": [
+   "VoiceStudio 不知道 Base 模型的位置"
+  ],
+  "missing program {nome}": [
+   "缺少程序 {nome}"
+  ],
+  "Installing Qwen3-TTS packages in the VoiceStudio Python environment…": [
+   "正在 VoiceStudio Python 环境中安装 Qwen3-TTS 软件包…"
+  ],
+  "ERROR: the VoiceStudio Python environment lacks pip and the uv command is missing": [
+   "错误：VoiceStudio Python 环境缺少 pip 且缺少 uv 命令"
+  ],
+  "ERROR: installation of {gruppo} failed": [
+   "错误：{gruppo} 安装失败"
+  ],
+  "Downloading model {nome} from Hugging Face ({repo}, about 4.3 GB) to {dest}…": [
+   "正在从 Hugging Face（{repo}，约 4.3 GB）下载模型 {nome} 到 {dest}…"
+  ],
+  "Model {nome} ready.": [
+   "模型 {nome} 已就绪。"
+  ],
+  "Download interrupted (attempt {x} of 3): resuming in 10 s…": [
+   "下载中断（第 {x} 次尝试，共 3 次）：将在 10 秒后重试…"
+  ],
+  "ERROR: the model {nome} failed to download. Please try again later.": [
+   "错误：模型 {nome} 下载失败。请稍后重试。"
+  ],
+  "ERROR: {PREFS} is unreadable; leaving it untouched": [
+   "错误：{PREFS} 不可读；保持原样"
+  ],
+  "VoiceStudio connected to the Base model: if it is open, close and reopen it.": [
+   "VoiceStudio 已连接到 Base 模型：如果它已打开，请将其关闭并重新打开。"
+  ],
+  "Open VoiceStudio once first: on first launch it downloads its environment (about 10 GB).": [
+   "请先打开一次 VoiceStudio：首次启动时会下载其环境（约 10 GB）。"
+  ],
+  "TO DO: {testo}": [
+   "待办：{testo}"
+  ],
+  "All ready.": [
+   "全部就绪。"
+  ],
+  "invalid value for {id}: {testo}": [
+   "{id} 的值无效：{testo}"
+  ],
+  "unknown option: {a}": [
+   "未知选项：{a}"
+  ],
+  "MULTILINGUAL AUDIO GUIDES": [
+   "多语言语音导览"
+  ],
+  "MULTILINGUAL AUDIO GUIDES // QWEN3-TTS // VOICESTUDIO": [
+   "多语言语音导览 // QWEN3-TTS // VOICESTUDIO"
+  ],
+  "Duration of {name} is unreadable": [
+   "{name} 的时长无法读取"
+  ],
+  "Check audio-guide audio via transcription": [
+   "通过转写检查语音导览音频"
+  ],
+  "only files starting with these prefixes, e.g. 04_2 15": [
+   "仅限以此类前缀开头的文件，例如 04_2 15"
+  ],
+  "audio folder": [
+   "音频文件夹"
+  ],
+  "texts folder (one subfolder per language)": [
+   "文本文件夹（每种语言一个子文件夹）"
+  ],
+  "below this score the file is flagged": [
+   "低于此分数的文件将被标记"
+  ],
+  "\n== {lang}: {files} files": [
+   "\n== {lang}：{files} 个文件"
+  ],
+  "Audio is MISSING": [
+   "缺少音频"
+  ],
+  "LISTEN ({score:.2f})": [
+   "收听 ({score:.2f})"
+  ],
+  "ok ({score:.2f})": [
+   "正常 ({score:.2f})"
+  ],
+  "\nChecked: {checked}. To listen: {flagged}. Missing or in error: {errors}.": [
+   "\n已检查：{checked}。待收听：{flagged}。缺失或出错：{errors}。"
+  ],
+  "(nothing)": [
+   "（无）"
+  ],
+  "text:  {x}\n   audio:  {x2}": [
+   "文本：  {x}\n   音频：  {x2}"
+  ],
+  "transcript:": [
+   "转写："
+  ],
+  "to redo it: python3 2_genera_audio.py tutto {lang} --solo {name} --cartella {name2} --rifai, then 3_unisci_audio.py with the same choices (without --rifai)": [
+   "如需重新制作：运行 python3 2_genera_audio.py tutto {lang} --solo {name} --cartella {name2} --rifai，然后使用相同的选项运行 3_unisci_audio.py（不带 --rifai）"
+  ]
+ }
+}

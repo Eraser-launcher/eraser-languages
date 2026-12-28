@@ -1,0 +1,2868 @@
+{
+ "language": "ru",
+ "revision": 9,
+ "texts": {
+  "Prepare short sentences to turn into audio": [
+   "Подготовьте короткие предложения для преобразования в аудио"
+  ],
+  "optional: only these ({LINGUE})": [
+   "необязательно: только эти ({LINGUE})"
+  ],
+  "PREFIX": [
+   "ПРЕФИКС"
+  ],
+  "only texts starting like this": [
+   "только тексты, начинающиеся с этого"
+  ],
+  "redo even already prepared folders (loses manual corrections)": [
+   "пересоздать даже уже подготовленные папки (ручные исправления будут потеряны)"
+  ],
+  "{lingua}/{stem}/{i:02d}.txt ({pezzo} chars)": [
+   "{lingua}/{stem}/{i:02d}.txt ({pezzo} символов)"
+  ],
+  "{lingua}/{stem}: {pezzi} files ({x} chars)": [
+   "{lingua}/{stem}: {pezzi} файлов ({x} символов)"
+  ],
+  "\nPrepared texts: {fatti} ({file_tot} files)  ->  {frasi_dir}": [
+   "\nПодготовленные тексты: {fatti} ({file_tot} файлов)  ->  {frasi_dir}"
+  ],
+  "Already prepared and left as they were: {saltati} (--rifai to redo them)": [
+   "Уже подготовленные и оставленные без изменений: {saltati} (используйте --rifai для их пересоздания)"
+  ],
+  "Very long single sentences (not split; if the audio sounds bad they can be split manually):\n": [
+   "Очень длинные отдельные предложения (не разделены; если аудио звучит плохо, их можно разделить вручную):\n"
+  ],
+  "Generate sentence audio with VoiceStudio": [
+   "Создать аудио для предложений с помощью VoiceStudio"
+  ],
+  "regenerate even already done files": [
+   "пересоздать даже уже готовые файлы"
+  ],
+  "NAME": [
+   "НАЗВАНИЕ"
+  ],
+  "only all: take already ready sentences of that TEST instead of generating them": [
+   "только все: взять уже готовые предложения этого TEST вместо их генерации"
+  ],
+  "with --da-test: texts not to take from the TEST": [
+   "с --da-test: тексты, которые не следует брать из TEST"
+  ],
+  "do not ask for confirmation for VoiceStudio history": [
+   "не запрашивать подтверждение для истории VoiceStudio"
+  ],
+  "[ERROR] VoiceStudio is not responding on {base}: open it and try again.": [
+   "[ОШИБКА] VoiceStudio не отвечает по адресу {base}: откройте приложение и повторите попытку."
+  ],
+  "[ERROR] Invalid engine settings: {e}": [
+   "[ОШИБКА] Неверные настройки движка: {e}"
+  ],
+  "[ERROR] --da-test is only valid with \"tutto\".": [
+   "[ОШИБКА] --da-test работает только с параметром «tutto»."
+  ],
+  "Nothing to generate: everything is already done (--rifai to redo), or step 1 is missing.": [
+   "Нечего генерировать: все уже готово (--rifai для пересоздания) или отсутствует шаг 1."
+  ],
+  "[ERROR] {e}. Create it in the CREATE VOICE section and choose it as a sample.": [
+   "[ОШИБКА] {e}. Создайте его в разделе «СОЗДАТЬ ГОЛОС» и выберите в качестве образца."
+  ],
+  "\nWARNING: each file enters the VoiceStudio history ({x}); this run adds {lavori}.\nOlder unstarred generations are deleted, including audio.": [
+   "\nПРЕДУПРЕЖДЕНИЕ: каждый файл попадает в историю VoiceStudio ({x}); этот запуск добавляет {lavori}.\nСтарые генерации без звезд будут удалены, включая аудио."
+  ],
+  "unknown limit": [
+   "неизвестный лимит"
+  ],
+  "Continue? [y/N]": [
+   "Продолжить? [y/N]"
+  ],
+  "Cancelled.": [
+   "Отменено."
+  ],
+  "Folder: {name}": [
+   "Папка: {name}"
+  ],
+  "From TEST: {copiate} sentences copied": [
+   "Из TEST: скопировано предложений: {copiate}"
+  ],
+  "Nothing to generate.": [
+   "Нечего генерировать."
+  ],
+  "Engine {motore}, voice «{voce}», seed {seed}: {lavori} files": [
+   "Движок {motore}, голос «{voce}», seed {seed}: {lavori} файлов"
+  ],
+  "[GPU freed: using {vram}]": [
+   "[GPU освобождена: используется {vram}]"
+  ],
+  "[{n:03d}/{lavori:03d}] {nome} ({testo} chars)…": [
+   "[{n:03d}/{lavori:03d}] {nome} ({testo} символов)…"
+  ],
+  "error:": [
+   "ошибка:"
+  ],
+  "suspicious ({cps:.1f} char/s), retrying…": [
+   "подозрительно ({cps:.1f} симв/с), повторная попытка…"
+  ],
+  "FAILED": [
+   "С ОШИБКАМИ"
+  ],
+  "{nome}  ({x:.1f} char/s)  {testo}": [
+   "{nome}  ({x:.1f} симв/с)  {testo}"
+  ],
+  "CHECK REQUIRED ({x:.1f} char/s)": [
+   "ТРЕБУЕТСЯ ПРОВЕРКА ({x:.1f} симв/с)"
+  ],
+  "ok ({x:.1f} char/s)": [
+   "ок ({x:.1f} симв/с)"
+  ],
+  "--- {x} (seed {seed})\n": [
+   "--- {x} (seed {seed})\n"
+  ],
+  "\nFinished in {x:.1f} min. Errors: {errori}. Check required: {sospetti}": [
+   "\nЗавершено за {x:.1f} мин. Ошибок: {errori}. Требуется проверка: {sospetti}"
+  ],
+  "(list in {controllo})": [
+   "(список в {controllo})"
+  ],
+  "Merges the audio of each text into an mp3": [
+   "Объединяет аудио каждого текста в файл mp3"
+  ],
+  "all": [
+   "все"
+  ],
+  "{lingua}/{name} (missing: {x})": [
+   "{lingua}/{name} (отсутствуют: {x})"
+  ],
+  "[ERROR] {w}: format differs from other files": [
+   "[ОШИБКА] {w}: формат отличается от других файлов"
+  ],
+  ", speed {velocita}": [
+   ", скорость {velocita}"
+  ],
+  "{lingua}/{name}  ({wavs} files": [
+   "{lingua}/{name}  ({wavs} файлов"
+  ],
+  ", {proprie} with custom speed": [
+   ", {proprie} с собственной скоростью"
+  ],
+  "MP3 files created: {fatti}": [
+   "Создано MP3-файлов: {fatti}"
+  ],
+  "Skipped because incomplete (run step 2 first):\n": [
+   "Пропущено из-за неполноты (сначала выполните шаг 2):\n"
+  ],
+  "development": [
+   "разработка"
+  ],
+  "warm female": [
+   "теплый женский"
+  ],
+  "professional female": [
+   "профессиональный женский"
+  ],
+  "warm male": [
+   "теплый мужской"
+  ],
+  "professional male": [
+   "профессиональный мужской"
+  ],
+  "ENTER confirms · ESC cancels · arrows move · Ctrl+U clears · {text} characters": [
+   "ENTER подтверждает · ESC отменяет · стрелки перемещают · Ctrl+U очищает · {text} символов"
+  ],
+  "ENTER yes": [
+   "ENTER да"
+  ],
+  "ESC no": [
+   "ESC нет"
+  ],
+  "SPACE checks · all/none · ENTER confirms · ESC cancels": [
+   "SPACE выбирает · все/ничего · ENTER подтверждает · ESC отменяет"
+  ],
+  "Home": [
+   "Главная"
+  ],
+  "Data": [
+   "Данные"
+  ],
+  "No items chosen: press SPACE on a file or folder.": [
+   "Элементы не выбраны: нажмите SPACE на файле или папке."
+  ],
+  "Path not found: {p}": [
+   "Путь не найден: {p}"
+  ],
+  "PATH": [
+   "ПУТЬ"
+  ],
+  "Type or paste the path to a folder or file.": [
+   "Введите или вставьте путь к папке или файлу."
+  ],
+  "CHOOSE FILES TO IMPORT": [
+   "ВЫБЕРИТЕ ФАЙЛЫ ДЛЯ ИМПОРТА"
+  ],
+  "USE SELECTION ({scelti})": [
+   "ИСПОЛЬЗОВАТЬ ВЫБОР ({scelti})"
+  ],
+  "✎ type a path…": [
+   "✎ введите путь…"
+  ],
+  ".. (parent folder)": [
+   ".. (родительская папка)"
+  ],
+  "({altri} other files of unsupported format hidden)": [
+   "({altri} других файлов неподдерживаемого формата скрыто)"
+  ],
+  "and {x} more": [
+   "и еще {x}"
+  ],
+  "Chosen: {x}": [
+   "Выбрано: {x}"
+  ],
+  "none": [
+   "нет"
+  ],
+  "SPACE chooses (file or entire folder) · ENTER enters · ◀ up · to all files · x clears · 1-9 quick folders · u uses · ESC cancels": [
+   "SPACE выбирает (файл или всю папку) · ENTER открывает · ◀ вверх · ко всем файлам · x очищает · 1-9 быстрые папки · u использует · ESC отменяет"
+  ],
+  "ERROR: {e}": [
+   "ОШИБКА: {e}"
+  ],
+  "completed": [
+   "завершено"
+  ],
+  "finished with errors": [
+   "завершено с ошибками"
+  ],
+  "stopped": [
+   "остановлено"
+  ],
+  "DONE": [
+   "ГОТОВО"
+  ],
+  "ERRORS": [
+   "ОШИБКИ"
+  ],
+  "IN PROGRESS": [
+   "В ПРОЦЕССЕ"
+  ],
+  "STOPPED": [
+   "ОСТАНОВЛЕНО"
+  ],
+  "estimated time remaining: {rimasto}": [
+   "расчетное оставшееся время: {rimasto}"
+  ],
+  "Wait for the current task to finish: the GPU is busy.": [
+   "Дождитесь окончания текущей задачи: GPU занят."
+  ],
+  "VoiceStudio Python not found: {VS_PY}": [
+   "Python для VoiceStudio не найден: {VS_PY}"
+  ],
+  "VoiceDesign model ready (loaded in {x} s).": [
+   "Модель VoiceDesign готова (загружена за {x} с)."
+  ],
+  "VoiceDesign failed to start: {x}": [
+   "Не удалось запустить VoiceDesign: {x}"
+  ],
+  "VoiceDesign process closed": [
+   "Процесс VoiceDesign закрыт"
+  ],
+  "generate ({pending} queued)": [
+   "генерировать ({pending} в очереди)"
+  ],
+  "loading…": [
+   "загрузка…"
+  ],
+  "off": [
+   "выкл."
+  ],
+  "ready": [
+   "готова"
+  ],
+  "main": [
+   "основной"
+  ],
+  "CREATE VOICE": [
+   "СОЗДАТЬ ГОЛОС"
+  ],
+  "A voice is created from a text DESCRIPTION (age, timbre, tone, emotion, rhythm), written in English. The VoiceDesign model reads the TEST SENTENCE with that voice: each proposal is a short audio clip. Listen to them (SPACE), change the description or sentence and regenerate: the model stays loaded, so each proposal arrives in a few seconds and automatically appears in the list.\n\nWhen you like a proposal, ENTER makes it the voice SAMPLE for that language. The sample is the mold: VoiceStudio (Qwen3-TTS Base) copies the timbre, rhythm, and emotion from it for all the sentences in the audio guide. This is why the tone is decided here, just once.\n\nTips: for the sample, use the \"standard sample text\" (about 15 s, with a question and exclamation); the FIXED seed is used to compare two descriptions while keeping everything else the same; high VARIABILITY makes the reading more lively but less predictable. Each language has its own sample: generate the other languages with the same description too.": [
+   "Голос создается на основе текстового ОПИСАНИЯ (возраст, тембр, тон, эмоция, ритм), написанного на английском языке. Модель VoiceDesign читает ТЕСТОВОЕ ПРЕДЛОЖЕНИЕ этим голосом: каждое предложение представляет собой короткий аудиоклип. Прослушайте их (SPACE), измените описание или предложение и выполните повторную генерацию: модель остается в памяти, поэтому каждый вариант создается за несколько секунд и автоматически появляется в списке.\n\nКогда вам понравится вариант, нажмите ENTER, чтобы сделать его ОБРАЗЦОМ голоса для этого языка. Образец служит шаблоном: VoiceStudio (Qwen3-TTS Base) копирует из него тембр, ритм и эмоции для всех предложений аудиогида. Именно поэтому тон задается здесь, всего один раз.\n\nСоветы: для образца используйте «стандартный текст-образец» (около 15 с, с вопросом и восклицанием); фиксированный seed используется для сравнения двух описаний при сохранении всех остальных параметров; высокая ВАРИАТИВНОСТЬ делает чтение более живым, но менее предсказуемым. У каждого языка свой образец: сгенерируйте образцы для других языков с тем же описанием."
+  ],
+  "Write a voice description first.": [
+   "Сначала напишите описание голоса."
+  ],
+  "{quante} proposals queued for «{voce}». They will appear in the list as soon as they are ready.": [
+   "В очереди вариантов для «{voce}»: {quante}. Они появятся в списке сразу после готовности."
+  ],
+  "(long: for a sample, 10-20 s is better)": [
+   "(длинный: для образца лучше 10–20 с)"
+  ],
+  "Ready: {voce} · {lingua} #{n} · {x} s · SPACE to listen{avviso}": [
+   "Готово: {voce} · {lingua} #{n} · {x} с · SPACE для прослушивания{avviso}"
+  ],
+  "{lingua} proposal #{n} failed: {x}": [
+   "Не удалось создать вариант #{n} для языка {lingua}: {x}"
+  ],
+  "{lingua} sample for «{voce}»: proposal #{n}. The voice can now be used in TEST.": [
+   "Образец для языка {lingua} голоса «{voce}»: вариант #{n}. Теперь голос можно использовать в TEST."
+  ],
+  "This proposal has no creation data (made by crea_voce.py).": [
+   "У этого варианта отсутствуют данные создания (создано с помощью crea_voce.py)."
+  ],
+  "Description, sentence, seed, and variability copied to the module: edit and regenerate.": [
+   "Описание, предложение, seed и вариативность скопированы в модуль: отредактируйте и перегенерируйте."
+  ],
+  "Proposal #{n} deleted.": [
+   "Вариант #{n} удален."
+  ],
+  "DELETE?": [
+   "УДАЛИТЬ?"
+  ],
+  "Delete the {lingua} proposal #{n} of «{voce}»?": [
+   "Удалить вариант #{n} для языка {lingua} голоса «{voce}»?"
+  ],
+  "New voice «{nome}»: write the description and generate proposals.": [
+   "Новый голос «{nome}»: напишите описание и сгенерируйте варианты."
+  ],
+  "NEW VOICE": [
+   "НОВЫЙ ГОЛОС"
+  ],
+  "Voice name (lowercase letters, numbers, _), e.g. guida_calda_2. The current description remains in the module.": [
+   "Имя голоса (латинские буквы нижнего регистра, цифры, _), например guida_calda_2. Текущее описание останется в модуле."
+  ],
+  "Description «{preset}» loaded into the module.": [
+   "Описание «{preset}» загружено в модуль."
+  ],
+  "Default models cannot be deleted.": [
+   "Модели по умолчанию не могут быть удалены."
+  ],
+  "Delete the description model «{preset}»?": [
+   "Удалить модель описания «{preset}»?"
+  ],
+  "Description model «{nome}» saved.": [
+   "Модель описания «{nome}» сохранена."
+  ],
+  "SAVE DESCRIPTION MODEL": [
+   "СОХРАНИТЬ МОДЕЛЬ ОПИСАНИЯ"
+  ],
+  "Model name, e.g. «warm guide with astonishment».": [
+   "Имя модели, например «теплая гид с удивлением»."
+  ],
+  "VOICE DESCRIPTION (in English)": [
+   "ОПИСАНИЕ ГОЛОСА (на английском языке)"
+  ],
+  "Age, gender, timbre (deep, bright, husky…), emotion (warm, smiling, enthusiastic, calm…), style (museum guide, documentary narrator…), pace (relaxed, measured…). The language is added automatically.": [
+   "Возраст, пол, тембр (deep, bright, husky…), эмоция (warm, smiling, enthusiastic, calm…), стиль (museum guide, documentary narrator…), темп (relaxed, measured…). Язык добавляется автоматически."
+  ],
+  "audio guide sentence (random)": [
+   "предложение аудиогида (случайное)"
+  ],
+  "standard sample text": [
+   "стандартный текст-образец"
+  ],
+  "custom sentence": [
+   "пользовательское предложение"
+  ],
+  "TEST SENTENCE · {lingua}": [
+   "ТЕСТОВОЕ ПРЕДЛОЖЕНИЕ · {lingua}"
+  ],
+  "Write the sentences to be read, in the chosen language. For a sample to use in the audio guide: 10-20 seconds, with a question and an exclamation.": [
+   "Напишите предложения, которые будут озвучены, на выбранном языке. Для образца, используемого в аудиогиде: 10–20 секунд, с вопросом и восклицанием."
+  ],
+  "An integer: with the same seed, description, and sentence, the proposal will be identical.": [
+   "Целое число: при одинаковых seed, описании и предложении результат будет идентичным."
+  ],
+  "SEED": [
+   "SEED"
+  ],
+  "VOICE": [
+   "ГОЛОС"
+  ],
+  "Voice name": [
+   "Имя голоса"
+  ],
+  "◀▶ choose an existing voice · ENTER create a new voice": [
+   "◀▶ выберите существующий голос · ENTER создать новый голос"
+  ],
+  "Language": [
+   "Язык"
+  ],
+  "◀▶ change language: proposals and test sentence follow the language": [
+   "◀▶ сменить язык: варианты и тестовая фраза следуют за языком"
+  ],
+  "CREATION INSTRUCTIONS": [
+   "ИНСТРУКЦИИ ПО СОЗДАНИЮ"
+  ],
+  "Description model": [
+   "Модель описания"
+  ],
+  "delete": [
+   "удалить"
+  ],
+  "◀▶ browse models · ENTER load into description · Del delete a custom model": [
+   "◀▶ обзор моделей · ENTER загрузить в описание · Del удалить свою модель"
+  ],
+  "Model preview:": [
+   "Предпросмотр модели:"
+  ],
+  "Description": [
+   "Описание"
+  ],
+  "ENTER edits the description": [
+   "ENTER изменить описание"
+  ],
+  "Current description:": [
+   "Текущее описание:"
+  ],
+  "Save this description as a model…": [
+   "Сохранить это описание как модель…"
+  ],
+  "ENTER: the current description becomes a reusable model": [
+   "ENTER: текущее описание становится многоразовой моделью"
+  ],
+  "TEST SENTENCE": [
+   "ТЕСТОВАЯ ФРАЗА"
+  ],
+  "Text": [
+   "Текст"
+  ],
+  "other sentence": [
+   "другая фраза"
+  ],
+  "◀▶ standard / from audio guide / custom · ENTER write custom · n random sentence": [
+   "◀▶ стандартный / из аудиогида / свой · ENTER написать свой · n случайная фраза"
+  ],
+  "Sentence that will be read ({lingua}):": [
+   "Фраза, которая будет озвучена ({lingua}):"
+  ],
+  "GENERATION": [
+   "СОЗДАНИЕ"
+  ],
+  "Proposals at a time": [
+   "Вариантов за раз"
+  ],
+  "◀▶ 1 to 8": [
+   "◀▶ от 1 до 8"
+  ],
+  "Seed": [
+   "Seed"
+  ],
+  "fixed": [
+   "фиксированный"
+  ],
+  "random": [
+   "случайный"
+  ],
+  "◀▶ random / fixed · ENTER write number (proposals use seed, seed+1…)": [
+   "◀▶ случайный / фиксированный · ENTER ввести номер (варианты используют seed, seed+1…)"
+  ],
+  "Variability": [
+   "Вариативность"
+  ],
+  "◀▶ 0.30-1.50 · higher = more dynamic and unpredictable reading (default 0.90)": [
+   "◀▶ 0.30-1.50 · выше = более динамичное и непредсказуемое чтение (по умолчанию 0.90)"
+  ],
+  "▶ GENERATE {n} PROPOSALS · {upper}": [
+   "▶ СОЗДАТЬ ВАРИАНТОВ: {n} · {upper}"
+  ],
+  "ENTER starts: the proposals appear below as soon as they are ready": [
+   "ENTER запускает: варианты появятся ниже, как только будут готовы"
+  ],
+  "▶ GENERATE {n} PROPOSALS IN ALL LANGUAGES": [
+   "▶ СОЗДАТЬ {n} ВАРИАНТОВ НА ВСЕХ ЯЗЫКАХ"
+  ],
+  "ENTER: same description, sample text for each language (or your sentence, if written for that language)": [
+   "ENTER: то же описание, образец текста для каждого языка (или ваша фраза, если она написана для этого языка)"
+  ],
+  "VoiceDesign model": [
+   "Модель VoiceDesign"
+  ],
+  "ENTER": [
+   "ENTER"
+  ],
+  "download the model and free the GPU": [
+   "выгрузить модель и освободить GPU"
+  ],
+  "load the model now (about 20 s)": [
+   "загрузить модель сейчас (около 20 с)"
+  ],
+  "PROPOSALS · {voce} · {lingua}": [
+   "ВАРИАНТЫ · {voce} · {lingua}"
+  ],
+  "no proposals: choose the description and press GENERATE": [
+   "нет вариантов: выберите описание и нажмите СОЗДАТЬ"
+  ],
+  "generating…": [
+   "создание…"
+  ],
+  "failed": [
+   "ошибка"
+  ],
+  "SAMPLE": [
+   "ОБРАЗЕЦ"
+  ],
+  "♪ listening": [
+   "♪ прослушивание"
+  ],
+  "long": [
+   "длинный"
+  ],
+  "copy to form": [
+   "скопировать в форму"
+  ],
+  "SPACE listen · ENTER becomes sample · c copy to form · Del delete": [
+   "SPACE слушать · ENTER сделать образцом · c скопировать в форму · Del удалить"
+  ],
+  "   created {when}": [
+   "   создано {when}"
+  ],
+  "Description:": [
+   "Описание:"
+  ],
+  "seed {x} · variability {x2}": [
+   "seed {x} · вариативность {x2}"
+  ],
+  "Read text:": [
+   "Прочитанный текст:"
+  ],
+  "HOW IT WORKS": [
+   "КАК ЭТО РАБОТАЕТ"
+  ],
+  "VOICES": [
+   "ГОЛОСА"
+  ],
+  "Saved voices are ready models for the audio guide: a folder in voci/ with a sample for each language. ENTER makes a voice active (used by TEST and PRODUCTION).\n\nk = TEST WITH VOICESTUDIO: makes the real audio guide engine (Qwen3-TTS Base) read the test sentence, cloning the sample. This is the sound the audio guide will have: compare it with the sample. Requires VoiceStudio open (if closed, the script suggests launching it).": [
+   "Сохраненные голоса — это готовые модели для аудиогида: папка в voci/ с образцом для каждого языка. ENTER делает голос активным (используется в TEST и PRODUCTION).\n\nk = ТЕСТ С VOICESTUDIO: заставляет реальный движок аудиогида (Qwen3-TTS Base) прочитать тестовую фразу, клонируя образец. Это тот звук, который будет у аудиогида: сравните его с образцом. Требуется открытый VoiceStudio (если он закрыт, скрипт предложит его запустить)."
+  ],
+  "ready: {name} ({audio:.1f} s, {cps:.1f} char/s)": [
+   "готова: {name} ({audio:.1f} с, {cps:.1f} зн/с)"
+  ],
+  "Test ready: «└ VoiceStudio test #{n}» under the voice · SPACE to listen to it": [
+   "Тест готов: «└ тест VoiceStudio #{n}» под голосом · SPACE для прослушивания"
+  ],
+  "VoiceStudio test · {nome} · {lingua}": [
+   "Тест VoiceStudio · {nome} · {lingua}"
+  ],
+  "Sentence that VoiceStudio will read with the chosen voice (k key on the voice).": [
+   "Фраза, которую VoiceStudio прочитает выбранным голосом (клавиша k на голосе)."
+  ],
+  "◀▶ change language": [
+   "◀▶ сменить язык"
+  ],
+  "Test sentence": [
+   "Тестовая фраза"
+  ],
+  "ENTER edits the sentence read by the VoiceStudio test": [
+   "ENTER редактирует фразу, читаемую в тесте VoiceStudio"
+  ],
+  "Test sentence:": [
+   "Тестовая фраза:"
+  ],
+  "SAVED VOICES  ·  ENTER activate · SPACE sample · k VoiceStudio test": [
+   "СОХРАНЕННЫЕ ГОЛОСА  ·  ENTER активировать · SPACE образец · k тест VoiceStudio"
+  ],
+  "ACTIVE": [
+   "АКТИВНЫЙ"
+  ],
+  "This voice does not have a sample in this language: create it in CREATE VOICE.": [
+   "У этого голоса нет образца на этом языке: создайте его в СОЗДАТЬ ГОЛОС."
+  ],
+  "test VoiceStudio": [
+   "тест VoiceStudio"
+  ],
+  "open in CREATE VOICE": [
+   "открыть в СОЗДАТЬ ГОЛОС"
+  ],
+  "rename": [
+   "переименовать"
+  ],
+  "duplicate": [
+   "дублировать"
+  ],
+  "ENTER play · SPACE sample · k test VoiceStudio · e open in CREATE VOICE · r rename · u duplicate · Del delete": [
+   "ENTER активировать · SPACE образец · k тест VoiceStudio · e открыть в СОЗДАТЬ ГОЛОС · r переименовать · u дублировать · Del удалить"
+  ],
+  "└ test VoiceStudio #{n}": [
+   "└ тест VoiceStudio #{n}"
+  ],
+  "SPACE listen · Del delete": [
+   "SPACE слушать · Del удалить"
+  ],
+  "Samples:": [
+   "Образцы:"
+  ],
+  "missing": [
+   "отсутствует"
+  ],
+  "The «original» voice cannot be renamed.": [
+   "Голос «original» не может быть переименован."
+  ],
+  "Invalid or already used name.": [
+   "Недопустимое или уже используемое имя."
+  ],
+  "«{nome}» is now named «{nuovo}».": [
+   "«{nome}» переименован в «{nuovo}»."
+  ],
+  "RENAME VOICE": [
+   "ПЕРЕИМЕНОВАТЬ ГОЛОС"
+  ],
+  "Copy created: «{nuovo}».": [
+   "Копия создана: «{nuovo}»."
+  ],
+  "DUPLICATE VOICE": [
+   "ДУБЛИРОВАТЬ ГОЛОС"
+  ],
+  "Name of the copy (proposals included).": [
+   "Имя копии (включая варианты)."
+  ],
+  "The «original» voice cannot be deleted from here.": [
+   "Голос «original» не может быть удален отсюда."
+  ],
+  "«{nome}» moved to voci/_cestino/. Activate another voice.": [
+   "«{nome}» перемещен в voci/_cestino/. Активируйте другой голос."
+  ],
+  "«{nome}» moved to voci/_cestino/ (recoverable).": [
+   "«{nome}» перемещен в voci/_cestino/ (можно восстановить)."
+  ],
+  "Move the voice «{nome}» to the trash (voci/_cestino/)? Proposals and samples remain recoverable from there.": [
+   "Переместить голос «{nome}» в корзину (voci/_cestino/)? Варианты и образцы останутся доступны для восстановления оттуда."
+  ],
+  "SAVED VOICES": [
+   "СОХРАНЕННЫЕ ГОЛОСА"
+  ],
+  "ON EACH SENTENCE (same in TEST, PRODUCTION and SENTENCES)\nSPACE listen at chosen speed · ◀▶ speed of the sentence only (mp3 updates automatically) · g regenerate with a NEW seed · s regenerate with the SAME seed · e edit text.\nThe previous audio is not lost: it appears below as «version»; SPACE listens to it, ENTER restores it, Del deletes it.\n\nAPPROVED SENTENCES (TEST and PRODUCTION): v checks or unchecks [✓] on an already generated sentence; v on a stop's row checks or unchecks all its sentences together. The mark only applies to the folder where you put it (copying with p from TEST does not pass it to PRODUCTION). A approved sentence does not regenerate, does not change speed or version, is not replaced by «Complete», by p in TEST or by a new start on the same folder, and its text does not change. To change it, remove the checkmark first. The LANGUAGE speed and pauses still affect the final mp3.\n\nGPU MEMORY: f clears VRAM when no job is running. When regenerating with g or s, memory is cleared automatically if it is almost full or if a generation fails (then retries).": [
+   "ДЛЯ КАЖДОЙ ФРАЗЫ (одинаково в TEST, PRODUCTION и SENTENCES)\nSPACE прослушать с выбранной скоростью · ◀▶ скорость только для этой фразы (mp3 обновляется автоматически) · g пересоздать с НОВЫМ seed · s пересоздать с ТЕМ ЖЕ seed · e изменить текст.\nПредыдущее аудио не теряется: оно появляется ниже как «версия»; SPACE прослушивает его, ENTER восстанавливает, Del удаляет.\n\nУТВЕРЖДЕННЫЕ ФРАЗЫ (TEST и PRODUCTION): v ставит или снимает отметку [✓] на уже сгенерированной фразе; v на строке остановки ставит или снимает отметку сразу для всех ее фраз. Отметка действует только в той папке, куда вы ее поместили (копирование с помощью p из TEST не переносит ее в PRODUCTION). Утвержденная фраза не пересоздается, не меняет скорость или версию, не заменяется пунктом «Complete», командой p в TEST или новым запуском в той же папке, а ее текст не меняется. Чтобы изменить ее, сначала снимите отметку. Скорость ЯЗЫКА и паузы по-прежнему влияют на итоговый mp3.\n\nПАМЯТЬ GPU: f очищает VRAM, когда нет активных задач. При пересоздании с помощью g или s память очищается автоматически, если она почти заполнена или если генерация не удалась (после чего происходит повторная попытка)."
+  ],
+  "seed {seed}?": [
+   "seed {seed}?"
+  ],
+  "a PRODUCTION": [
+   "в PRODUCTION"
+  ],
+  "a TEST": [
+   "в TEST"
+  ],
+  "There is no {cosa} yet for this voice: press START first.": [
+   "Для этого голоса пока нет {cosa}: сначала нажмите СТАРТ."
+  ],
+  "GPU memory almost full: clearing before generating…": [
+   "Память GPU почти заполнена: очистка перед генерацией…"
+  ],
+  "Generation failed ({e}): clearing GPU memory and retrying…": [
+   "Сбой генерации ({e}): очистка памяти GPU и повторная попытка…"
+  ],
+  "SPACE on the sentence to listen to it": [
+   "SPACE на фразе для прослушивания"
+  ],
+  "audio identical to before: does not change with the same seed": [
+   "аудио идентично предыдущему: с тем же seed оно не меняется"
+  ],
+  "{lingua}/{testo}/{stem}: {audio:.1f} s, {cps:.1f} char/s (seed {seed})": [
+   "{lingua}/{testo}/{stem}: {audio:.1f} с, {cps:.1f} зн/с (seed {seed})"
+  ],
+  "regenerate": [
+   "пересоздать"
+  ],
+  "merge": [
+   "объединить"
+  ],
+  "Regenerating {lingua}/{testo}/{stem} ({x})": [
+   "Пересоздание {lingua}/{testo}/{stem} ({x})"
+  ],
+  "new seed": [
+   "новый seed"
+  ],
+  "same seed": [
+   "тот же seed"
+  ],
+  "Audio not generated yet.": [
+   "Аудио еще не сгенерировано."
+  ],
+  "here": [
+   "здесь"
+  ],
+  "in the displayed PRODUCTION": [
+   "в отображаемом PRODUCTION"
+  ],
+  "Sentence {stem} marked as approved {dove}: remove the checkmark (v) to change it.": [
+   "Фраза {stem} отмечена как утвержденная {dove}: снимите отметку (v), чтобы изменить ее."
+  ],
+  "APPROVED, will no longer be touched.": [
+   "УТВЕРЖДЕНО, больше не будет изменяться."
+  ],
+  "Sentence {stem}:": [
+   "Фраза {stem}:"
+  ],
+  "no longer approved, can be changed again.": [
+   "больше не утверждена, ее можно снова изменить."
+  ],
+  "Sentence {stem}: speed {nuova:.2f}. SPACE to listen; mp3 updates automatically.": [
+   "Фраза {stem}: скорость {nuova:.2f}. SPACE для прослушивания; mp3 обновляется автоматически."
+  ],
+  "There is no PRODUCTION yet: start it with «Use sentences from a TEST» checked.": [
+   "PRODUCTION еще нет: запустите его с отмеченной опцией «Использовать фразы из TEST»."
+  ],
+  "Sentence {stem} copied to the displayed PRODUCTION.": [
+   "Фраза {stem} скопирована в отображаемый PRODUCTION."
+  ],
+  "In the displayed PRODUCTION this sentence is marked as approved: not replacing it.": [
+   "В отображаемом PRODUCTION эта фраза отмечена как утвержденная: не заменяем ее."
+  ],
+  "This exact audio is already present in the displayed PRODUCTION.": [
+   "Это же аудио уже присутствует в отображаемом PRODUCTION."
+  ],
+  "The text has changed since this audio: regenerate it first (g or s).": [
+   "Текст изменился с момента создания этого аудио: сначала пересоздайте его (g или s)."
+  ],
+  "SPACE listen · ◀▶ speed · g new seed · s same seed": [
+   "SPACE слушать · ◀▶ скорость · g новый seed · s тот же seed"
+  ],
+  "edit": [
+   "изменить"
+  ],
+  "ENTER text": [
+   "ENTER текст"
+  ],
+  "and text": [
+   "и текст"
+  ],
+  "in PRODUCTION": [
+   "в PRODUCTION"
+  ],
+  "p switch to PRODUCTION": [
+   "p переключить на PRODUCTION"
+  ],
+  "approve": [
+   "утвердить"
+  ],
+  "v approve": [
+   "v утвердить"
+  ],
+  "SPACE listen · v uncheck «approved» (now the sentence is locked)": [
+   "SPACE слушать · v снять отметку «утверждено» (теперь фраза заблокирована)"
+  ],
+  "changed": [
+   "изменен"
+  ],
+  "Sentence {stem} marked as approved: uncheck (v) before changing version.": [
+   "Предложение {stem} помечено как проверенное: снимите отметку (v) перед изменением версии."
+  ],
+  "Sentence {stem}: now using version {v}. The previous one is among the versions.": [
+   "Предложение {stem}: теперь используется версия {v}. Предыдущая версия сохранена в списке версий."
+  ],
+  "Delete version {v} of sentence {stem}? This cannot be undone.": [
+   "Удалить версию {v} предложения {stem}? Это действие нельзя отменить."
+  ],
+  "different text": [
+   "другой текст"
+  ],
+  "└ version {v}": [
+   "└ версия {v}"
+  ],
+  "unsaved seed": [
+   "seed не сохранен"
+  ],
+  "SPACE listen · ENTER use this version · Del delete": [
+   "SPACE прослушать · ENTER использовать эту версию · Del удалить"
+  ],
+  "Previous version. Read text:": [
+   "Предыдущая версия. Озвученный текст:"
+  ],
+  "unsaved": [
+   "не сохранено"
+  ],
+  "PRODUCTION": [
+   "PRODUCTION"
+  ],
+  "TEST generates only the texts listed in testi_TEST/ (change them in «Test texts»): useful for testing voice, speed, and pauses in a few minutes. Each START TEST creates a new folder in TEST/audio/ (voice, date, and time): previous TESTs remain.": [
+   "TEST генерирует только тексты из списка testi_TEST/ (их можно изменить в разделе «Тестовые тексты»): это удобно для проверки голоса, скорости и пауз за пару минут. Каждое нажатие ЗАПУСТИТЬ TEST создает новую папку в TEST/audio/ (с указанием голоса, даты и времени): предыдущие TEST сохраняются."
+  ],
+  "PRODUCTION generates all texts. Each START PRODUCTION creates a new folder in audio_out/ (voice, date, and time): previous productions remain.\n\nIf sentences turned out well in a TEST, check «Use sentences from a TEST»: they are copied instead of being generated. You can choose the TEST and texts.\n\nIf you interrupt, or add a language, «Complete» only does what is missing in the shown PRODUCTION.\n\nAt the top: duration of each language and total of the shown PRODUCTION. In the results, each language is a group (ENTER opens/closes) with its duration and how many sentences are valid.": [
+   "PRODUCTION генерирует все тексты. Каждое нажатие ЗАПУСТИТЬ PRODUCTION создает новую папку в audio_out/ (с указанием голоса, даты и времени): предыдущие production сохраняются.\n\nЕсли какие-то предложения в TEST получились удачными, отметьте пункт «Использовать предложения из TEST»: они будут просто скопированы вместо повторной генерации. Вы можете выбрать TEST и тексты.\n\nЕсли вы прервете процесс или добавите язык, кнопка «Дополнить» выполнит только то, чего не хватает в текущей PRODUCTION.\n\nВверху отображается длительность для каждого языка и общая длительность показанной PRODUCTION. В результатах каждый язык представлен в виде группы (клавиша ENTER открывает и закрывает ее), где указаны ее длительность и количество проверенных предложений."
+  ],
+  "«Shown {x}» chooses which one to listen to and work on. SPACE on an mp3 plays it, ENTER opens its sentences. On a language ◀▶ changes the speed for the whole language. ⚠ = suspicious audio (possibly skipped words or noises).\n\n": [
+   "Параметр «Показано: {x}» позволяет выбрать, что именно прослушивать и с чем работать. Нажатие SPACE на файле mp3 воспроизводит его, а ENTER открывает его предложения. Нажатие ◀▶ на языке изменяет скорость для всего языка. ⚠ = подозрительное аудио (возможно, пропущены слова или присутствуют шумы).\n\n"
+  ],
+  "TEST": [
+   "TEST"
+  ],
+  "Choose at least one language.": [
+   "Выберите хотя бы один язык."
+  ],
+  "The voice «{voce}» does not have a sample for: {mancanti}. Create it in CREATE VOICE or remove those languages.": [
+   "Для голоса «{voce}» отсутствует образец для: {mancanti}. Создайте его в разделе «СОЗДАТЬ ГОЛОС» или удалите эти языки."
+  ],
+  "There is nothing for this voice yet: press START first.": [
+   "Для этого голоса пока ничего нет: сначала нажмите ЗАПУСТИТЬ."
+  ],
+  "{name}: merging mp3s": [
+   "{name}: объединение mp3-файлов"
+  ],
+  "{name} · voice {voce}": [
+   "{name} · голос {voce}"
+  ],
+  "generate": [
+   "создать"
+  ],
+  "VOICESTUDIO HISTORY": [
+   "ИСТОРИЯ VOICESTUDIO"
+  ],
+  "This run creates {fare} generations; VoiceStudio keeps {cap} and deletes the oldest ones without a star (including audios, even your tests made in the app).": [
+   "Этот запуск создаст {fare} генерируемых элементов; VoiceStudio сохраняет {cap} и удаляет самые старые без звездочки (включая аудио, в том числе ваши тестовые записи в приложении)."
+  ],
+  "remove the limit and start": [
+   "снять ограничение и запустить"
+  ],
+  "ENTER start anyway": [
+   "ENTER запустить в любом случае"
+  ],
+  "There is no PRODUCTION to verify yet.": [
+   "Пока нет PRODUCTION для проверки."
+  ],
+  "Verify with transcription": [
+   "Проверить по транскрипции"
+  ],
+  "check": [
+   "проверить"
+  ],
+  "At least one text is needed.": [
+   "Требуется хотя бы один текст."
+  ],
+  "Test texts: {x}": [
+   "Тестовые тексты: {x}"
+  ],
+  "TEST TEXTS": [
+   "ТЕСТОВЫЕ ТЕКСТЫ"
+  ],
+  "Choose the texts to use in the TEST (apply to all languages).": [
+   "Выберите тексты для использования в TEST (применяется ко всем языкам)."
+  ],
+  "{x} {t}  ({buone}/{frasi} sentences)": [
+   "{x} {t}  ({buone}/{frasi} предложений)"
+  ],
+  "In this TEST there are no usable sentences for the chosen languages.": [
+   "В этом TEST нет подходящих предложений для выбранных языков."
+  ],
+  "{presi} texts out of {trovati} will be taken from the TEST. Copying happens with START PRODUCTION.": [
+   "Из TEST будет взято {presi} текстов из {trovati}. Копирование произойдет при нажатии ЗАПУСТИТЬ PRODUCTION."
+  ],
+  "TEXTS TO TAKE FROM THE TEST": [
+   "ТЕКСТЫ ДЛЯ ВЗЯТИЯ ИЗ TEST"
+  ],
+  "Uncheck the texts you are not convinced by: those will be generated again. Copying happens with START PRODUCTION.": [
+   "Снимите отметки с текстов, в которых вы не уверены: они будут сгенерированы заново. Копирование произойдет при нажатии ЗАПУСТИТЬ PRODUCTION."
+  ],
+  "No saved voice: create one in 1 CREATE VOICE.": [
+   "Нет сохраненного голоса: создайте его в разделе «1 СОЗДАТЬ ГОЛОС»."
+  ],
+  "Speed {l}: {nuova:.2f} (applies to TEST and PRODUCTION).": [
+   "Скорость {l}: {nuova:.2f} (применяется для TEST и PRODUCTION)."
+  ],
+  "WHAT TO GENERATE": [
+   "ЧТО ГЕНЕРИРОВАТЬ"
+  ],
+  "Voice": [
+   "Голос"
+  ],
+  "◀▶ changes the active voice (applies to TEST and PRODUCTION)": [
+   "◀▶ изменяет активный голос (применяется для TEST и PRODUCTION)"
+  ],
+  "Engine": [
+   "Движок"
+  ],
+  "◀▶ qwen3-tts (new) / omnivoice (previous one)": [
+   "◀▶ qwen3-tts (новый) / omnivoice (предыдущий)"
+  ],
+  "sample missing": [
+   "образец отсутствует"
+  ],
+  "speed": [
+   "скорость"
+  ],
+  "SPACE to include/exclude · ◀▶ language speed (mp3s update automatically)": [
+   "SPACE включить/исключить · ◀▶ скорость языка (файлы mp3 обновляются автоматически)"
+  ],
+  "Test texts": [
+   "Тестовые тексты"
+  ],
+  "ENTER to choose which texts to use in the TEST": [
+   "ENTER выбрать тексты для использования в TEST"
+  ],
+  "(VoiceStudio is closed)": [
+   "(VoiceStudio закрыт)"
+  ],
+  "There is no TEST yet for this voice to take sentences from.": [
+   "Для этого голоса пока нет TEST, из которого можно было бы взять предложения."
+  ],
+  "READY SENTENCES": [
+   "ГОТОВЫЕ ПРЕДЛОЖЕНИЯ"
+  ],
+  "{x} Use sentences from a TEST": [
+   "{x} Использовать предложения из TEST"
+  ],
+  "SPACE: on = ready sentences in the TEST are copied instead of generated": [
+   "SPACE: вкл. = готовые предложения из TEST копируются вместо генерации"
+  ],
+  "Which TEST": [
+   "Какой TEST"
+  ],
+  "◀ older TEST · ▶ newer": [
+   "◀ более старый TEST · ▶ более новый"
+  ],
+  "Which texts": [
+   "Какие тексты"
+  ],
+  "all ready ones": [
+   "все готовые"
+  ],
+  "{n_esclusi} left out": [
+   "исключено: {n_esclusi}"
+  ],
+  "ENTER to choose which texts to take sentences from": [
+   "ENTER выбрать тексты, из которых брать предложения"
+  ],
+  "START": [
+   "ЗАПУСК"
+  ],
+  "{dal_test} sentences from TEST ·": [
+   "{dal_test} предложений из TEST ·"
+  ],
+  "{genera} to generate": [
+   "предстоит сгенерировать: {genera}"
+  ],
+  "New folder: {riepilogo}{chiuso}": [
+   "Новая папка: {riepilogo}{chiuso}"
+  ],
+  "ENTER to stop immediately": [
+   "ENTER немедленно остановить"
+  ],
+  "■ STOP JOB": [
+   "■ ОСТАНОВИТЬ ЗАДАЧУ"
+  ],
+  "▶ START {nome_sez}": [
+   "▶ ЗАПУСТИТЬ {nome_sez}"
+  ],
+  "ENTER to create a new folder (previous ones remain) and merge the mp3s": [
+   "ENTER создает новую папку (предыдущие остаются) и объединяет mp3-файлы"
+  ],
+  "the displayed PRODUCTION": [
+   "отображаемая PRODUCTION"
+  ],
+  "the displayed TEST": [
+   "отображаемый TEST"
+  ],
+  "↳ Complete {quale} ({manca} missing or modified sentences)": [
+   "↳ Дополнить {quale} (пропущенных или измененных предложений: {manca})"
+  ],
+  "ENTER to do only what is missing, inside {quale}": [
+   "ENTER выполняет только недостающее внутри {quale}"
+  ],
+  "Only merge mp3s (after changing speed or pauses)": [
+   "Только объединить mp3 (после изменения скорости или пауз)"
+  ],
+  "ENTER: remake mp3s of {x}, without VoiceStudio": [
+   "ENTER: пересоздать mp3 для {x}, без VoiceStudio"
+  ],
+  "ENTER: transcribe mp3s of the displayed PRODUCTION and report skipped words": [
+   "ENTER: транскрибировать mp3 отображаемой PRODUCTION и сообщить о пропущенных словах"
+  ],
+  "Open results folder": [
+   "Открыть папку результатов"
+  ],
+  "ENTER to open {cartella} in the file manager": [
+   "ENTER открыть {cartella} в файловом менеджере"
+  ],
+  "RESULTS": [
+   "РЕЗУЛЬТАТЫ"
+  ],
+  "Displayed PRODUCTION": [
+   "Отображаемая PRODUCTION"
+  ],
+  "Displayed TEST": [
+   "Отображаемый TEST"
+  ],
+  "◀ older · ▶ newer": [
+   "◀ более старый · ▶ более новый"
+  ],
+  "Open / close all languages": [
+   "Открыть / закрыть все языки"
+  ],
+  "ENTER to open or close all language groups": [
+   "ENTER открыть или закрыть все языковые группы"
+  ],
+  "DURATION · {quale}: {imp}": [
+   "ДЛИТЕЛЬНОСТЬ · {quale}: {imp}"
+  ],
+  "({n_mp3}/{n_testi} mp3)": [
+   "({n_mp3}/{n_testi} mp3)"
+  ],
+  "TOTAL {tot}  ·  {tot_mp3} mp3 of {tot_testi}  ·  approved sentences {tot_valide}/{tot_frasi}": [
+   "ВСЕГО {tot}  ·  {tot_mp3} mp3 из {tot_testi}  ·  проверенных предложений {tot_valide}/{tot_frasi}"
+  ],
+  "{fatte}/{totale} sentences": [
+   "предложений: {fatte}/{totale}"
+  ],
+  "duration {dur} · {n_mp3}/{n_testi} mp3": [
+   "длительность {dur} · {n_mp3}/{n_testi} mp3"
+  ],
+  "ENTER to open/close texts for this language": [
+   "ENTER открыть/закрыть тексты для этого языка"
+  ],
+  "approved": [
+   "проверенные"
+  ],
+  "{n_fatte}/{frasi} sentences": [
+   "предложений: {n_fatte}/{frasi}"
+  ],
+  "updating mp3…": [
+   "обновление mp3…"
+  ],
+  "{x} {t}: no sentences generated yet.": [
+   "{x} {t}: еще не сгенерировано ни одного предложения."
+  ],
+  "{x} {t}: APPROVED ({pronte} locked sentences)": [
+   "{x} {t}: ПРОВЕРЕНО (заблокированных предложений: {pronte})"
+  ],
+  "{mancano} sentences not yet generated": [
+   "еще не сгенерировано предложений: {mancano}"
+  ],
+  "{x} {t}: unchecked all {pronte} sentences.": [
+   "{x} {t}: сняты отметки со всех предложений ({pronte})."
+  ],
+  "approve the stop": [
+   "подтвердить этап"
+  ],
+  "mp3 not created yet.": [
+   "файл mp3 еще не создан."
+  ],
+  "SPACE listen to mp3 · ENTER open/close sentences · v approve entire stop": [
+   "SPACE прослушать mp3 · ENTER открыть/закрыть предложения · v подтвердить весь этап"
+  ],
+  "nothing for this voice yet": [
+   "для этого голоса пока ничего нет"
+  ],
+  "no date (old)": [
+   "без даты (старое)"
+  ],
+  "ERROR": [
+   "ОШИБКА"
+  ],
+  "characters": [
+   "символов"
+  ],
+  "audio: {d:.1f} s · {x:.1f} char/s": [
+   "аудио: {d:.1f} с · {x:.1f} симв/с"
+  ],
+  "(presumed: audio made before saving)": [
+   "(предположительно: аудио создано до сохранения)"
+  ],
+  "sentence speed {propria:.2f} × language {lang:.2f} = {x:.2f}": [
+   "скорость предложения {propria:.2f} × язык {lang:.2f} = {x:.2f}"
+  ],
+  "speed out of range: listen to it, it may have skipped words or contain noise": [
+   "скорость вне допустимого диапазона: прослушайте запись, возможно, были пропущены слова или присутствуют посторонние шумы"
+  ],
+  "text modified after audio: regenerate it (g or s)": [
+   "текст был изменен после создания аудио: пересоздайте его (g или s)"
+  ],
+  "audio not generated yet": [
+   "аудио еще не сгенерировано"
+  ],
+  "TEXTS": [
+   "ТЕКСТЫ"
+  ],
+  "A TEXT SERIES is a folder containing full texts (testi/), the same texts divided into short sentences (frasi/), TEST texts, and its TESTS and PRODUCTIONS. TEST, PRODUCTION, and SENTENCES always work on the CURRENT series, also displayed at the top of the bar. «principale» is the starting one (testi/ and frasi/ from the data folder).\n\nIMPORTING NEW TEXTS\n1. «File to import»: ENTER opens the browser. SPACE chooses a file or an entire folder (all its .txt .md .docx .odt .pdf files), even more than one. Each file becomes a text; the order is alphabetical by name, so it is best if they start with a number (01_…, 02_…).\n2. Check the new folder name, file language, and languages to translate into.\n3. «IMPORT»: copies the files to progetti/<name>/originali, divides each text into short sentences (one or two full sentences, as before), then translates sentence by sentence: in each language files 01, 02… correspond. Translation uses the local villa site keys if available (it turns on automatically and turns off when finished), otherwise Gemini with the key entered in 7 SETTINGS. When work is finished, the new series becomes the CURRENT one.\n\nIf a translation fails (quota, network), «Complete missing translations» tries again. To go back to previous texts: «Current series» ◀▶ principale. Nothing is deleted.": [
+   "СЕРИЯ ТЕКСТОВ — это папка, содержащая полные тексты (testi/), те же тексты, разбитые на короткие предложения (frasi/), тестовые тексты, а также соответствующие TEST и PRODUCTION. Разделы TEST, PRODUCTION и SENTENCES всегда работают с ТЕКУЩЕЙ серией, название которой также отображается в верхней панели. «principale» — это исходная серия (с папками testi/ и frasi/ из каталога данных).\n\nИМПОРТ НОВЫХ ТЕКСТОВ\n1. «Файлы для импорта»: клавиша ENTER открывает обозреватель. SPACE позволяет выбрать файл или целую папку (со всеми входящими в нее файлами .txt, .md, .docx, .odt, .pdf), можно выбрать сразу несколько. Каждый файл становится отдельным текстом; порядок сортировки — алфавитный по имени, поэтому рекомендуется начинать имена с номеров (01_…, 02_…).\n2. Проверьте имя новой папки, язык файлов и языки для перевода.\n3. «ИМПОРТ»: копирует файлы в progetti/<name>/originali, разбивает каждый текст на короткие предложения (по одному-два полных предложения, как и прежде), а затем выполняет пофразный перевод: для каждого языка файлы 01, 02… соответствуют друг другу. Для перевода используются локальные ключи сайта виллы, если они доступны (функция включается автоматически и отключается по завершении), в противном случае используется ключ Gemini, введенный в разделе «7 НАСТРОЙКИ». По завершении работы новая серия становится ТЕКУЩЕЙ.\n\nЕсли перевод не удался (превышение квоты, сбой сети), пункт «Дополнить недостающие переводы» повторит попытку. Чтобы вернуться к предыдущим текстам, используйте переключатель «Текущая серия» ◀▶ principale. Никакие данные не удаляются."
+  ],
+  "An operation is in progress: wait for it to finish before changing the text series.": [
+   "В данный момент выполняется операция: дождитесь ее завершения перед сменой серии текстов."
+  ],
+  "Current text series: «{nome}». TEST, PRODUCTION, and SENTENCES now work on this.": [
+   "Текущая серия текстов: «{nome}». Теперь TEST, PRODUCTION и SENTENCES работают с ней."
+  ],
+  "Translations of «{nome}»": [
+   "Переводы «{nome}»"
+  ],
+  "translate": [
+   "перевести"
+  ],
+  "This series already has all languages.": [
+   "В этой серии уже есть все языки."
+  ],
+  "ALSO TRANSLATE INTO": [
+   "ПЕРЕВЕСТИ ТАКЖЕ НА ЯЗЫКИ"
+  ],
+  "Checked languages are translated from the original language of the series.": [
+   "Отмеченные языки переводятся с исходного языка серии."
+  ],
+  "Selected {scelti} items: {n} files to import.": [
+   "Выбрано элементов: {scelti}: файлов для импорта: {n}."
+  ],
+  "First choose the files to import (step 1).": [
+   "Сначала выберите файлы для импорта (шаг 1)."
+  ],
+  "The progetti/{nome} folder already exists: change the name (step 2).": [
+   "Папка progetti/{nome} уже существует: измените имя (шаг 2)."
+  ],
+  "Series «{nome}» ready and CURRENT.": [
+   "Серия «{nome}» готова и АКТУАЛЬНА."
+  ],
+  "Some translations are missing: «Complete missing translations».": [
+   "Некоторые переводы отсутствуют: «Заполнить недостающие переводы»."
+  ],
+  "Importing «{nome}»": [
+   "Импорт «{nome}»"
+  ],
+  "import": [
+   "импорт"
+  ],
+  "IMPORT?": [
+   "ИМПОРТИРОВАТЬ?"
+  ],
+  "{files} files → progetti/{nome}. File language: {lingua}.": [
+   "{files} файлов → progetti/{nome}. Язык файлов: {lingua}."
+  ],
+  "No translation.": [
+   "Нет перевода."
+  ],
+  "Translate into: {nl}.": [
+   "Перевести на: {nl}."
+  ],
+  "Numbers and dates spelled out even in the original language.": [
+   "Числа и даты прописаны словами даже в оригинальном языке."
+  ],
+  "Translating using local site keys: if off, it turns on and then turns off again.": [
+   "Перевод с использованием локальных ключей сайта: если выключено, включается, а затем снова выключается."
+  ],
+  "Translating with Gemini (key from SETTINGS).": [
+   "Перевод с помощью Gemini (ключ из НАСТРОЕК)."
+  ],
+  "WARNING: no translator available, enter your Gemini key in 7 SETTINGS.": [
+   "ВНИМАНИЕ: нет доступного переводчика, введите ключ Gemini в 7 НАСТРОЙКАХ."
+  ],
+  "ENTER import": [
+   "ENTER импортировать"
+  ],
+  "When finished, the new series becomes the current one.": [
+   "По завершении новая серия становится текущей."
+  ],
+  "CURRENT TEXT SERIES": [
+   "ТЕКУЩАЯ СЕРИЯ ТЕКСТОВ"
+  ],
+  "Current series": [
+   "Текущая серия"
+  ],
+  "language": [
+   "язык"
+  ],
+  "languages": [
+   "языки"
+  ],
+  "{attuale}  ({n_testi} texts, {stato} {x})": [
+   "{attuale}  ({n_testi} текстов, {stato} {x})"
+  ],
+  "◀▶ change the series used by TEST, PRODUCTION and SENTENCES": [
+   "◀▶ изменить серию, используемую для ТЕСТ, ПРОИЗВОДСТВО и ФРАЗЫ"
+  ],
+  "(audio guide folder)": [
+   "(папка аудиогида)"
+  ],
+  "folder:": [
+   "папка:"
+  ],
+  "🔒 protected (open)": [
+   "🔒 защищена (открыта)"
+  ],
+  "{x} {t} texts, {f} sentences": [
+   "{x} {t} текстов, {f} предложений"
+  ],
+  "no text divided into sentences": [
+   "нет текста, разделенного на предложения"
+  ],
+  "Complete missing translations ({manca})": [
+   "Заполнить недостающие переводы ({manca})"
+  ],
+  "ENTER retries failed translations": [
+   "ENTER повторить неудачные переводы"
+  ],
+  "Translate into other languages too…": [
+   "Перевести также на другие языки…"
+  ],
+  "ENTER chooses languages to add to this series": [
+   "ENTER выбирает языки для добавления в эту серию"
+  ],
+  "Open series folder": [
+   "Открыть папку серии"
+  ],
+  "ENTER opens folder in file manager": [
+   "ENTER открывает папку в файловом менеджере"
+  ],
+  "IMPORT NEW TEXTS → NEW FOLDER": [
+   "ИМПОРТИРОВАТЬ НОВЫЕ ТЕКСТЫ → НОВАЯ ПАПКА"
+  ],
+  "(from {scelti} choices)": [
+   "(из {scelti} вариантов)"
+  ],
+  "{n_file} files": [
+   "{n_file} файлов"
+  ],
+  "none · ENTER to choose": [
+   "нет · ENTER для выбора"
+  ],
+  "Texts that will be created, in this order (name ← file):": [
+   "Тексты, которые будут созданы, в следующем порядке (имя ← файл):"
+  ],
+  "… and {x} more": [
+   "… и еще {x}"
+  ],
+  "No file chosen.": [
+   "Файл не выбран."
+  ],
+  "1. Files to import": [
+   "1. Файлы для импорта"
+  ],
+  "clear": [
+   "очистить"
+  ],
+  "ENTER opens browser · Del clears selection": [
+   "ENTER открывает браузер · Del очищает выбор"
+  ],
+  "NAME OF THE NEW FOLDER": [
+   "ИМЯ НОВОЙ ПАПКИ"
+  ],
+  "Only lowercase letters, numbers and _. Becomes progetti/<name>.": [
+   "Только строчные буквы, цифры и _. Превращается в progetti/<name>."
+  ],
+  "(already exists!)": [
+   "(уже существует!)"
+  ],
+  "2. Name of the new folder": [
+   "2. Имя новой папки"
+  ],
+  "ENTER writes the name": [
+   "ENTER записывает имя"
+  ],
+  "File language": [
+   "Язык файла"
+  ],
+  "◀▶ language files are written in": [
+   "◀▶ язык, на котором написаны файлы"
+  ],
+  "{x} translate into {l}": [
+   "{x} перевести на {l}"
+  ],
+  "SPACE includes/excludes this language": [
+   "SPACE включает/исключает этот язык"
+  ],
+  "{x} numbers and dates as words also in {lingua}": [
+   "{x} числа и даты словами также в {lingua}"
+  ],
+  "SPACE: rewrites the original language too, ready for the voice (1806 → eighteen hundred and six); the original stays in originals/": [
+   "SPACE: перезаписывает и оригинальный язык, подготавливая его для голоса (1806 → тысяча восемьсот шестой); оригинал остается в originali/"
+  ],
+  "sentences: one or two whole ones, two only if together ≤ {pezzo_max_caratteri} characters (SETTINGS)": [
+   "предложения: одно или два целых, два только если вместе ≤ {pezzo_max_caratteri} символов (НАСТРОЙКИ)"
+  ],
+  "▶ 3. IMPORT: split and translate": [
+   "▶ 3. ИМПОРТ: разделить и перевести"
+  ],
+  "ENTER shows a summary and starts; at the end the new series becomes the one in use": [
+   "ENTER показывает сводку и запускает; по завершении новая серия становится используемой"
+  ],
+  "SENTENCES": [
+   "ПРЕДЛОЖЕНИЯ"
+  ],
+  "Each text is divided into files of one or two sentences (frasi/<language>/<text>/). Correct them here: ENTER edits the text; writing the character | splits the file in two at that point. m merges a file with the next one, Del deletes it. «Audio of» chooses whether to listen to and regenerate PRODUCTION or TEST ones shown in their sections.\n\n": [
+   "Каждый текст разделен на файлы по одному или два предложения (frasi/<language>/<text>/). Исправьте их здесь: ENTER редактирует текст; написание символа | разделяет файл на две части в этом месте. m объединяет файл со следующим, Del удаляет его. «Аудио для» выбирает, слушать и регенерировать аудио ПРОИЗВОДСТВА или ТЕСТА, отображаемые в соответствующих разделах.\n\n"
+  ],
+  "No text in {lingua} in series «{x}»: ◀▶ for another language, or TEXTS section.": [
+   "Нет текста на языке {lingua} в серии «{x}»: ◀▶ для другого языка или раздела ТЕКСТЫ."
+  ],
+  "{lingua}/{nome} re-divided from original.": [
+   "{lingua}/{nome} пересоздан из оригинала."
+  ],
+  "RE-DIVIDE?": [
+   "ПЕРЕСОЗДАТЬ?"
+  ],
+  "Re-divide {lingua}/{nome} from original text? Manual corrections made to this text will be lost.": [
+   "Пересоздать {lingua}/{nome} из оригинального текста? Ручные исправления, внесенные в этот текст, будут потеряны."
+  ],
+  "◀▶ scrolls through texts": [
+   "◀▶ прокручивает тексты"
+  ],
+  "Listen to TEST mp3": [
+   "Прослушать mp3 ТЕСТА"
+  ],
+  "Not created yet.": [
+   "Еще не создано."
+  ],
+  "ENTER/SPACE listens": [
+   "ENTER/SPACE прослушать"
+  ],
+  "Listen to PRODUCTION mp3": [
+   "Прослушать mp3 ПРОИЗВОДСТВА"
+  ],
+  "Resplit this text from the original": [
+   "Пересоздать этот текст из оригинала"
+  ],
+  "ENTER: recreate the files for this text (corrections will be lost)": [
+   "ENTER: воссоздать файлы для этого текста (исправления будут потеряны)"
+  ],
+  "SENTENCES · voice {voce}": [
+   "ПРЕДЛОЖЕНИЯ · голос {voce}"
+  ],
+  "Audio of": [
+   "Аудио для"
+  ],
+  "◀▶ PRODUCTION / TEST (the one shown in its section)": [
+   "◀▶ ПРОИЗВОДСТВО / ТЕСТ (отображаемое в своем разделе)"
+  ],
+  "merge with the next": [
+   "объединить со следующим"
+  ],
+  "m merge · Del delete": [
+   "m объединить · Del удалить"
+  ],
+  "This is the last sentence of the text.": [
+   "Это последнее предложение текста."
+  ],
+  "{stem} merged with {stem2}: it will be regenerated.": [
+   "{stem} объединено с {stem2}: оно будет регенерировано."
+  ],
+  "{name} deleted (it will not be in the mp3).": [
+   "{name} удален (его не будет в mp3)."
+  ],
+  "Delete sentence {stem}: «{x}»?": [
+   "Удалить предложение {stem}: «{x}»?"
+  ],
+  "SETTINGS": [
+   "НАСТРОЙКИ"
+  ],
+  "Settings save automatically to impostazioni.json as soon as you change a value.\n\nSpeed and pauses apply only to the final mp3s: after changing them, simply use «Only merge mp3s» in TEST, without regenerating. On the speed rows, SPACE gives an immediate preview on the first test text of that language (in the most recent TEST).": [
+   "Настройки сохраняются автоматически в impostazioni.json сразу после изменения значения.\n\nСкорость и паузы применяются только к финальным mp3: после их изменения просто используйте «Только объединить mp3» в ТЕСТАХ без регенерации. В строках скорости SPACE дает немедленный предпросмотр на первом тестовом тексте этого языка (в самом последнем ТЕСТЕ)."
+  ],
+  "Preview {lingua} at speed {x:.2f}: {t}": [
+   "Предпросмотр {lingua} со скоростью {x:.2f}: {t}"
+  ],
+  "No TEST audio for {lingua}: launch the TEST first.": [
+   "Нет аудио ТЕСТА для {lingua}: сначала запустите ТЕСТ."
+  ],
+  "A number is required.": [
+   "Требуется число."
+  ],
+  "Value between {lo} and {hi}.": [
+   "Значение от {lo} до {hi}."
+  ],
+  "◀▶ change · ENTER enter the value": [
+   "◀▶ изменить · ENTER ввести значение"
+  ],
+  "ENTER modify": [
+   "ENTER изменить"
+  ],
+  "SPACE toggle": [
+   "SPACE переключить"
+  ],
+  "Done.": [
+   "Готово."
+  ],
+  "RESPLIT EVERYTHING?": [
+   "ПЕРЕСОЗДАТЬ ВСЁ?"
+  ],
+  "Redo all sentence files from the original texts? All manual corrections will be lost and the changed sentences will need to be regenerated.": [
+   "Пересоздать все файлы предложений из оригинальных текстов? Все ручные исправления будут потеряны, а измененные предложения потребуется регенерировать."
+  ],
+  "entered": [
+   "введен"
+  ],
+  "not entered": [
+   "не введен"
+  ],
+  "Gemini key saved in ~/.config/audio-guida-generate/config.json.": [
+   "Ключ Gemini сохранен в ~/.config/audio-guida-generate/config.json."
+  ],
+  "Gemini key removed.": [
+   "Ключ Gemini удален."
+  ],
+  "GEMINI KEY": [
+   "КЛЮЧ GEMINI"
+  ],
+  "Paste your Google AI Studio key. Leave empty to remove it. It is not saved in the repository.": [
+   "Вставьте свой ключ Google AI Studio. Оставьте пустым, чтобы удалить его. Он не сохраняется в репозитории."
+  ],
+  "Gemini model saved.": [
+   "Модель Gemini сохранена."
+  ],
+  "GEMINI MODEL": [
+   "МОДЕЛЬ GEMINI"
+  ],
+  "Model name, for example gemini-3.5-flash-lite. Leave empty for default.": [
+   "Имя модели, например gemini-3.5-flash-lite. Оставьте пустым для значения по умолчанию."
+  ],
+  "That path is a file, not a folder.": [
+   "Этот путь указывает на файл, а не на папку."
+  ],
+  "Data folder saved: close (q) and reopen the program to use it.": [
+   "Папка данных сохранена: закройте (q) и перезапустите программу, чтобы использовать ее."
+  ],
+  "DATA FOLDER": [
+   "ПАПКА ДАННЫХ"
+  ],
+  "Path to the folder containing texts, voices, TEST and PRODUCTIONS. If it does not exist, it will be created on the next startup. Leave empty for ~/Documenti/Audio-Guida.": [
+   "Путь к папке, содержащей тексты, голоса, ТЕСТ и ПРОИЗВОДСТВО. Если она не существует, она будет создана при следующем запуске. Оставьте пустым для ~/Documenti/Audio-Guida."
+  ],
+  "This takes effect from the next window startup.": [
+   "Это вступает в силу со следующего запуска окна."
+  ],
+  "Startup with the system unchanged: {e}": [
+   "Запуск с неизмененной системой: {e}"
+  ],
+  "VoiceStudio history: {x}.": [
+   "История VoiceStudio: {x}."
+  ],
+  "no limit": [
+   "без лимита"
+  ],
+  "GENERATION (VoiceStudio)": [
+   "ГЕНЕРАЦИЯ (VoiceStudio)"
+  ],
+  "changes the output while keeping the voice identical": [
+   "изменяет звучание при идентичном голосе"
+  ],
+  "Effect": [
+   "Эффект"
+  ],
+  "◀▶ raw = clean voice · broadcast = compressed (avoids a breathy voice)": [
+   "◀▶ raw = чистый голос · broadcast = сжатый (позволяет избежать придыхания)"
+  ],
+  "Free GPU every N sentences": [
+   "Освобождать GPU каждые N предложений"
+  ],
+  "unload models and clear GPU memory": [
+   "выгрузить модели и очистить память GPU"
+  ],
+  "Retries if audio is suspicious": [
+   "Повторные попытки при подозрительном аудио"
+  ],
+  "how many times to redo a sentence that is too fast or slow": [
+   "сколько раз переделывать слишком быстрое или медленное предложение"
+  ],
+  "FINAL MP3s · SPACE on speed = preview": [
+   "ФИНАЛЬНЫЕ MP3 · SPACE на скорости = предпросмотр"
+  ],
+  "Pause between sentences": [
+   "Пауза между предложениями"
+  ],
+  "Uniform volume (same volume in all mp3s)": [
+   "Универсальная громкость (одинаковая громкость во всех mp3)"
+  ],
+  "Speed {l}": [
+   "Скорость {l}"
+  ],
+  "1.00 = unchanged, 0.92 = 8% slower · SPACE preview": [
+   "1.00 = без изменений, 0.92 = на 8% медленнее · SPACE предпросмотр"
+  ],
+  "SENTENCE DIVISION": [
+   "РАЗДЕЛЕНИЕ НА ПРЕДЛОЖЕНИЯ"
+  ],
+  "Two sentences together up to (characters)": [
+   "Два предложения вместе до (символов)"
+  ],
+  "applies only to new divisions": [
+   "применяется только к новым разделениям"
+  ],
+  "Re-divide all texts from originals": [
+   "Переразделить все тексты из оригиналов"
+  ],
+  "ENTER: redo sentences/ (loses manual corrections)": [
+   "ENTER: переделать предложения/ (исходные ручные исправления будут потеряны)"
+  ],
+  "VOICESTUDIO": [
+   "VOICESTUDIO"
+  ],
+  "Status": [
+   "Состояние"
+  ],
+  "closed": [
+   "закрыто"
+  ],
+  "open": [
+   "открыто"
+  ],
+  "VoiceStudio is already open.": [
+   "VoiceStudio уже открыт."
+  ],
+  "ENTER starts VoiceStudio": [
+   "ENTER запускает VoiceStudio"
+  ],
+  "Free GPU now": [
+   "Освободить GPU сейчас"
+  ],
+  "ENTER: download VoiceStudio and VoiceDesign models": [
+   "ENTER: скачать модели VoiceStudio и VoiceDesign"
+  ],
+  "History limit": [
+   "Лимит истории"
+  ],
+  "◀▶ ±100 (0 = no limit) · ENTER applies to VoiceStudio": [
+   "◀▶ ±100 (0 = без лимита) · ENTER применяет к VoiceStudio"
+  ],
+  "VoiceStudio address": [
+   "Адрес VoiceStudio"
+  ],
+  "OmniVoice profile": [
+   "Профиль OmniVoice"
+  ],
+  "used only with the omnivoice engine": [
+   "используется только с движком omnivoice"
+  ],
+  "OmniVoice steps": [
+   "Шаги OmniVoice"
+  ],
+  "omnivoice engine only": [
+   "только для движка omnivoice"
+  ],
+  "INSTALLATION": [
+   "УСТАНОВКА"
+  ],
+  "◀▶ changes the language of the program (from the next start)": [
+   "◀▶ меняет язык программы (со следующего запуска)"
+  ],
+  "Data folder": [
+   "Папка данных"
+  ],
+  "ENTER chooses another folder (applies from next restart)": [
+   "ENTER выбирает другую папку (применяется со следующего запуска)"
+  ],
+  "{x} System window title bar": [
+   "{x} Заголовок системного окна"
+  ],
+  "in graphic window only: instead of themed buttons · applies from next restart": [
+   "только в графическом окне: вместо стилизованных кнопок · применяется со следующего запуска"
+  ],
+  "{x} With ✕ stays next to the clock": [
+   "{x} С ✕ остаётся рядом с часами"
+  ],
+  "in graphic window only: work continues · to exit: icon → Exit": [
+   "только в графическом окне: работа продолжается · для выхода: значок → Выход"
+  ],
+  "{x} Start with system": [
+   "{x} Запускать вместе с системой"
+  ],
+  "on login only the icon appears next to the clock": [
+   "при входе в систему рядом с часами появляется только значок"
+  ],
+  "Check VoiceStudio and models": [
+   "Проверить VoiceStudio и модели"
+  ],
+  "all ready": [
+   "всё готово"
+  ],
+  "{problemi} to fix": [
+   "{problemi} нужно исправить"
+  ],
+  "ENTER checks and, if something is missing, installs it (packages, models, shortcut)": [
+   "ENTER проверяет и, если чего-то не хватает, устанавливает это (пакеты, модели, ярлык)"
+  ],
+  "Version": [
+   "Версия"
+  ],
+  "updates with audio-guida-generate-update": [
+   "обновляется с помощью audio-guida-generate-update"
+  ],
+  "TRANSLATION (TEXTS section)": [
+   "ПЕРЕВОД (раздел ТЕКСТЫ)"
+  ],
+  "Gemini with your key": [
+   "Gemini с вашим ключом"
+  ],
+  "Translator in use": [
+   "Используемый переводчик"
+  ],
+  "local villa site": [
+   "локальный сайт виллы"
+  ],
+  "the local site is used if available; otherwise Gemini with the key below": [
+   "локальный сайт используется, если доступен; иначе Gemini с ключом ниже"
+  ],
+  "Gemini key": [
+   "Ключ Gemini"
+  ],
+  "ENTER inserts or changes the key (free: aistudio.google.com) · stays only on this PC": [
+   "ENTER вставляет или меняет ключ (бесплатно: aistudio.google.com) · хранится только на этом ПК"
+  ],
+  "Gemini model": [
+   "Модель Gemini"
+  ],
+  "ENTER changes the model (empty = default)": [
+   "ENTER меняет модель (пусто = по умолчанию)"
+  ],
+  "MISCELLANEOUS": [
+   "РАЗНОЕ"
+  ],
+  "Open the data folder": [
+   "Открыть папку данных"
+  ],
+  "Reload settings from file": [
+   "Перезагрузить настройки из файла"
+  ],
+  "ENTER: re-reads impostazioni.json (if you edited it manually)": [
+   "ENTER: перечитывает impostazioni.json (если вы изменили его вручную)"
+  ],
+  "Models:": [
+   "Модели:"
+  ],
+  "Create voice: {x}": [
+   "Создать голос: {x}"
+  ],
+  "TO FIX:": [
+   "ИСПРАВИТЬ:"
+  ],
+  "Welcome. Arrows to move, ? for section help.": [
+   "Добро пожаловать. Стрелки для перемещения, ? для справки по разделу."
+  ],
+  "Opening protected series…": [
+   "Открытие защищенной серии…"
+  ],
+  "Touch the key when it flashes.": [
+   "Коснитесь ключа, когда он замигает."
+  ],
+  "Series «{nome}» not opened: {e}": [
+   "Серия «{nome}» не открыта: {e}"
+  ],
+  "🔒 PROTECTED SERIES · {nome}": [
+   "🔒 ЗАЩИЩЕННАЯ СЕРИЯ · {nome}"
+  ],
+  "Security key PIN (then touch it when it flashes).": [
+   "PIN-код ключа безопасности (затем коснитесь его, когда он замигает)."
+  ],
+  "ESC: stay on the main series.": [
+   "ESC: остаться на главной серии."
+  ],
+  "Series password.": [
+   "Пароль серии."
+  ],
+  "VoiceStudio, packages and models: all ready.": [
+   "VoiceStudio, пакеты и модели: всё готово."
+  ],
+  "\n\nInstall it with the installer (install.sh) or with audio-guida-generate-update, then reopen this program.": [
+   "\n\nУстановите с помощью установщика (install.sh) или audio-guida-generate-update, затем заново откройте эту программу."
+  ],
+  "VOICESTUDIO MISSING": [
+   "ОТСУТСТВУЕТ VOICESTUDIO"
+  ],
+  "ENTER ok": [
+   "ENTER ок"
+  ],
+  "ESC close": [
+   "ESC закрыть"
+  ],
+  "\n\nOpen it now? Complete its setup (downloads about 10 GB), then come back here and choose 7 SETTINGS › Check VoiceStudio and models.": [
+   "\n\nОткрыть сейчас? Завершите настройку (скачивается около 10 ГБ), затем вернитесь сюда и выберите 7 НАСТРОЙКИ › Проверить VoiceStudio и модели."
+  ],
+  "INITIAL VOICESTUDIO SETUP": [
+   "ПЕРВОНАЧАЛЬНАЯ НАСТРОЙКА VOICESTUDIO"
+  ],
+  "ENTER open": [
+   "ENTER открыть"
+  ],
+  "(models are about 4.3 GB each)": [
+   "(каждая модель весит около 4.3 ГБ)"
+  ],
+  "Preparing VoiceStudio and models": [
+   "Подготовка VoiceStudio и моделей"
+  ],
+  "prepare": [
+   "подготовить"
+  ],
+  "\n\nFix it now{peso}? No password required.": [
+   "\n\nИсправить сейчас{peso}? Пароль не требуется."
+  ],
+  "TO FIX": [
+   "ИСПРАВИТЬ"
+  ],
+  "ENTER fix": [
+   "ENTER исправить"
+  ],
+  "mp3 {c} not updated: {e}": [
+   "mp3 {c} не обновлен: {e}"
+  ],
+  "mp3 {c} not created yet: some sentences are missing.": [
+   "mp3 {c} еще не создан: отсутствуют некоторые предложения."
+  ],
+  "mp3 updated: {c}": [
+   "mp3 обновлен: {c}"
+  ],
+  "mp3 not updated: {e}": [
+   "mp3 не обновлен: {e}"
+  ],
+  "Settings reloaded.": [
+   "Настройки перезагружены."
+  ],
+  "Active voice: «{nome}».": [
+   "Активный голос: «{nome}»."
+  ],
+  "The «original» voice was not created here.": [
+   "Голос «original» не был создан здесь."
+  ],
+  "«{nome}» opened in CREATE VOICE with its description.": [
+   "«{nome}» открыт в меню СОЗДАТЬ ГОЛОС с его описанием."
+  ],
+  "ESC stop": [
+   "ESC остановить"
+  ],
+  "at speed {velocita:.2f}": [
+   "со скоростью {velocita:.2f}"
+  ],
+  "and split: {nuovi}": [
+   "и разделено: {nuovi}"
+  ],
+  "saved": [
+   "сохранено"
+  ],
+  ". Regenerate it with g (new seed) or s (same seed).": [
+   ". Создайте заново с g (новый seed) или s (тем же seed)."
+  ],
+  "SENTENCE {name}/{name2}/{stem}": [
+   "ПРЕДЛОЖЕНИЕ {name}/{name2}/{stem}"
+  ],
+  "Correct the text. The | character splits the sentence into two files at that point.": [
+   "Исправьте текст. Символ | делит предложение на два файла в этой точке."
+  ],
+  "VoiceStudio did not accept the new limit: {e}": [
+   "VoiceStudio не принял новый лимит: {e}"
+  ],
+  "Clearing GPU memory…": [
+   "Очистка памяти GPU…"
+  ],
+  "GPU freed: {vram} in use.": [
+   "GPU освобожден: используется {vram}."
+  ],
+  "VoiceStudio command not found. Open it from the application menu.": [
+   "Команда VoiceStudio не найдена. Откройте ее из меню приложений."
+  ],
+  "Starting VoiceStudio… (this may take a minute)": [
+   "Запуск VoiceStudio… (это может занять минуту)"
+  ],
+  "VoiceStudio is ready.": [
+   "VoiceStudio готова."
+  ],
+  "VoiceStudio is not responding after 4 minutes.": [
+   "VoiceStudio не отвечает в течение 4 минут."
+  ],
+  "There is already a job in progress. Please wait or stop it.": [
+   "Задача уже выполняется. Пожалуйста, подождите или остановите ее."
+  ],
+  "This job requires VoiceStudio. Would you like to start it now? The job will start automatically as soon as it is ready.": [
+   "Для этой задачи требуется VoiceStudio. Запустить ее сейчас? Задача начнется автоматически, как только всё будет готово."
+  ],
+  "VOICESTUDIO IS CLOSED": [
+   "VOICESTUDIO ЗАКРЫТА"
+  ],
+  "Unloading the VoiceDesign model to free GPU memory…": [
+   "Выгрузка модели VoiceDesign для освобождения памяти GPU…"
+  ],
+  "Started: {title}": [
+   "Запущено: {title}"
+  ],
+  "voice {name}": [
+   "голос {name}"
+  ],
+  "texts": [
+   "тексты"
+  ],
+  "JOB: {title}{prog}": [
+   "ЗАДАЧА: {title}{prog}"
+  ],
+  "(detail not available: {e})": [
+   "(подробности недоступны: {e})"
+  ],
+  "INFO": [
+   "ИНФО"
+  ],
+  "WARNING": [
+   "ПРЕДУПРЕЖДЕНИЕ"
+  ],
+  "↑↓ scroll": [
+   "↑↓ прокрутка"
+  ],
+  "f clear VRAM": [
+   "f очистить VRAM"
+  ],
+  "Tab / \\ section{extra} · ESC stop listening · ? help · q quit": [
+   "Tab / \\ раздел{extra} · ESC остановить воспроизведение · ? справка · q выход"
+  ],
+  "A job is currently running: VRAM will be cleared when it finishes (or stop it).": [
+   "В данный момент выполняется задача: VRAM очистится по ее завершении (или остановите ее)."
+  ],
+  "Playback stopped.": [
+   "Воспроизведение остановлено."
+  ],
+  "\n\nKeys: ↑↓ scroll · ◀▶ change a value · SPACE listen/check · ENTER confirm or start · ESC stop listening · Tab forward, \\ backward or 1-7 change section · in TEST and PRODUCTION: v approve (sentence or entire stop), f clear GPU memory · q exit.": [
+   "\n\nКлавиши: ↑↓ прокрутка · ◀▶ изменить значение · SPACE прослушать/отметить · ENTER подтвердить или запустить · ESC остановить воспроизведение · Tab вперед, \\ назад или 1-7 смена раздела · в TEST и PRODUCTION: v утвердить (предложение или всю остановку), f очистить память GPU · q выход."
+  ],
+  "HELP · {name}": [
+   "СПРАВКА · {name}"
+  ],
+  "ENTER close": [
+   "ENTER закрыть"
+  ],
+  "EXIT?": [
+   "ВЫХОД?"
+  ],
+  "There is a job in progress ({title}). Exiting will stop it.": [
+   "Выполняется задача ({title}). Выход приведет к ее остановке."
+  ],
+  "audio-guida-generate must be opened in a terminal.": [
+   "audio-guida-generate должен быть запущен в терминале."
+  ],
+  "Missing program: {c}.": [
+   "Отсутствует программа: {c}."
+  ],
+  "Internal error: {e}": [
+   "Внутренняя ошибка: {e}"
+  ],
+  "Rendering error: {e}": [
+   "Ошибка отрисовки: {e}"
+  ],
+  "Error: {e}": [
+   "Ошибка: {e}"
+  ],
+  "to open «{nome}» you need the password or the security key": [
+   "для открытия «{nome}» требуется пароль или ключ безопасности"
+  ],
+  "The item is protected and must be unlocked (password or key) before opening.": [
+   "Элемент защищен и должен быть разблокирован (паролем или ключом) перед открытием."
+  ],
+  "Locked": [
+   "Заблокировано"
+  ],
+  "Dokany installer not found: download it from github.com/dokan-dev/dokany/releases": [
+   "Установщик Dokany не найден: скачайте его с github.com/dokan-dev/dokany/releases"
+  ],
+  "(code {returncode})": [
+   "({returncode}-код)"
+  ],
+  "(permission denied?)": [
+   "(доступ запрещен?)"
+  ],
+  "Dokany not installed": [
+   "Dokany не установлен"
+  ],
+  "cppcryptfs is missing": [
+   "отсутствует cppcryptfs"
+  ],
+  "cppcryptfs failed to start": [
+   "не удалось запустить cppcryptfs"
+  ],
+  "incorrect password": [
+   "неверный пароль"
+  ],
+  "no message": [
+   "нет сообщений"
+  ],
+  "{cosa} failed (cppcryptfs): {ultima}": [
+   "сбой {cosa} (cppcryptfs): {ultima}"
+  ],
+  "cppcryptfs opened the vault but is not responding": [
+   "cppcryptfs открыла хранилище, но не отвечает"
+  ],
+  "incorrect recovery key (or from another vault)": [
+   "неверный ключ восстановления (или от другого хранилища)"
+  ],
+  "cppcryptfs is missing (github.com/bailey27/cppcryptfs): required for protection": [
+   "отсутствует cppcryptfs (github.com/bailey27/cppcryptfs): требуется для защиты"
+  ],
+  "Dokany is missing, the driver required by cppcryptfs to open protected folders": [
+   "отсутствует Dokany — драйвер, необходимый cppcryptfs для открытия защищенных папок"
+  ],
+  "protection is only available on Linux and Windows": [
+   "защита доступна только в Linux и Windows"
+  ],
+  "gocryptfs is missing («gocryptfs» package): required for protection": [
+   "отсутствует gocryptfs (пакет «gocryptfs»): требуется для защиты"
+  ],
+  "FUSE is missing («fuse3» package): required to open protected folders": [
+   "отсутствует FUSE (пакет «fuse3»): требуется для открытия защищенных папок"
+  ],
+  "«script» is missing («util-linux» package): required to provide the password to gocryptfs": [
+   "отсутствует «script» (пакет «util-linux»): требуется для передачи пароля в gocryptfs"
+  ],
+  "no response in time (was the key touched?)": [
+   "нет ответа вовремя (ключ не касались?)"
+  ],
+  "touch the security key (it is blinking)": [
+   "коснитесь защитного ключа (он мигает)"
+  ],
+  "gocryptfs is requesting a PIN or password that was not provided:": [
+   "gocryptfs запрашивает PIN-код или пароль, которые не были предоставлены:"
+  ],
+  "incorrect key PIN (after too many attempts the key will lock)": [
+   "неверный PIN-код ключа (после слишком многих попыток ключ заблокируется)"
+  ],
+  "{cosa} failed (gocryptfs {codice}): {x}": [
+   "сбой {cosa} (gocryptfs {codice}): {x}"
+  ],
+  "no security key connected (YubiKey, Token2…): connect it and try again": [
+   "защитный ключ не подключен (YubiKey, Token2…): подключите его и повторите попытку"
+  ],
+  "the selected key is no longer connected: reconnect it and select it again": [
+   "выбранный ключ больше не подключен: переподключите его и выберите снова"
+  ],
+  "multiple security keys are connected: choose which one to use": [
+   "подключено несколько защитных ключей: выберите, какой использовать"
+  ],
+  "Which key to use? Number:": [
+   "Какой ключ использовать? Номер:"
+  ],
+  "no key selected: enter one of the numbers from the list": [
+   "ключ не выбран: введите один из номеров из списка"
+  ],
+  "the selected key is incorrect (the PIN was not sent to it: no attempt used)": [
+   "выбранный ключ неверный (PIN-код на него не отправлен: попытки не потрачены)"
+  ],
+  "unknown protection method: {metodo}": [
+   "неизвестный метод защиты: {metodo}"
+  ],
+  "the password must be at least 8 characters long": [
+   "пароль должен содержать не менее 8 символов"
+  ],
+  "the password cannot contain a line break": [
+   "пароль не может содержать разрыв строки"
+  ],
+  "on Windows, protection is only supported with a password (cppcryptfs does not support security keys)": [
+   "в Windows защита поддерживается только с паролем (cppcryptfs не поддерживает защитные ключи)"
+  ],
+  "on Windows, the password cannot contain these characters: {strani}": [
+   "в Windows пароль не может содержать следующие символы: {strani}"
+  ],
+  "the recovery key must be 64 hexadecimal digits (8 groups of 8, with hyphens)": [
+   "ключ восстановления должен состоять из 64 шестнадцатеричных цифр (8 групп по 8, через дефисы)"
+  ],
+  "vault creation": [
+   "создание хранилища"
+  ],
+  "the vault is missing: {cif} (drive disconnected or folder moved?)": [
+   "хранилище отсутствует: {cif} (диск отключен или папка перемещена?)"
+  ],
+  "the opening folder {mp} is not empty": [
+   "папка открытия {mp} не пуста"
+  ],
+  "it is protected with a security key: on Windows it only opens with the recovery key": [
+   "оно защищено защитным ключом: в Windows оно открывается только с помощью ключа восстановления"
+  ],
+  "the security key does not open this vault (is it the right one?)": [
+   "защитный ключ не открывает это хранилище (это тот самый ключ?)"
+  ],
+  "passwords can only be changed in password-protected vaults (for the key: «change method»)": [
+   "пароли можно менять только в хранилищах, защищенных паролем (для ключа: «сменить метод»)"
+  ],
+  "password change": [
+   "смена пароля"
+  ],
+  "not enough space in {p}: {libero} free, about {serve} needed (you can choose another folder for the vault)": [
+   "недостаточно места в {p}: свободно {libero}, требуется примерно {serve} (вы можете выбрать другую папку для хранилища)"
+  ],
+  "operation cancelled: nothing changed": [
+   "операция отменена: ничего не изменилось"
+  ],
+  "{dst} already exists": [
+   "{dst} уже существует"
+  ],
+  "the copy of {src} does not match the original": [
+   "копия {src} не совпадает с оригиналом"
+  ],
+  "it is still in use: close programs that have its files open and try again": [
+   "файл все еще используется: закройте программы, открывшие его файлы, и повторите попытку"
+  ],
+  "«{nome}» is not protected": [
+   "«{nome}» не защищен"
+  ],
+  "«{nome}» is already protected": [
+   "«{nome}» уже защищен"
+  ],
+  "«{nome}» does not exist": [
+   "«{nome}» не существует"
+  ],
+  "a folder «{name}» already exists in the vault: {cif}": [
+   "папка «{name}» уже существует в хранилище: {cif}"
+  ],
+  "«{nome}» is not protected (or is not open)": [
+   "«{nome}» не защищен (или не открыт)"
+  ],
+  "only protected items can be hidden": [
+   "скрыть можно только защищенные элементы"
+  ],
+  "{dest} already exists": [
+   "{dest} уже существует"
+  ],
+  "the name «{nuovo}» is not available: choose another one": [
+   "имя «{nuovo}» недоступно: выберите другое"
+  ],
+  "Stop": [
+   "Остановить"
+  ],
+  "Stops without changing anything": [
+   "Остановка без изменения чего-либо"
+  ],
+  "copying and checking {nome}  ·  {fatti} of {totale}": [
+   "копирование и проверка {nome}  ·  {fatti} из {totale}"
+  ],
+  "stopping…": [
+   "остановка…"
+  ],
+  "choose the key…": [
+   "выберите ключ…"
+  ],
+  "no key connected: connect it and press ↻": [
+   "нет подключенного ключа: подключите его и нажмите ↻"
+  ],
+  "Password": [
+   "Пароль"
+  ],
+  "Security key (YubiKey, Token2…: touch + PIN)": [
+   "Защитный ключ (YubiKey, Token2…: касание + PIN)"
+  ],
+  "at least 8 characters": [
+   "не менее 8 символов"
+  ],
+  "repeat password": [
+   "повторите пароль"
+  ],
+  "Repeat": [
+   "Повторить"
+  ],
+  "Key": [
+   "Ключ"
+  ],
+  "Search for connected keys again": [
+   "Искать подключенные ключи снова"
+  ],
+  "Key FIDO2 PIN": [
+   "PIN-код FIDO2 ключа"
+  ],
+  "The key FIDO2 PIN is required (set it up with Yubico Authenticator or the Token2 app). After «OK» touch the key when it flashes, even multiple times. Opening it will require the key and its PIN.": [
+   "Требуется PIN-код FIDO2 ключа (настройте его с помощью Yubico Authenticator или приложения Token2). После нажатия «ОК» коснитесь ключа, когда он замигает, возможно, несколько раз. Для открытия потребуется ключ и его PIN-код."
+  ],
+  "Hide from the list (reopen with «Open hidden…» by typing the exact name)": [
+   "Скрыть из списка (открыть снова с помощью «Открыть скрытое…», введя точное имя)"
+  ],
+  "Cancel": [
+   "Отмена"
+  ],
+  "The password must have at least 8 characters.": [
+   "Пароль должен содержать не менее 8 символов."
+  ],
+  "The two passwords do not match.": [
+   "Пароли не совпадают."
+  ],
+  "Choose the key from the list (if it is not there, connect it and press ↻).": [
+   "Выберите ключ из списка (если его нет, подключите его и нажмите ↻)."
+  ],
+  "Type the key FIDO2 PIN (at least 4 characters).": [
+   "Введите PIN-код FIDO2 ключа (не менее 4 символов)."
+  ],
+  "Recovery key": [
+   "Ключ восстановления"
+  ],
+  "Recovery key · {nome}": [
+   "Ключ восстановления · {nome}"
+  ],
+  "gocryptfs did not show the recovery key: without a password or security key it cannot be reopened.": [
+   "gocryptfs не показала ключ восстановления: без пароля или защитного ключа его нельзя будет открыть снова."
+  ],
+  "Write it on paper and keep it in a safe place. It opens even if you forget the password or lose the security key. <b>It will not be shown again.</b> Anyone who has it can read everything: do not save it in a plain text file.": [
+   "Запишите его на бумаге и храните в надежном месте. Он открывает хранилище, даже если вы забудете пароль или потеряете защитный ключ. <b>Он больше не будет показан.</b> Любой, у кого он есть, сможет прочитать все данные: не сохраняйте его в текстовом файле."
+  ],
+  "⧉ Copy": [
+   "⧉ Копировать"
+  ],
+  "Copy to clipboard (to print it or save it in a password manager)": [
+   "Копировать в буфер обмена (чтобы распечатать или сохранить в менеджере паролей)"
+  ],
+  "I wrote down the recovery key in a safe place": [
+   "Я записал ключ восстановления в надежном месте"
+  ],
+  "Close": [
+   "Закрыть"
+  ],
+  "Protected": [
+   "Защищено"
+  ],
+  "It is encrypted.": [
+   "Оно зашифровано."
+  ],
+  "It is protected with a security key, which cannot be used on Windows: it opens with the recovery key.": [
+   "Оно защищено защитным ключом, который нельзя использовать в Windows: оно открывается ключом восстановления."
+  ],
+  "Choose the security key you used to protect it, enter its PIN, and press «Open»: then touch it when it flashes.": [
+   "Выберите защитный ключ, которым вы его защитили, введите его PIN-код и нажмите «Открыть», а затем коснитесь его, когда он замигает."
+  ],
+  "Enter the password to open it.": [
+   "Введите пароль для открытия."
+  ],
+  "Key PIN": [
+   "PIN-код ключа"
+  ],
+  "password": [
+   "пароль"
+  ],
+  "I lost the key or the PIN: use the recovery key": [
+   "Я потерял ключ или PIN-код: использовать ключ восстановления"
+  ],
+  "I lost the password: use the recovery key": [
+   "Я потерял пароль: использовать ключ восстановления"
+  ],
+  "xxxxxxxx-xxxxxxxx-… (64 digits)": [
+   "xxxxxxxx-xxxxxxxx-… (64 цифры)"
+  ],
+  "🔓 Open": [
+   "🔓 Открыть"
+  ],
+  "Enter the PIN of the chosen key (at least 4 characters).": [
+   "Введите PIN-код выбранного ключа (не менее 4 символов)."
+  ],
+  "Opening": [
+   "Открытие"
+  ],
+  "Opened with the recovery key. Set a new password or key immediately from «🔒 Protected»": [
+   "Открыто с помощью ключа восстановления. Сразу задайте новый пароль или ключ в разделе «🔒 Защищено»"
+  ],
+  "(«Change method or key»).": [
+   "(«Сменить метод или ключ»)."
+  ],
+  "(«New recovery key…»).": [
+   "(«Новый ключ восстановления…»)."
+  ],
+  "Exact name:": [
+   "Точное имя:"
+  ],
+  "Open hidden": [
+   "Открыть скрытое"
+  ],
+  "Nothing hidden with this name.": [
+   "Ничего не найдено среди скрытых с таким именем."
+  ],
+  "Protected · {nome}": [
+   "Защищено · {nome}"
+  ],
+  "security key (FIDO2) + PIN": [
+   "защитный ключ (FIDO2) + PIN-код"
+  ],
+  "● protected with {metodo}. It is open now (readable only in memory, by you): it closes again when you close the program, open another one or press «Lock now».": [
+   "● защищено с помощью {metodo}. Сейчас оно открыто (расшифровано только в памяти, для вас): оно закроется снова при закрытии программы, открытии другого хранилища или нажатии кнопки «Заблокировать сейчас»."
+  ],
+  "Encrypted vault": [
+   "Зашифрованное хранилище"
+  ],
+  "Closes it and makes it unreadable": [
+   "Закрывает его и делает нечитаемым"
+  ],
+  "🔒 Lock now": [
+   "🔒 Заблокировать сейчас"
+  ],
+  "Change password": [
+   "Изменить пароль"
+  ],
+  "Change method or key…": [
+   "Сменить метод или ключ…"
+  ],
+  "From password to security key (or vice versa), or another key": [
+   "С пароля на защитный ключ (или наоборот), либо другой ключ"
+  ],
+  "New recovery key…": [
+   "Новый ключ восстановления…"
+  ],
+  "Recreates the vault with a new password and a new recovery key": [
+   "Создает хранилище заново с новым паролем и новым ключом восстановления"
+  ],
+  "● hidden: does not appear in the list; reopen it with «Open hidden…» by typing the exact name.": [
+   "● скрыто: не отображается в списке; откройте его снова с помощью «Открыть скрытое…», введя точное имя."
+  ],
+  "Show in list": [
+   "Показать в списке"
+  ],
+  "🙈 Hide from list and close": [
+   "🙈 Скрыть из списка и закрыть"
+  ],
+  "No longer appears in the list: the exact name is required to reopen it": [
+   "Больше не отображается в списке: для повторного открытия требуется точное имя"
+  ],
+  "By protecting it, everything in its folder goes into an encrypted folder (the vault, AES-256): without a password or security key, it is unreadable.": [
+   "При защите все содержимое его папки помещается в зашифрованную папку (хранилище, AES-256): без пароля или защитного ключа оно нечитаемо."
+  ],
+  "Vault folder": [
+   "Папка хранилища"
+  ],
+  "🔒 Protect…": [
+   "🔒 Защитить…"
+  ],
+  "Install Dokany…": [
+   "Установить Dokany…"
+  ],
+  "The driver required to open protected folders (requests administrator permission)": [
+   "Драйвер, необходимый для открытия защищенных папок (требуются права администратора)"
+  ],
+  "Unprotect…": [
+   "Снять защиту…"
+  ],
+  "Installing Dokany": [
+   "Установка Dokany"
+  ],
+  "Dokany installed: you can now protect.": [
+   "Dokany установлена: теперь вы можете защищать данные."
+  ],
+  "Please wait for the current operation to finish.": [
+   "Пожалуйста, дождитесь завершения текущей операции."
+  ],
+  "Choose how to open it from now on.": [
+   "Выберите, как открывать его в дальнейшем."
+  ],
+  "Protect": [
+   "Защитить"
+  ],
+  "Protecting": [
+   "Защита"
+  ],
+  "Not protected, nothing has changed:\n{e}": [
+   "Не защищено, ничего не изменилось:\n{e}"
+  ],
+  "Current password:": [
+   "Текущий пароль:"
+  ],
+  "New password": [
+   "Новый пароль"
+  ],
+  "Password changed. The recovery key remains the same.": [
+   "Пароль изменен. Ключ восстановления остался прежним."
+  ],
+  "Change method or key": [
+   "Изменить метод или ключ"
+  ],
+  "Recreate vault": [
+   "Пересоздать хранилище"
+  ],
+  "The vault will be recreated with the new method (everything is copied, then swapped): you will receive a NEW recovery key, and the old one will no longer work.": [
+   "Хранилище будет пересоздано с использованием нового метода (все данные будут скопированы, а затем заменены): вы получите НОВЫЙ ключ восстановления, а старый перестанет работать."
+  ],
+  "Recreating vault": [
+   "Пересоздание хранилища"
+  ],
+  "Method not changed:\n{e}": [
+   "Метод не изменен:\n{e}"
+  ],
+  "Hide": [
+   "Скрыть"
+  ],
+  "«{nome}» will disappear from the list and close. To reopen it: «Open hidden…» and the EXACT name (including uppercase letters), then password or key.\n\nIf you forget the name, the program will no longer find it. Continue?": [
+   "«{nome}» исчезнет из списка и закроется. Чтобы открыть его снова: выберите «Открыть скрытое…» и введите ТОЧНОЕ имя (включая регистр букв), а затем пароль или ключ.\n\nЕсли вы забудете имя, программа больше не сможет найти его. Продолжить?"
+  ],
+  "Back in the list.": [
+   "Снова в списке."
+  ],
+  "It will return unencrypted to its folder, and the encrypted vault will be deleted. Continue?": [
+   "Элемент вернется в распакованном виде в свою папку, а зашифрованное хранилище будет удалено. Продолжить?"
+  ],
+  "Unprotect": [
+   "Снять защиту"
+  ],
+  "Unprotecting": [
+   "Снятие защиты"
+  ],
+  "Protection not removed, nothing has changed:\n{e}": [
+   "Защита не снята, ничего не изменилось:\n{e}"
+  ],
+  "Back in the clear.": [
+   "Снова в распакованном виде."
+  ],
+  "Starts at system login (hidden in the tray)": [
+   "Запускать при входе в систему (скрыто в трее)"
+  ],
+  "Clicking ✕ minimizes to the tray instead of closing": [
+   "Клик по ✕ сворачивает в трей вместо закрытия"
+  ],
+  "System window title bar (from next start)": [
+   "Заголовок окна системы (начиная со следующего запуска)"
+  ],
+  "[ERROR] {e}: open it from audio-guide-generate (TEXTS)": [
+   "[ОШИБКА] {e}: откройте через audio-guide-generate (ТЕКСТЫ)"
+  ],
+  "English": [
+   "Английский"
+  ],
+  "French": [
+   "Французский"
+  ],
+  "German": [
+   "Немецкий"
+  ],
+  "Italian": [
+   "Итальянский"
+  ],
+  "Spanish": [
+   "Испанский"
+  ],
+  "Russian": [
+   "Русский"
+  ],
+  "[ERROR] impostazioni.json is unreadable: {e}": [
+   "[ОШИБКА] Не удается прочитать impostazioni.json: {e}"
+  ],
+  "test = only tests present in testi_TEST/; all = all texts": [
+   "test = только тесты в testi_TEST/; all = все тексты"
+  ],
+  "optional: only these languages ({LINGUE})": [
+   "необязательно: только эти языки ({LINGUE})"
+  ],
+  "only texts that start like this, e.g. --solo 05_1 13": [
+   "только тексты, начинающиеся так, например --solo 05_1 13"
+  ],
+  "TEST/audio/ (test) or audio_out/ (all) folder to work on": [
+   "папка TEST/audio/ (test) или audio_out/ (all) для работы"
+  ],
+  "[ERROR] Unknown language: {sbagliate}. Valid: {LINGUE}": [
+   "[ОШИБКА] Неизвестный язык: {sbagliate}. Доступные: {LINGUE}"
+  ],
+  "{name}/{stem} is marked as approved: uncheck to change it": [
+   "{name}/{stem} помечен как утвержденный: снимите галочку, чтобы изменить"
+  ],
+  "{x:.1f}/{x2:.1f} GB": [
+   "{x:.1f}/{x2:.1f} ГБ"
+  ],
+  "missing {lingua} sample for voice «{nome_voce}» ({wav})": [
+   "отсутствует образец ({lingua}) для голоса «{nome_voce}» ({wav})"
+  ],
+  "HTTP {code}: {x}": [
+   "HTTP {code}: {x}"
+  ],
+  "Maximize / restore": [
+   "Развернуть / восстановить"
+  ],
+  "Minimize": [
+   "Свернуть"
+  ],
+  "{nome}: unexpected error": [
+   "{nome}: непредвиденная ошибка"
+  ],
+  "Something went wrong, but {nome} remains open.\n\n{breve}\n\nDetails in {registro}": [
+   "Что-то пошло не так, но {nome} остается открытым.\n\n{breve}\n\nПодробности в {registro}"
+  ],
+  "{testo} characters · Ctrl+Enter to confirm": [
+   "{testo} символов · Ctrl+Enter для подтверждения"
+  ],
+  "All / none": [
+   "Все / ни одного"
+  ],
+  "Files to import": [
+   "Файлы для импорта"
+  ],
+  "Choose the files to import": [
+   "Выберите файлы для импорта"
+  ],
+  "Each file becomes a text, in alphabetical order by name (it is best if they start with a number: 01_…, 02_…). A folder includes all the files it contains.": [
+   "Каждый файл становится текстом в алфавитном порядке имен (лучше начинать их с номера: 01_…, 02_…). Папка включает все содержащиеся в ней файлы."
+  ],
+  "Use selection": [
+   "Использовать выбранное"
+  ],
+  "＋ File…": [
+   "＋ Файл…"
+  ],
+  "＋ Folder…": [
+   "＋ Папка…"
+  ],
+  "Remove": [
+   "Удалить"
+  ],
+  "Texts (*.txt *.md *.docx *.odt *.pdf)": [
+   "Тексты (*.txt *.md *.docx *.odt *.pdf)"
+  ],
+  "Folder to import": [
+   "Папка для импорта"
+  ],
+  "You did not choose anything.": [
+   "Вы ничего не выбрали."
+  ],
+  "Item": [
+   "Элемент"
+  ],
+  "Value": [
+   "Значение"
+  ],
+  "🔒 Protected": [
+   "🔒 Защищено"
+  ],
+  "Protects the current series of texts with a password or security key (encrypted)": [
+   "Защищает текущую серию текстов паролем или ключом безопасности (в зашифрованном виде)"
+  ],
+  "Open hidden…": [
+   "Открыть скрытое…"
+  ],
+  "Opens a protected series removed from the list: exact name required": [
+   "Открывает защищенную серию, удаленную из списка: требуется точное имя"
+  ],
+  "⏏ Free GPU": [
+   "⏏ Освободить GPU"
+  ],
+  "Unloads VoiceStudio and VoiceDesign models and clears GPU memory": [
+   "Выгружает модели VoiceStudio и VoiceDesign и очищает память GPU"
+  ],
+  "📂 Data folder": [
+   "📂 Папка данных"
+  ],
+  "Language…": [
+   "Язык…"
+  ],
+  "Choose the language of the program, or add one": [
+   "Выберите язык программы или добавьте новый"
+  ],
+  "filter the list (e.g. 05_1, a word from the sentence…)": [
+   "фильтровать список (например, 05_1, слово из предложения…)"
+  ],
+  "Stop the work immediately": [
+   "Немедленно остановить работу"
+  ],
+  "■ Stop": [
+   "■ Стоп"
+  ],
+  "Stop listening (ESC)": [
+   "Остановить прослушивание (ESC)"
+  ],
+  "■ Stop listening": [
+   "■ Стоп прослушивание"
+  ],
+  "Yes": [
+   "Да"
+  ],
+  "No": [
+   "Нет"
+  ],
+  "Error reading section: {e}": [
+   "Ошибка чтения раздела: {e}"
+  ],
+  "Click:": [
+   "Клик:"
+  ],
+  "SPACE": [
+   "SPACE"
+  ],
+  "(guide not available: {e})": [
+   "(гид недоступен: {e})"
+  ],
+  "(left arrow ◀)": [
+   "(стрелка влево ◀)"
+  ],
+  "(right arrow ▶)": [
+   "(стрелка вправо ▶)"
+  ],
+  "Open": [
+   "Открыть"
+  ],
+  "Start": [
+   "Запустить"
+  ],
+  "(ENTER or double click)": [
+   "(ENTER или двойной клик)"
+  ],
+  "Listen": [
+   "Прослушать"
+  ],
+  "(SPACE or click on ♪)": [
+   "(SPACE или клик по ♪)"
+  ],
+  "Del": [
+   "Del"
+  ],
+  "key": [
+   "ключ"
+  ],
+  "Stopping job…": [
+   "Остановка задачи…"
+  ],
+  "\n\nIn the window: double click = ENTER, click on ♪ column = SPACE (listen or check), buttons below the list do what keyboard shortcuts do in the terminal (which also work here). Ctrl+1…7 or sections on the left change section, Ctrl+F filters the list, ESC stops playback.": [
+   "\n\nВ окне: двойной клик = ENTER, клик по колонке ♪ = SPACE (прослушать или отметить), кнопки под списком выполняют те же действия, что и горячие клавиши в терминале (которые также работают здесь). Ctrl+1…7 или разделы слева переключают разделы, Ctrl+F фильтрует список, ESC останавливает воспроизведение."
+  ],
+  "Guide · {name}": [
+   "Гид · {name}"
+  ],
+  "The active series is the «main» one, which is the data folder: it cannot be protected.\n\nTo protect texts, import them into a series (TEXTS section) and choose it as the active series: then «🔒 Protected» encrypts that series (texts, sentences, TESTS, and PRODUCTIONS).": [
+   "Активная серия является «главной», то есть это папка данных: ее нельзя защитить.\n\nЧтобы защитить тексты, импортируйте их в серию (раздел ТЕКСТЫ) и выберите ее в качестве активной серии, после чего кнопка «🔒 Защищено» зашифрует эту серию (тексты, предложения, ТЕСТЫ и ПРОИЗВОДСТВО)."
+  ],
+  "Wait for the current job to finish.": [
+   "Дождитесь окончания текущей задачи."
+  ],
+  "Encrypts the texts, sentences, TESTS, and PRODUCTIONS of the series; voices remain in the data folder.": [
+   "Шифрует тексты, предложения, ТЕСТЫ и ПРОИЗВОДСТВО серии; голоса остаются в папке данных."
+  ],
+  "Running in the system tray: click the icon to reopen, right click → Exit to close.": [
+   "Работает в системном трее: нажмите на значок, чтобы открыть, или щелкните правой кнопкой мыши → Выход для закрытия."
+  ],
+  "A job is currently running ({title}). Exiting will stop it. Exit?": [
+   "В данный момент выполняется задача ({title}). При выходе она будет остановлена. Выйти?"
+  ],
+  "Exit?": [
+   "Выйти?"
+  ],
+  "Show": [
+   "Показать"
+  ],
+  "Settings…": [
+   "Настройки…"
+  ],
+  "Exit": [
+   "Выход"
+  ],
+  "No graphic display: use audio-guida-generate in the terminal.": [
+   "Нет графического дисплея: используйте audio-guida-generate в терминале."
+  ],
+  "Missing program {mancano}.": [
+   "Отсутствует программа {mancano}."
+  ],
+  "unsupported format: {suffix}": [
+   "неподдерживаемый формат: {suffix}"
+  ],
+  "[ERROR] Local site not found in {SITO}": [
+   "[ОШИБКА] Локальный сайт не найден в {SITO}"
+  ],
+  "Starting local site (needed for translation keys)…": [
+   "Запуск локального сайта (требуется для ключей перевода)…"
+  ],
+  "[ERROR] Local site failed to start: missing kernel «tun» module. This can happen after a kernel update: restart your PC and try again.": [
+   "[ОШИБКА] Не удалось запустить локальный сайт: отсутствует модуль ядра «tun». Это может произойти после обновления ядра: перезагрузите ПК и попробуйте снова."
+  ],
+  "[ERROR] Local site failed to start: {x}": [
+   "[ОШИБКА] Не удалось запустить локальный сайт: {x}"
+  ],
+  "no translator: enter your Gemini key in SETTINGS": [
+   "нет переводчика: введите свой ключ Gemini в НАСТРОЙКАХ"
+  ],
+  "Gemini · {modello}": [
+   "Gemini · {modello}"
+  ],
+  "Gemini busy ({code}): retrying in {attesa} s": [
+   "Gemini занят ({code}): повторная попытка через {attesa} с"
+  ],
+  "Gemini key rejected or invalid model «{modello}»: {dettaglio}": [
+   "Ключ Gemini отклонен или указана неверная модель «{modello}»: {dettaglio}"
+  ],
+  "Gemini response without text ({e})": [
+   "Ответ Gemini без текста ({e})"
+  ],
+  "Gemini is still busy after several attempts.": [
+   "Gemini по-прежнему занят после нескольких попыток."
+  ],
+  "The site did not respond: {x}": [
+   "Сайт не ответил: {x}"
+  ],
+  "Keys paused: retrying in {x} s": [
+   "Ключи приостановлены: повторная попытка через {x} с"
+  ],
+  "No translation key found in the local site.": [
+   "В локальном сайте не найден ключ перевода."
+  ],
+  "Keys are still paused after several attempts.": [
+   "Ключи по-прежнему приостановлены после нескольких попыток."
+  ],
+  "[ERROR] No translator: enter your Gemini key in SETTINGS (or import already translated texts).": [
+   "[ОШИБКА] Нет переводчика: введите свой ключ Gemini в НАСТРОЙКАХ (или импортируйте уже переведенные тексты)."
+  ],
+  "for reading": [
+   "для чтения"
+  ],
+  "translation": [
+   "перевод"
+  ],
+  "[{i}/{richieste}] {lingua} ({cosa}): {blocco} texts…": [
+   "[{i}/{richieste}] {lingua} ({cosa}): {blocco} текстов…"
+  ],
+  "ok ({chiave})": [
+   "ок ({chiave})"
+  ],
+  "{rifare} to redo one by one": [
+   "{rifare} предстоит переделать по одному"
+  ],
+  "{lingua}/{nome}: ok": [
+   "{lingua}/{nome}: ок"
+  ],
+  "{lingua}/{nome}: FAILED (different number of sentences)": [
+   "{lingua}/{nome}: ОШИБКА (разное количество предложений)"
+  ],
+  "{lingua}/{nome}: FAILED ({e})": [
+   "{lingua}/{nome}: ОШИБКА ({e})"
+  ],
+  "Local site turned off.": [
+   "Локальный сайт выключен."
+  ],
+  "[ERROR] Unknown language: {lingua}": [
+   "[ОШИБКА] Неизвестный язык: {lingua}"
+  ],
+  "[ERROR] The folder progetti/{nome_prog} already exists or the name is invalid.": [
+   "[ОШИБКА] Папка progetti/{nome_prog} уже существует или имя недействительно."
+  ],
+  "[ERROR] No files to import (formats:": [
+   "[ОШИБКА] Нет файлов для импорта (форматы:"
+  ],
+  "New folder: progetti/{nome_prog}": [
+   "Новая папка: progetti/{nome_prog}"
+  ],
+  "Files found: {files}": [
+   "Найденные файлы: {files}"
+  ],
+  "{name}: NOT READ ({e})": [
+   "{name}: НЕ ПРОЧИТАННО ({e})"
+  ],
+  "{name}: empty, skipped": [
+   "{name}: пустой, пропущен"
+  ],
+  "[ERROR] No readable text.": [
+   "[ОШИБКА] Нет читаемого текста."
+  ],
+  "{nome}: {x} sentences ({testo} characters) from {name}": [
+   "{nome}: {x} предложений ({testo} символов) из {name}"
+  ],
+  "Split {segmenti} texts into {len} sentences.": [
+   "Тексты ({segmenti}) разбиты на {len} предложений."
+  ],
+  "\nReady: progetti/{name}": [
+   "\nГотово: progetti/{name}"
+  ],
+  "WARNING: {mancano} texts without translation ({falliti} failed). In TEXTS use «Complete missing translations».": [
+   "ПРЕДУПРЕЖДЕНИЕ: {mancano} текстов без перевода ({falliti} не удалось). В ТЕКСТАХ используйте «Заполнить недостающие переводы»."
+  ],
+  "[ERROR] progetti/{nome}: {e}": [
+   "[ОШИБКА] progetti/{nome}: {e}"
+  ],
+  "Series: progetti/{name} · {prog} texts missing": [
+   "Серия: progetti/{name} · пропущено текстов: {prog}"
+  ],
+  "Imports, splits and translates a series of new texts": [
+   "Импортирует, разбивает и переводит серию новых текстов"
+  ],
+  "import files or folders into a new series": [
+   "импортировать файлы или папки в новую серию"
+  ],
+  "language of the files": [
+   "язык файлов"
+  ],
+  "also rewrites the original language with numbers and dates in words": [
+   "также переписывает оригинальный язык, заменяя цифры и даты прописью"
+  ],
+  "translates what is missing in a series": [
+   "переводит то, чего не хватает в серии"
+  ],
+  "adds languages": [
+   "добавляет языки"
+  ],
+  "Language of the system": [
+   "Язык системы"
+  ],
+  "Valid from the next time you open the program.": [
+   "Вступит в силу при следующем открытии программы."
+  ],
+  "The language was not saved:\n{e}": [
+   "Не удалось сохранить язык:\n{e}"
+  ],
+  "Get new and corrected translations from GitHub": [
+   "Получить новые и исправленные переводы с GitHub"
+  ],
+  "Look for them now": [
+   "Проверить сейчас"
+  ],
+  "Add a language": [
+   "Добавить язык"
+  ],
+  "New language:": [
+   "Новый язык:"
+  ],
+  "Translated by:": [
+   "Переводит:"
+  ],
+  "Forget the key": [
+   "Забыть ключ"
+  ],
+  "Get one": [
+   "Получить"
+  ],
+  "Your key:": [
+   "Ваш ключ:"
+  ],
+  "Translate and add": [
+   "Перевести и добавить"
+  ],
+  "The texts of the app go to the service you choose, with your key: any cost is yours. The language stays on this computer.": [
+   "Тексты приложения отправляются в выбранный вами сервис с вашим ключом: все расходы за ваш счёт. Язык остаётся на этом компьютере."
+  ],
+  "Change the key…": [
+   "Изменить ключ…"
+  ],
+  "Enter the key…": [
+   "Введите ключ…"
+  ],
+  "%1 (texts in English: %2)": [
+   "%1 (тексты на английском: %2)"
+  ],
+  "Complete": [
+   "Дополнить"
+  ],
+  "Save to a file…": [
+   "Сохранить в файл…"
+  ],
+  "The key is not valid.": [
+   "Ключ недействителен."
+  ],
+  "The service is overloaded: try again in a while.": [
+   "Служба перегружена: повторите попытку позже."
+  ],
+  "The credit is over.": [
+   "Кредит исчерпан."
+  ],
+  "The key is missing.": [
+   "Ключ отсутствует."
+  ],
+  "The limit of this key is reached: try again later.": [
+   "Достигнут лимит этого ключа: повторите попытку позже."
+  ],
+  "It did not work: try again, or with another service.": [
+   "Не удалось выполнить: повторите попытку или воспользуйтесь другой службой."
+  ],
+  "No answer: check the connection.": [
+   "Нет ответа: проверьте подключение."
+  ],
+  "Working…": [
+   "Выполняется…"
+  ],
+  "Updated: %1": [
+   "Обновлено: %1"
+  ],
+  "The translations are up to date.": [
+   "Переводы актуальны."
+  ],
+  "%1 added. Texts still in English: %2.": [
+   "Добавлено: %1. Текстов на английском: %2."
+  ],
+  "%1 is ready: choose it above.": [
+   "%1 готов: выберите его выше."
+  ],
+  "API key of %1:": [
+   "API-ключ для %1:"
+  ],
+  "Key saved in the keyring.": [
+   "Ключ сохранен в связке ключей."
+  ],
+  "There is no keyring: the key is in a file only you can read.": [
+   "Связки ключей нет: ключ хранится в файле, который можете прочитать только вы."
+  ],
+  "Where should the language be saved?": [
+   "Где следует сохранить язык?"
+  ],
+  "Language saved.": [
+   "Язык сохранен."
+  ],
+  "VoiceStudio is not installed (AUR package voicestudio-git)": [
+   "VoiceStudio не установлен (пакет AUR voicestudio-git)"
+  ],
+  "VoiceStudio has not completed its initial configuration yet: open it once": [
+   "VoiceStudio еще не завершил первичную настройку: откройте его один раз"
+  ],
+  "missing in the VoiceStudio Python environment:": [
+   "отсутствует в окружении Python для VoiceStudio:"
+  ],
+  "model {nome} not downloaded ({nome2})": [
+   "модель {nome} не загружена ({nome2})"
+  ],
+  "VoiceStudio does not know where the Base model is located": [
+   "VoiceStudio не знает, где находится Базовая модель"
+  ],
+  "missing program {nome}": [
+   "отсутствует программа {nome}"
+  ],
+  "Installing Qwen3-TTS packages in the VoiceStudio Python environment…": [
+   "Установка пакетов Qwen3-TTS в окружение Python для VoiceStudio…"
+  ],
+  "ERROR: the VoiceStudio Python environment lacks pip and the uv command is missing": [
+   "ОШИБКА: в окружении Python для VoiceStudio отсутствует pip, а также команда uv"
+  ],
+  "ERROR: installation of {gruppo} failed": [
+   "ОШИБКА: не удалось установить {gruppo}"
+  ],
+  "Downloading model {nome} from Hugging Face ({repo}, about 4.3 GB) to {dest}…": [
+   "Загрузка модели {nome} с Hugging Face ({repo}, около 4,3 ГБ) в {dest}…"
+  ],
+  "Model {nome} ready.": [
+   "Модель {nome} готова."
+  ],
+  "Download interrupted (attempt {x} of 3): resuming in 10 s…": [
+   "Загрузка прервана (попытка {x} из 3): возобновление через 10 с…"
+  ],
+  "ERROR: the model {nome} failed to download. Please try again later.": [
+   "ОШИБКА: не удалось загрузить модель {nome}. Повторите попытку позже."
+  ],
+  "ERROR: {PREFS} is unreadable; leaving it untouched": [
+   "ОШИБКА: {PREFS} не читается; файл не изменен"
+  ],
+  "VoiceStudio connected to the Base model: if it is open, close and reopen it.": [
+   "VoiceStudio подключен к Базовой модели: если программа открыта, закройте и снова откройте её."
+  ],
+  "Open VoiceStudio once first: on first launch it downloads its environment (about 10 GB).": [
+   "Сначала откройте VoiceStudio один раз: при первом запуске загружается рабочее окружение (около 10 ГБ)."
+  ],
+  "TO DO: {testo}": [
+   "ЗАДАЧА: {testo}"
+  ],
+  "All ready.": [
+   "Всё готово."
+  ],
+  "invalid value for {id}: {testo}": [
+   "недопустимое значение для {id}: {testo}"
+  ],
+  "unknown option: {a}": [
+   "неизвестная опция: {a}"
+  ],
+  "MULTILINGUAL AUDIO GUIDES": [
+   "МНОГОЯЗЫЧНЫЕ АУДИОГИДЫ"
+  ],
+  "MULTILINGUAL AUDIO GUIDES // QWEN3-TTS // VOICESTUDIO": [
+   "МНОГОЯЗЫЧНЫЕ АУДИОГИДЫ // QWEN3-TTS // VOICESTUDIO"
+  ],
+  "Duration of {name} is unreadable": [
+   "Длительность {name} не удается прочитать"
+  ],
+  "Check audio-guide audio via transcription": [
+   "Проверка аудио аудиогида с помощью транскрипции"
+  ],
+  "only files starting with these prefixes, e.g. 04_2 15": [
+   "только файлы, начинающиеся с этих префиксов, например 04_2 15"
+  ],
+  "audio folder": [
+   "папка аудио"
+  ],
+  "texts folder (one subfolder per language)": [
+   "папка текстов (по одной подпапке на язык)"
+  ],
+  "below this score the file is flagged": [
+   "ниже этого балла файл помечается"
+  ],
+  "\n== {lang}: {files} files": [
+   "\n== {lang}: файлов: {files}"
+  ],
+  "Audio is MISSING": [
+   "Аудио ОТСУТСТВУЕТ"
+  ],
+  "LISTEN ({score:.2f})": [
+   "ПРОСЛУШАТЬ ({score:.2f})"
+  ],
+  "ok ({score:.2f})": [
+   "ок ({score:.2f})"
+  ],
+  "\nChecked: {checked}. To listen: {flagged}. Missing or in error: {errors}.": [
+   "\nПроверено: {checked}. Прослушать: {flagged}. Отсутствует или с ошибкой: {errors}."
+  ],
+  "(nothing)": [
+   "(нет)"
+  ],
+  "text:  {x}\n   audio:  {x2}": [
+   "текст:  {x}\n   аудио:  {x2}"
+  ],
+  "transcript:": [
+   "транскрипция:"
+  ],
+  "to redo it: python3 2_genera_audio.py tutto {lang} --solo {name} --cartella {name2} --rifai, then 3_unisci_audio.py with the same choices (without --rifai)": [
+   "чтобы переделать: python3 2_genera_audio.py tutto {lang} --solo {name} --cartella {name2} --rifai, затем 3_unisci_audio.py с тем же выбором (без --rifai)"
+  ]
+ }
+}

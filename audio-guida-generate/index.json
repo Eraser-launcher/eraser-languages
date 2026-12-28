@@ -1,0 +1,14 @@
+{
+ "slug": "audio-guida-generate",
+ "languages": {
+  "ar": 9,
+  "de": 10,
+  "es": 9,
+  "fr": 11,
+  "it": 5,
+  "ja": 9,
+  "pt": 11,
+  "ru": 9,
+  "zh_CN": 9
+ }
+}
