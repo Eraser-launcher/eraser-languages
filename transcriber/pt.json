@@ -1,0 +1,2661 @@
+{
+ "language": "pt",
+ "revision": 10,
+ "texts": {
+  "to open «{nome}» you need the password or the security key": [
+   "para abrir «{nome}» precisas da palavra-passe ou da chave de segurança"
+  ],
+  "The item is protected and must be unlocked (password or key) before opening.": [
+   "O item está protegido e tem de ser desbloqueado (palavra-passe ou chave) antes de ser aberto."
+  ],
+  "Locked": [
+   "Bloqueada"
+  ],
+  "Dokany installer not found: download it from github.com/dokan-dev/dokany/releases": [
+   "Instalador do Dokany não encontrado: transfere-o de github.com/dokan-dev/dokany/releases"
+  ],
+  "(code {returncode})": [
+   "(código {returncode})"
+  ],
+  "(permission denied?)": [
+   "(permissão negada?)"
+  ],
+  "Dokany not installed": [
+   "O Dokany não está instalado"
+  ],
+  "cppcryptfs is missing": [
+   "O cppcryptfs está em falta"
+  ],
+  "cppcryptfs failed to start": [
+   "O cppcryptfs não conseguiu iniciar"
+  ],
+  "incorrect password": [
+   "palavra-passe incorreta"
+  ],
+  "no message": [
+   "nenhuma mensagem"
+  ],
+  "{cosa} failed (cppcryptfs): {ultima}": [
+   "{cosa} falhou (cppcryptfs): {ultima}"
+  ],
+  "cppcryptfs opened the vault but is not responding": [
+   "O cppcryptfs abriu o cofre mas não está a responder"
+  ],
+  "incorrect recovery key (or from another vault)": [
+   "chave de recuperação incorreta (ou de outro cofre)"
+  ],
+  "cppcryptfs is missing (github.com/bailey27/cppcryptfs): required for protection": [
+   "O cppcryptfs está em falta (github.com/bailey27/cppcryptfs): necessário para proteção"
+  ],
+  "Dokany is missing, the driver required by cppcryptfs to open protected folders": [
+   "O Dokany está em falta, o controlador necessário para o cppcryptfs abrir pastas protegidas"
+  ],
+  "protection is only available on Linux and Windows": [
+   "a proteção só está disponível em Linux e Windows"
+  ],
+  "gocryptfs is missing («gocryptfs» package): required for protection": [
+   "O gocryptfs está em falta (pacote «gocryptfs»): necessário para proteção"
+  ],
+  "FUSE is missing («fuse3» package): required to open protected folders": [
+   "O FUSE está em falta (pacote «fuse3»): necessário para abrir pastas protegidas"
+  ],
+  "«script» is missing («util-linux» package): required to provide the password to gocryptfs": [
+   "«script» está em falta (pacote «util-linux»): necessário para fornecer a palavra-passe ao gocryptfs"
+  ],
+  "no response in time (was the key touched?)": [
+   "sem resposta a tempo (a chave foi tocada?)"
+  ],
+  "touch the security key (it is blinking)": [
+   "toque na chave de segurança (está a piscar)"
+  ],
+  "gocryptfs is requesting a PIN or password that was not provided:": [
+   "O gocryptfs está a pedir um PIN ou palavra-passe que não foi fornecida:"
+  ],
+  "incorrect key PIN (after too many attempts the key will lock)": [
+   "PIN da chave incorreto (após demasiadas tentativas a chave será bloqueada)"
+  ],
+  "{cosa} failed (gocryptfs {codice}): {x}": [
+   "{cosa} falhou (gocryptfs {codice}): {x}"
+  ],
+  "no security key connected (YubiKey, Token2…): connect it and try again": [
+   "nenhuma chave de segurança ligada (YubiKey, Token2…): ligue-a e tente novamente"
+  ],
+  "the selected key is no longer connected: reconnect it and select it again": [
+   "a chave selecionada já não está ligada: volte a ligá-la e selecione-a novamente"
+  ],
+  "multiple security keys are connected: choose which one to use": [
+   "várias chaves de segurança estão ligadas: escolha qual usar"
+  ],
+  "Which key to use? Number:": [
+   "Que chave usar? Número:"
+  ],
+  "no key selected: enter one of the numbers from the list": [
+   "nenhuma chave selecionada: introduza um dos números da lista"
+  ],
+  "the selected key is incorrect (the PIN was not sent to it: no attempt used)": [
+   "a chave selecionada está incorreta (o PIN não lhe foi enviado: nenhuma tentativa utilizada)"
+  ],
+  "unknown protection method: {metodo}": [
+   "método de proteção desconhecido: {metodo}"
+  ],
+  "the password must be at least 8 characters long": [
+   "a palavra-passe deve ter pelo menos 8 caracteres"
+  ],
+  "the password cannot contain a line break": [
+   "a palavra-passe não pode conter uma quebra de linha"
+  ],
+  "on Windows, protection is only supported with a password (cppcryptfs does not support security keys)": [
+   "no Windows, a proteção só é suportada com palavra-passe (o cppcryptfs não suporta chaves de segurança)"
+  ],
+  "on Windows, the password cannot contain these characters: {strani}": [
+   "no Windows, a palavra-passe não pode conter estes caracteres: {strani}"
+  ],
+  "the recovery key must be 64 hexadecimal digits (8 groups of 8, with hyphens)": [
+   "a chave de recuperação deve ter 64 dígitos hexadecimais (8 grupos de 8, com hífens)"
+  ],
+  "vault creation": [
+   "criação de cofre"
+  ],
+  "the vault is missing: {cif} (drive disconnected or folder moved?)": [
+   "o cofre está em falta: {cif} (unidade desligada ou pasta movida?)"
+  ],
+  "the opening folder {mp} is not empty": [
+   "a pasta de abertura {mp} não está vazia"
+  ],
+  "it is protected with a security key: on Windows it only opens with the recovery key": [
+   "está protegido com uma chave de segurança: no Windows só abre com a chave de recuperação"
+  ],
+  "the security key does not open this vault (is it the right one?)": [
+   "a chave de segurança não abre este cofre (é a correta?)"
+  ],
+  "passwords can only be changed in password-protected vaults (for the key: «change method»)": [
+   "as palavras-passe só podem ser alteradas em cofres protegidos por palavra-passe (para a chave: «alterar método»)"
+  ],
+  "password change": [
+   "alteração de palavra-passe"
+  ],
+  "not enough space in {p}: {libero} free, about {serve} needed (you can choose another folder for the vault)": [
+   "espaço insuficiente em {p}: {libero} livres, cerca de {serve} necessários (pode escolher outra pasta para o cofre)"
+  ],
+  "operation cancelled: nothing changed": [
+   "operação cancelada: nada foi alterado"
+  ],
+  "{dst} already exists": [
+   "{dst} já existe"
+  ],
+  "the copy of {src} does not match the original": [
+   "a cópia de {src} não corresponde ao original"
+  ],
+  "it is still in use: close programs that have its files open and try again": [
+   "ainda está em uso: feche os programas que têm os seus ficheiros abertos e tente novamente"
+  ],
+  "«{nome}» is not protected": [
+   "«{nome}» não está protegido"
+  ],
+  "«{nome}» is already protected": [
+   "«{nome}» já está protegido"
+  ],
+  "«{nome}» does not exist": [
+   "«{nome}» não existe"
+  ],
+  "a folder «{name}» already exists in the vault: {cif}": [
+   "já existe uma pasta «{name}» no cofre: {cif}"
+  ],
+  "«{nome}» is not protected (or is not open)": [
+   "«{nome}» não está protegido (ou não está aberto)"
+  ],
+  "only protected items can be hidden": [
+   "apenas itens protegidos podem ser ocultados"
+  ],
+  "{dest} already exists": [
+   "{dest} já existe"
+  ],
+  "the name «{nuovo}» is not available: choose another one": [
+   "o nome «{nuovo}» não está disponível: escolha outro"
+  ],
+  "The archive «{nome}» is protected.": [
+   "O arquivo «{nome}» está protegido."
+  ],
+  "PIN for the chosen key (then touch it when it blinks):": [
+   "PIN para a chave escolhida (depois toca nela quando piscar):"
+  ],
+  "Password:": [
+   "Palavra-passe:"
+  ],
+  "Archive": [
+   "Arquivo"
+  ],
+  "no archive: create one with «transcriber trascrivi FOLDER -a NAME»": [
+   "nenhum arquivo: cria um com «transcriber trascrivi PASTA -a NOME»"
+  ],
+  "Protected archive: copying audio to the vault (originals stay where they are)…": [
+   "Arquivo protegido: a copiar áudio para o cofre (os originais ficam onde estão)…"
+  ],
+  "Archive «{nome}»: {nuovi} new files, {cambiati} changed, {da_fare} to transcribe": [
+   "Arquivo «{nome}»: {nuovi} ficheiros novos, {cambiati} alterados, {da_fare} para transcrever"
+  ],
+  ", {doppi} duplicates of already transcribed files": [
+   ", {doppi} duplicados de ficheiros já transcritos"
+  ],
+  ", {spostati} past transcriptions transferred to the remaining copy": [
+   ", {spostati} transcrições anteriores transferidas para a cópia restante"
+  ],
+  "Starting VoiceStudio…": [
+   "A iniciar o VoiceStudio…"
+  ],
+  "VoiceStudio is not responding": [
+   "O VoiceStudio não está a responder"
+  ],
+  "part {x}/{n}…": [
+   "parte {x}/{n}…"
+  ],
+  "{durata} in {secondi_lavoro} s": [
+   "{durata} em {secondi_lavoro} s"
+  ],
+  "\n{e}\nTrying to activate an already downloaded model…": [
+   "\n{e}\nA tentar ativar um modelo já descarregado…"
+  ],
+  "Model:": [
+   "Modelo:"
+  ],
+  "Done: {fatti} transcribed, {errori} errors.": [
+   "Concluído: {fatti} transcritos, {errori} erros."
+  ],
+  "AI not ready ({motivo}): configure it in the window (SETTINGS)": [
+   "IA não pronta ({motivo}): configura-a na janela (DEFINIÇÕES)"
+  ],
+  "Summarizing with {motivo}…": [
+   "A resumir com {motivo}…"
+  ],
+  "request {k} of {n}: {t}": [
+   "pedido {k} de {n}: {t}"
+  ],
+  "Decision:": [
+   "Decisão:"
+  ],
+  "To do:": [
+   "Por fazer:"
+  ],
+  "Also searched for:": [
+   "Também pesquisado por:"
+  ],
+  "verified": [
+   "verificado"
+  ],
+  "\nIn the summary · {et}: {frase}": [
+   "\nNo resumo · {et}: {frase}"
+  ],
+  "No results.": [
+   "Sem resultados."
+  ],
+  "{nome:30s} 🔒 protected": [
+   "{nome:30s} 🔒 protegido"
+  ],
+  "{nome:30s} {fatti}/{file} transcribed  {secondi}": [
+   "{nome:30s} {fatti}/{file} transcritos  {secondi}"
+  ],
+  "🔓 protected, open": [
+   "🔓 protegido, aberto"
+  ],
+  "closed": [
+   "fechado"
+  ],
+  "still in use: it will close as soon as the files are released": [
+   "ainda em utilização: fechar-se-á assim que os ficheiros forem libertados"
+  ],
+  "off": [
+   "desligado"
+  ],
+  "ready": [
+   "pronto"
+  ],
+  "starting": [
+   "a iniciar"
+  ],
+  "Archive «{nome}»: protected (closed)": [
+   "Arquivo «{nome}»: protegido (fechado)"
+  ],
+  "Archive «{nome}»: {fatti}/{file} transcribed, {da_fare} to do, {errori} errors, {secondi} of audio": [
+   "Arquivo «{nome}»: {fatti}/{file} transcritos, {da_fare} por fazer, {errori} erros, {secondi} de áudio"
+  ],
+  "AI:": [
+   "IA:"
+  ],
+  "Transcribes audio folders with VoiceStudio, summarizes and searches with AI.": [
+   "Transcreve pastas de áudio com o VoiceStudio, resume e pesquisa com IA."
+  ],
+  "transcribes new files in folders": [
+   "transcreve novos ficheiros em pastas"
+  ],
+  "do not split files over 20 min into 15 min parts (default: they are split)": [
+   "não dividir ficheiros com mais de 20 min em partes de 15 min (predefinição: são divididos)"
+  ],
+  "topics and percentages with AI": [
+   "tópicos e percentagens com IA"
+  ],
+  "searches in transcriptions": [
+   "pesquisa em transcrições"
+  ],
+  "search with AI (understands meaning)": [
+   "pesquisa com IA (compreende o sentido)"
+  ],
+  "tolerates typos": [
+   "tolera erros de digitação"
+  ],
+  "closes open protected archives": [
+   "fecha arquivos protegidos abertos"
+  ],
+  "simple settings in JSON; with id=value it changes them (used by Eraser Launcher)": [
+   "definições simples em JSON; com id=value altera-os (utilizado pelo Eraser Launcher)"
+  ],
+  "FILE": [
+   "FICHEIRO"
+  ],
+  "writes the response to a file": [
+   "escreve a resposta para um ficheiro"
+  ],
+  "ERROR: {e}": [
+   "ERRO: {e}"
+  ],
+  "\nInterrupted: already transcribed files remain saved.": [
+   "\nInterrompido: os ficheiros já transcritos permanecem guardados."
+  ],
+  "Automatic": [
+   "Automático"
+  ],
+  "English": [
+   "Inglês"
+  ],
+  "French": [
+   "Francês"
+  ],
+  "German": [
+   "Alemão"
+  ],
+  "Italian": [
+   "Italiano"
+  ],
+  "Dutch": [
+   "Neerlandês"
+  ],
+  "Polish": [
+   "Polaco"
+  ],
+  "Portuguese": [
+   "Português"
+  ],
+  "Russian": [
+   "Russo"
+  ],
+  "Spanish": [
+   "Espanhol"
+  ],
+  "Arabic": [
+   "Árabe"
+  ],
+  "Chinese": [
+   "Chinês"
+  ],
+  "Japanese": [
+   "Japonês"
+  ],
+  "Romanian": [
+   "Romeno"
+  ],
+  "Ukrainian": [
+   "Ucraniano"
+  ],
+  "{x} min {x2:02d} s": [
+   "{x} min {x2:02d} s"
+  ],
+  "{x} h {x2:02d} min": [
+   "{x} h {x2:02d} min"
+  ],
+  "Language": [
+   "Idioma"
+  ],
+  "Start at system login (hidden in system tray)": [
+   "Iniciar ao iniciar a sessão do sistema (oculto na bandeja do sistema)"
+  ],
+  "Minimize to system tray on ✕ instead of closing": [
+   "Minimizar para a bandeja do sistema ao clicar em ✕ em vez de fechar"
+  ],
+  "Check for updates on startup": [
+   "Procurar atualizações ao iniciar"
+  ],
+  "Release GPU memory at the end of the queue": [
+   "Libertar memória da GPU no final da fila"
+  ],
+  "System window frame (starting from next launch)": [
+   "Moldura de janela do sistema (a partir do próximo arranque)"
+  ],
+  "unreadable archive: {file}": [
+   "arquivo ilegível: {file}"
+  ],
+  "invalid archive name (no / \\ : * ? \" < > |, 80 characters maximum)": [
+   "nome de arquivo inválido (sem / \\ : * ? \" < > |, máximo de 80 caracteres)"
+  ],
+  "an archive named «{nome}» already exists": [
+   "já existe um arquivo com o nome «{nome}»"
+  ],
+  "the name «{nome}» is not available: choose another one": [
+   "o nome «{nome}» não está disponível: escolhe outro"
+  ],
+  "the archive «{nome}» does not exist": [
+   "o arquivo «{nome}» não existe"
+  ],
+  "the archive «{nome}» is still in use: close programs that have its files open": [
+   "o arquivo «{nome}» ainda está em utilização: fecha os programas que tenham os seus ficheiros abertos"
+  ],
+  "protected archive: external audio files must be copied into the vault (importa_audio)": [
+   "arquivo protegido: os ficheiros de áudio externos devem ser copiados para o cofre (importa_audio)"
+  ],
+  "{parent} is not writable ({strerror}): {est} saved in {riserva}": [
+   "{parent} não tem permissões de escrita ({strerror}): {est} guardado em {riserva}"
+  ],
+  "the archive «{nome}» is protected: password or security key required to open it": [
+   "o arquivo «{nome}» está protegido: é necessária uma palavra-passe ou chave de segurança para o abrir"
+  ],
+  "only protected (and open) archives can be hidden": [
+   "apenas os arquivos protegidos (e abertos) podem ser ocultados"
+  ],
+  "the archive is still in use: close programs that have its files open and try again": [
+   "o arquivo ainda está em utilização: fecha os programas que tenham os seus ficheiros abertos e tenta novamente"
+  ],
+  "the name is the same": [
+   "o nome é o mesmo"
+  ],
+  "to rename a protected archive, open it first (password or security key required)": [
+   "para mudar o nome de um arquivo protegido, abre-o primeiro (é necessária palavra-passe ou chave de segurança)"
+  ],
+  "the archive «{nome}» is not protected": [
+   "o arquivo «{nome}» não está protegido"
+  ],
+  "Windows Recycle Bin: error {codice}": [
+   "Reciciclagem do Windows: erro {codice}"
+  ],
+  "missing «gio» to move files to the trash: original files remain where they were": [
+   "falta «gio» para mover os ficheiros para o lixo: os ficheiros originais permanecem onde estavam"
+  ],
+  "the archive is not protected": [
+   "o arquivo não está protegido"
+  ],
+  "the archive is already protected": [
+   "o arquivo já está protegido"
+  ],
+  "a folder named «{name}» already exists in the vault: {cif}": [
+   "já existe uma pasta com o nome «{name}» no cofre: {cif}"
+  ],
+  "the archive is not protected (or is not unlocked)": [
+   "o arquivo não está protegido (ou não está desbloqueado)"
+  ],
+  "the audio folder must be outside the vault": [
+   "a pasta de áudio deve estar fora do cofre"
+  ],
+  "in {dest} there is already a different file with the same name: {d}": [
+   "em {dest} já existe um ficheiro diferente com o mesmo nome: {d}"
+  ],
+  "the password can only be changed in password-protected archives (for the key: «change method»)": [
+   "a palavra-passe só pode ser alterada em arquivos protegidos por palavra-passe (para a chave: «mudar método»)"
+  ],
+  "VoiceStudio is not responding ({e}): open it and try again.": [
+   "O VoiceStudio não está a responder ({e}): abre-o e tenta novamente."
+  ],
+  "HTTP {code}": [
+   "HTTP {code}"
+  ],
+  "VoiceStudio does not have a transcription model ready:": [
+   "O VoiceStudio não tem um modelo de transcrição pronto:"
+  ],
+  "VoiceStudio is still starting: try again in a few seconds.": [
+   "O VoiceStudio ainda está a iniciar: tenta novamente daqui a alguns segundos."
+  ],
+  "VoiceStudio HTTP {code}: {x}": [
+   "HTTP {code} do VoiceStudio: {x}"
+  ],
+  "AUR package voicestudio-git": [
+   "pacote AUR voicestudio-git"
+  ],
+  "download it from voicestudio.sh/download": [
+   "descarrega-o em voicestudio.sh/download"
+  ],
+  "VoiceStudio is not installed ({dove}): install it and try again.": [
+   "O VoiceStudio não está instalado ({dove}): instala-o e tenta novamente."
+  ],
+  "no transcription model has been downloaded in VoiceStudio.": [
+   "nenhum modelo de transcrição foi descarregado no VoiceStudio."
+  ],
+  "model download is not finished: try again or download it from VoiceStudio (Model Catalogue).": [
+   "o descarregamento do modelo não terminou: tenta novamente ou descarrega-o a partir do VoiceStudio (Catálogo de Modelos)."
+  ],
+  "ffmpeg cannot extract the audio: {x}": [
+   "o ffmpeg não consegue extrair o áudio: {x}"
+  ],
+  "VoiceStudio did not finish in time: file too long?": [
+   "O VoiceStudio não terminou a tempo: ficheiro demasiado longo?"
+  ],
+  "VoiceStudio is not responding ({e}): is it open?": [
+   "O VoiceStudio não está a responder ({e}): está aberto?"
+  ],
+  "VoiceStudio response not readable": [
+   "Resposta do VoiceStudio ilegível"
+  ],
+  "Voice": [
+   "Voz"
+  ],
+  "speaker not recognized ({diarization_error}): VoiceStudio requires the pyannote model and a Hugging Face token": [
+   "orador não reconhecido ({diarization_error}): o VoiceStudio requer o modelo pyannote e um token do Hugging Face"
+  ],
+  "Left channel only": [
+   "Apenas canal esquerdo"
+  ],
+  "Normal (mixed channels)": [
+   "Normal (canais misturados)"
+  ],
+  "Channel difference (L − R)": [
+   "Diferença de canais (E − D)"
+  ],
+  "Right channel only": [
+   "Apenas canal direito"
+  ],
+  "Isolated voice (Demucs)": [
+   "Voz isolada (Demucs)"
+  ],
+  "None": [
+   "Nenhum"
+  ],
+  "DeepFilterNet — removes noise (recommended)": [
+   "DeepFilterNet — remove ruído (recomendado)"
+  ],
+  "RNNoise — removes noise, lightweight": [
+   "RNNoise — remove ruído, leve"
+  ],
+  "Demucs (VoiceStudio) — isolates voice from music": [
+   "Demucs (VoiceStudio) — isola a voz da música"
+  ],
+  "Resemble Enhance — removes noise": [
+   "Resemble Enhance — remove ruído"
+  ],
+  "Resemble Enhance — reconstructs voice (very slow)": [
+   "Resemble Enhance — reconstrói a voz (muito lento)"
+  ],
+  "Faster-Whisper — with voice filter (normal)": [
+   "Faster-Whisper — com filtro de voz (normal)"
+  ],
+  "Whisper PyTorch — without voice filter": [
+   "Whisper PyTorch — sem filtro de voz"
+  ],
+  "DeepFilterNet 0.5.6: removes noise from speech (36 MB, CPU)": [
+   "DeepFilterNet 0.5.6: remove o ruído da fala (36 MB, CPU)"
+  ],
+  "RNNoise: «sh» model for ffmpeg arnndn filter (0.3 MB)": [
+   "RNNoise: modelo «sh» para o filtro arnndn do ffmpeg (0.3 MB)"
+  ],
+  "Resemble Enhance: Python separate with torch + model (approx. 5 GB)": [
+   "Resemble Enhance: Python separado com torch + modelo (aprox. 5 GB)"
+  ],
+  "Demucs: already included in VoiceStudio": [
+   "Demucs: já incluído no VoiceStudio"
+  ],
+  "Whisper PyTorch in VoiceStudio ({MODELLO_PYTORCH}, 1.6 GB)": [
+   "Whisper PyTorch no VoiceStudio ({MODELLO_PYTORCH}, 1.6 GB)"
+  ],
+  "— VoiceStudio offline: unknown status": [
+   "— VoiceStudio offline: estado desconhecido"
+  ],
+  "downloading DeepFilterNet…": [
+   "a descarregar o DeepFilterNet…"
+  ],
+  "downloading the RNNoise model…": [
+   "a descarregar o modelo RNNoise…"
+  ],
+  "VoiceStudio is downloading {MODELLO_PYTORCH}…": [
+   "O VoiceStudio está a descarregar {MODELLO_PYTORCH}…"
+  ],
+  "unknown tool: {nome}": [
+   "ferramenta desconhecida: {nome}"
+  ],
+  "Resemble Enhance requires Python 3.10, 3.11, or 3.12 (e.g., AUR python312 package)": [
+   "O Resemble Enhance requer Python 3.10, 3.11 ou 3.12 (por exemplo, pacote AUR python312)"
+  ],
+  "creating the Python environment…": [
+   "a criar o ambiente Python…"
+  ],
+  "installing resemble-enhance…": [
+   "a instalar o resemble-enhance…"
+  ],
+  "pip failed to install resemble-enhance: {x}": [
+   "o pip não conseguiu instalar o resemble-enhance: {x}"
+  ],
+  "installing torch and other libraries (several GBs, this may take a while)…": [
+   "a instalar o torch e outras bibliotecas (vários GB, isto pode demorar um pouco)…"
+  ],
+  "pip failed to install torch: {x}": [
+   "o pip não conseguiu instalar o torch: {x}"
+  ],
+  "downloading the model: {name}…": [
+   "a descarregar o modelo: {name}…"
+  ],
+  "testing startup…": [
+   "a testar o arranque…"
+  ],
+  "Resemble Enhance failed to start: {x}": [
+   "o Resemble Enhance não pôde ser iniciado: {x}"
+  ],
+  "cleaning up: {metodo}…": [
+   "a limpar: {metodo}…"
+  ],
+  "not downloaded: SETTINGS → Tools for difficult parts": [
+   "não descarregado: DEFINIÇÕES → Ferramentas para partes difíceis"
+  ],
+  "DeepFilterNet failed: {x}": [
+   "o DeepFilterNet falhou: {x}"
+  ],
+  "Resemble Enhance {manca}": [
+   "Resemble Enhance {manca}"
+  ],
+  "Resemble Enhance failed: {x}": [
+   "o Resemble Enhance falhou: {x}"
+  ],
+  "unknown cleanup method: {metodo}": [
+   "método de limpeza desconhecido: {metodo}"
+  ],
+  "VoiceStudio is not responding: is it open?": [
+   "o VoiceStudio não está a responder: está aberto?"
+  ],
+  "freeing up the video card for Whisper PyTorch…": [
+   "a libertar a placa gráfica para o Whisper PyTorch…"
+  ],
+  "VoiceStudio switching to Whisper PyTorch…": [
+   "o VoiceStudio está a mudar para o Whisper PyTorch…"
+  ],
+  "VoiceStudio returning to the previous engine…": [
+   "o VoiceStudio está a voltar ao motor anterior…"
+  ],
+  "ffmpeg failed to trim the part from {inizio}: {x}": [
+   "o ffmpeg não conseguiu cortar a parte a partir de {inizio}: {x}"
+  ],
+  "VoiceStudio did not finish isolating the voice in time": [
+   "o VoiceStudio não terminou de isolar a voz a tempo"
+  ],
+  "VoiceStudio is using the CPU (video card full): very slow": [
+   "o VoiceStudio está a usar o CPU (placa gráfica cheia): muito lento"
+  ],
+  "video card almost full: Whisper is processing {x} part at a time instead of 8, which is slower (closing programs using the video card helps)": [
+   "placa gráfica quase cheia: o Whisper está a processar {x} parte de cada vez em vez de 8, o que é mais lento (fechar programas que usam a placa gráfica ajuda)"
+  ],
+  "transcribing with Whisper PyTorch…": [
+   "a transcrever com o Whisper PyTorch…"
+  ],
+  "transcribing…": [
+   "a transcrever…"
+  ],
+  "Whisper PyTorch: removed {tolti} hallucinated phrases in silences («Grazie.», «Thank you»…)": [
+   "Whisper PyTorch: foram removidas {tolti} frases alucinadas em silêncios («Grazie.», «Thank you»…)"
+  ],
+  "low recognized text: trying «{x}»…": [
+   "pouco texto reconhecido: a tentar «{x}»…"
+  ],
+  "little speech: {dove}: speech recognized {perc}% of the time, {parole} useful words per minute. In TRANSCRIPTIONS → Parts you can transcribe it again with another cleanup or with Whisper PyTorch (without the voice filter)": [
+   "pouco discurso: {dove}: discurso reconhecido em {perc}% do tempo, {parole} palavras úteis por minuto. Em TRANSCRIÇÕES → Partes podes transcrever novamente com outra limpeza ou com Whisper PyTorch (sem o filtro de voz)"
+  ],
+  "part {n}: transcribed with «{metodo}»": [
+   "parte {n}: transcrita com «{metodo}»"
+  ],
+  "transcribed with «{metodo}»": [
+   "transcrito com «{metodo}»"
+  ],
+  "part {n} ({da}–{a})": [
+   "parte {n} ({da}–{a})"
+  ],
+  "the file": [
+   "o ficheiro"
+  ],
+  "looking for pauses where to cut…": [
+   "a procurar pausas para cortar…"
+  ],
+  "stopped after {k} of {n} parts": [
+   "parado após {k} de {n} partes"
+  ],
+  "joining parts…": [
+   "a juntar as partes…"
+  ],
+  "saving…": [
+   "a guardar…"
+  ],
+  "speakers are recognized part by part: «Voice 1» in one part may not be the same person in another": [
+   "os locutores são reconhecidos parte a parte: «Voz 1» numa parte pode não ser a mesma pessoa noutra"
+  ],
+  "this file does not have a transcript yet": [
+   "este ficheiro ainda não tem uma transcrição"
+  ],
+  "the audio file is gone (disconnected drive?)": [
+   "o ficheiro de áudio desapareceu (unidade desligada?)"
+  ],
+  "ffmpeg is required to trim the part": [
+   "é necessário o ffmpeg para cortar a parte"
+  ],
+  "part does not exist": [
+   "a parte não existe"
+  ],
+  "this part does not have another version": [
+   "esta parte não tem outra versão"
+  ],
+  "phrase does not exist": [
+   "a frase não existe"
+  ],
+  "file not found": [
+   "ficheiro não encontrado"
+  ],
+  "variable GEMINI_API_KEY": [
+   "variável GEMINI_API_KEY"
+  ],
+  "saved in {CHIAVE_GEMINI} (readable only by you)": [
+   "guardado em {CHIAVE_GEMINI} (legível apenas por ti)"
+  ],
+  "retrieved from Tidy My Cloud ({CHIAVE_TIDY})": [
+   "obtido do Tidy My Cloud ({CHIAVE_TIDY})"
+  ],
+  "no key saved": [
+   "nenhuma chave guardada"
+  ],
+  "(empty response)": [
+   "(resposta vazia)"
+  ],
+  "(model not available for your key: choose another one from the menu)": [
+   "(modelo não disponível para a tua chave: escolhe outro no menu)"
+  ],
+  "(free quota exhausted: try again later, choose a «lite» model, or use manual copy)": [
+   "(quota gratuita esgotada: tenta mais tarde, escolhe um modelo «lite» ou usa a cópia manual)"
+  ],
+  "(request rejected: incorrect key or text too long?)": [
+   "(pedido rejeitado: chave incorreta ou texto demasiado longo?)"
+  ],
+  "(invalid key)": [
+   "(chave inválida)"
+  ],
+  "(invalid or unauthorized key)": [
+   "(chave inválida ou não autorizada)"
+  ],
+  "(model overloaded at the moment: try again shortly or choose another one)": [
+   "(modelo sobrecarregado de momento: tenta novamente brevemente ou escolhe outro)"
+  ],
+  "Gemini HTTP {code}{hint}: {x}": [
+   "Gemini HTTP {code}{hint}: {x}"
+  ],
+  "missing Gemini API key (SETTINGS)": [
+   "falta a chave API do Gemini (DEFINIÇÕES)"
+  ],
+  "Gemini unreachable: {e}": [
+   "Gemini inacessível: {e}"
+  ],
+  "Gemini response unreadable": [
+   "resposta do Gemini ilegível"
+  ],
+  "Gemini response empty or unexpected: {x}": [
+   "resposta do Gemini vazia ou inesperada: {x}"
+  ],
+  "command 'claude' (Claude Code) not found": [
+   "comando 'claude' (Claude Code) não encontrado"
+  ],
+  "Claude Code did not respond in 15 minutes": [
+   "o Claude Code não respondeu em 15 minutos"
+  ],
+  "Claude Code failed: {x}": [
+   "o Claude Code falhou: {x}"
+  ],
+  "Gemini key is missing": [
+   "falta a chave do Gemini"
+  ],
+  "click ✔ Test in SETTINGS to test {modello_gemini}": [
+   "clica em ✔ Testar nas DEFINIÇÕES para testar {modello_gemini}"
+  ],
+  "Gemini · {modello_gemini}": [
+   "Gemini · {modello_gemini}"
+  ],
+  "Claude Code · {modello_claude}": [
+   "Claude Code · {modello_claude}"
+  ],
+  "Claude Code is not installed": [
+   "o Claude Code não está instalado"
+  ],
+  "manual copy": [
+   "cópia manual"
+  ],
+  "with manual copy, the prompt must be pasted into an AI chat": [
+   "com a cópia manual, o comando tem de ser colado num chat de IA"
+  ],
+  "the AI response does not contain the expected JSON": [
+   "a resposta da IA não contém o JSON esperado"
+  ],
+  "Invalid response JSON: {primo_errore}": [
+   "JSON de resposta inválido: {primo_errore}"
+  ],
+  "no transcription available: transcribe some files first": [
+   "nenhuma transcrição disponível: transcreve alguns ficheiros primeiro"
+  ],
+  "the AI response does not contain any topics": [
+   "a resposta da IA não contém nenhum tópico"
+  ],
+  "summary": [
+   "resumo"
+  ],
+  "Summary": [
+   "Resumo"
+  ],
+  "part {k} of {n} ({x} files)": [
+   "parte {k} de {n} ({x} ficheiros)"
+  ],
+  "Summary · part {k} of {n}": [
+   "Resumo · parte {k} de {n}"
+  ],
+  "merging part topics": [
+   "a unir tópicos das partes"
+  ],
+  "Summary · merge parts": [
+   "Resumo · unir partes"
+  ],
+  "For {p:.0f}% of the time ({x}) the subject is {nome}": [
+   "Durante {p:.0f}% do tempo ({x}) o assunto é {nome}"
+  ],
+  "For {x:.0f}% of the time: altro (saluti, pause, parti non classificate)": [
+   "Durante {x:.0f}% do tempo: outro (saudações, pausas, partes não classificadas)"
+  ],
+  "{fatti} transcribed files · {secondi} of audio": [
+   "{fatti} ficheiros transcritos · {secondi} de áudio"
+  ],
+  "Generated by Transcriber {VERSIONE} on {x}": [
+   "Gerado pelo Transcriber {VERSIONE} a {x}"
+  ],
+  "## Summary": [
+   "## Resumo"
+  ],
+  "## Topics (percentage of time)": [
+   "## Tópicos (percentagem do tempo)"
+  ],
+  "Decisions": [
+   "Decisões"
+  ],
+  "To-do list": [
+   "Lista de tarefas"
+  ],
+  "Keywords:": [
+   "Palavras-chave:"
+  ],
+  "## Files": [
+   "## Ficheiros"
+  ],
+  "(summary not generated yet)": [
+   "(resumo ainda não gerado)"
+  ],
+  "Topic {i} ({x:.0f}%)": [
+   "Tópico {i} ({x:.0f}%)"
+  ],
+  "Decision": [
+   "Decisão"
+  ],
+  "To-do": [
+   "A fazer"
+  ],
+  "enter what to search for": [
+   "introduz o que procurar"
+  ],
+  "search": [
+   "procurar"
+  ],
+  "AI search": [
+   "Pesquisa por IA"
+  ],
+  "part {k} of {n}": [
+   "parte {k} de {n}"
+  ],
+  "AI search · part {k} of {n}": [
+   "Pesquisa por IA · parte {k} de {n}"
+  ],
+  "Not mentioned in the recordings.": [
+   "Não mencionado nas gravações."
+  ],
+  "final answer": [
+   "resposta final"
+  ],
+  "AI search · final answer": [
+   "Pesquisa por IA · resposta final"
+  ],
+  "Part {k}: {r}": [
+   "Parte {k}: {r}"
+  ],
+  "updates require the gh command (GitHub CLI) connected: gh auth login": [
+   "as atualizações requerem o comando gh (GitHub CLI) ligado: gh auth login"
+  ],
+  "GitHub did not respond in time": [
+   "O GitHub não respondeu a tempo"
+  ],
+  "cannot read releases for {REPO_ORG} (organization invitation and «gh auth login» are required):\n{x}": [
+   "não é possível ler as versões para {REPO_ORG} (o convite para a organização e «gh auth login» são necessários):\n{x}"
+  ],
+  "release {ultima} is missing {nome_f}": [
+   "a versão {ultima} não tem {nome_f}"
+  ],
+  "download failed: {x}": [
+   "transferência falhou: {x}"
+  ],
+  "installer fingerprint does not match: update canceled": [
+   "a impressão digital do instalador não coincide: atualização cancelada"
+  ],
+  "GitHub unreachable or access denied («gh auth login» required):\n": [
+   "GitHub inalcançável ou acesso negado (é necessário «gh auth login»):\n"
+  ],
+  "transcriber-update is missing in the installed copy": [
+   "falta o transcriber-update na cópia instalada"
+  ],
+  "the update did not finish within 10 minutes": [
+   "a atualização não terminou no espaço de 10 minutos"
+  ],
+  "update failed (code {returncode}):\n{x}": [
+   "atualização falhou (código {returncode}):\n{x}"
+  ],
+  "Close": [
+   "Fechar"
+  ],
+  "Maximize / restore": [
+   "Maximizar / restaurar"
+  ],
+  "Minimize": [
+   "Minimizar"
+  ],
+  "{nome}: unexpected error": [
+   "{nome}: erro inesperado"
+  ],
+  "Something went wrong, but {nome} remains open.\n\n{breve}\n\nDetails in {registro}": [
+   "Algo correu mal, mas {nome} continua aberto.\n\n{breve}\n\nDetalhes em {registro}"
+  ],
+  "DONE": [
+   "CONCLUÍDO"
+  ],
+  "ERROR": [
+   "ERROR"
+  ],
+  "PENDING": [
+   "PENDENTE"
+  ],
+  "DUPLICATE": [
+   "DUPLICADO"
+  ],
+  "IN PROGRESS": [
+   "EM CURSO"
+  ],
+  "MISSING": [
+   "EM FALTA"
+  ],
+  "🎧 Original audio": [
+   "🎧 Áudio original"
+  ],
+  "📄 .txt transcription": [
+   "📄 Transcrição .txt"
+  ],
+  "🎬 .srt subtitles": [
+   "🎬 Legendas .srt"
+  ],
+  "🗂 Timings data (archive JSON)": [
+   "🗂 Dados de temporização (JSON do arquivo)"
+  ],
+  "📁 Archive folder": [
+   "📁 Pasta do arquivo"
+  ],
+  "No longer exists: {x}": [
+   "Já não existe: {x}"
+  ],
+  "Where the original audio, .txt, and transcription data are located…": [
+   "Onde estão localizados o áudio original, o .txt e os dados de transcrição…"
+  ],
+  "📂 Open folder": [
+   "📂 Abrir pasta"
+  ],
+  "no file selected": [
+   "nenhum ficheiro selecionado"
+  ],
+  "Cancel": [
+   "Cancelar"
+  ],
+  "//AUDIO → TEXT": [
+   "//ÁUDIO → TEXTO"
+  ],
+  "ARCHIVE": [
+   "ARQUIVO"
+  ],
+  "● VOICESTUDIO READY": [
+   "● VOICESTUDIO PRONTO"
+  ],
+  "◐ VOICESTUDIO STARTING…": [
+   "◐ VOICESTUDIO A INICIAR…"
+  ],
+  "○ VOICESTUDIO OFF": [
+   "○ VOICESTUDIO DESLIGADO"
+  ],
+  "● VOICESTUDIO WORKING": [
+   "● VOICESTUDIO EM TRABALHO"
+  ],
+  "Other / unclassified": [
+   "Outro / não classificado"
+  ],
+  "No summary: press «Generate summary».": [
+   "Sem resumo:prime «Gerar resumo»."
+  ],
+  "<p style='color:{DIM}'>No transcription.</p>": [
+   "<p style='color:{DIM}'>Sem transcrição.</p>"
+  ],
+  "Pause / resume  (SPACE)": [
+   "Pausa / retomar  (ESPAÇO)"
+  ],
+  "⏸ Pause": [
+   "⏸ Pausa"
+  ],
+  "Stop": [
+   "Parar"
+  ],
+  "No audio · click a timestamp ▶ in a transcription to play from there": [
+   "Sem áudio · clica num carimbo de data/hora ▶ numa transcrição para reproduzir a partir daí"
+  ],
+  "<span style='color:{RED}'>cannot read audio: {errorString}</span>": [
+   "<span style='color:{RED}'>não é possível ler o áudio: {errorString}</span>"
+  ],
+  "<span style='color:{RED}'>file not found: {percorso}</span>": [
+   "<span style='color:{RED}'>ficheiro não encontrado: {percorso}</span>"
+  ],
+  "<span style='color:{CYA}'>{name}</span>  from {sec}": [
+   "<span style='color:{CYA}'>{name}</span>  a partir de {sec}"
+  ],
+  "▶ Resume": [
+   "▶ Retomar"
+  ],
+  "Archives": [
+   "Bases de dados"
+  ],
+  "An archive collects audio folders to transcribe, transcriptions, summaries, and searches. You can have as many as you want (e.g. «2026 Meetings», «Lectures»).": [
+   "Um arquivo reúne pastas de áudio para transcrever, transcrições, resumos e pesquisas. Podes ter quantos quiseres (ex.: «Reuniões 2026», «Aulas»)."
+  ],
+  "+ New archive": [
+   "+ Novo arquivo"
+  ],
+  "Open": [
+   "Abrir"
+  ],
+  "Open hidden…": [
+   "Abrir oculto…"
+  ],
+  "Opens a protected archive hidden from the list: exact name required": [
+   "Abre um arquivo protegido oculto da lista: é necessário o nome exato"
+  ],
+  "Change the name of the selected archive": [
+   "Alterar o nome do arquivo selecionado"
+  ],
+  "Rename": [
+   "Mudar o nome"
+  ],
+  "Delete": [
+   "Eliminar"
+  ],
+  "Removes the archive from the app: audio and .txt files remain where they are": [
+   "Remove o arquivo da aplicação: os ficheiros de áudio e .txt permanecem onde estão"
+  ],
+  "🔒 {nome}    ·    protected": [
+   "🔒 {nome}    ·    protegido"
+  ],
+  "{nome}    ·    {fatti}/{file} transcribed    ·    {secondi}": [
+   "{nome}    ·    {fatti}/{file} transcritos    ·    {secondi}"
+  ],
+  "Archive name:": [
+   "Nome do arquivo:"
+  ],
+  "New archive": [
+   "Novo arquivo"
+  ],
+  "Protect the new archive with a password or a security key (YubiKey, Token2)?\n\nYou can also do this later using the «🔒 Protected» button.": [
+   "Proteger o novo arquivo com uma palavra-passe ou uma chave de segurança (YubiKey, Token2)?\n\nPodes também fazê-lo mais tarde através do botão «🔒 Protegido»."
+  ],
+  "Wait for transcription to finish (or press Stop).": [
+   "Aguarda até que a transcrição termine (ou prime Parar)."
+  ],
+  "New name for «{nome}»:": [
+   "Novo nome para «{nome}»:"
+  ],
+  "Rename archive": [
+   "Mudar o nome do arquivo"
+  ],
+  "«{nome}» is protected: it must be opened (password or key) to rename it. Afterwards it locks again and you can reopen it with the new name.": [
+   "«{nome}» está protegido: tem de ser aberto (palavra-passe ou chave) para mudar o nome. Depois volta a bloquear e podes reabri-lo com o novo nome."
+  ],
+  "Exact archive name:": [
+   "Nome exato do arquivo:"
+  ],
+  "Open hidden": [
+   "Abrir oculto"
+  ],
+  "No hidden archive with this name.": [
+   "Nenhum arquivo oculto com este nome."
+  ],
+  "Delete the protected archive «{nome}» with its encrypted vault?\n\nThe vault also contains AUDIO COPIES and .txt files: if the originals no longer exist, you will lose them forever.": [
+   "Eliminar o arquivo protegido «{nome}» com o seu cofre encriptado?\n\nO cofre também contém CÓPIAS DE ÁUDIO e ficheiros .txt: se os originais já não existirem, vais perdê-los para sempre."
+  ],
+  "Delete the archive «{nome}» from the app (saved transcriptions, summary, searches)?\n\nAudio files and .txt files next to the audio are NOT touched.": [
+   "Eliminar o arquivo «{nome}» da aplicação (transcrições guardadas, resumo, pesquisas)?\n\nOs ficheiros de áudio e os .txt junto aos áudios NÃO são tocados."
+  ],
+  "Delete archive": [
+   "Eliminar arquivo"
+  ],
+  "Stops without changing anything": [
+   "Para sem alterar nada"
+  ],
+  "copying and checking {nome}  ·  {fatti} of {totale}": [
+   "a copiar e a verificar {nome}  ·  {fatti} de {totale}"
+  ],
+  "stopping…": [
+   "a parar…"
+  ],
+  "choose the key…": [
+   "escolher a chave…"
+  ],
+  "no key connected: connect it and press ↻": [
+   "nenhuma chave ligada: ligue-a e prima ↻"
+  ],
+  "Password": [
+   "Palavra-passe"
+  ],
+  "Security key (YubiKey, Token2…: touch + PIN)": [
+   "Chave de segurança (YubiKey, Token2…: toque + PIN)"
+  ],
+  "at least 8 characters": [
+   "pelo menos 8 caracteres"
+  ],
+  "repeat password": [
+   "repetir palavra-passe"
+  ],
+  "Repeat": [
+   "Repetir"
+  ],
+  "Key": [
+   "Chave"
+  ],
+  "Search connected keys again": [
+   "Procurar novamente chaves ligadas"
+  ],
+  "Key FIDO2 PIN": [
+   "PIN FIDO2 da chave"
+  ],
+  "The FIDO2 PIN of the key is required (set it up with Yubico Authenticator or the Token2 app). After clicking «OK», touch the key when it flashes, even multiple times. To open the archive, you will need the key and its PIN.": [
+   "É necessário o PIN FIDO2 da chave (configura-o com o Yubico Authenticator ou a aplicação Token2). Depois de clicar em «OK», toca na chave quando esta piscar, mesmo várias vezes. Para abrir o arquivo, vais precisar da chave e do respetivo PIN."
+  ],
+  "Plain original audio": [
+   "Áudio original em claro"
+  ],
+  "Audio files are copied into the vault and checked byte by byte. Afterwards:": [
+   "Os ficheiros de áudio são copiados para o cofre e verificados byte a byte. Depois:"
+  ],
+  "Move originals to trash (recommended: you can still recover them)": [
+   "Mover originais para o lixo (recomendado: ainda podes recuperá-los)"
+  ],
+  "Delete originals (they remain only in the vault)": [
+   "Eliminar originais (ficam apenas no cofre)"
+  ],
+  "Leave originals where they are (they remain readable by anyone)": [
+   "Deixar os originais onde estão (continuam legíveis por qualquer pessoa)"
+  ],
+  "List of archives": [
+   "Lista de arquivos"
+  ],
+  "Hide from the list (reopen with «Open hidden…» by typing the exact name)": [
+   "Ocultar da lista (reabrir com «Abrir oculto…» escrevendo o nome exato)"
+  ],
+  "The password must be at least 8 characters long.": [
+   "A palavra-passe deve ter pelo menos 8 caracteres."
+  ],
+  "The two passwords do not match.": [
+   "As duas palavras-passe não coincidem."
+  ],
+  "Choose the key from the list (if it is not there, connect it and press ↻).": [
+   "Escolha a chave da lista (se não estiver lá, ligue-a e prima ↻)."
+  ],
+  "Type the FIDO2 PIN of the key (at least 4 characters).": [
+   "Introduz o PIN FIDO2 da chave (pelo menos 4 caracteres)."
+  ],
+  "Recovery key": [
+   "Chave de recuperação"
+  ],
+  "Recovery key · {nome}": [
+   "Chave de recuperação · {nome}"
+  ],
+  "The recovery key was not shown: without a password or security key, the archive cannot be reopened.": [
+   "A chave de recuperação não foi mostrada: sem uma palavra-passe ou chave de segurança, o arquivo não pode ser reaberto."
+  ],
+  "Write it down on paper and keep it in a safe place. It opens the archive even if you forget your password or lose your security key. <b>It will not be shown again.</b> Anyone who has it can read the archive: do not save it in a plain text file.": [
+   "Escreve-a num papel e guarda-a num local seguro. Abre o arquivo mesmo que te esqueças da palavra-passe ou percas a tua chave de segurança. <b>Não voltará a ser mostrada.</b> Qualquer pessoa que a possua pode ler o arquivo: não a guardes num ficheiro de texto simples."
+  ],
+  "⧉ Copy": [
+   "⧉ Copiar"
+  ],
+  "Copy to clipboard (to print it or save it in a password manager)": [
+   "Copiar para a área de transferência (para imprimir ou guardar num gestor de palavras-passe)"
+  ],
+  "I have written down the recovery key in a safe place": [
+   "Escrevi a chave de recuperação num local seguro"
+  ],
+  "Protected archive": [
+   "Arquivo protegido"
+  ],
+  "This archive is encrypted.": [
+   "Este arquivo está encriptado."
+  ],
+  "Choose the security key you protected it with, type its PIN, and press «Open»: then touch it when it flashes.": [
+   "Escolhe a chave de segurança com que o protegeste, introduz o respetivo PIN e prime «Abrir»: depois, toca nela quando piscar."
+  ],
+  "Type the password to open it.": [
+   "Introduz a palavra-passe para o abrir."
+  ],
+  "Key PIN": [
+   "PIN da chave"
+  ],
+  "password": [
+   "palavra-passe"
+  ],
+  "I forgot the password: use the recovery key": [
+   "Esqueci-me da palavra-passe: utilizar a chave de recuperação"
+  ],
+  "I lost the key or the PIN: use the recovery key": [
+   "Perdi a chave ou o PIN: usar a chave de recuperação"
+  ],
+  "xxxxxxxx-xxxxxxxx-… (64 digits)": [
+   "xxxxxxxx-xxxxxxxx-… (64 dígitos)"
+  ],
+  "🔓 Open": [
+   "🔓 Abrir"
+  ],
+  "Type the PIN of the chosen key (at least 4 characters).": [
+   "Introduz o PIN da chave escolhida (pelo menos 4 caracteres)."
+  ],
+  "Protected": [
+   "Protegido"
+  ],
+  "Protected · {nome}": [
+   "Protegido · {nome}"
+  ],
+  "security key (FIDO2) + PIN": [
+   "chave de segurança (FIDO2) + PIN"
+  ],
+  "<span style='color:{GRN}'>● protected</span> with {metodo}. It is now open (unencrypted only in memory, for you): it closes when you exit the program, open another archive, or click «Lock now».": [
+   "<span style='color:{GRN}'>● protegido</span> com {metodo}. Está agora aberto (em claro apenas na memória, para ti): fecha-se quando ages sobre o programa, abres outro arquivo ou clicas em «Bloquear agora»."
+  ],
+  "Encrypted vault": [
+   "Cofre encriptado"
+  ],
+  "Closes the archive and makes it unreadable": [
+   "Fecha o arquivo e torna-o ilegível"
+  ],
+  "🔒 Lock now": [
+   "🔒 Bloquear agora"
+  ],
+  "Change password": [
+   "Alterar palavra-passe"
+  ],
+  "Change method or key…": [
+   "Alterar método ou chave…"
+  ],
+  "Switch from password to security key (or vice versa), or use another key": [
+   "Mudar de palavra-passe para chave de segurança (ou vice-versa), ou utilizar outra chave"
+  ],
+  "<span style='color:%s'>● hidden</span>: does not appear in the archive list; reopen with \"Open hidden…\" by typing the exact name.": [
+   "<span style='color:%s'>● oculto</span>: não aparece na lista de arquivos; reabre com \"Abrir oculto…\" escrevendo o nome exato."
+  ],
+  "Show in list": [
+   "Mostrar na lista"
+  ],
+  "🙈 Hide from list and close": [
+   "🙈 Ocultar da lista e fechar"
+  ],
+  "No longer appears among archives: to reopen it, you need the exact name": [
+   "Deixa de aparecer entre os arquivos: para o reabrir, precisas do nome exato"
+  ],
+  "By protecting the archive, everything goes into an encrypted folder (the vault, AES-256): archive, transcriptions, summaries, searches, .txt files, and a copy of the audio. Without the password or security key, it is unreadable. Audio added later is also copied into the vault.": [
+   "Ao proteger o arquivo, tudo vai para uma pasta encriptada (o cofre, AES-256): arquivo, transcrições, resumos, pesquisas, ficheiros .txt e uma cópia do áudio. Sem a palavra-passe ou a chave de segurança, torna-se ilegível. O áudio adicionado mais tarde também é copiado para o cofre."
+  ],
+  "Vault folder": [
+   "Pasta do cofre"
+  ],
+  "(change folder in SETTINGS)": [
+   "(alterar pasta nas DEFINIÇÕES)"
+  ],
+  "To copy: {x} audio files, {byte}.": [
+   "Para copiar: {x} ficheiros de áudio, {byte}."
+  ],
+  "🔒 Protect this archive…": [
+   "🔒 Proteger este arquivo…"
+  ],
+  "Remove protection…": [
+   "Remover proteção…"
+  ],
+  "Choose how to open it from now on.": [
+   "Escolha como abri-lo a partir de agora."
+  ],
+  "Protect archive": [
+   "Proteger arquivo"
+  ],
+  "Protecting archive": [
+   "A proteger o arquivo"
+  ],
+  "Archive not protected, nothing has changed:\n{e}": [
+   "Arquivo não protegido, nada foi alterado:\n{e}"
+  ],
+  "Archive protected, but some originals were not removed:\n": [
+   "Arquivo protegido, mas alguns originais não foram removidos:\n"
+  ],
+  "Hide archive": [
+   "Ocultar arquivo"
+  ],
+  "The archive «{nome}» disappears from the list and closes. To reopen it: Archives → «Open hidden…» and type the EXACT name (including uppercase), then password or key.\n\nIf you forget the name, the archive can no longer be found from the program.": [
+   "O arquivo «{nome}» desaparece da lista e fecha-se. Para o reabrir: Arquivos → «Abrir oculto…» e introduz o nome EXATO (incluindo maiúsculas), depois a palavra-passe ou chave.\n\nSe te esquecerem do nome, o arquivo já não poderá ser encontrado a partir do programa."
+  ],
+  "Hide": [
+   "Ocultar"
+  ],
+  "The archive is back in the list.": [
+   "O arquivo está novamente na lista."
+  ],
+  "Current password:": [
+   "Palavra-passe atual:"
+  ],
+  "New password": [
+   "Nova palavra-passe"
+  ],
+  "Password changed. The recovery key remains the same.": [
+   "Palavra-passe alterada. A chave de recuperação permanece a mesma."
+  ],
+  "Change method or key": [
+   "Alterar método ou chave"
+  ],
+  "The vault is recreated with the new method (copy everything, then swap): you will receive a NEW recovery key, the old one will no longer work.": [
+   "O cofre é recriado com o novo método (copiar tudo e depois trocar): vais receber uma NOVA chave de recuperação, a antiga deixará de funcionar."
+  ],
+  "Recreating vault": [
+   "A recriar o cofre"
+  ],
+  "Method not changed:\n{e}": [
+   "Método não alterado:\n{e}"
+  ],
+  "Remove protection": [
+   "Remover proteção"
+  ],
+  "The archive becomes unencrypted again: data and transcriptions in the program folder, audio (and .txt files) in the folder you choose now. Then the encrypted vault is deleted.": [
+   "O arquivo deixa de estar encriptado: dados e transcrições na pasta do programa, áudio (e ficheiros .txt) na pasta que escolheres agora. Depois, o cofre encriptado é eliminado."
+  ],
+  "Choose folder…": [
+   "Escolher pasta…"
+  ],
+  "Where to place the unencrypted audio": [
+   "Onde colocar o áudio em claro"
+  ],
+  "Removing protection": [
+   "A remover a proteção"
+  ],
+  "Protection not removed, nothing has changed:\n{e}": [
+   "Proteção não removida, nada foi alterado:\n{e}"
+  ],
+  "Archive unencrypted again. Audio in {dest}.": [
+   "Arquivo novamente em claro. Áudio em {dest}."
+  ],
+  "1. Press <b>Copy request</b> (~{x:,} tokens) and paste it into an AI chat (claude.ai, gemini.google.com, chatgpt.com).<br>2. Copy the response (the JSON) and paste it below.": [
+   "1. Prime <b>Copiar pedido</b> (~{x:,} tokens) e cola-o num chat de IA (claude.ai, gemini.google.com, chatgpt.com).<br>2. Copia a resposta (o JSON) e cola-a abaixo."
+  ],
+  "⧉ Copy request": [
+   "⧉ Copiar pedido"
+  ],
+  "Paste the AI response here": [
+   "Cola aqui a resposta da IA"
+  ],
+  "⇣ Use this response": [
+   "⇣ Utilizar esta resposta"
+  ],
+  "copied": [
+   "copiado"
+  ],
+  "TRANSCRIBE": [
+   "TRANSCREVER"
+  ],
+  "Audio files": [
+   "Ficheiros de áudio"
+  ],
+  "Transcribed": [
+   "Transcritos"
+  ],
+  "Audio transcribed": [
+   "Áudio transcrito"
+  ],
+  "Errors": [
+   "Erros"
+  ],
+  "Folders and files to transcribe": [
+   "Pastas e ficheiros a transcrever"
+  ],
+  "+ Folder": [
+   "+ Pasta"
+  ],
+  "An entire folder (including subfolders, if enabled below)": [
+   "Uma pasta inteira (incluindo subpastas, se ativado abaixo)"
+  ],
+  "+ File": [
+   "+ Ficheiro"
+  ],
+  "− Remove": [
+   "− Remover"
+  ],
+  "Include subfolders": [
+   "Incluir subpastas"
+  ],
+  "Include videos (mp4, mkv…: audio will be transcribed)": [
+   "Incluir vídeos (mp4, mkv…: o áudio será transcrito)"
+  ],
+  "Options": [
+   "Opções"
+  ],
+  "Language for all files in the archive. «Automatic»: Whisper detects it automatically for each file (and for each part). A fixed language prevents the model from slipping into English or Spanish during difficult passages. For a single file: right-click the file → Language.": [
+   "Idioma para todos os ficheiros do arquivo. «Automático»: o Whisper deteta-o automaticamente para cada ficheiro (e para cada parte). Um idioma fixo evita que o modelo deslize para o inglês ou espanhol durante passagens difíceis. Para um único ficheiro: clique com o botão direito no ficheiro → Idioma."
+  ],
+  "Recognize speakers (Voice 1, Voice 2…)": [
+   "Reconhecer locutores (Voz 1, Voz 2…)"
+  ],
+  "Requires the pyannote model in VoiceStudio and a Hugging Face token. With this option, the language is always automatic.": [
+   "Requer o modelo pyannote no VoiceStudio e um token do Hugging Face. Com esta opção, o idioma é sempre automático."
+  ],
+  "Split files longer than 20 min into 15 min parts": [
+   "Dividir ficheiros com mais de 20 min em partes de 15 min"
+  ],
+  "Low text in a part: retry with Whisper PyTorch": [
+   "Pouco texto numa parte: tentar novamente com o Whisper PyTorch"
+  ],
+  "The standard VoiceStudio engine has a filter that skips «voice-free» parts: on difficult recordings, it may also skip speech. If a part still has little text even after trying channels, VoiceStudio switches that part to Whisper PyTorch (without filter, slower) and then returns to the standard engine. Requires Whisper PyTorch to be downloaded (SETTINGS → Tools).": [
+   "O motor padrão do VoiceStudio tem um filtro que ignora partes «sem voz»: em gravações difíceis, também pode ignorar fala. Se uma parte ainda tiver pouco texto mesmo após tentar canais, o VoiceStudio muda essa parte para o Whisper PyTorch (sem filtro, mais lento) e depois regressa ao motor padrão. Requer que o Whisper PyTorch esteja descarregado (DEFINIÇÕES → Ferramentas)."
+  ],
+  "Engine for all files in the archive.\nFaster-Whisper: fast, with a filter that skips voice-free parts (on distant recordings it may also skip speech).\nWhisper PyTorch: no filter, suitable for distant recordings; about 10 times slower. VoiceStudio uses it for the queue and then returns to the previous engine. Requires downloading (SETTINGS → Tools).": [
+   "Motor para todos os ficheiros do arquivo.\nFaster-Whisper: rápido, com um filtro que ignora partes sem voz (em gravações distantes também pode ignorar fala).\nWhisper PyTorch: sem filtro, adequado para gravações distantes; cerca de 10 vezes mais lento. O VoiceStudio utiliza-o para a fila e depois regressa ao motor anterior. Requer descarregamento (DEFINIÇÕES → Ferramentas)."
+  ],
+  "Engine": [
+   "Motor"
+  ],
+  "Timestamp for each word (word-by-word karaoke)": [
+   "Carimbo de data/hora para cada palavra (karaoke palavra a palavra)"
+  ],
+  "When listening in TRANSCRIPTIONS, the exact word being spoken is highlighted. Applies to files transcribed from now on; transcription is slightly slower.": [
+   "Ao ouvir em TRANSCRIÇÕES, a palavra exata que está a ser dita é destacada. Aplica-se a ficheiros transcritos a partir de agora; a transcrição é ligeiramente mais lenta."
+  ],
+  "Where to save .txt files": [
+   "Onde guardar os ficheiros .txt"
+  ],
+  "Next to each audio file (same name)": [
+   "Junto a cada ficheiro de áudio (mesmo nome)"
+  ],
+  "In a folder:": [
+   "Numa pasta:"
+  ],
+  "(default: inside the archive)": [
+   "(predefinição: dentro do arquivo)"
+  ],
+  "Timestamps in .txt  [00:01:23]": [
+   "Carimbos de data/hora no .txt  [00:01:23]"
+  ],
+  "Include .srt subtitles": [
+   "Incluir legendas .srt"
+  ],
+  "↻ Rewrite .txt": [
+   "↻ Reescrever .txt"
+  ],
+  "Rewrites .txt (and .srt) files already transcribed using current options, without transcribing again": [
+   "Reescreve os ficheiros .txt (e .srt) já transcritos utilizando as opções atuais, sem voltar a transcrever"
+  ],
+  "⏻ Start VoiceStudio": [
+   "⏻ Iniciar o VoiceStudio"
+  ],
+  "⚙ Prepare model": [
+   "⚙ Preparar modelo"
+  ],
+  "Makes VoiceStudio use an already downloaded transcription model, or downloads it": [
+   "Faz com que o VoiceStudio utilize um modelo de transcrição já descarregado, ou descarrega-o"
+  ],
+  "Files": [
+   "Ficheiros"
+  ],
+  "filter by name…": [
+   "filtrar por nome…"
+  ],
+  "Duration": [
+   "Duração"
+  ],
+  "Folder": [
+   "Pasta"
+  ],
+  "Name": [
+   "Nome"
+  ],
+  "Size": [
+   "Tamanho"
+  ],
+  "Status": [
+   "Estado"
+  ],
+  "↻ Check for new files": [
+   "↻ Procurar novos ficheiros"
+  ],
+  "Rescans folders: adds new files, flags changed or missing ones": [
+   "Voltar a analisar pastas: adiciona novos ficheiros, sinaliza os alterados ou em falta"
+  ],
+  "▶ Transcribe": [
+   "▶ Transcrever"
+  ],
+  "■ Stop": [
+   "■ Parar"
+  ],
+  "Stops after the current file (or after the current part, if the file is split)": [
+   "Para após o ficheiro atual (ou após a parte atual, se o ficheiro estiver dividido)"
+  ],
+  "The file currently being processed, split into its parts: green = done, orange = low speech detected, scrolling lines = in progress (estimated progress)": [
+   "O ficheiro atualmente em processamento, dividido nas respetivas partes: verde = concluído, laranja = pouco discurso detetado, linhas a deslocar-se = em curso (progresso estimado)"
+  ],
+  "not found (disconnected drive?)": [
+   "não encontrado (unidade desligada?)"
+  ],
+  "1 file lasts": [
+   "1 ficheiro dura"
+  ],
+  "{n_lunghi} files last": [
+   "{n_lunghi} ficheiros duram"
+  ],
+  "{quanti} more than 20 minutes: split into parts of about 15 (cut at pauses), transcribed one at a time, and then joined back together into a single transcription with the correct timestamps. Each finished part is saved: «Stop» or an interruption do not restart from the beginning.": [
+   "{quanti} com mais de 20 minutos: dividido em partes de cerca de 15 (cortado nas pausas), transcritas uma a uma e, em seguida, reunidas numa única transcrição com as marcas temporais corretas. Cada parte concluída é guardada: «Parar» ou uma interrupção não reiniciam desde o início."
+  ],
+  "It activates when there is a file longer than 20 minutes in the archive.": [
+   "Ativa-se quando há um ficheiro com mais de 20 minutos no arquivo."
+  ],
+  "CHANGED": [
+   "ALTERADO"
+  ],
+  "IN PROGRESS {x}/{n}": [
+   "EM CURSO {x}/{n}"
+  ],
+  "identical to {altro}, already transcribed: it will not be transcribed. If that one is deleted, the transcription will switch to this file.": [
+   "idêntico a {altro}, já transcrito: não será transcrito. Se esse for eliminado, a transcrição passará para este ficheiro."
+  ],
+  "{x} (chosen: {lingua_scelta})": [
+   "{x} (escolhido: {lingua_scelta})"
+  ],
+  "manually chosen for this file": [
+   "escolhido manualmente para este ficheiro"
+  ],
+  "recognized language": [
+   "idioma reconhecido"
+  ],
+  "hover over «ERROR» for details": [
+   "passa o cursor sobre «ERRO» para detalhes"
+  ],
+  "▶ Transcribe {n} files": [
+   "▶ Transcrever {n} ficheiros"
+  ],
+  "<span style='color:{GRN}'>● ready</span> · engine {x}<br><span style='color:{DIM}'>{x2}</span>": [
+   "<span style='color:{GRN}'>● pronto</span> · motor {x}<br><span style='color:{DIM}'>{x2}</span>"
+  ],
+  "<span style='color:{ORG}'>◐ starting up…</span>": [
+   "<span style='color:{ORG}'>◐ a iniciar…</span>"
+  ],
+  "<span style='color:{RED}'>○ offline</span> · press «Start VoiceStudio» (or open it from the menu)": [
+   "<span style='color:{RED}'>○ offline</span> ·prime «Iniciar VoiceStudio» (ou abre-o a partir do menu)"
+  ],
+  "Folder with audio files": [
+   "Pasta com ficheiros de áudio"
+  ],
+  "Audio and video ({est})": [
+   "Áudio e vídeo ({est})"
+  ],
+  "Remove from archive": [
+   "Remover do arquivo"
+  ],
+  "Remove «{s}» from the archive?\n\nThe files and .txt files on disk will remain; files that came only from there will disappear from the archive.": [
+   "Remover «{s}» do arquivo?\n\nOs ficheiros e os ficheiros .txt no disco permanecerão; os ficheiros que vierem apenas daí desaparecerão do arquivo."
+  ],
+  "Remove": [
+   "Remover"
+  ],
+  "Folder for .txt files": [
+   "Pasta para ficheiros .txt"
+  ],
+  "rewrote {n} .txt files with current options": [
+   "reescritos {n} ficheiros .txt com as opções atuais"
+  ],
+  "folders rescanned · {nuovi} new, {cambiati} changed, {mancanti} missing": [
+   "pastas volteadas a verificar · {nuovi} novos, {cambiati} alterados, {mancanti} em falta"
+  ],
+  "{doppi} duplicates of already transcribed files": [
+   "{doppi} duplicados de ficheiros já transcritos"
+  ],
+  "{spostati} transcriptions transferred to the remaining copy": [
+   "{spostati} transcrições transferidas para a cópia restante"
+  ],
+  "{n} files over 20 min: can be split into 15-minute parts": [
+   "{n} ficheiros com mais de 20 min: podem ser divididos em partes de 15 minutos"
+  ],
+  "▶ Listen": [
+   "▶ Ouvir"
+  ],
+  "☰ View transcription": [
+   "☰ Ver transcrição"
+  ],
+  "No .txt file.": [
+   "Nenhum ficheiro .txt."
+  ],
+  "📄 Open the .txt file": [
+   "📄 Abrir o ficheiro .txt"
+  ],
+  "Mark as verified ({ids})": [
+   "Marcar como verificado ({ids})"
+  ],
+  "☐ Unmark «verified» ({ids})": [
+   "☐ Desmarcar «verificado» ({ids})"
+  ],
+  "↻ Transcribe again ({ids})": [
+   "↻ Transcrever novamente ({ids})"
+  ],
+  "🌐 Language ({ids})": [
+   "🌐 Idioma ({ids})"
+  ],
+  "Same as archive ({nome_arch})": [
+   "Igual ao arquivo ({nome_arch})"
+  ],
+  "Automatic (recognized)": [
+   "Automático (reconhecido)"
+  ],
+  "Remove from archive ({ids})": [
+   "Remover do arquivo ({ids})"
+  ],
+  "{fatti} of these files are already transcribed. Do you want to set them to be transcribed again with the new language?": [
+   "{fatti} destes ficheiros já estão transcritos. Queres defini-los para serem transcritos novamente com o novo idioma?"
+  ],
+  "Yes, re-transcribe": [
+   "Sim, voltar a transcrição"
+  ],
+  "Remove {ids} files from the archive (not from disk)? They will reappear with «Search for new files» if they remain in the folders.": [
+   "Remover {ids} ficheiros do arquivo (não do disco)? Voltarão a aparecer com «Procurar novos ficheiros» se permanecerem nas pastas."
+  ],
+  "VoiceStudio is offline: starting it up…": [
+   "O VoiceStudio está offline: a iniciar…"
+  ],
+  "VoiceStudio did not start within 4 minutes.": [
+   "O VoiceStudio não iniciou no espaço de 4 minutos."
+  ],
+  "VoiceStudio does not have an active transcription model: trying to use a pre-downloaded one…": [
+   "O VoiceStudio não tem um modelo de transcrição ativo: a tentar utilizar um já descarregado…"
+  ],
+  "model activated: {repo}": [
+   "modelo ativado: {repo}"
+  ],
+  "starting…": [
+   "a iniciar…"
+  ],
+  "about {x} remaining": [
+   "restam cerca de {x}"
+  ],
+  "preparing file…": [
+   "a preparar o ficheiro…"
+  ],
+  "✂ {fid}: split into {tagli} parts ({x})": [
+   "✂ {fid}: dividido em {tagli} partes ({x})"
+  ],
+  "part {x}/{n} ·": [
+   "parte {x}/{n} ·"
+  ],
+  "part {x}/{n}": [
+   "parte {x}/{n}"
+  ],
+  "{inizio}–{fine}: spoken {perc:.0f}% · {x:.0f} words/min": [
+   "{inizio}–{fine}: falado {perc:.0f}% · {x:.0f} palavras/min"
+  ],
+  "already done": [
+   "já concluído"
+  ],
+  "{fid} · {durata} of audio in {secondi_lavoro} s · {x}": [
+   "{fid} · {durata} de áudio em {secondi_lavoro} s · {x}"
+  ],
+  "{pezzi} parts merged": [
+   "{pezzi} partes unidas"
+  ],
+  "done · {durata} of audio in {secondi_lavoro:.0f} s": [
+   "concluído · {durata} de áudio em {secondi_lavoro:.0f} s"
+  ],
+  "error: see below": [
+   "erro: ver abaixo"
+  ],
+  "about {resto:.0f} s": [
+   "cerca de {resto:.0f} s"
+  ],
+  "almost done…": [
+   "quase concluído…"
+  ],
+  "file {x} of {n} · this file {x2:.0f}%": [
+   "ficheiro {x} de {n} · este ficheiro {x2:.0f}%"
+  ],
+  ", {errori} errors": [
+   ", {errori} erros"
+  ],
+  "finished · {fatti} transcribed": [
+   "terminado · {fatti} transcritos"
+  ],
+  "stopped · {fatti} transcribed": [
+   "parado · {fatti} transcritos"
+  ],
+  "<span style='color:{RED}'>✖ {e}</span>": [
+   "<span style='color:{RED}'>✖ {e}</span>"
+  ],
+  "Transcription model": [
+   "Modelo de transcrição"
+  ],
+  "Download": [
+   "Descarregar"
+  ],
+  "{e}\n\nDownload the recommended model in VoiceStudio (Whisper large-v3 Turbo, about 1.6 GB)?": [
+   "{e}\n\nDescarregar o modelo recomendado no VoiceStudio (Whisper large-v3 Turbo, cerca de 1.6 GB)?"
+  ],
+  "stopping after the current file (or part)…": [
+   "a parar após o ficheiro (ou parte) atual…"
+  ],
+  "VoiceStudio is now transcribing with {repo}.": [
+   "O VoiceStudio está agora a transcrever com {repo}."
+  ],
+  "No transcription model is downloaded in VoiceStudio.\n\nDownload Whisper large-v3 Turbo (about 1.6 GB, fast and accurate, 99 languages)?": [
+   "Nenhum modelo de transcrição descarregado no VoiceStudio.\n\nDescarregar o Whisper large-v3 Turbo (cerca de 1.6 GB, rápido e preciso, 99 idiomas)?"
+  ],
+  "⟳ downloading model in VoiceStudio…": [
+   "⟳ a descarregar o modelo no VoiceStudio…"
+  ],
+  "⟳ downloading model… {fatto}": [
+   "⟳ a descarregar o modelo… {fatto}"
+  ],
+  "model ready: {repo}": [
+   "modelo pronto: {repo}"
+  ],
+  "TRANSCRIPTIONS": [
+   "TRANSCRIÇÕES"
+  ],
+  "Transcribed files": [
+   "Ficheiros transcritos"
+  ],
+  "Main topic": [
+   "Tópico principal"
+  ],
+  "Verified: transcription checked or audio listened to (reminder for you)": [
+   "Verificado: transcrição verificada ou áudio ouvido (lembrete para ti)"
+  ],
+  "📄 Open .txt": [
+   "📄 Abrir .txt"
+  ],
+  "⧉ Copy text": [
+   "⧉ Copiar texto"
+  ],
+  "Verified": [
+   "Verificado"
+  ],
+  "Reminder: transcription checked or audio already listened to": [
+   "Lembrete: transcrição verificada ou áudio já ouvido"
+  ],
+  "Click on a part: selects it and jumps the text to its start. Green = ok, orange = low speech detected (might need re-transcription)": [
+   "Clica numa parte: seleciona-a e desloca o texto para o seu início. Verde = ok, laranja = pouco discurso detetado (poderá necessitar de nova transcrição)"
+  ],
+  "From": [
+   "De"
+  ],
+  "Method": [
+   "Método"
+  ],
+  "Spoken": [
+   "Falado"
+  ],
+  "Starts with…": [
+   "Começa com…"
+  ],
+  "To": [
+   "Até"
+  ],
+  "Words/min": [
+   "Palavras/min"
+  ],
+  "Useful words per minute (without repetitions and hallucinated phrases)": [
+   "Palavras úteis por minuto (sem repetições e frases alucinadas)"
+  ],
+  "Which audio to use (for stereo files):\n• Automatic: normal; if little speech is recognized, tries the channels and, if downloaded, DeepFilterNet\n• Left / Right only: useful if one channel has mostly noise\n• Difference L − R: removes what is identical in both channels (centered noise)": [
+   "Que áudio utilizar (para ficheiros estéreo):\n• Automático: normal; se for reconhecido pouco discurso, tenta os canais e, se descarregado, o DeepFilterNet\n• Apenas esquerdo / direito: útil se um canal tiver sobretudo ruído\n• Diferença E − D: remove o que é idêntico em ambos os canais (ruído centrado)"
+  ],
+  "Audio cleaning before transcription (for this part only, the original is untouched):\n• DeepFilterNet: removes hiss, wind, hum; best suited for speech\n• RNNoise: similar, lighter, and less effective\n• Demucs: separates voice from music\n": [
+   "Limpeza de áudio antes da transcrição (apenas para esta parte, o original permanece inalterado):\n• DeepFilterNet: remove chiado, vento, zumbido; mais adequado para discurso\n• RNNoise: semelhante, mais leve e menos eficaz\n• Demucs: separa a voz da música\n"
+  ],
+  "Resemble Enhance: removes noise; «rebuilds» and re-synthesizes the voice (very slow)\n": [
+   "Resemble Enhance: remove ruído; «reconstrói» e voltou a sintetizar a voz (muito lento)\n"
+  ],
+  "With Whisper PyTorch, no cleaning is usually better: on cleaned audio it tends to hallucinate phrases.": [
+   "Com o Whisper PyTorch, normalmente é melhor não efetuar limpeza: em áudio limpo, tende a alucinar frases."
+  ],
+  "Faster-Whisper: the standard VoiceStudio engine, with a filter that skips non-vocal parts: on difficult recordings it may discard speech too.\nWhisper PyTorch: the same Whisper Turbo model without that filter (slower). VoiceStudio switches to this engine only for the part and then automatically reverts to the previous one.": [
+   "Faster-Whisper: o motor normal do VoiceStudio, com um filtro que ignora as partes sem voz: em gravações difíceis, também pode descartar discurso.\nWhisper PyTorch: o mesmo modelo Whisper Turbo sem esse filtro (mais lento). O VoiceStudio muda para este motor apenas para a parte e depois reverte automaticamente para o anterior."
+  ],
+  "▶ Listen to part": [
+   "▶ Ouvir parte"
+  ],
+  "↻ Retranscribe part": [
+   "↻ Voltar a transcrever parte"
+  ],
+  "Transcribe only this part again and put it back in place (also in the .txt)": [
+   "Transcrever apenas esta parte novamente e colocá-la de volta no lugar (também no .txt)"
+  ],
+  "Channels": [
+   "Canais"
+  ],
+  "Cleanup": [
+   "Limpeza"
+  ],
+  "⇄ Other version": [
+   "⇄ Outra versão"
+  ],
+  "Follow audio": [
+   "Seguir áudio"
+  ],
+  "While playing, the text scrolls automatically to keep the currently heard sentence in view": [
+   "Durante a reprodução, o texto desloca-se automaticamente para manter a frase ouvida atualmente visível"
+  ],
+  "pause (space) or double-click a sentence to correct it here": [
+   "faz pausa (espaço) ou faz duplo clique numa frase para corrigi-la aqui"
+  ],
+  "Listen to this sentence again from the beginning": [
+   "Ouvir esta frase novamente desde o início"
+  ],
+  "Previous sentence": [
+   "Frase anterior"
+  ],
+  "Next sentence": [
+   "Frase seguinte"
+  ],
+  "Save": [
+   "Guardar"
+  ],
+  "Save correction (ENTER). ESC cancels. Empty text removes the sentence.": [
+   "Guardar correção (ENTER). ESC cancela. Texto vazio remove a frase."
+  ],
+  "Verified (reminder)": [
+   "Verificado (lembrete)"
+  ],
+  "language {codice}": [
+   "idioma {codice}"
+  ],
+  "{n} sentences": [
+   "{n} frases"
+  ],
+  "corrected": [
+   "corrigida"
+  ],
+  "transcribed: {testo}": [
+   "transcrito: {testo}"
+  ],
+  "Remove sentence": [
+   "Remover frase"
+  ],
+  "The text is empty: remove this sentence from the transcription?": [
+   "O texto está vazio: remover esta frase da transcrição?"
+  ],
+  "sentence corrected · .txt updated": [
+   "frase corrigida · .txt atualizado"
+  ],
+  "sentence removed · .txt updated": [
+   "frase removida · .txt atualizado"
+  ],
+  "<b style='color:{YEL}'>PARTS</b>": [
+   "<b style='color:{YEL}'>PARTES</b>"
+  ],
+  "the whole file is a single part": [
+   "o ficheiro inteiro é uma única parte"
+  ],
+  "{n} parts": [
+   "{n} partes"
+  ],
+  "<span style='color:{ORG}'>{sospetti} with little recognized text (orange)</span>": [
+   "<span style='color:{ORG}'>{sospetti} com pouco texto reconhecido (laranja)</span>"
+  ],
+  "{parole} words; without repetitions about {x} (people usually speak at 100–150 words per minute)": [
+   "{parole} palavras; sem repetições cerca de {x} (normalmente fala-se a 100–150 palavras por minuto)"
+  ],
+  "{nome_c}  (to be downloaded in SETTINGS)": [
+   "{nome_c}  (para descarregar em DEFINIÇÕES)"
+  ],
+  "Restores the other version of this part: {i}, {x} useful words (now: {x2}). The current version remains as the other: switch back by pressing it again.": [
+   "Restaura a outra versão desta parte: {i}, {x} palavras úteis (agora: {x2}). A versão atual permanece como a outra: volte a alternar premindo novamente."
+  ],
+  "After a retranscription, the previous version of the part can be restored here": [
+   "Após uma retranscrição, a versão anterior da parte pode ser restaurada aqui"
+  ],
+  "part {x}: other version restored · {info} · {x2} useful words": [
+   "parte {x}: outra versão restaurada · {info} · {x2} palavras úteis"
+  ],
+  "A transcription is already in progress (TRANSCRIBE): please wait until it finishes.": [
+   "Já está em curso uma transcrição (TRANSCREVER): aguarde até que termine."
+  ],
+  "Retranscribe part": [
+   "Retranscrever parte"
+  ],
+  "You manually corrected {corretti} sentences in this part: retranscribing the part will discard the corrections. Continue?": [
+   "Corrigiu manualmente {corretti} frases nesta parte: retranscrever a parte descartará as correções. Continuar?"
+  ],
+  "Retranscribe": [
+   "Retranscrever"
+  ],
+  "«Reconstruct voice» is very slow: about 2 minutes of work for every minute of audio (this part: about {x}). Usually «remove noise» is enough. Continue?": [
+   "«Reconstruir voz» é muito lento: cerca de 2 minutos de trabalho por cada minuto de áudio (esta parte: cerca de {x}). Normalmente «remover ruído» é suficiente. Continuar?"
+  ],
+  "Continue": [
+   "Continuar"
+  ],
+  "part {x} · {inizio}–{fine}": [
+   "parte {x} · {inizio}–{fine}"
+  ],
+  "The new result ({ris_ok}) seems worse: {utili} useful words against {utili_prima} previously (repeated or invented sentences count very little). The previous version has been kept.\n\nDo you still want to use the new one? You can always switch between them using «⇄ Other version».": [
+   "O novo resultado ({ris_ok}) parece pior: {utili} palavras úteis contra {utili_prima} anteriormente (frases repetidas ou inventadas contam muito pouco). A versão anterior foi mantida.\n\nQuer continuar a usar a nova? Pode sempre alternar entre elas através de «⇄ Outra versão»."
+  ],
+  "Use new one": [
+   "Usar a nova"
+  ],
+  "part {x} retranscribed · {utili} useful words (previously {x2}) · spoken {x3:.0f}% · {ris_ok} · «⇄ Other version» restores the previous one": [
+   "parte {x} retranscrita · {utili} palavras úteis (anteriormente {x2}) · falado {x3:.0f}% · {ris_ok} · «⇄ Outra versão» restaura a anterior"
+  ],
+  "The .txt file is missing: press «Rewrite .txt files» in TRANSCRIBE.": [
+   "O ficheiro .txt desapareceu: prima «Reescrever .txt» em TRANSCREVER."
+  ],
+  "text copied to clipboard": [
+   "texto copiado para a área de transferência"
+  ],
+  "SUMMARY": [
+   "RESUMO"
+  ],
+  "optional instructions for the AI (e.g. «focus on decisions made»)": [
+   "instruções opcionais para a IA (ex.: «focar nas decisões tomadas»)"
+  ],
+  "automatic": [
+   "automático"
+  ],
+  "Number of topics: automatic = AI decides": [
+   "Número de tópicos: automático = a IA decide"
+  ],
+  "⚡ Generate summary": [
+   "⚡ Gerar resumo"
+  ],
+  "⇩ Export report": [
+   "⇩ Exportar relatório"
+  ],
+  "Summary, decisions and to-dos, topics with percentages and bullet points, file summaries (Markdown)": [
+   "Resumo, decisões e tarefas, tópicos com percentagens e tópicos de lista, resumos de ficheiros (Markdown)"
+  ],
+  "Topics": [
+   "Tópicos"
+  ],
+  "What is discussed (percentage of time)": [
+   "O que é discutido (percentagem do tempo)"
+  ],
+  "General summary": [
+   "Resumo geral"
+  ],
+  "Where it is discussed": [
+   "Onde é discutido"
+  ],
+  "Click a topic on the left.": [
+   "Clique num tópico à esquerda."
+  ],
+  "Text": [
+   "Texto"
+  ],
+  "☰ Open in transcription": [
+   "☰ Abrir na transcrição"
+  ],
+  "Decisions and to-dos": [
+   "Decisões e tarefas"
+  ],
+  "Due": [
+   "Prazo"
+  ],
+  "Point": [
+   "Ponto"
+  ],
+  "What": [
+   "O quê"
+  ],
+  "Who": [
+   "Quem"
+  ],
+  "Double-click: listen to the part where this is discussed": [
+   "Duplo clique: ouvir o ponto onde isto é discutido"
+  ],
+  "AI: <b style='color:{x}'>{motivo}</b>": [
+   "IA: <b style='color:{x}'>{motivo}</b>"
+  ],
+  "you can use manual copy, or configure the AI in SETTINGS": [
+   "pode usar a cópia manual, ou configurar a IA em DEFINIÇÕES"
+  ],
+  "⧉ Summary with manual copy": [
+   "⧉ Resumo com cópia manual"
+  ],
+  "<span style='color:{DIM}'>Transcribe some files first (TRANSCRIBE).</span>": [
+   "<span style='color:{DIM}'>Transcreva primeiro alguns ficheiros (TRANSCREVER).</span>"
+  ],
+  "<span style='color:{DIM}'>{n_tr} files transcribed · summary not done yet.</span>": [
+   "<span style='color:{DIM}'>{n_tr} ficheiros transcritos · resumo ainda não efetuado.</span>"
+  ],
+  "<span style='color:{ORG}'>▲ Files were transcribed after this summary (or removed): click «Generate» to redo it.</span>": [
+   "<span style='color:{ORG}'>▲ Foram transcritos ficheiros após este resumo (ou removidos): clique em «Gerar» para o refazer.</span>"
+  ],
+  "<span style='color:{GRN}'>✔ Summary updated</span> <span style='color:{DIM}'>({x}, {totale_secondi} of audio)</span>": [
+   "<span style='color:{GRN}'>✔ Resumo atualizado</span> <span style='color:{DIM}'>({x}, {totale_secondi} de áudio)</span>"
+  ],
+  "<span style='color:{DIM}'>AI notes: {note}</span>": [
+   "<span style='color:{DIM}'>Notas da IA: {note}</span>"
+  ],
+  "<ul style='color:{YEL}'>{frasi}</ul>{corpo}{note}": [
+   "<ul style='color:{YEL}'>{frasi}</ul>{corpo}{note}"
+  ],
+  "NONE": [
+   "NENHUMA"
+  ],
+  "REDO THE SUMMARY TO GET THEM": [
+   "REFAÇA O RESUMO PARA AS OBTER"
+  ],
+  "▌ DECISIONS AND TO-DOS": [
+   "▌ DECISÕES E TAREFAS"
+  ],
+  "Decided": [
+   "Decidido"
+  ],
+  "▌ WHERE IT IS DISCUSSED · {upper}": [
+   "▌ ONDE É DISCUTIDO · {upper}"
+  ],
+  "{descrizione}<br><span style='color:{CYA}'>{parole_chiave}</span> · {x:.0f}% of time ({x2})": [
+   "{descrizione}<br><span style='color:{CYA}'>{parole_chiave}</span> · {x:.0f}% do tempo ({x2})"
+  ],
+  "▌ OTHER / UNCLASSIFIED": [
+   "▌ OUTRO / NÃO CLASSIFICADO"
+  ],
+  "Greetings, pauses, and parts that the AI did not link to a topic.": [
+   "Cumprimentos, pausas e partes que a IA não associou a um tópico."
+  ],
+  "Long archive": [
+   "Arquivo longo"
+  ],
+  "Transcriptions are too long for a single AI request (~{mila} thousand characters). To ensure ALL text is included without shortening anything, I will read it in {parti} parts: {x} requests (one per part and a final one combining the topics).\n\nThe response for each part is saved as soon as it arrives: if something is interrupted, the next «Genera» will resume from the missing part.\n\nContinue?": [
+   "As transcrições são demasiado longas para um único pedido à IA (~{mila} mil carateres). Para garantir que TODO o texto é incluído sem encurtar nada, serei eu a lê-lo em {parti} partes: {x} pedidos (um por parte e um final a combinar os tópicos).\n\nA resposta de cada parte é guardada assim que chega: se algo for interrompido, o próximo «Gerar» retomará a partir da parte em falta.\n\nContinuar?"
+  ],
+  "{titolo} · manual copy": [
+   "{titolo} · cópia manual"
+  ],
+  "interrupted: already completed parts remain saved": [
+   "interrompido: as partes já concluídas permanecem guardadas"
+  ],
+  "{n} blocks": [
+   "{n} blocos"
+  ],
+  "summary ready": [
+   "resumo pronto"
+  ],
+  "\n\nAlready read parts remain saved: click «Generate» again to continue from where it stopped.": [
+   "\n\nAs partes já lidas permanecem guardadas: clique novamente em «Gerar» para continuar a partir de onde parou."
+  ],
+  "request {k} of {n}:": [
+   "pedido {k} de {n}:"
+  ],
+  "<span style='color:{CYA}'>⟳ AI is reading… {passo}{t} (this may take a few minutes)</span>": [
+   "<span style='color:{CYA}'>⟳ A IA está a ler… {passo}{t} (isto poderá demorar alguns minutos)</span>"
+  ],
+  "Export report": [
+   "Exportar relatório"
+  ],
+  "Markdown (*.md);;Text (*.txt)": [
+   "Markdown (*.md);;Texto (*.txt)"
+  ],
+  "report saved to {dest}": [
+   "relatório guardado em {dest}"
+  ],
+  "SEARCH": [
+   "PESQUISAR"
+  ],
+  "what are you looking for? (e.g., quote · \"delivery date\" · what was discussed about costs?)": [
+   "o que procura? (ex.: orçamento · \"data de entrega\" · o que foi discutido sobre custos?)"
+  ],
+  "Standard": [
+   "Padrão"
+  ],
+  "With AI (understands the meaning)": [
+   "Com IA (compreende o sentido)"
+  ],
+  "Approximate (tolerates typos)": [
+   "Aproximada (tolera erros ortográficos)"
+  ],
+  "⌕ Search": [
+   "⌕ Pesquisar"
+  ],
+  "⇩ Export results": [
+   "⇩ Exportar resultados"
+  ],
+  "All results": [
+   "Todos os resultados"
+  ],
+  "Already listened only": [
+   "Apenas já ouvidos"
+  ],
+  "To listen only": [
+   "Apenas por ouvir"
+  ],
+  "A point is listened to if checked; a file if marked as verified or if all its points are checked": [
+   "Um ponto é considerado ouvido se for assinalado; um ficheiro se for marcado como verificado ou se todos os seus pontos estiverem assinalados"
+  ],
+  "Previous AI searches": [
+   "Pesquisas de IA anteriores"
+  ],
+  "Standard: all words must be in the file · \"exact phrase\" · -excluded word · uppercase and accents are ignored. AI: type a topic or a question, it also finds points where it is discussed using different words.": [
+   "Padrão: todas as palavras devem estar no ficheiro · \"frase exata\" · -palavra excluída · maiúsculas e acentos são ignorados. IA: escreva um tópico ou uma pergunta, também encontra pontos onde o assunto é discutido com palavras diferentes."
+  ],
+  "Results": [
+   "Resultados"
+  ],
+  "Found": [
+   "Encontrados"
+  ],
+  "Listened": [
+   "Ouvidos"
+  ],
+  "Checkmark = verified file · number = found points already listened to": [
+   "Marca = ficheiro verificado · número = pontos encontrados já ouvidos"
+  ],
+  "Points in file": [
+   "Pontos no ficheiro"
+  ],
+  "Time": [
+   "Hora"
+  ],
+  "Already listened (reminder: saved for future searches)": [
+   "Já ouvido (lembrete: guardado para pesquisas futuras)"
+  ],
+  "▶ Play from here": [
+   "▶ Reproduzir a partir daqui"
+  ],
+  "Check (or uncheck) the selected point": [
+   "Assinalar (ou desmarcar) o ponto selecionado"
+  ],
+  "☰ Open in TRANSCRIPTIONS": [
+   "☰ Abrir em TRANSCRIÇÕES"
+  ],
+  "There are no transcriptions in this archive yet.": [
+   "Ainda não existem transcrições neste arquivo."
+  ],
+  "search already done: result retrieved without new requests": [
+   "pesquisa já efetuada: resultado obtido sem novos pedidos"
+  ],
+  "The transcriptions are too long for a single AI request. To ensure the search checks ALL the text without shortening anything, I will split it into {n} parts: {n} requests (plus one to synthesize the answer if discussed across multiple parts).\n\nContinue?": [
+   "As transcrições são demasiado longas para um único pedido à IA. Para garantir que a pesquisa verifica TODO o texto sem encurtar nada, vou dividi-la em {n} partes: {n} pedidos (mais um para sintetizar a resposta, caso seja discutido em várias partes).\n\nContinuar?"
+  ],
+  "search interrupted: completed parts remain saved": [
+   "pesquisa interrompida: as partes já concluídas permanecem guardadas"
+  ],
+  "request {k} of {tot} ({t})": [
+   "pedido {k} de {tot} ({t})"
+  ],
+  "<span style='color:{CYA}'>⟳ AI is searching in {blocchi} blocks{passo}…</span>": [
+   "<span style='color:{CYA}'>⟳ A IA está a pesquisar em {blocchi} blocos{passo}…</span>"
+  ],
+  "▌ RESULTS · {per_file} FILES · {tot} POINTS": [
+   "▌ RESULTADOS · {per_file} FICHEIROS · {tot} PONTOS"
+  ],
+  "<b style='color:{MAG}'>AI:</b>": [
+   "<b style='color:{MAG}'>IA:</b>"
+  ],
+  "<span style='color:{DIM}'>Also searched for: {alt}</span>": [
+   "<span style='color:{DIM}'>Também pesquisado por: {alt}</span>"
+  ],
+  "<p><span style='color:{YEL}'>{et}</span>: {pezzi}</p>": [
+   "<p><span style='color:{YEL}'>{et}</span>: {pezzi}</p>"
+  ],
+  "<p style='color:{CYA}'>IN THE SUMMARY</p>": [
+   "<p style='color:{CYA}'>NO RESUMO</p>"
+  ],
+  "(summary not done yet)": [
+   "(resumo ainda não efetuado)"
+  ],
+  "<p style='color:{DIM}'>In the summary: no matches{x}.</p>": [
+   "<p style='color:{DIM}'>No resumo: sem correspondências{x}.</p>"
+  ],
+  "No results": [
+   "Sem resultados"
+  ],
+  "Already listened": [
+   "Já ouvido"
+  ],
+  "Checkmark = verified file · points already listened to / found": [
+   "Marca = ficheiro verificado · pontos já ouvidos / encontrados"
+  ],
+  "Perform a search first.": [
+   "Efetue primeiro uma pesquisa."
+  ],
+  "Export results": [
+   "Exportar resultados"
+  ],
+  "# Search: {strip}": [
+   "# Pesquisa: {strip}"
+  ],
+  "Archive: {nome}": [
+   "Arquivo: {nome}"
+  ],
+  "## AI Answer": [
+   "## Resposta da IA"
+  ],
+  "results saved to {dest}": [
+   "resultados guardados em {dest}"
+  ],
+  "SETTINGS": [
+   "DEFINIÇÕES"
+  ],
+  "Artificial intelligence (summary and AI search)": [
+   "Inteligência artificial (resumo e pesquisa por IA)"
+  ],
+  "Only the text of the transcripts reaches the AI (never the audio), in a request for summary or search. The answers are saved in the archive: the same request is not made again.": [
+   "Apenas o texto das transcrições chega à IA (nunca o áudio), num pedido de resumo ou pesquisa. As respostas são guardadas no arquivo: o mesmo pedido não é feito novamente."
+  ],
+  "Manual copy  ·  free (paste the request into claude.ai / gemini.google.com)": [
+   "Cópia manual  ·  gratuito (cole o pedido em claude.ai / gemini.google.com)"
+  ],
+  "Gemini API  ·  free Google AI Studio key": [
+   "API Gemini  ·  chave gratuita do Google AI Studio"
+  ],
+  "Claude Code  ·  use your plan limit": [
+   "Claude Code  ·  utilizar o limite do seu plano"
+  ],
+  "Google AI Studio API key (aistudio.google.com/apikey)": [
+   "Chave da API do Google AI Studio (aistudio.google.com/apikey)"
+  ],
+  "Reload the list of models from Google": [
+   "Recarregar a lista de modelos da Google"
+  ],
+  "Test": [
+   "Testar"
+  ],
+  "Test key and model with a minimal request": [
+   "Testar chave e modelo com um pedido mínimo"
+  ],
+  "Model": [
+   "Modelo"
+  ],
+  "thousand characters": [
+   "mil carateres"
+  ],
+  "Beyond this limit the text is split into multiple requests to the AI (nothing is shortened)": [
+   "Além deste limite, o texto é dividido em vários pedidos à IA (nada é encurtado)"
+  ],
+  "Maximum text per request": [
+   "Texto máximo por pedido"
+  ],
+  "Check": [
+   "Verificar"
+  ],
+  "URL": [
+   "URL"
+  ],
+  "At the end of the queue, free up the video card memory (unload models)": [
+   "No fim da fila, libertar a memória da placa gráfica (descarregar modelos)"
+  ],
+  "Tools for difficult parts": [
+   "Ferramentas para partes difíceis"
+  ],
+  "Used to re-transcribe a part with little text (TRANSCRIPTIONS → Parts): noise cleaning and a second transcription engine without voice filter. They download once and stay on the PC (in {STRUMENTI}; Whisper PyTorch in the VoiceStudio models folder).": [
+   "Usadas para voltar a transcrever uma parte com pouco texto (TRANSCRIÇÕES → Partes): limpeza de ruído e um segundo motor de transcrição sem filtro de voz. Descarregam-se uma vez e ficam no PC (em {STRUMENTI}; Whisper PyTorch na pasta de modelos do VoiceStudio)."
+  ],
+  "⬇ Download missing ones": [
+   "⬇ Descarregar os em falta"
+  ],
+  "↻ Recheck": [
+   "↻ Reverificar"
+  ],
+  "Vault (protected archives)": [
+   "Cofre (arquivos protegidos)"
+  ],
+  "Protected archives are stored here, encrypted, each in its own subfolder (with audio copies: space is required). The folder applies to archives you protect from now on; already protected ones stay where they are.": [
+   "Os arquivos protegidos são guardados aqui, encriptados, cada um na sua subpasta (com cópias de áudio: é necessário espaço). A pasta aplica-se aos arquivos que protegeres a partir de agora; os já protegidos ficam onde estão."
+  ],
+  "Install Dokany": [
+   "Instalar o Dokany"
+  ],
+  "The driver for protected folders: requests administrator permission": [
+   "O controlador para pastas protegidas: pede permissão de administrador"
+  ],
+  "Appearance": [
+   "Aspeto"
+  ],
+  "Text size throughout the window (default {DIM_PREDEFINITA} px)": [
+   "Tamanho do texto em toda a janela (predefinido {DIM_PREDEFINITA} px)"
+  ],
+  "Text size": [
+   "Tamanho do texto"
+  ],
+  "Default": [
+   "Predefinição"
+  ],
+  "Language…": [
+   "Idioma…"
+  ],
+  "Choose the language of the program, or add one": [
+   "Escolhe o idioma do programa ou adiciona um"
+  ],
+  "Program": [
+   "Programa"
+  ],
+  "Check for updates on startup (GitHub)": [
+   "Procurar atualizações ao iniciar (GitHub)"
+  ],
+  "Start at system login (hidden in tray)": [
+   "Iniciar no início de sessão do sistema (oculto na bandeja)"
+  ],
+  "When I press ✕, minimize to tray instead of closing (transcription continues)": [
+   "Quando pressionar ✕, minimizar para a bandeja em vez de fechar (a transcrição continua)"
+  ],
+  "To truly exit: tray icon menu → Exit, or Ctrl+Q.": [
+   "Para sair mesmo: menu do ícone na bandeja → Sair, ou Ctrl+Q."
+  ],
+  "Use system window frame instead of themed buttons (applies from next startup)": [
+   "Usar a moldura de janela do sistema em vez de botões com tema (aplica-se a partir do próximo arranque)"
+  ],
+  "↻ Check for updates now": [
+   "↻ Procurar atualizações agora"
+  ],
+  "📂 Data folder": [
+   "📂 Pasta de dados"
+  ],
+  "Key:": [
+   "Chave:"
+  ],
+  "Version {VERSIONE} · code in {SORGENTE} · data in {DATI}": [
+   "Versão {VERSIONE} · código em {SORGENTE} · dados em {DATI}"
+  ],
+  "Could not change automatic startup: {e}": [
+   "Não foi possível alterar o arranque automático: {e}"
+  ],
+  "Dokany installed: archives can now be protected.": [
+   "Dokany instalado: os arquivos já podem ser protegidos."
+  ],
+  "<span style='color:{GRN}'>✔</span>": [
+   "<span style='color:{GRN}'>✔</span>"
+  ],
+  "<span style='color:{DIM}'>?</span>": [
+   "<span style='color:{DIM}'>?</span>"
+  ],
+  "<span style='color:{ORG}'>✖</span>": [
+   "<span style='color:{ORG}'>✖</span>"
+  ],
+  "{segno} <b>{x}</b> <span style='color:{DIM}'>· {descr}</span>": [
+   "{segno} <b>{x}</b> <span style='color:{DIM}'>· {descr}</span>"
+  ],
+  "Resemble Enhance takes about 5 GB (torch with GPU + model) and installation takes several minutes. Download everything?": [
+   "O Resemble Enhance ocupa cerca de 5 GB (torch com GPU + modelo) e a instalação demora vários minutos. Descarregar tudo?"
+  ],
+  "Tools": [
+   "Ferramentas"
+  ],
+  "Download all": [
+   "Descarregar tudo"
+  ],
+  "{x}: starting…": [
+   "{x}: a iniciar…"
+  ],
+  "all downloaded": [
+   "tudo descarregado"
+  ],
+  "Failed to download:\n\n": [
+   "Falha ao descarregar:\n\n"
+  ],
+  "fast": [
+   "rápido"
+  ],
+  "<span style='color:{RED}'>✖ models list not read: {e}</span>": [
+   "<span style='color:{RED}'>✖ lista de modelos não lida: {e}</span>"
+  ],
+  "key saved": [
+   "chave guardada"
+  ],
+  "<span style='color:{ORG}'>Enter the key</span>, then choose the model and press ✔ Test.": [
+   "<span style='color:{ORG}'>Introduz a chave</span>, depois escolhe o modelo e prime ✔ Testar."
+  ],
+  "<span style='color:{GRN}'>✔ Test passed with {mod}</span>": [
+   "<span style='color:{GRN}'>✔ Teste bem-sucedido com {mod}</span>"
+  ],
+  "<span style='color:{ORG}'>Press ✔ Test</span> to try {mod} (use is enabled after the test).": [
+   "<span style='color:{ORG}'>Prime ✔ Testar</span> para experimentar o {mod} (o uso é ativado após o teste)."
+  ],
+  "Enter your Gemini API key first.": [
+   "Introduz primeiro a tua chave API do Gemini."
+  ],
+  "<span style='color:{DIM}'>⟳ trying {mod}…</span>": [
+   "<span style='color:{DIM}'>⟳ a tentar {mod}…</span>"
+  ],
+  "Gemini test successful ({mod}: «{t}»)": [
+   "Teste do Gemini bem-sucedido ({mod}: «{t}»)"
+  ],
+  "<span style='color:{RED}'>✖ Test failed with {mod}: {e}</span>": [
+   "<span style='color:{RED}'>✖ Falha no teste com {mod}: {e}</span>"
+  ],
+  "Create, open, or delete an archive": [
+   "Criar, abrir ou eliminar um arquivo"
+  ],
+  "🗂 Archives": [
+   "🗂 Arquivos"
+  ],
+  "🔒 Protected": [
+   "🔒 Protegido"
+  ],
+  "Encrypt the archive with a password or security key (YubiKey, Token2)": [
+   "Encriptar o arquivo com uma palavra-passe ou chave de segurança (YubiKey, Token2)"
+  ],
+  "Show / hide": [
+   "Mostrar / ocultar"
+  ],
+  "Settings…": [
+   "Definições…"
+  ],
+  "Exit": [
+   "Sair"
+  ],
+  "Welcome to Transcriber": [
+   "Bem-vindo ao Transcriber"
+  ],
+  "To begin, create an archive (e.g. «Meetings», «Classes»).\nArchive name:": [
+   "Para começar, cria um arquivo (ex. «Reuniões», «Aulas»).\nNome do arquivo:"
+  ],
+  "Opening the protected archive": [
+   "A abrir o arquivo protegido"
+  ],
+  "Archive opened with the recovery key. Set a new password or key immediately using the «🔒 Protected» button (for password: «Change method or key»).": [
+   "Arquivo aberto com a chave de recuperação. Define imediatamente uma nova palavra-passe ou chave através do botão «🔒 Protegido» (para a palavra-passe: «Alterar método ou chave»)."
+  ],
+  "The archive will close as soon as the programs that have opened its files release them.": [
+   "O arquivo fechar-se-á assim que os programas que abriram os seus ficheiros os libertarem."
+  ],
+  "Open an archive first.": [
+   "Abre primeiro um arquivo."
+  ],
+  "Audio in the vault": [
+   "Áudio no cofre"
+  ],
+  "The archive is protected: audio files are copied into the encrypted vault and checked. Afterwards, the cleartext originals:": [
+   "O arquivo está protegido: os ficheiros de áudio são copiados para o cofre encriptado e verificados. Depois, os originais em texto simples:"
+  ],
+  "are deleted": [
+   "são eliminados"
+  ],
+  "go to trash (recommended)": [
+   "vão para o lixo (recomendado)"
+  ],
+  "stay where they are": [
+   "ficam onde estão"
+  ],
+  "Copy to vault": [
+   "Copiar para o cofre"
+  ],
+  "Copying audio to the vault": [
+   "A copiar áudio para o cofre"
+  ],
+  "{n} audio files copied to the vault": [
+   "{n} ficheiros de áudio copiados para o cofre"
+  ],
+  "Some originals were not removed:\n": [
+   "Alguns originais não foram removidos:\n"
+  ],
+  "empty archive: add a folder of audio files with «+ Folder»": [
+   "arquivo vazio: adiciona uma pasta de ficheiros de áudio com «+ Pasta»"
+  ],
+  "{da_fare} pending": [
+   "{da_fare} pendentes"
+  ],
+  "REDO": [
+   "REFazer"
+  ],
+  "{n} AI": [
+   "{n} IA"
+  ],
+  "AI ✔": [
+   "IA ✔"
+  ],
+  "TEST": [
+   "TEST"
+  ],
+  "transcription finished · in SUMMARY you can generate topics and percentages": [
+   "transcrição concluída · em RESUMO podes gerar tópicos e percentagens"
+  ],
+  "starting VoiceStudio… (this may take a minute the first time)": [
+   "a iniciar o VoiceStudio… (isto pode demorar um minuto na primeira vez)"
+  ],
+  "reading duration of new files… {x}/{x2}": [
+   "a ler a duração dos novos ficheiros… {x}/{x2}"
+  ],
+  "duration of new files read": [
+   "duração dos novos ficheiros lida"
+  ],
+  "<span style='color:{CYA}'>▸</span> {t}": [
+   "<span style='color:{CYA}'>▸</span> {t}"
+  ],
+  "Version {installata} · on GitHub: {ultima}": [
+   "Versão {installata} · no GitHub: {ultima}"
+  ],
+  "up to date": [
+   "atualizado"
+  ],
+  "update available": [
+   "atualização disponível"
+  ],
+  "Transcriber is up to date ({installata}).": [
+   "O Transcriber está atualizado ({installata})."
+  ],
+  "A new version is available ({ultima}): update with transcriber-update.": [
+   "Está disponível uma nova versão ({ultima}): atualiza com transcriber-update."
+  ],
+  "Update available": [
+   "Atualização disponível"
+  ],
+  "Transcriber {ultima} is available (installed: {installata}).": [
+   "O Transcriber {ultima} está disponível (instalado: {installata})."
+  ],
+  "\n\nUpdate now? The application will restart on the same data folder.": [
+   "\n\nAtualizar agora? A aplicação será reiniciada na mesma pasta de dados."
+  ],
+  "\n\nWhat's new:\n{novita}": [
+   "\n\nNovidades:\n{novita}"
+  ],
+  "Update": [
+   "Atualizar"
+  ],
+  "Please wait for the transcription to finish.": [
+   "Aguarda que a transcrição termine."
+  ],
+  "updating…": [
+   "a atualizar…"
+  ],
+  "Running in the tray: click the icon to reopen, right-click → Quit to close.": [
+   "A executar na bandeja: clica no ícone para reabrir, botão direito → Sair para fechar."
+  ],
+  "A transcription is in progress. Do you want to close? The current file will need to be redone; completed ones are saved.": [
+   "Está em curso uma transcrição. Queres fechar? O ficheiro atual terá de ser refeito; os concluídos estão guardados."
+  ],
+  "Transcription in progress": [
+   "Transcrição em curso"
+  ],
+  "Get new and corrected translations from GitHub": [
+   "Obter traduções novas e corrigidas do GitHub"
+  ],
+  "Look for them now": [
+   "Procurar agora"
+  ],
+  "Add a language": [
+   "Adicionar um idioma"
+  ],
+  "New language:": [
+   "Novo idioma:"
+  ],
+  "Translated by:": [
+   "Traduzido por:"
+  ],
+  "Forget the key": [
+   "Esquecer a chave"
+  ],
+  "Get one": [
+   "Obter uma"
+  ],
+  "Your key:": [
+   "A sua chave:"
+  ],
+  "Translate and add": [
+   "Traduzir e adicionar"
+  ],
+  "The texts of the app go to the service you choose, with your key: any cost is yours. The language stays on this computer.": [
+   "Os textos da aplicação vão para o serviço que escolher, com a sua chave: qualquer custo é da sua responsabilidade. O idioma permanece neste computador."
+  ],
+  "Change the key…": [
+   "Alterar a chave…"
+  ],
+  "Enter the key…": [
+   "Introduzir a chave…"
+  ],
+  "%1 (texts in English: %2)": [
+   "%1 (textos em inglês: %2)"
+  ],
+  "Complete": [
+   "Completar"
+  ],
+  "Save to a file…": [
+   "Guardar num ficheiro…"
+  ],
+  "The key is not valid.": [
+   "A chave não é válida."
+  ],
+  "The service is overloaded: try again in a while.": [
+   "O serviço está sobrecarregado: tente novamente mais tarde."
+  ],
+  "The credit is over.": [
+   "O crédito terminou."
+  ],
+  "The key is missing.": [
+   "A chave está em falta."
+  ],
+  "The limit of this key is reached: try again later.": [
+   "O limite desta chave foi atingido: tente novamente mais tarde."
+  ],
+  "It did not work: try again, or with another service.": [
+   "Não funcionou: tente novamente, ou com outro serviço."
+  ],
+  "No answer: check the connection.": [
+   "Sem resposta: verifique a ligação."
+  ],
+  "Working…": [
+   "A trabalhar…"
+  ],
+  "Updated: %1": [
+   "Atualizado: %1"
+  ],
+  "The translations are up to date.": [
+   "As traduções estão atualizadas."
+  ],
+  "%1 added. Texts still in English: %2.": [
+   "%1 adicionado. Textos ainda em inglês: %2."
+  ],
+  "%1 is ready: choose it above.": [
+   "%1 está pronto: escolha-o acima."
+  ],
+  "API key of %1:": [
+   "Chave API de %1:"
+  ],
+  "Key saved in the keyring.": [
+   "Chave guardada no chaveiro."
+  ],
+  "There is no keyring: the key is in a file only you can read.": [
+   "Não existe nenhum chaveiro: a chave está num ficheiro que só você pode ler."
+  ],
+  "Where should the language be saved?": [
+   "Onde deve o idioma ser guardado?"
+  ],
+  "Language saved.": [
+   "Idioma guardado."
+  ],
+  "Language of the system": [
+   "Idioma do sistema"
+  ],
+  "Valid from the next time you open the program.": [
+   "Válido a partir da próxima abertura do programa."
+  ],
+  "The language was not saved:\n{e}": [
+   "O idioma não foi guardado:\n{e}"
+  ],
+  "invalid value for {id}: {testo}": [
+   "valor inválido para {id}: {testo}"
+  ],
+  "unknown option: {a}": [
+   "opção desconhecida: {a}"
+  ]
+ }
+}

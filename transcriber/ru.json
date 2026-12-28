@@ -1,0 +1,2661 @@
+{
+ "language": "ru",
+ "revision": 12,
+ "texts": {
+  "to open «{nome}» you need the password or the security key": [
+   "для открытия «{nome}» требуется пароль или ключ безопасности"
+  ],
+  "The item is protected and must be unlocked (password or key) before opening.": [
+   "Элемент защищен и должен быть разблокирован (паролем или ключом) перед открытием."
+  ],
+  "Locked": [
+   "Заблокировано"
+  ],
+  "Dokany installer not found: download it from github.com/dokan-dev/dokany/releases": [
+   "Установщик Dokany не найден: скачайте его с github.com/dokan-dev/dokany/releases"
+  ],
+  "(code {returncode})": [
+   "({returncode}-код)"
+  ],
+  "(permission denied?)": [
+   "(доступ запрещен?)"
+  ],
+  "Dokany not installed": [
+   "Dokany не установлен"
+  ],
+  "cppcryptfs is missing": [
+   "отсутствует cppcryptfs"
+  ],
+  "cppcryptfs failed to start": [
+   "не удалось запустить cppcryptfs"
+  ],
+  "incorrect password": [
+   "неверный пароль"
+  ],
+  "no message": [
+   "нет сообщений"
+  ],
+  "{cosa} failed (cppcryptfs): {ultima}": [
+   "сбой {cosa} (cppcryptfs): {ultima}"
+  ],
+  "cppcryptfs opened the vault but is not responding": [
+   "cppcryptfs открыла хранилище, но не отвечает"
+  ],
+  "incorrect recovery key (or from another vault)": [
+   "неверный ключ восстановления (или от другого хранилища)"
+  ],
+  "cppcryptfs is missing (github.com/bailey27/cppcryptfs): required for protection": [
+   "отсутствует cppcryptfs (github.com/bailey27/cppcryptfs): требуется для защиты"
+  ],
+  "Dokany is missing, the driver required by cppcryptfs to open protected folders": [
+   "отсутствует Dokany — драйвер, необходимый cppcryptfs для открытия защищенных папок"
+  ],
+  "protection is only available on Linux and Windows": [
+   "защита доступна только в Linux и Windows"
+  ],
+  "gocryptfs is missing («gocryptfs» package): required for protection": [
+   "отсутствует gocryptfs (пакет «gocryptfs»): требуется для защиты"
+  ],
+  "FUSE is missing («fuse3» package): required to open protected folders": [
+   "отсутствует FUSE (пакет «fuse3»): требуется для открытия защищенных папок"
+  ],
+  "«script» is missing («util-linux» package): required to provide the password to gocryptfs": [
+   "отсутствует «script» (пакет «util-linux»): требуется для передачи пароля в gocryptfs"
+  ],
+  "no response in time (was the key touched?)": [
+   "нет ответа вовремя (ключ не касались?)"
+  ],
+  "touch the security key (it is blinking)": [
+   "коснитесь защитного ключа (он мигает)"
+  ],
+  "gocryptfs is requesting a PIN or password that was not provided:": [
+   "gocryptfs запрашивает PIN-код или пароль, которые не были предоставлены:"
+  ],
+  "incorrect key PIN (after too many attempts the key will lock)": [
+   "неверный PIN-код ключа (после слишком многих попыток ключ заблокируется)"
+  ],
+  "{cosa} failed (gocryptfs {codice}): {x}": [
+   "сбой {cosa} (gocryptfs {codice}): {x}"
+  ],
+  "no security key connected (YubiKey, Token2…): connect it and try again": [
+   "защитный ключ не подключен (YubiKey, Token2…): подключите его и повторите попытку"
+  ],
+  "the selected key is no longer connected: reconnect it and select it again": [
+   "выбранный ключ больше не подключен: переподключите его и выберите снова"
+  ],
+  "multiple security keys are connected: choose which one to use": [
+   "подключено несколько защитных ключей: выберите, какой использовать"
+  ],
+  "Which key to use? Number:": [
+   "Какой ключ использовать? Номер:"
+  ],
+  "no key selected: enter one of the numbers from the list": [
+   "ключ не выбран: введите один из номеров из списка"
+  ],
+  "the selected key is incorrect (the PIN was not sent to it: no attempt used)": [
+   "выбранный ключ неверный (PIN-код на него не отправлен: попытки не потрачены)"
+  ],
+  "unknown protection method: {metodo}": [
+   "неизвестный метод защиты: {metodo}"
+  ],
+  "the password must be at least 8 characters long": [
+   "пароль должен содержать не менее 8 символов"
+  ],
+  "the password cannot contain a line break": [
+   "пароль не может содержать разрыв строки"
+  ],
+  "on Windows, protection is only supported with a password (cppcryptfs does not support security keys)": [
+   "в Windows защита поддерживается только с паролем (cppcryptfs не поддерживает защитные ключи)"
+  ],
+  "on Windows, the password cannot contain these characters: {strani}": [
+   "в Windows пароль не может содержать следующие символы: {strani}"
+  ],
+  "the recovery key must be 64 hexadecimal digits (8 groups of 8, with hyphens)": [
+   "ключ восстановления должен состоять из 64 шестнадцатеричных цифр (8 групп по 8, через дефисы)"
+  ],
+  "vault creation": [
+   "создание хранилища"
+  ],
+  "the vault is missing: {cif} (drive disconnected or folder moved?)": [
+   "хранилище отсутствует: {cif} (диск отключен или папка перемещена?)"
+  ],
+  "the opening folder {mp} is not empty": [
+   "папка открытия {mp} не пуста"
+  ],
+  "it is protected with a security key: on Windows it only opens with the recovery key": [
+   "оно защищено защитным ключом: в Windows оно открывается только с помощью ключа восстановления"
+  ],
+  "the security key does not open this vault (is it the right one?)": [
+   "защитный ключ не открывает это хранилище (это тот самый ключ?)"
+  ],
+  "passwords can only be changed in password-protected vaults (for the key: «change method»)": [
+   "пароли можно менять только в хранилищах, защищенных паролем (для ключа: «сменить метод»)"
+  ],
+  "password change": [
+   "смена пароля"
+  ],
+  "not enough space in {p}: {libero} free, about {serve} needed (you can choose another folder for the vault)": [
+   "недостаточно места в {p}: свободно {libero}, требуется примерно {serve} (вы можете выбрать другую папку для хранилища)"
+  ],
+  "operation cancelled: nothing changed": [
+   "операция отменена: ничего не изменилось"
+  ],
+  "{dst} already exists": [
+   "{dst} уже существует"
+  ],
+  "the copy of {src} does not match the original": [
+   "копия {src} не совпадает с оригиналом"
+  ],
+  "it is still in use: close programs that have its files open and try again": [
+   "файл все еще используется: закройте программы, открывшие его файлы, и повторите попытку"
+  ],
+  "«{nome}» is not protected": [
+   "«{nome}» не защищен"
+  ],
+  "«{nome}» is already protected": [
+   "«{nome}» уже защищен"
+  ],
+  "«{nome}» does not exist": [
+   "«{nome}» не существует"
+  ],
+  "a folder «{name}» already exists in the vault: {cif}": [
+   "папка «{name}» уже существует в хранилище: {cif}"
+  ],
+  "«{nome}» is not protected (or is not open)": [
+   "«{nome}» не защищен (или не открыт)"
+  ],
+  "only protected items can be hidden": [
+   "скрыть можно только защищенные элементы"
+  ],
+  "{dest} already exists": [
+   "{dest} уже существует"
+  ],
+  "the name «{nuovo}» is not available: choose another one": [
+   "имя «{nuovo}» недоступно: выберите другое"
+  ],
+  "The archive «{nome}» is protected.": [
+   "Архив «{nome}» защищен."
+  ],
+  "PIN for the chosen key (then touch it when it blinks):": [
+   "ПИН-код для выбранного ключа (затем коснитесь его, когда он замигает):"
+  ],
+  "Password:": [
+   "Пароль:"
+  ],
+  "Archive": [
+   "Архив"
+  ],
+  "no archive: create one with «transcriber trascrivi FOLDER -a NAME»": [
+   "нет архива: создайте его с помощью «transcriber trascrivi FOLDER -a NAME»"
+  ],
+  "Protected archive: copying audio to the vault (originals stay where they are)…": [
+   "Защищенный архив: копирование аудио в хранилище (оригиналы остаются на прежнем месте)…"
+  ],
+  "Archive «{nome}»: {nuovi} new files, {cambiati} changed, {da_fare} to transcribe": [
+   "Архив «{nome}»: новых файлов — {nuovi}, измененных — {cambiati}, к транскрипции — {da_fare}"
+  ],
+  ", {doppi} duplicates of already transcribed files": [
+   ", дубликатов уже транскрибированных файлов — {doppi}"
+  ],
+  ", {spostati} past transcriptions transferred to the remaining copy": [
+   ", прошлые транскрипции перенесены на оставшуюся копию — {spostati}"
+  ],
+  "Starting VoiceStudio…": [
+   "Запуск VoiceStudio…"
+  ],
+  "VoiceStudio is not responding": [
+   "VoiceStudio не отвечает"
+  ],
+  "part {x}/{n}…": [
+   "часть {x}/{n}…"
+  ],
+  "{durata} in {secondi_lavoro} s": [
+   "{durata} за {secondi_lavoro} с"
+  ],
+  "\n{e}\nTrying to activate an already downloaded model…": [
+   "\n{e}\nПопытка активировать уже загруженную модель…"
+  ],
+  "Model:": [
+   "Модель:"
+  ],
+  "Done: {fatti} transcribed, {errori} errors.": [
+   "Готово: транскрибировано: {fatti}, ошибок: {errori}."
+  ],
+  "AI not ready ({motivo}): configure it in the window (SETTINGS)": [
+   "ИИ не готов ({motivo}): настройте его в окне (НАСТРОЙКИ)"
+  ],
+  "Summarizing with {motivo}…": [
+   "Создание сводки с помощью {motivo}…"
+  ],
+  "request {k} of {n}: {t}": [
+   "запрос {k} из {n}: {t}"
+  ],
+  "Decision:": [
+   "Решение:"
+  ],
+  "To do:": [
+   "К выполнению:"
+  ],
+  "Also searched for:": [
+   "Также искали:"
+  ],
+  "verified": [
+   "проверено"
+  ],
+  "\nIn the summary · {et}: {frase}": [
+   "\nВ сводке · {et}: {frase}"
+  ],
+  "No results.": [
+   "Ничего не найдено."
+  ],
+  "{nome:30s} 🔒 protected": [
+   "{nome:30s} 🔒 защищен"
+  ],
+  "{nome:30s} {fatti}/{file} transcribed  {secondi}": [
+   "{nome:30s} транскрибировано {fatti}/{file}  {secondi}"
+  ],
+  "🔓 protected, open": [
+   "🔓 защищен, открыт"
+  ],
+  "closed": [
+   "закрыто"
+  ],
+  "still in use: it will close as soon as the files are released": [
+   "все еще используется: приложение закроется, как только файлы будут освобождены"
+  ],
+  "off": [
+   "выкл."
+  ],
+  "ready": [
+   "готова"
+  ],
+  "starting": [
+   "запуск"
+  ],
+  "Archive «{nome}»: protected (closed)": [
+   "Архив «{nome}»: защищен (закрыт)"
+  ],
+  "Archive «{nome}»: {fatti}/{file} transcribed, {da_fare} to do, {errori} errors, {secondi} of audio": [
+   "Архив «{nome}»: транскрибировано {fatti}/{file}, к выполнению: {da_fare}, ошибок: {errori}, аудио: {secondi}"
+  ],
+  "AI:": [
+   "ИИ:"
+  ],
+  "Transcribes audio folders with VoiceStudio, summarizes and searches with AI.": [
+   "Транскрибирует папки с аудио с помощью VoiceStudio, создает сводки и выполняет поиск с помощью ИИ."
+  ],
+  "transcribes new files in folders": [
+   "транскрибировать новые файлы в папках"
+  ],
+  "do not split files over 20 min into 15 min parts (default: they are split)": [
+   "не разбивать файлы длиннее 20 минут на 15-минутные части (по умолчанию: разбиваются)"
+  ],
+  "topics and percentages with AI": [
+   "темы и проценты с помощью ИИ"
+  ],
+  "searches in transcriptions": [
+   "поиск в транскрипциях"
+  ],
+  "search with AI (understands meaning)": [
+   "поиск с помощью ИИ (понимает смысл)"
+  ],
+  "tolerates typos": [
+   "допускает опечатки"
+  ],
+  "closes open protected archives": [
+   "закрывает открытые защищенные архивы"
+  ],
+  "simple settings in JSON; with id=value it changes them (used by Eraser Launcher)": [
+   "простые настройки в формате JSON; при указании id=value изменяет их (используется Eraser Launcher)"
+  ],
+  "FILE": [
+   "ФАЙЛ"
+  ],
+  "writes the response to a file": [
+   "записывает ответ в файл"
+  ],
+  "ERROR: {e}": [
+   "ОШИБКА: {e}"
+  ],
+  "\nInterrupted: already transcribed files remain saved.": [
+   "\nПрервано: уже транскрибированные файлы сохранены."
+  ],
+  "Automatic": [
+   "Автоматически"
+  ],
+  "English": [
+   "Английский"
+  ],
+  "French": [
+   "Французский"
+  ],
+  "German": [
+   "Немецкий"
+  ],
+  "Italian": [
+   "Итальянский"
+  ],
+  "Dutch": [
+   "Нидерландский"
+  ],
+  "Polish": [
+   "Польский"
+  ],
+  "Portuguese": [
+   "Португальский"
+  ],
+  "Russian": [
+   "Русский"
+  ],
+  "Spanish": [
+   "Испанский"
+  ],
+  "Arabic": [
+   "Арабский"
+  ],
+  "Chinese": [
+   "Китайский"
+  ],
+  "Japanese": [
+   "Японский"
+  ],
+  "Romanian": [
+   "Румынский"
+  ],
+  "Ukrainian": [
+   "Украинский"
+  ],
+  "{x} min {x2:02d} s": [
+   "{x} мин {x2:02d} с"
+  ],
+  "{x} h {x2:02d} min": [
+   "{x} ч {x2:02d} мин"
+  ],
+  "Language": [
+   "Язык"
+  ],
+  "Start at system login (hidden in system tray)": [
+   "Запускать при входе в систему (скрывать в системном лотке)"
+  ],
+  "Minimize to system tray on ✕ instead of closing": [
+   "Сворачивать в системный лоток при нажатии ✕ вместо закрытия"
+  ],
+  "Check for updates on startup": [
+   "Проверять обновления при запуске"
+  ],
+  "Release GPU memory at the end of the queue": [
+   "Освобождать память GPU по окончании очереди"
+  ],
+  "System window frame (starting from next launch)": [
+   "Использовать системную рамку окна (начиная со следующего запуска)"
+  ],
+  "unreadable archive: {file}": [
+   "нечитаемый архив: {file}"
+  ],
+  "invalid archive name (no / \\ : * ? \" < > |, 80 characters maximum)": [
+   "недопустимое имя архива (без символов / \\ : * ? \" < > |, максимум 80 символов)"
+  ],
+  "an archive named «{nome}» already exists": [
+   "архив с именем «{nome}» уже существует"
+  ],
+  "the name «{nome}» is not available: choose another one": [
+   "имя «{nome}» недоступно: выберите другое"
+  ],
+  "the archive «{nome}» does not exist": [
+   "архив «{nome}» не существует"
+  ],
+  "the archive «{nome}» is still in use: close programs that have its files open": [
+   "архив «{nome}» все еще используется: закройте программы, открывшие его файлы"
+  ],
+  "protected archive: external audio files must be copied into the vault (importa_audio)": [
+   "защищенный архив: внешние аудиофайлы должны быть скопированы в хранилище (importa_audio)"
+  ],
+  "{parent} is not writable ({strerror}): {est} saved in {riserva}": [
+   "{parent} недоступна для записи ({strerror}): {est} сохранено в {riserva}"
+  ],
+  "the archive «{nome}» is protected: password or security key required to open it": [
+   "архив «{nome}» защищен: для его открытия требуется пароль или ключ безопасности"
+  ],
+  "only protected (and open) archives can be hidden": [
+   "скрывать можно только защищенные (и открытые) архивы"
+  ],
+  "the archive is still in use: close programs that have its files open and try again": [
+   "архив все еще используется: закройте программы, открывшие его файлы, и повторите попытку"
+  ],
+  "the name is the same": [
+   "имя не изменилось"
+  ],
+  "to rename a protected archive, open it first (password or security key required)": [
+   "чтобы переименовать защищенный архив, сначала откройте его (требуется пароль или ключ безопасности)"
+  ],
+  "the archive «{nome}» is not protected": [
+   "архив «{nome}» не защищен"
+  ],
+  "Windows Recycle Bin: error {codice}": [
+   "Корзина Windows: ошибка {codice}"
+  ],
+  "missing «gio» to move files to the trash: original files remain where they were": [
+   "отсутствует «gio» для перемещения файлов в корзину: исходные файлы остались на прежнем месте"
+  ],
+  "the archive is not protected": [
+   "архив не защищен"
+  ],
+  "the archive is already protected": [
+   "архив уже защищен"
+  ],
+  "a folder named «{name}» already exists in the vault: {cif}": [
+   "папка с именем «{name}» уже существует в хранилище: {cif}"
+  ],
+  "the archive is not protected (or is not unlocked)": [
+   "архив не защищен (или не разблокирован)"
+  ],
+  "the audio folder must be outside the vault": [
+   "папка с аудио должна находиться за пределами хранилища"
+  ],
+  "in {dest} there is already a different file with the same name: {d}": [
+   "в {dest} уже есть другой файл с тем же именем: {d}"
+  ],
+  "the password can only be changed in password-protected archives (for the key: «change method»)": [
+   "пароль можно изменить только в архивах, защищенных паролем (для ключа используйте «change method»)"
+  ],
+  "VoiceStudio is not responding ({e}): open it and try again.": [
+   "VoiceStudio не отвечает ({e}): откройте его и повторите попытку."
+  ],
+  "HTTP {code}": [
+   "HTTP {code}"
+  ],
+  "VoiceStudio does not have a transcription model ready:": [
+   "В VoiceStudio не готова модель транскрипции:"
+  ],
+  "VoiceStudio is still starting: try again in a few seconds.": [
+   "VoiceStudio все еще запускается: повторите попытку через несколько секунд."
+  ],
+  "VoiceStudio HTTP {code}: {x}": [
+   "VoiceStudio HTTP {code}: {x}"
+  ],
+  "AUR package voicestudio-git": [
+   "пакет AUR voicestudio-git"
+  ],
+  "download it from voicestudio.sh/download": [
+   "скачайте его с сайта voicestudio.sh/download"
+  ],
+  "VoiceStudio is not installed ({dove}): install it and try again.": [
+   "VoiceStudio не установлена ({dove}): установите ее и повторите попытку."
+  ],
+  "no transcription model has been downloaded in VoiceStudio.": [
+   "в VoiceStudio не загружена ни одна модель транскрипции."
+  ],
+  "model download is not finished: try again or download it from VoiceStudio (Model Catalogue).": [
+   "загрузка модели не завершена: повторите попытку или скачайте ее из VoiceStudio (Каталог моделей)."
+  ],
+  "ffmpeg cannot extract the audio: {x}": [
+   "ffmpeg не удается извлечь аудио: {x}"
+  ],
+  "VoiceStudio did not finish in time: file too long?": [
+   "VoiceStudio не завершила работу вовремя: файл слишком длинный?"
+  ],
+  "VoiceStudio is not responding ({e}): is it open?": [
+   "VoiceStudio не отвечает ({e}): она открыта?"
+  ],
+  "VoiceStudio response not readable": [
+   "ответ VoiceStudio нечитаем"
+  ],
+  "Voice": [
+   "Голос"
+  ],
+  "speaker not recognized ({diarization_error}): VoiceStudio requires the pyannote model and a Hugging Face token": [
+   "говорящий не распознан ({diarization_error}): для VoiceStudio требуется модель pyannote и токен Hugging Face"
+  ],
+  "Left channel only": [
+   "Только левый канал"
+  ],
+  "Normal (mixed channels)": [
+   "Нормальный (смешанные каналы)"
+  ],
+  "Channel difference (L − R)": [
+   "Разница каналов (L − R)"
+  ],
+  "Right channel only": [
+   "Только правый канал"
+  ],
+  "Isolated voice (Demucs)": [
+   "Изолированный голос (Demucs)"
+  ],
+  "None": [
+   "Нет"
+  ],
+  "DeepFilterNet — removes noise (recommended)": [
+   "DeepFilterNet — удаляет шум (рекомендуется)"
+  ],
+  "RNNoise — removes noise, lightweight": [
+   "RNNoise — удаляет шум, легковесный"
+  ],
+  "Demucs (VoiceStudio) — isolates voice from music": [
+   "Demucs (VoiceStudio) — изолирует голос от музыки"
+  ],
+  "Resemble Enhance — removes noise": [
+   "Resemble Enhance — удаляет шум"
+  ],
+  "Resemble Enhance — reconstructs voice (very slow)": [
+   "Resemble Enhance — восстанавливает голос (очень медленно)"
+  ],
+  "Faster-Whisper — with voice filter (normal)": [
+   "Faster-Whisper — с фильтром голоса (нормальный)"
+  ],
+  "Whisper PyTorch — without voice filter": [
+   "Whisper PyTorch — без фильтра голоса"
+  ],
+  "DeepFilterNet 0.5.6: removes noise from speech (36 MB, CPU)": [
+   "DeepFilterNet 0.5.6: удаляет шум из речи (36 МБ, ЦП)"
+  ],
+  "RNNoise: «sh» model for ffmpeg arnndn filter (0.3 MB)": [
+   "RNNoise: модель «sh» для фильтра arnndn в ffmpeg (0,3 МБ)"
+  ],
+  "Resemble Enhance: Python separate with torch + model (approx. 5 GB)": [
+   "Resemble Enhance: отдельный Python с torch + моделью (прибл. 5 ГБ)"
+  ],
+  "Demucs: already included in VoiceStudio": [
+   "Demucs: уже включено в VoiceStudio"
+  ],
+  "Whisper PyTorch in VoiceStudio ({MODELLO_PYTORCH}, 1.6 GB)": [
+   "Whisper PyTorch в VoiceStudio ({MODELLO_PYTORCH}, 1,6 ГБ)"
+  ],
+  "— VoiceStudio offline: unknown status": [
+   "— VoiceStudio выключена: статус неизвестен"
+  ],
+  "downloading DeepFilterNet…": [
+   "загрузка DeepFilterNet…"
+  ],
+  "downloading the RNNoise model…": [
+   "загрузка модели RNNoise…"
+  ],
+  "VoiceStudio is downloading {MODELLO_PYTORCH}…": [
+   "VoiceStudio загружает {MODELLO_PYTORCH}…"
+  ],
+  "unknown tool: {nome}": [
+   "неизвестный инструмент: {nome}"
+  ],
+  "Resemble Enhance requires Python 3.10, 3.11, or 3.12 (e.g., AUR python312 package)": [
+   "Для Resemble Enhance требуется Python 3.10, 3.11 или 3.12 (например, пакет AUR python312)"
+  ],
+  "creating the Python environment…": [
+   "создание среды Python…"
+  ],
+  "installing resemble-enhance…": [
+   "установка resemble-enhance…"
+  ],
+  "pip failed to install resemble-enhance: {x}": [
+   "не удалось установить resemble-enhance через pip: {x}"
+  ],
+  "installing torch and other libraries (several GBs, this may take a while)…": [
+   "установка torch и других библиотек (несколько ГБ, это может занять время)…"
+  ],
+  "pip failed to install torch: {x}": [
+   "не удалось установить torch через pip: {x}"
+  ],
+  "downloading the model: {name}…": [
+   "загрузка модели: {name}…"
+  ],
+  "testing startup…": [
+   "проверка запуска…"
+  ],
+  "Resemble Enhance failed to start: {x}": [
+   "не удалось запустить Resemble Enhance: {x}"
+  ],
+  "cleaning up: {metodo}…": [
+   "очистка: {metodo}…"
+  ],
+  "not downloaded: SETTINGS → Tools for difficult parts": [
+   "не загружено: НАСТРОЙКИ → Инструменты для сложных участков"
+  ],
+  "DeepFilterNet failed: {x}": [
+   "сбой DeepFilterNet: {x}"
+  ],
+  "Resemble Enhance {manca}": [
+   "Resemble Enhance {manca}"
+  ],
+  "Resemble Enhance failed: {x}": [
+   "сбой Resemble Enhance: {x}"
+  ],
+  "unknown cleanup method: {metodo}": [
+   "неизвестный метод очистки: {metodo}"
+  ],
+  "VoiceStudio is not responding: is it open?": [
+   "VoiceStudio не отвечает: приложение открыто?"
+  ],
+  "freeing up the video card for Whisper PyTorch…": [
+   "освобождение видеокарты для Whisper PyTorch…"
+  ],
+  "VoiceStudio switching to Whisper PyTorch…": [
+   "VoiceStudio переключается на Whisper PyTorch…"
+  ],
+  "VoiceStudio returning to the previous engine…": [
+   "VoiceStudio возвращается к предыдущему движку…"
+  ],
+  "ffmpeg failed to trim the part from {inizio}: {x}": [
+   "ffmpeg не смог обрезать фрагмент с {inizio}: {x}"
+  ],
+  "VoiceStudio did not finish isolating the voice in time": [
+   "VoiceStudio не успел изолировать голос"
+  ],
+  "VoiceStudio is using the CPU (video card full): very slow": [
+   "VoiceStudio использует ЦП (видеокарта заполнена): очень медленно"
+  ],
+  "video card almost full: Whisper is processing {x} part at a time instead of 8, which is slower (closing programs using the video card helps)": [
+   "видеокарта почти заполнена: Whisper обрабатывает {x} фрагмент за раз вместо 8, что медленнее (закрытие программ, использующих видеокарту, поможет)"
+  ],
+  "transcribing with Whisper PyTorch…": [
+   "транскрипция с помощью Whisper PyTorch…"
+  ],
+  "transcribing…": [
+   "транскрипция…"
+  ],
+  "Whisper PyTorch: removed {tolti} hallucinated phrases in silences («Grazie.», «Thank you»…)": [
+   "Whisper PyTorch: удалено {tolti} галлюцинаций в тишине («Спасибо.», «Thank you»…)"
+  ],
+  "low recognized text: trying «{x}»…": [
+   "мало распознанного текста: пробую «{x}»…"
+  ],
+  "little speech: {dove}: speech recognized {perc}% of the time, {parole} useful words per minute. In TRANSCRIPTIONS → Parts you can transcribe it again with another cleanup or with Whisper PyTorch (without the voice filter)": [
+   "мало речи: {dove}: речь распознана в {perc}% случаев, {parole} полезных слов в минуту. В ТРАСКРИПЦИИ → Фрагменты можно перетранскрибировать с другой очисткой или с Whisper PyTorch (без фильтра голоса)"
+  ],
+  "part {n}: transcribed with «{metodo}»": [
+   "фрагмент {n}: транскрибирован с помощью «{metodo}»"
+  ],
+  "transcribed with «{metodo}»": [
+   "транскрибировано с помощью «{metodo}»"
+  ],
+  "part {n} ({da}–{a})": [
+   "фрагмент {n} ({da}–{a})"
+  ],
+  "the file": [
+   "файл"
+  ],
+  "looking for pauses where to cut…": [
+   "поиск пауз для разметки разрезов…"
+  ],
+  "stopped after {k} of {n} parts": [
+   "остановлено после {k} из {n} фрагментов"
+  ],
+  "joining parts…": [
+   "объединение фрагментов…"
+  ],
+  "saving…": [
+   "сохранение…"
+  ],
+  "speakers are recognized part by part: «Voice 1» in one part may not be the same person in another": [
+   "говорящие распознаются пофрагментно: «Голос 1» в одном фрагменте может не совпадать с тем же человеком в другом"
+  ],
+  "this file does not have a transcript yet": [
+   "у этого файла пока нет транскрипции"
+  ],
+  "the audio file is gone (disconnected drive?)": [
+   "аудиофайл пропал (диск отключен?)"
+  ],
+  "ffmpeg is required to trim the part": [
+   "для обрезки фрагмента требуется ffmpeg"
+  ],
+  "part does not exist": [
+   "фрагмент не существует"
+  ],
+  "this part does not have another version": [
+   "у этого фрагмента нет другой версии"
+  ],
+  "phrase does not exist": [
+   "фраза не существует"
+  ],
+  "file not found": [
+   "файл не найден"
+  ],
+  "variable GEMINI_API_KEY": [
+   "переменная GEMINI_API_KEY"
+  ],
+  "saved in {CHIAVE_GEMINI} (readable only by you)": [
+   "сохранено в {CHIAVE_GEMINI} (доступно только тебе)"
+  ],
+  "retrieved from Tidy My Cloud ({CHIAVE_TIDY})": [
+   "получено из Tidy My Cloud ({CHIAVE_TIDY})"
+  ],
+  "no key saved": [
+   "ключ не сохранен"
+  ],
+  "(empty response)": [
+   "(пустой ответ)"
+  ],
+  "(model not available for your key: choose another one from the menu)": [
+   "(модель недоступна для твоего ключа: выбери другую в меню)"
+  ],
+  "(free quota exhausted: try again later, choose a «lite» model, or use manual copy)": [
+   "(бесплатная квота исчерпана: попробуй позже, выбери «lite»-модель или используй ручное копирование)"
+  ],
+  "(request rejected: incorrect key or text too long?)": [
+   "(запрос отклонен: неверный ключ или слишком длинный текст?)"
+  ],
+  "(invalid key)": [
+   "(неверный ключ)"
+  ],
+  "(invalid or unauthorized key)": [
+   "(неверный или неавторизованный ключ)"
+  ],
+  "(model overloaded at the moment: try again shortly or choose another one)": [
+   "(модель перегружена: повтори попытку чуть позже или выбери другую)"
+  ],
+  "Gemini HTTP {code}{hint}: {x}": [
+   "Gemini HTTP {code}{hint}: {x}"
+  ],
+  "missing Gemini API key (SETTINGS)": [
+   "отсутствует API-ключ Gemini (НАСТРОЙКИ)"
+  ],
+  "Gemini unreachable: {e}": [
+   "Gemini недоступна: {e}"
+  ],
+  "Gemini response unreadable": [
+   "ответ Gemini нечитаем"
+  ],
+  "Gemini response empty or unexpected: {x}": [
+   "ответ Gemini пуст или неожиданнен: {x}"
+  ],
+  "command 'claude' (Claude Code) not found": [
+   "команда 'claude' (Claude Code) не найдена"
+  ],
+  "Claude Code did not respond in 15 minutes": [
+   "Claude Code не ответил в течение 15 минут"
+  ],
+  "Claude Code failed: {x}": [
+   "сбой Claude Code: {x}"
+  ],
+  "Gemini key is missing": [
+   "отсутствует ключ Gemini"
+  ],
+  "click ✔ Test in SETTINGS to test {modello_gemini}": [
+   "нажми ✔ Тест в НАСТРОЙКАХ, чтобы проверить {modello_gemini}"
+  ],
+  "Gemini · {modello_gemini}": [
+   "Gemini · {modello_gemini}"
+  ],
+  "Claude Code · {modello_claude}": [
+   "Claude Code · {modello_claude}"
+  ],
+  "Claude Code is not installed": [
+   "Claude Code не установлен"
+  ],
+  "manual copy": [
+   "ручное копирование"
+  ],
+  "with manual copy, the prompt must be pasted into an AI chat": [
+   "при ручном копировании подсказку нужно вставить в чат с ИИ"
+  ],
+  "the AI response does not contain the expected JSON": [
+   "ответ ИИ не содержит ожидаемого JSON"
+  ],
+  "Invalid response JSON: {primo_errore}": [
+   "Неверный ответ JSON: {primo_errore}"
+  ],
+  "no transcription available: transcribe some files first": [
+   "нет доступных транскрипций: сначала транскрибируй файлы"
+  ],
+  "the AI response does not contain any topics": [
+   "ответ ИИ не содержит тем"
+  ],
+  "summary": [
+   "сводка"
+  ],
+  "Summary": [
+   "Сводка"
+  ],
+  "part {k} of {n} ({x} files)": [
+   "часть {k} из {n} ({x} файлов)"
+  ],
+  "Summary · part {k} of {n}": [
+   "Сводка · часть {k} из {n}"
+  ],
+  "merging part topics": [
+   "объединение тем фрагментов"
+  ],
+  "Summary · merge parts": [
+   "Сводка · объединение частей"
+  ],
+  "For {p:.0f}% of the time ({x}) the subject is {nome}": [
+   "В течение {p:.0f}% времени ({x}) обсуждается {nome}"
+  ],
+  "For {x:.0f}% of the time: altro (saluti, pause, parti non classificate)": [
+   "В течение {x:.0f}% времени: другое (приветствия, паузы, не классифицированные части)"
+  ],
+  "{fatti} transcribed files · {secondi} of audio": [
+   "{fatti} транскрибированных файлов · {secondi} аудио"
+  ],
+  "Generated by Transcriber {VERSIONE} on {x}": [
+   "Создано с помощью Transcriber {VERSIONE} ({x})"
+  ],
+  "## Summary": [
+   "## Сводка"
+  ],
+  "## Topics (percentage of time)": [
+   "## Темы (процент времени)"
+  ],
+  "Decisions": [
+   "Решения"
+  ],
+  "To-do list": [
+   "Список задач"
+  ],
+  "Keywords:": [
+   "Ключевые слова:"
+  ],
+  "## Files": [
+   "## Файлы"
+  ],
+  "(summary not generated yet)": [
+   "(сводка еще не создана)"
+  ],
+  "Topic {i} ({x:.0f}%)": [
+   "Тема {i} ({x:.0f}%)"
+  ],
+  "Decision": [
+   "Решение"
+  ],
+  "To-do": [
+   "Задачи"
+  ],
+  "enter what to search for": [
+   "введи поисковый запрос"
+  ],
+  "search": [
+   "поиск"
+  ],
+  "AI search": [
+   "Поиск ИИ"
+  ],
+  "part {k} of {n}": [
+   "часть {k} из {n}"
+  ],
+  "AI search · part {k} of {n}": [
+   "Поиск ИИ · часть {k} из {n}"
+  ],
+  "Not mentioned in the recordings.": [
+   "В записях об этом не упоминается."
+  ],
+  "final answer": [
+   "окончательный ответ"
+  ],
+  "AI search · final answer": [
+   "Поиск ИИ · окончательный ответ"
+  ],
+  "Part {k}: {r}": [
+   "Часть {k}: {r}"
+  ],
+  "updates require the gh command (GitHub CLI) connected: gh auth login": [
+   "для обновлений требуется подключенная команда gh (GitHub CLI): gh auth login"
+  ],
+  "GitHub did not respond in time": [
+   "GitHub не ответил вовремя"
+  ],
+  "cannot read releases for {REPO_ORG} (organization invitation and «gh auth login» are required):\n{x}": [
+   "не удается прочитать релизы для {REPO_ORG} (требуется приглашение в организацию и «gh auth login»):\n{x}"
+  ],
+  "release {ultima} is missing {nome_f}": [
+   "в релизе {ultima} отсутствует {nome_f}"
+  ],
+  "download failed: {x}": [
+   "сбой загрузки: {x}"
+  ],
+  "installer fingerprint does not match: update canceled": [
+   "контрольная сумма установщика не совпадает: обновление отменено"
+  ],
+  "GitHub unreachable or access denied («gh auth login» required):\n": [
+   "GitHub недоступен или в доступе отказано (требуется «gh auth login»):\n"
+  ],
+  "transcriber-update is missing in the installed copy": [
+   "в установленной копии отсутствует transcriber-update"
+  ],
+  "the update did not finish within 10 minutes": [
+   "обновление не завершилось за 10 минут"
+  ],
+  "update failed (code {returncode}):\n{x}": [
+   "обновление не удалось (код {returncode}):\n{x}"
+  ],
+  "Close": [
+   "Закрыть"
+  ],
+  "Maximize / restore": [
+   "Развернуть / восстановить"
+  ],
+  "Minimize": [
+   "Свернуть"
+  ],
+  "{nome}: unexpected error": [
+   "{nome}: непредвиденная ошибка"
+  ],
+  "Something went wrong, but {nome} remains open.\n\n{breve}\n\nDetails in {registro}": [
+   "Что-то пошло не так, но {nome} остается открытым.\n\n{breve}\n\nПодробности в {registro}"
+  ],
+  "DONE": [
+   "ГОТОВО"
+  ],
+  "ERROR": [
+   "ОШИБКА"
+  ],
+  "PENDING": [
+   "В ОЧЕРЕДИ"
+  ],
+  "DUPLICATE": [
+   "ДУБЛИКАТ"
+  ],
+  "IN PROGRESS": [
+   "В ПРОЦЕССЕ"
+  ],
+  "MISSING": [
+   "ОТСУТСТВУЕТ"
+  ],
+  "🎧 Original audio": [
+   "🎧 Оригинальное аудио"
+  ],
+  "📄 .txt transcription": [
+   "📄 Транскрипция .txt"
+  ],
+  "🎬 .srt subtitles": [
+   "🎬 Субтитры .srt"
+  ],
+  "🗂 Timings data (archive JSON)": [
+   "🗂 Тайминги (архив JSON)"
+  ],
+  "📁 Archive folder": [
+   "📁 Папка архива"
+  ],
+  "No longer exists: {x}": [
+   "Больше не существует: {x}"
+  ],
+  "Where the original audio, .txt, and transcription data are located…": [
+   "Где находятся оригинальное аудио, .txt и данные транскрипции…"
+  ],
+  "📂 Open folder": [
+   "📂 Открыть папку"
+  ],
+  "no file selected": [
+   "файл не выбран"
+  ],
+  "Cancel": [
+   "Отмена"
+  ],
+  "//AUDIO → TEXT": [
+   "//АУДИО → ТЕКСТ"
+  ],
+  "ARCHIVE": [
+   "АРХИВ"
+  ],
+  "● VOICESTUDIO READY": [
+   "● VOICESTUDIO ГОТОВ"
+  ],
+  "◐ VOICESTUDIO STARTING…": [
+   "◐ ЗАПУСК VOICESTUDIO…"
+  ],
+  "○ VOICESTUDIO OFF": [
+   "○ VOICESTUDIO ОТКЛЮЧЕН"
+  ],
+  "● VOICESTUDIO WORKING": [
+   "● VOICESTUDIO РАБОТАЕТ"
+  ],
+  "Other / unclassified": [
+   "Другое / без классификации"
+  ],
+  "No summary: press «Generate summary».": [
+   "Нет сводки: нажмите «Создать сводку»."
+  ],
+  "<p style='color:{DIM}'>No transcription.</p>": [
+   "<p style='color:{DIM}'>Нет транскрипции.</p>"
+  ],
+  "Pause / resume  (SPACE)": [
+   "Пауза / продолжить  (ПРОБЕЛ)"
+  ],
+  "⏸ Pause": [
+   "⏸ Пауза"
+  ],
+  "Stop": [
+   "Остановить"
+  ],
+  "No audio · click a timestamp ▶ in a transcription to play from there": [
+   "Нет аудио · нажмите на метку времени ▶ в транскрипции, чтобы воспроизвести с этого момента"
+  ],
+  "<span style='color:{RED}'>cannot read audio: {errorString}</span>": [
+   "<span style='color:{RED}'>не удается прочитать аудио: {errorString}</span>"
+  ],
+  "<span style='color:{RED}'>file not found: {percorso}</span>": [
+   "<span style='color:{RED}'>файл не найден: {percorso}</span>"
+  ],
+  "<span style='color:{CYA}'>{name}</span>  from {sec}": [
+   "<span style='color:{CYA}'>{name}</span>  с {sec}"
+  ],
+  "▶ Resume": [
+   "▶ Продолжить"
+  ],
+  "Archives": [
+   "Архивы"
+  ],
+  "An archive collects audio folders to transcribe, transcriptions, summaries, and searches. You can have as many as you want (e.g. «2026 Meetings», «Lectures»).": [
+   "Архив объединяет папки с аудио для транскрипции, сами транскрипции, сводки и поиск. Вы можете создать сколько угодно архивов (например, «Встречи 2026», «Лекции»)."
+  ],
+  "+ New archive": [
+   "+ Новый архив"
+  ],
+  "Open": [
+   "Открыть"
+  ],
+  "Open hidden…": [
+   "Открыть скрытое…"
+  ],
+  "Opens a protected archive hidden from the list: exact name required": [
+   "Открытие защищенного архива, скрытого из списка: требуется точное имя"
+  ],
+  "Change the name of the selected archive": [
+   "Изменить название выбранного архива"
+  ],
+  "Rename": [
+   "Переименовать"
+  ],
+  "Delete": [
+   "Удалить"
+  ],
+  "Removes the archive from the app: audio and .txt files remain where they are": [
+   "Удалить архив из приложения: аудио и файлы .txt останутся на своем месте"
+  ],
+  "🔒 {nome}    ·    protected": [
+   "🔒 {nome}    ·    защищен"
+  ],
+  "{nome}    ·    {fatti}/{file} transcribed    ·    {secondi}": [
+   "{nome}    ·    расшифровано: {fatti}/{file}    ·    {secondi}"
+  ],
+  "Archive name:": [
+   "Имя архива:"
+  ],
+  "New archive": [
+   "Новый архив"
+  ],
+  "Protect the new archive with a password or a security key (YubiKey, Token2)?\n\nYou can also do this later using the «🔒 Protected» button.": [
+   "Защитить новый архив паролем или ключом безопасности (YubiKey, Token2)?\n\nЭто также можно сделать позже с помощью кнопки «🔒 Защищенный»."
+  ],
+  "Wait for transcription to finish (or press Stop).": [
+   "Дождитесь окончания транскрипции (или нажмите «Стоп»)."
+  ],
+  "New name for «{nome}»:": [
+   "Новое имя для «{nome}»:"
+  ],
+  "Rename archive": [
+   "Переименовать архив"
+  ],
+  "«{nome}» is protected: it must be opened (password or key) to rename it. Afterwards it locks again and you can reopen it with the new name.": [
+   "Архив «{nome}» защищен: для его переименования потребуется открыть его (введя пароль или ключ). После этого он снова заблокируется, и вы сможете открыть его под новым именем."
+  ],
+  "Exact archive name:": [
+   "Точное имя архива:"
+  ],
+  "Open hidden": [
+   "Открыть скрытое"
+  ],
+  "No hidden archive with this name.": [
+   "Скрытых архивов с таким именем не найдено."
+  ],
+  "Delete the protected archive «{nome}» with its encrypted vault?\n\nThe vault also contains AUDIO COPIES and .txt files: if the originals no longer exist, you will lose them forever.": [
+   "Удалить защищенный архив «{nome}» вместе с его зашифрованным хранилищем?\n\nВ хранилище также находятся КОПИИ АУДИО и файлы .txt: если оригиналы не сохранились, вы потеряете их навсегда."
+  ],
+  "Delete the archive «{nome}» from the app (saved transcriptions, summary, searches)?\n\nAudio files and .txt files next to the audio are NOT touched.": [
+   "Удалить архив «{nome}» из приложения (сохраненные транскрипции, сводка, поисковые запросы)?\n\nАудиофайлы и файлы .txt рядом с ними НЕ затронуты."
+  ],
+  "Delete archive": [
+   "Удалить архив"
+  ],
+  "Stops without changing anything": [
+   "Остановка без изменения чего-либо"
+  ],
+  "copying and checking {nome}  ·  {fatti} of {totale}": [
+   "копирование и проверка {nome}  ·  {fatti} из {totale}"
+  ],
+  "stopping…": [
+   "остановка…"
+  ],
+  "choose the key…": [
+   "выберите ключ…"
+  ],
+  "no key connected: connect it and press ↻": [
+   "нет подключенного ключа: подключите его и нажмите ↻"
+  ],
+  "Password": [
+   "Пароль"
+  ],
+  "Security key (YubiKey, Token2…: touch + PIN)": [
+   "Защитный ключ (YubiKey, Token2…: касание + PIN)"
+  ],
+  "at least 8 characters": [
+   "не менее 8 символов"
+  ],
+  "repeat password": [
+   "повторите пароль"
+  ],
+  "Repeat": [
+   "Повторить"
+  ],
+  "Key": [
+   "Ключ"
+  ],
+  "Search connected keys again": [
+   "Снова найти подключенные ключи"
+  ],
+  "Key FIDO2 PIN": [
+   "PIN-код FIDO2 ключа"
+  ],
+  "The FIDO2 PIN of the key is required (set it up with Yubico Authenticator or the Token2 app). After clicking «OK», touch the key when it flashes, even multiple times. To open the archive, you will need the key and its PIN.": [
+   "Требуется PIN-код FIDO2 для ключа (настройте его через Yubico Authenticator или приложение Token2). Нажав «OK», коснитесь ключа, когда он замигает (возможно, несколько раз). Для открытия архива понадобятся ключ и его PIN-код."
+  ],
+  "Plain original audio": [
+   "Обычное исходное аудио"
+  ],
+  "Audio files are copied into the vault and checked byte by byte. Afterwards:": [
+   "Аудиофайлы копируются в хранилище и проверяются байт за байтом. После этого:"
+  ],
+  "Move originals to trash (recommended: you can still recover them)": [
+   "Переместить оригиналы в корзину (рекомендуется: их все еще можно будет восстановить)"
+  ],
+  "Delete originals (they remain only in the vault)": [
+   "Удалить оригиналы (они останутся только в хранилище)"
+  ],
+  "Leave originals where they are (they remain readable by anyone)": [
+   "Оставить оригиналы на месте (они останутся доступными для чтения кому угодно)"
+  ],
+  "List of archives": [
+   "Список архивов"
+  ],
+  "Hide from the list (reopen with «Open hidden…» by typing the exact name)": [
+   "Скрыть из списка (открыть снова с помощью «Открыть скрытое…», введя точное имя)"
+  ],
+  "The password must be at least 8 characters long.": [
+   "Пароль должен содержать не менее 8 символов."
+  ],
+  "The two passwords do not match.": [
+   "Пароли не совпадают."
+  ],
+  "Choose the key from the list (if it is not there, connect it and press ↻).": [
+   "Выберите ключ из списка (если его нет, подключите его и нажмите ↻)."
+  ],
+  "Type the FIDO2 PIN of the key (at least 4 characters).": [
+   "Введите PIN-код FIDO2 для ключа (не менее 4 символов)."
+  ],
+  "Recovery key": [
+   "Ключ восстановления"
+  ],
+  "Recovery key · {nome}": [
+   "Ключ восстановления · {nome}"
+  ],
+  "The recovery key was not shown: without a password or security key, the archive cannot be reopened.": [
+   "Ключ восстановления не был показан: без пароля или ключа безопасности архив невозможно открыть повторно."
+  ],
+  "Write it down on paper and keep it in a safe place. It opens the archive even if you forget your password or lose your security key. <b>It will not be shown again.</b> Anyone who has it can read the archive: do not save it in a plain text file.": [
+   "Запишите его на бумаге и храните в надежном месте. Он открывает архив, даже если вы забудете пароль или потеряете ключ безопасности. <b>Он больше не будет показан.</b> Любой, у кого он есть, сможет прочитать архив: не сохраняйте его в текстовом файле."
+  ],
+  "⧉ Copy": [
+   "⧉ Копировать"
+  ],
+  "Copy to clipboard (to print it or save it in a password manager)": [
+   "Копировать в буфер обмена (чтобы распечатать или сохранить в менеджере паролей)"
+  ],
+  "I have written down the recovery key in a safe place": [
+   "Я записал ключ восстановления в надежном месте"
+  ],
+  "Protected archive": [
+   "Защищенный архив"
+  ],
+  "This archive is encrypted.": [
+   "Этот архив зашифрован."
+  ],
+  "Choose the security key you protected it with, type its PIN, and press «Open»: then touch it when it flashes.": [
+   "Выберите ключ безопасности, которым он защищен, введите его PIN-код и нажмите «Открыть», а затем коснитесь ключа, когда он замигает."
+  ],
+  "Type the password to open it.": [
+   "Введите пароль для открытия."
+  ],
+  "Key PIN": [
+   "PIN-код ключа"
+  ],
+  "password": [
+   "пароль"
+  ],
+  "I forgot the password: use the recovery key": [
+   "Я забыл пароль: использовать ключ восстановления"
+  ],
+  "I lost the key or the PIN: use the recovery key": [
+   "Я потерял ключ или PIN-код: использовать ключ восстановления"
+  ],
+  "xxxxxxxx-xxxxxxxx-… (64 digits)": [
+   "xxxxxxxx-xxxxxxxx-… (64 цифры)"
+  ],
+  "🔓 Open": [
+   "🔓 Открыть"
+  ],
+  "Type the PIN of the chosen key (at least 4 characters).": [
+   "Введите PIN-код выбранного ключа (не менее 4 символов)."
+  ],
+  "Protected": [
+   "Защищено"
+  ],
+  "Protected · {nome}": [
+   "Защищено · {nome}"
+  ],
+  "security key (FIDO2) + PIN": [
+   "защитный ключ (FIDO2) + PIN-код"
+  ],
+  "<span style='color:{GRN}'>● protected</span> with {metodo}. It is now open (unencrypted only in memory, for you): it closes when you exit the program, open another archive, or click «Lock now».": [
+   "<span style='color:{GRN}'>● защищен</span> с помощью {metodo}. Сейчас он открыт (расшифрован только в памяти для вас): он закроется при выходе из программы, открытии другого архива или нажатии кнопки «Заблокировать сейчас»."
+  ],
+  "Encrypted vault": [
+   "Зашифрованное хранилище"
+  ],
+  "Closes the archive and makes it unreadable": [
+   "Закрывает архив и делает его нечитаемым"
+  ],
+  "🔒 Lock now": [
+   "🔒 Заблокировать сейчас"
+  ],
+  "Change password": [
+   "Изменить пароль"
+  ],
+  "Change method or key…": [
+   "Сменить метод или ключ…"
+  ],
+  "Switch from password to security key (or vice versa), or use another key": [
+   "Переключиться с пароля на ключ безопасности (или наоборот) либо использовать другой ключ"
+  ],
+  "<span style='color:%s'>● hidden</span>: does not appear in the archive list; reopen with \"Open hidden…\" by typing the exact name.": [
+   "<span style='color:%s'>● скрыт</span>: не отображается в списке архивов; откройте его снова через «Открыть скрытый…», введя точное имя."
+  ],
+  "Show in list": [
+   "Показать в списке"
+  ],
+  "🙈 Hide from list and close": [
+   "🙈 Скрыть из списка и закрыть"
+  ],
+  "No longer appears among archives: to reopen it, you need the exact name": [
+   "Больше не отображается среди архивов: для повторного открытия требуется точное имя"
+  ],
+  "By protecting the archive, everything goes into an encrypted folder (the vault, AES-256): archive, transcriptions, summaries, searches, .txt files, and a copy of the audio. Without the password or security key, it is unreadable. Audio added later is also copied into the vault.": [
+   "При защите архива все помещается в зашифрованную папку (хранилище, AES-256): архив, транскрипции, сводки, результаты поиска, файлы .txt и копия аудио. Без пароля или ключа безопасности содержимое нечитаемо. Аудио, добавленное позже, также копируется в хранилище."
+  ],
+  "Vault folder": [
+   "Папка хранилища"
+  ],
+  "(change folder in SETTINGS)": [
+   "(измените папку в НАСТРОЙКАХ)"
+  ],
+  "To copy: {x} audio files, {byte}.": [
+   "Для копирования: аудиофайлов: {x}, {byte}."
+  ],
+  "🔒 Protect this archive…": [
+   "🔒 Защитить этот архив…"
+  ],
+  "Remove protection…": [
+   "Удалить защиту…"
+  ],
+  "Choose how to open it from now on.": [
+   "Выберите, как открывать его в дальнейшем."
+  ],
+  "Protect archive": [
+   "Защитить архив"
+  ],
+  "Protecting archive": [
+   "Защита архива"
+  ],
+  "Archive not protected, nothing has changed:\n{e}": [
+   "Архив не защищен, ничего не изменилось:\n{e}"
+  ],
+  "Archive protected, but some originals were not removed:\n": [
+   "Архив защищен, но некоторые оригиналы не были удалены:\n"
+  ],
+  "Hide archive": [
+   "Скрыть архив"
+  ],
+  "The archive «{nome}» disappears from the list and closes. To reopen it: Archives → «Open hidden…» and type the EXACT name (including uppercase), then password or key.\n\nIf you forget the name, the archive can no longer be found from the program.": [
+   "Архив «{nome}» исчезает из списка и закрывается. Чтобы открыть его снова: Архивы → «Открыть скрытый…» и введите ТОЧНОЕ имя (с учетом регистра), а затем пароль или ключ.\n\nЕсли вы забудете имя, архив больше не удастся найти через программу."
+  ],
+  "Hide": [
+   "Скрыть"
+  ],
+  "The archive is back in the list.": [
+   "Архив снова в списке."
+  ],
+  "Current password:": [
+   "Текущий пароль:"
+  ],
+  "New password": [
+   "Новый пароль"
+  ],
+  "Password changed. The recovery key remains the same.": [
+   "Пароль изменен. Ключ восстановления остался прежним."
+  ],
+  "Change method or key": [
+   "Изменить метод или ключ"
+  ],
+  "The vault is recreated with the new method (copy everything, then swap): you will receive a NEW recovery key, the old one will no longer work.": [
+   "Хранилище создается заново с использованием нового метода (копирование всего, затем замена): вы получите НОВЫЙ ключ восстановления, старый больше работать не будет."
+  ],
+  "Recreating vault": [
+   "Пересоздание хранилища"
+  ],
+  "Method not changed:\n{e}": [
+   "Метод не изменен:\n{e}"
+  ],
+  "Remove protection": [
+   "Удалить защиту"
+  ],
+  "The archive becomes unencrypted again: data and transcriptions in the program folder, audio (and .txt files) in the folder you choose now. Then the encrypted vault is deleted.": [
+   "Архив снова становится незашифрованным: данные и транскрипции — в папке программы, аудио (и файлы .txt) — в выбранной вами папке. Затем зашифрованное хранилище удаляется."
+  ],
+  "Choose folder…": [
+   "Выбрать папку…"
+  ],
+  "Where to place the unencrypted audio": [
+   "Куда поместить расшифрованное аудио"
+  ],
+  "Removing protection": [
+   "Удаление защиты"
+  ],
+  "Protection not removed, nothing has changed:\n{e}": [
+   "Защита не снята, ничего не изменилось:\n{e}"
+  ],
+  "Archive unencrypted again. Audio in {dest}.": [
+   "Архив снова расшифрован. Аудио сохранено в {dest}."
+  ],
+  "1. Press <b>Copy request</b> (~{x:,} tokens) and paste it into an AI chat (claude.ai, gemini.google.com, chatgpt.com).<br>2. Copy the response (the JSON) and paste it below.": [
+   "1. Нажмите <b>Копировать запрос</b> (~{x:,} токенов) и вставьте его в чат с ИИ (claude.ai, gemini.google.com, chatgpt.com).<br>2. Скопируйте ответ (JSON) и вставьте его ниже."
+  ],
+  "⧉ Copy request": [
+   "⧉ Копировать запрос"
+  ],
+  "Paste the AI response here": [
+   "Вставьте ответ ИИ сюда"
+  ],
+  "⇣ Use this response": [
+   "⇣ Использовать этот ответ"
+  ],
+  "copied": [
+   "скопировано"
+  ],
+  "TRANSCRIBE": [
+   "ТРАНСКРИБИРОВАТЬ"
+  ],
+  "Audio files": [
+   "Аудиофайлы"
+  ],
+  "Transcribed": [
+   "Расшифровано"
+  ],
+  "Audio transcribed": [
+   "Аудио расшифровано"
+  ],
+  "Errors": [
+   "Ошибки"
+  ],
+  "Folders and files to transcribe": [
+   "Папки и файлы для транскрипции"
+  ],
+  "+ Folder": [
+   "+ Папка"
+  ],
+  "An entire folder (including subfolders, if enabled below)": [
+   "Целая папка (включая подпапки, если включено ниже)"
+  ],
+  "+ File": [
+   "+ Файл"
+  ],
+  "− Remove": [
+   "− Удалить"
+  ],
+  "Include subfolders": [
+   "Включая подпапки"
+  ],
+  "Include videos (mp4, mkv…: audio will be transcribed)": [
+   "Включая видео (mp4, mkv…: аудио будет расшифровано)"
+  ],
+  "Options": [
+   "Параметры"
+  ],
+  "Language for all files in the archive. «Automatic»: Whisper detects it automatically for each file (and for each part). A fixed language prevents the model from slipping into English or Spanish during difficult passages. For a single file: right-click the file → Language.": [
+   "Язык для всех файлов в архиве. «Автоматически»: Whisper определяет его самостоятельно для каждого файла (и каждой части). Фиксированный язык не дает модели сбиваться на английский или испанский на сложных участках. Для отдельного файла: щелкните файл правой кнопкой мыши → Язык."
+  ],
+  "Recognize speakers (Voice 1, Voice 2…)": [
+   "Распознавать говорящих (Голос 1, Голос 2…)"
+  ],
+  "Requires the pyannote model in VoiceStudio and a Hugging Face token. With this option, the language is always automatic.": [
+   "Требуется модель pyannote в VoiceStudio и токен Hugging Face. При этом параметре язык всегда определяется автоматически."
+  ],
+  "Split files longer than 20 min into 15 min parts": [
+   "Делить файлы длиннее 20 мин на части по 15 мин"
+  ],
+  "Low text in a part: retry with Whisper PyTorch": [
+   "Мало текста в части: повтор через Whisper PyTorch"
+  ],
+  "The standard VoiceStudio engine has a filter that skips «voice-free» parts: on difficult recordings, it may also skip speech. If a part still has little text even after trying channels, VoiceStudio switches that part to Whisper PyTorch (without filter, slower) and then returns to the standard engine. Requires Whisper PyTorch to be downloaded (SETTINGS → Tools).": [
+   "Стандартный движок VoiceStudio имеет фильтр, пропускающий участки «без голоса»: на сложных записях он может пропустить и речь. Если в фрагменте остается мало текста даже после смены каналов, VoiceStudio переключает этот фрагмент на Whisper PyTorch (без фильтра, работает медленнее), а затем возвращается к стандартному движку. Требуется загрузка Whisper PyTorch (НАСТРОЙКИ → Инструменты)."
+  ],
+  "Engine for all files in the archive.\nFaster-Whisper: fast, with a filter that skips voice-free parts (on distant recordings it may also skip speech).\nWhisper PyTorch: no filter, suitable for distant recordings; about 10 times slower. VoiceStudio uses it for the queue and then returns to the previous engine. Requires downloading (SETTINGS → Tools).": [
+   "Движок для всех файлов в архиве.\nFaster-Whisper: быстрый, с фильтром, пропускающим участки без голоса (на удаленных записях может пропускать и речь).\nWhisper PyTorch: без фильтра, подходит для удаленных записей; примерно в 10 раз медленнее. VoiceStudio использует его для очереди, а затем возвращает предыдущий движок. Требуется загрузка (НАСТРОЙКИ → Инструменты)."
+  ],
+  "Engine": [
+   "Движок"
+  ],
+  "Timestamp for each word (word-by-word karaoke)": [
+   "Метки времени для каждого слова (караоке по словам)"
+  ],
+  "When listening in TRANSCRIPTIONS, the exact word being spoken is highlighted. Applies to files transcribed from now on; transcription is slightly slower.": [
+   "При прослушивании в ТРАНСКРИПЦИЯХ подсвечивается именно то слово, которое произносится в данный момент. Применяется к файлам, расшифрованным с этого момента; транскрипция идет немного медленнее."
+  ],
+  "Where to save .txt files": [
+   "Где сохранять файлы .txt"
+  ],
+  "Next to each audio file (same name)": [
+   "Рядом с каждым аудиофайлом (с тем же именем)"
+  ],
+  "In a folder:": [
+   "В папку:"
+  ],
+  "(default: inside the archive)": [
+   "(по умолчанию: внутри архива)"
+  ],
+  "Timestamps in .txt  [00:01:23]": [
+   "Метки времени в .txt  [00:01:23]"
+  ],
+  "Include .srt subtitles": [
+   "Включать субтитры .srt"
+  ],
+  "↻ Rewrite .txt": [
+   "↻ Перезаписать .txt"
+  ],
+  "Rewrites .txt (and .srt) files already transcribed using current options, without transcribing again": [
+   "Перезаписывает файлы .txt (и .srt), уже расшифрованные с использованием текущих параметров, без повторной транскрипции"
+  ],
+  "⏻ Start VoiceStudio": [
+   "⏻ Запустить VoiceStudio"
+  ],
+  "⚙ Prepare model": [
+   "⚙ Подготовить модель"
+  ],
+  "Makes VoiceStudio use an already downloaded transcription model, or downloads it": [
+   "Заставляет VoiceStudio использовать уже загруженную модель транскрипции или загружает ее"
+  ],
+  "Files": [
+   "Файлы"
+  ],
+  "filter by name…": [
+   "фильтр по имени…"
+  ],
+  "Duration": [
+   "Длит."
+  ],
+  "Folder": [
+   "Папка"
+  ],
+  "Name": [
+   "Имя"
+  ],
+  "Size": [
+   "Размер"
+  ],
+  "Status": [
+   "Статус"
+  ],
+  "↻ Check for new files": [
+   "↻ Проверить новые файлы"
+  ],
+  "Rescans folders: adds new files, flags changed or missing ones": [
+   "Повторное сканирование папок: добавляет новые файлы, отмечает измененные или пропавшие"
+  ],
+  "▶ Transcribe": [
+   "▶ Распознать"
+  ],
+  "■ Stop": [
+   "■ Стоп"
+  ],
+  "Stops after the current file (or after the current part, if the file is split)": [
+   "Останавливается после текущего файла (или после текущей части, если файл разбит)"
+  ],
+  "The file currently being processed, split into its parts: green = done, orange = low speech detected, scrolling lines = in progress (estimated progress)": [
+   "Обрабатываемый файл, разбитый на части: зеленый = готово, оранжевый = мало речи, бегущие строки = выполняется (примерный прогресс)"
+  ],
+  "not found (disconnected drive?)": [
+   "не найден (диск отключен?)"
+  ],
+  "1 file lasts": [
+   "Длительность 1 файла"
+  ],
+  "{n_lunghi} files last": [
+   "{n_lunghi} файлов длятся"
+  ],
+  "{quanti} more than 20 minutes: split into parts of about 15 (cut at pauses), transcribed one at a time, and then joined back together into a single transcription with the correct timestamps. Each finished part is saved: «Stop» or an interruption do not restart from the beginning.": [
+   "{quanti} длиннее 20 минут: разбивается на части примерно по 15 минут (паузы обрезаются), распознается по очереди, а затем объединяется в единую расшифровку с правильными метками времени. Каждая готовая часть сохраняется: «Стоп» или прерывание не начинают работу сначала."
+  ],
+  "It activates when there is a file longer than 20 minutes in the archive.": [
+   "Активируется, когда в архиве есть файл длиннее 20 минут."
+  ],
+  "CHANGED": [
+   "ИЗМЕНЕНО"
+  ],
+  "IN PROGRESS {x}/{n}": [
+   "В ПРОЦЕССЕ {x}/{n}"
+  ],
+  "identical to {altro}, already transcribed: it will not be transcribed. If that one is deleted, the transcription will switch to this file.": [
+   "совпадает с {altro}, уже расшифрован: не будет распознаваться. Если тот удалить, расшифровка переключится на этот файл."
+  ],
+  "{x} (chosen: {lingua_scelta})": [
+   "{x} (выбрано: {lingua_scelta})"
+  ],
+  "manually chosen for this file": [
+   "выбрано вручную для этого файла"
+  ],
+  "recognized language": [
+   "распознанный язык"
+  ],
+  "hover over «ERROR» for details": [
+   "наведи на «ОШИБКА» для подробностей"
+  ],
+  "▶ Transcribe {n} files": [
+   "▶ Распознать файлов: {n}"
+  ],
+  "<span style='color:{GRN}'>● ready</span> · engine {x}<br><span style='color:{DIM}'>{x2}</span>": [
+   "<span style='color:{GRN}'>● готово</span> · движок {x}<br><span style='color:{DIM}'>{x2}</span>"
+  ],
+  "<span style='color:{ORG}'>◐ starting up…</span>": [
+   "<span style='color:{ORG}'>◐ запуск…</span>"
+  ],
+  "<span style='color:{RED}'>○ offline</span> · press «Start VoiceStudio» (or open it from the menu)": [
+   "<span style='color:{RED}'>○ не в сети</span> · нажми «Запустить VoiceStudio» (или открой ее из меню)"
+  ],
+  "Folder with audio files": [
+   "Папка с аудиофайлами"
+  ],
+  "Audio and video ({est})": [
+   "Аудио и видео ({est})"
+  ],
+  "Remove from archive": [
+   "Удалить из архива"
+  ],
+  "Remove «{s}» from the archive?\n\nThe files and .txt files on disk will remain; files that came only from there will disappear from the archive.": [
+   "Удалить «{s}» из архива?\n\nФайлы и файлы .txt на диске останутся; файлы, которые были только там, исчезнут из архива."
+  ],
+  "Remove": [
+   "Удалить"
+  ],
+  "Folder for .txt files": [
+   "Папка для файлов .txt"
+  ],
+  "rewrote {n} .txt files with current options": [
+   "перезаписано .txt-файлов: {n} (с текущими параметрами)"
+  ],
+  "folders rescanned · {nuovi} new, {cambiati} changed, {mancanti} missing": [
+   "папки пересканированы · {nuovi} новых, {cambiati} измененных, {mancanti} отсутствующих"
+  ],
+  "{doppi} duplicates of already transcribed files": [
+   "{doppi} дубликатов уже расшифрованных файлов"
+  ],
+  "{spostati} transcriptions transferred to the remaining copy": [
+   "{spostati} расшифровок перенесено на оставшуюся копию"
+  ],
+  "{n} files over 20 min: can be split into 15-minute parts": [
+   "{n} файлов длиннее 20 мин: можно разбить на 15-минутные части"
+  ],
+  "▶ Listen": [
+   "▶ Прослушать"
+  ],
+  "☰ View transcription": [
+   "☰ Просмотреть расшифровку"
+  ],
+  "No .txt file.": [
+   "Нет файла .txt."
+  ],
+  "📄 Open the .txt file": [
+   "📄 Открыть файл .txt"
+  ],
+  "Mark as verified ({ids})": [
+   "Отметить как проверенные ({ids})"
+  ],
+  "☐ Unmark «verified» ({ids})": [
+   "☐ Снять отметку «проверено» ({ids})"
+  ],
+  "↻ Transcribe again ({ids})": [
+   "↻ Распознать снова ({ids})"
+  ],
+  "🌐 Language ({ids})": [
+   "🌐 Язык ({ids})"
+  ],
+  "Same as archive ({nome_arch})": [
+   "Как в архиве ({nome_arch})"
+  ],
+  "Automatic (recognized)": [
+   "Автоматически (распознанный)"
+  ],
+  "Remove from archive ({ids})": [
+   "Удалить из архива ({ids})"
+  ],
+  "{fatti} of these files are already transcribed. Do you want to set them to be transcribed again with the new language?": [
+   "Из этих файлов {fatti} уже расшифрованы. Хочешь запустить их повторное распознавание на новом языке?"
+  ],
+  "Yes, re-transcribe": [
+   "Да, перераспознать"
+  ],
+  "Remove {ids} files from the archive (not from disk)? They will reappear with «Search for new files» if they remain in the folders.": [
+   "Удалить {ids} файлов из архива (не с диска)? Они снова появятся при выборе «Найти новые файлы», если останутся в папках."
+  ],
+  "VoiceStudio is offline: starting it up…": [
+   "VoiceStudio не в сети: запускаю…"
+  ],
+  "VoiceStudio did not start within 4 minutes.": [
+   "VoiceStudio не запустилась за 4 минуты."
+  ],
+  "VoiceStudio does not have an active transcription model: trying to use a pre-downloaded one…": [
+   "В VoiceStudio нет активной модели распознавания: пробую использовать уже скачанную…"
+  ],
+  "model activated: {repo}": [
+   "модель активирована: {repo}"
+  ],
+  "starting…": [
+   "запуск…"
+  ],
+  "about {x} remaining": [
+   "осталось примерно {x}"
+  ],
+  "preparing file…": [
+   "подготовка файла…"
+  ],
+  "✂ {fid}: split into {tagli} parts ({x})": [
+   "✂ {fid}: разбито на {tagli} частей ({x})"
+  ],
+  "part {x}/{n} ·": [
+   "часть {x}/{n} ·"
+  ],
+  "part {x}/{n}": [
+   "часть {x}/{n}"
+  ],
+  "{inizio}–{fine}: spoken {perc:.0f}% · {x:.0f} words/min": [
+   "{inizio}–{fine}: речь {perc:.0f}% · {x:.0f} слов/мин"
+  ],
+  "already done": [
+   "уже готово"
+  ],
+  "{fid} · {durata} of audio in {secondi_lavoro} s · {x}": [
+   "{fid} · {durata} аудио за {secondi_lavoro} с · {x}"
+  ],
+  "{pezzi} parts merged": [
+   "объединено частей: {pezzi}"
+  ],
+  "done · {durata} of audio in {secondi_lavoro:.0f} s": [
+   "готово · {durata} аудио за {secondi_lavoro:.0f} с"
+  ],
+  "error: see below": [
+   "ошибка: см. ниже"
+  ],
+  "about {resto:.0f} s": [
+   "около {resto:.0f} с"
+  ],
+  "almost done…": [
+   "почти готово…"
+  ],
+  "file {x} of {n} · this file {x2:.0f}%": [
+   "файл {x} из {n} · этот файл {x2:.0f}%"
+  ],
+  ", {errori} errors": [
+   ", ошибок: {errori}"
+  ],
+  "finished · {fatti} transcribed": [
+   "завершено · расшифровано: {fatti}"
+  ],
+  "stopped · {fatti} transcribed": [
+   "остановлено · расшифровано: {fatti}"
+  ],
+  "<span style='color:{RED}'>✖ {e}</span>": [
+   "<span style='color:{RED}'>✖ {e}</span>"
+  ],
+  "Transcription model": [
+   "Модель распознавания"
+  ],
+  "Download": [
+   "Скачать"
+  ],
+  "{e}\n\nDownload the recommended model in VoiceStudio (Whisper large-v3 Turbo, about 1.6 GB)?": [
+   "{e}\n\nСкачать рекомендуемую модель в VoiceStudio (Whisper large-v3 Turbo, около 1.6 ГБ)?"
+  ],
+  "stopping after the current file (or part)…": [
+   "остановка после текущего файла (или части)…"
+  ],
+  "VoiceStudio is now transcribing with {repo}.": [
+   "VoiceStudio теперь распознает с помощью {repo}."
+  ],
+  "No transcription model is downloaded in VoiceStudio.\n\nDownload Whisper large-v3 Turbo (about 1.6 GB, fast and accurate, 99 languages)?": [
+   "В VoiceStudio не скачана модель распознавания.\n\nСкачать Whisper large-v3 Turbo (около 1.6 ГБ, быстрая и точная, 99 языков)?"
+  ],
+  "⟳ downloading model in VoiceStudio…": [
+   "⟳ скачивание модели в VoiceStudio…"
+  ],
+  "⟳ downloading model… {fatto}": [
+   "⟳ скачивание модели… {fatto}"
+  ],
+  "model ready: {repo}": [
+   "модель готова: {repo}"
+  ],
+  "TRANSCRIPTIONS": [
+   "РАСШИФРОВКИ"
+  ],
+  "Transcribed files": [
+   "Расшифрованные файлы"
+  ],
+  "Main topic": [
+   "Тема"
+  ],
+  "Verified: transcription checked or audio listened to (reminder for you)": [
+   "Проверено: расшифровка проверена или аудио прослушано (напоминание для тебя)"
+  ],
+  "📄 Open .txt": [
+   "📄 Открыть .txt"
+  ],
+  "⧉ Copy text": [
+   "⧉ Скопировать текст"
+  ],
+  "Verified": [
+   "Проверено"
+  ],
+  "Reminder: transcription checked or audio already listened to": [
+   "Напоминание: расшифровка проверена или аудио уже прослушано"
+  ],
+  "Click on a part: selects it and jumps the text to its start. Green = ok, orange = low speech detected (might need re-transcription)": [
+   "Нажми на часть: она выбирается, и текст переносится к ее началу. Зеленый = ок, оранжевый = мало распознанной речи (возможно, стоит перераспознать)"
+  ],
+  "From": [
+   "От"
+  ],
+  "Method": [
+   "Метод"
+  ],
+  "Spoken": [
+   "Речь"
+  ],
+  "Starts with…": [
+   "Начинается с…"
+  ],
+  "To": [
+   "До"
+  ],
+  "Words/min": [
+   "Слов/мин"
+  ],
+  "Useful words per minute (without repetitions and hallucinated phrases)": [
+   "Полезных слов в минуту (без повторений и галлюцинаций)"
+  ],
+  "Which audio to use (for stereo files):\n• Automatic: normal; if little speech is recognized, tries the channels and, if downloaded, DeepFilterNet\n• Left / Right only: useful if one channel has mostly noise\n• Difference L − R: removes what is identical in both channels (centered noise)": [
+   "Какое аудио использовать (для стереофайлов):\n• Автоматически: нормально; если распознается мало речи, проверяются каналы и, если скачан, DeepFilterNet\n• Только левый / правый: полезно, если в одном канале в основном шум\n• Разница L − R: удаляет то, что одинаково в обоих каналах (центрированный шум)"
+  ],
+  "Audio cleaning before transcription (for this part only, the original is untouched):\n• DeepFilterNet: removes hiss, wind, hum; best suited for speech\n• RNNoise: similar, lighter, and less effective\n• Demucs: separates voice from music\n": [
+   "Очистка аудио перед распознаванием (только для этой части, оригинал не изменяется):\n• DeepFilterNet: удаляет шипение, ветер, гул; лучше всего подходит для речи\n• RNNoise: похожее, более легкое и менее эффективное\n• Demucs: отделяет голос от музыки\n"
+  ],
+  "Resemble Enhance: removes noise; «rebuilds» and re-synthesizes the voice (very slow)\n": [
+   "Resemble Enhance: удаляет шум; «восстанавливает» и синтезирует голос заново (очень медленно)\n"
+  ],
+  "With Whisper PyTorch, no cleaning is usually better: on cleaned audio it tends to hallucinate phrases.": [
+   "С Whisper PyTorch очистка обычно не нужна: на очищенном аудио модель склонна галлюцинировать фразы."
+  ],
+  "Faster-Whisper: the standard VoiceStudio engine, with a filter that skips non-vocal parts: on difficult recordings it may discard speech too.\nWhisper PyTorch: the same Whisper Turbo model without that filter (slower). VoiceStudio switches to this engine only for the part and then automatically reverts to the previous one.": [
+   "Faster-Whisper: стандартный движок VoiceStudio с фильтром, пропускающим неречевые фрагменты: на сложных записях он может отсеивать и речь.\nWhisper PyTorch: та же модель Whisper Turbo без этого фильтра (медленнее). VoiceStudio переключается на этот движок только для этой части, а затем автоматически возвращается к предыдущему."
+  ],
+  "▶ Listen to part": [
+   "▶ Прослушать часть"
+  ],
+  "↻ Retranscribe part": [
+   "↻ Перераспознать часть"
+  ],
+  "Transcribe only this part again and put it back in place (also in the .txt)": [
+   "Распознать только эту часть заново и вернуть на место (также в .txt)"
+  ],
+  "Channels": [
+   "Каналы"
+  ],
+  "Cleanup": [
+   "Очистка"
+  ],
+  "⇄ Other version": [
+   "⇄ Другая версия"
+  ],
+  "Follow audio": [
+   "Следовать за аудио"
+  ],
+  "While playing, the text scrolls automatically to keep the currently heard sentence in view": [
+   "Во время воспроизведения текст автоматически прокручивается, чтобы удерживать слышимое в данный момент предложение на экране"
+  ],
+  "pause (space) or double-click a sentence to correct it here": [
+   "поставь на паузу (пробел) или дважды кликни по предложению, чтобы исправить его здесь"
+  ],
+  "Listen to this sentence again from the beginning": [
+   "Прослушать это предложение снова с начала"
+  ],
+  "Previous sentence": [
+   "Предыдущее предложение"
+  ],
+  "Next sentence": [
+   "Следующее предложение"
+  ],
+  "Save": [
+   "Сохранить"
+  ],
+  "Save correction (ENTER). ESC cancels. Empty text removes the sentence.": [
+   "Сохранить исправление (ВВОД). ESC отменяет. Пустой текст удаляет предложение."
+  ],
+  "Verified (reminder)": [
+   "Проверено (напоминание)"
+  ],
+  "language {codice}": [
+   "язык {codice}"
+  ],
+  "{n} sentences": [
+   "предложений: {n}"
+  ],
+  "corrected": [
+   "исправлено"
+  ],
+  "transcribed: {testo}": [
+   "распознано: {testo}"
+  ],
+  "Remove sentence": [
+   "Удалить предложение"
+  ],
+  "The text is empty: remove this sentence from the transcription?": [
+   "Текст пустой: удалить это предложение из расшифровки?"
+  ],
+  "sentence corrected · .txt updated": [
+   "предложение исправлено · .txt обновлен"
+  ],
+  "sentence removed · .txt updated": [
+   "предложение удалено · .txt обновлен"
+  ],
+  "<b style='color:{YEL}'>PARTS</b>": [
+   "<b style='color:{YEL}'>ЧАСТИ</b>"
+  ],
+  "the whole file is a single part": [
+   "весь файл — одна цельная часть"
+  ],
+  "{n} parts": [
+   "частей: {n}"
+  ],
+  "<span style='color:{ORG}'>{sospetti} with little recognized text (orange)</span>": [
+   "<span style='color:{ORG}'>{sospetti} с малым количеством распознанного текста (оранжевый)</span>"
+  ],
+  "{parole} words; without repetitions about {x} (people usually speak at 100–150 words per minute)": [
+   "{parole} слов; без повторов примерно {x} (обычно говорят со скоростью 100–150 слов в минуту)"
+  ],
+  "{nome_c}  (to be downloaded in SETTINGS)": [
+   "{nome_c}  (нужно скачать в НАСТРОЙКАХ)"
+  ],
+  "Restores the other version of this part: {i}, {x} useful words (now: {x2}). The current version remains as the other: switch back by pressing it again.": [
+   "Восстанавливает другую версию этой части: {i}, {x} полезных слов (сейчас: {x2}). Текущая версия останется как альтернативная: переключитесь обратно, нажав еще раз."
+  ],
+  "After a retranscription, the previous version of the part can be restored here": [
+   "После повторной транскрибации здесь можно восстановить предыдущую версию части"
+  ],
+  "part {x}: other version restored · {info} · {x2} useful words": [
+   "часть {x}: восстановлена другая версия · {info} · {x2} полезных слов"
+  ],
+  "A transcription is already in progress (TRANSCRIBE): please wait until it finishes.": [
+   "Транскрибация уже выполняется (ТРАНСКРИБИРОВАТЬ): пожалуйста, дождитесь окончания."
+  ],
+  "Retranscribe part": [
+   "Транскрибировать часть повторно"
+  ],
+  "You manually corrected {corretti} sentences in this part: retranscribing the part will discard the corrections. Continue?": [
+   "Вы вручную исправили {corretti} предложений в этой части: при повторной транскрибации исправления будут потеряны. Продолжить?"
+  ],
+  "Retranscribe": [
+   "Повторить транскрибацию"
+  ],
+  "«Reconstruct voice» is very slow: about 2 minutes of work for every minute of audio (this part: about {x}). Usually «remove noise» is enough. Continue?": [
+   "«Восстановить голос» работает очень медленно: примерно 2 минуты работы на каждую минуту аудио (эта часть: около {x}). Обычно достаточно функции «удалить шум». Продолжить?"
+  ],
+  "Continue": [
+   "Продолжить"
+  ],
+  "part {x} · {inizio}–{fine}": [
+   "часть {x} · {inizio}–{fine}"
+  ],
+  "The new result ({ris_ok}) seems worse: {utili} useful words against {utili_prima} previously (repeated or invented sentences count very little). The previous version has been kept.\n\nDo you still want to use the new one? You can always switch between them using «⇄ Other version».": [
+   "Новый результат ({ris_ok}) кажется хуже: {utili} полезных слов против {utili_prima} ранее (повторяющиеся или выдуманные предложения почти не учитываются). Сохранена предыдущая версия.\n\nВсе равно хотите использовать новую? Вы всегда можете переключаться между ними с помощью кнопки «⇄ Другая версия»."
+  ],
+  "Use new one": [
+   "Использовать новую"
+  ],
+  "part {x} retranscribed · {utili} useful words (previously {x2}) · spoken {x3:.0f}% · {ris_ok} · «⇄ Other version» restores the previous one": [
+   "часть {x} перетранскрибирована · {utili} полезных слов (ранее {x2}) · произнесено {x3:.0f}% · {ris_ok} · «⇄ Другая версия» восстанавливает прежнюю"
+  ],
+  "The .txt file is missing: press «Rewrite .txt files» in TRANSCRIBE.": [
+   "Файл .txt отсутствует: нажмите «Перезаписать файлы .txt» в разделе ТРАНСКРИБИРОВАТЬ."
+  ],
+  "text copied to clipboard": [
+   "текст скопирован в буфер обмена"
+  ],
+  "SUMMARY": [
+   "СВОДКА"
+  ],
+  "optional instructions for the AI (e.g. «focus on decisions made»)": [
+   "необязательные инструкции для ИИ (например, «сосредоточься на принятых решениях»)"
+  ],
+  "automatic": [
+   "автоматически"
+  ],
+  "Number of topics: automatic = AI decides": [
+   "Количество тем: автоматически = решает ИИ"
+  ],
+  "⚡ Generate summary": [
+   "⚡ Создать сводку"
+  ],
+  "⇩ Export report": [
+   "⇩ Экспортировать отчет"
+  ],
+  "Summary, decisions and to-dos, topics with percentages and bullet points, file summaries (Markdown)": [
+   "Сводка, решения и задачи, темы с процентами и списками, краткое содержание файлов (Markdown)"
+  ],
+  "Topics": [
+   "Темы"
+  ],
+  "What is discussed (percentage of time)": [
+   "Что обсуждается (процент времени)"
+  ],
+  "General summary": [
+   "Общая сводка"
+  ],
+  "Where it is discussed": [
+   "Где это обсуждается"
+  ],
+  "Click a topic on the left.": [
+   "Нажмите на тему слева."
+  ],
+  "Text": [
+   "Текст"
+  ],
+  "☰ Open in transcription": [
+   "☰ Открыть в транскрипции"
+  ],
+  "Decisions and to-dos": [
+   "Решения и задачи"
+  ],
+  "Due": [
+   "Срок"
+  ],
+  "Point": [
+   "Пункт"
+  ],
+  "What": [
+   "Что"
+  ],
+  "Who": [
+   "Кто"
+  ],
+  "Double-click: listen to the part where this is discussed": [
+   "Двойной щелчок: прослушать место, где это обсуждается"
+  ],
+  "AI: <b style='color:{x}'>{motivo}</b>": [
+   "ИИ: <b style='color:{x}'>{motivo}</b>"
+  ],
+  "you can use manual copy, or configure the AI in SETTINGS": [
+   "можно использовать ручное копирование или настроить ИИ в НАСТРОЙКАХ"
+  ],
+  "⧉ Summary with manual copy": [
+   "⧉ Сводка с ручным копированием"
+  ],
+  "<span style='color:{DIM}'>Transcribe some files first (TRANSCRIBE).</span>": [
+   "<span style='color:{DIM}'>Сначала транскрибируйте несколько файлов (ТРАНСКРИБИРОВАТЬ).</span>"
+  ],
+  "<span style='color:{DIM}'>{n_tr} files transcribed · summary not done yet.</span>": [
+   "<span style='color:{DIM}'>{n_tr} файлов транскрибировано · сводка еще не создана.</span>"
+  ],
+  "<span style='color:{ORG}'>▲ Files were transcribed after this summary (or removed): click «Generate» to redo it.</span>": [
+   "<span style='color:{ORG}'>▲ После создания этой сводки файлы были транскрибированы (или удалены): нажмите «Создать», чтобы пересоздать ее.</span>"
+  ],
+  "<span style='color:{GRN}'>✔ Summary updated</span> <span style='color:{DIM}'>({x}, {totale_secondi} of audio)</span>": [
+   "<span style='color:{GRN}'>✔ Сводка обновлена</span> <span style='color:{DIM}'>({x}, {totale_secondi} аудио)</span>"
+  ],
+  "<span style='color:{DIM}'>AI notes: {note}</span>": [
+   "<span style='color:{DIM}'>Заметки ИИ: {note}</span>"
+  ],
+  "<ul style='color:{YEL}'>{frasi}</ul>{corpo}{note}": [
+   "<ul style='color:{YEL}'>{frasi}</ul>{corpo}{note}"
+  ],
+  "NONE": [
+   "НЕТ"
+  ],
+  "REDO THE SUMMARY TO GET THEM": [
+   "ПЕРЕСОЗДАЙТЕ СВОДКУ, ЧТОБЫ ПОЛУЧИТЬ ИХ"
+  ],
+  "▌ DECISIONS AND TO-DOS": [
+   "▌ РЕШЕНИЯ И ЗАДАЧИ"
+  ],
+  "Decided": [
+   "Решено"
+  ],
+  "▌ WHERE IT IS DISCUSSED · {upper}": [
+   "▌ ГДЕ ЭТО ОБСУЖДАЕТСЯ · {upper}"
+  ],
+  "{descrizione}<br><span style='color:{CYA}'>{parole_chiave}</span> · {x:.0f}% of time ({x2})": [
+   "{descrizione}<br><span style='color:{CYA}'>{parole_chiave}</span> · {x:.0f}% времени ({x2})"
+  ],
+  "▌ OTHER / UNCLASSIFIED": [
+   "▌ ДРУГОЕ / НЕКЛАССИФИЦИРОВАННОЕ"
+  ],
+  "Greetings, pauses, and parts that the AI did not link to a topic.": [
+   "Приветствия, паузы и части, которые ИИ не отнес ни к одной теме."
+  ],
+  "Long archive": [
+   "Длинный архив"
+  ],
+  "Transcriptions are too long for a single AI request (~{mila} thousand characters). To ensure ALL text is included without shortening anything, I will read it in {parti} parts: {x} requests (one per part and a final one combining the topics).\n\nThe response for each part is saved as soon as it arrives: if something is interrupted, the next «Genera» will resume from the missing part.\n\nContinue?": [
+   "Транскрипции слишком длинные для одного запроса к ИИ (~{mila} тыс. символов). Чтобы гарантировать включение ВСЕГО текста без сокращений, я прочитаю его в {parti} частях: {x} запросов (по одному на каждую часть и финальный для объединения тем).\n\nОтвет по каждой части сохраняется сразу по получении: в случае прерывания следующий запуск «Создать» продолжит работу с недостающей части.\n\nПродолжить?"
+  ],
+  "{titolo} · manual copy": [
+   "{titolo} · ручное копирование"
+  ],
+  "interrupted: already completed parts remain saved": [
+   "прервано: уже завершенные части сохранены"
+  ],
+  "{n} blocks": [
+   "{n} блоков"
+  ],
+  "summary ready": [
+   "сводка готова"
+  ],
+  "\n\nAlready read parts remain saved: click «Generate» again to continue from where it stopped.": [
+   "\n\nУже прочитанные части сохранены: нажмите «Создать» еще раз, чтобы продолжить с места остановки."
+  ],
+  "request {k} of {n}:": [
+   "запрос {k} из {n}:"
+  ],
+  "<span style='color:{CYA}'>⟳ AI is reading… {passo}{t} (this may take a few minutes)</span>": [
+   "<span style='color:{CYA}'>⟳ ИИ читает… {passo}{t} (это может занять несколько минут)</span>"
+  ],
+  "Export report": [
+   "Экспортировать отчет"
+  ],
+  "Markdown (*.md);;Text (*.txt)": [
+   "Markdown (*.md);;Текст (*.txt)"
+  ],
+  "report saved to {dest}": [
+   "отчет сохранен в {dest}"
+  ],
+  "SEARCH": [
+   "ПОИСК"
+  ],
+  "what are you looking for? (e.g., quote · \"delivery date\" · what was discussed about costs?)": [
+   "что вы ищете? (например: цитата · \"дата поставки\" · что обсуждалось по поводу затрат?)"
+  ],
+  "Standard": [
+   "Стандартный"
+  ],
+  "With AI (understands the meaning)": [
+   "С помощью ИИ (понимает смысл)"
+  ],
+  "Approximate (tolerates typos)": [
+   "Приблизительный (терпим к опечаткам)"
+  ],
+  "⌕ Search": [
+   "⌕ Поиск"
+  ],
+  "⇩ Export results": [
+   "⇩ Экспортировать результаты"
+  ],
+  "All results": [
+   "Все результаты"
+  ],
+  "Already listened only": [
+   "Только прослушанные"
+  ],
+  "To listen only": [
+   "Только для прослушивания"
+  ],
+  "A point is listened to if checked; a file if marked as verified or if all its points are checked": [
+   "Точка считается прослушанной, если она отмечена; файл — если он отмечен как проверенный или если отмечены все его точки"
+  ],
+  "Previous AI searches": [
+   "Предыдущие поисковые запросы ИИ"
+  ],
+  "Standard: all words must be in the file · \"exact phrase\" · -excluded word · uppercase and accents are ignored. AI: type a topic or a question, it also finds points where it is discussed using different words.": [
+   "Стандартный: все слова должны присутствовать в файле · \"точная фраза\" · -исключенное слово · регистр и ударения игнорируются. ИИ: введите тему или вопрос, он также найдет фрагменты, где это обсуждается другими словами."
+  ],
+  "Results": [
+   "Результаты"
+  ],
+  "Found": [
+   "Найдено"
+  ],
+  "Listened": [
+   "Прослушано"
+  ],
+  "Checkmark = verified file · number = found points already listened to": [
+   "Галочка = проверенный файл · количество найденных и уже прослушанных точек"
+  ],
+  "Points in file": [
+   "Точки в файле"
+  ],
+  "Time": [
+   "Время"
+  ],
+  "Already listened (reminder: saved for future searches)": [
+   "Уже прослушано (напоминание: сохраняется для будущих поисков)"
+  ],
+  "▶ Play from here": [
+   "▶ Воспроизвести отсюда"
+  ],
+  "Check (or uncheck) the selected point": [
+   "Отметить (или снять отметку) с выбранной точки"
+  ],
+  "☰ Open in TRANSCRIPTIONS": [
+   "☰ Открыть в ТРАНСКРИПЦИЯХ"
+  ],
+  "There are no transcriptions in this archive yet.": [
+   "В этом архиве пока нет транскрипций."
+  ],
+  "search already done: result retrieved without new requests": [
+   "поиск уже выполнен: результат получен без новых запросов"
+  ],
+  "The transcriptions are too long for a single AI request. To ensure the search checks ALL the text without shortening anything, I will split it into {n} parts: {n} requests (plus one to synthesize the answer if discussed across multiple parts).\n\nContinue?": [
+   "Транскрипции слишком длинные для одного запроса к ИИ. Чтобы поиск охватил ВЕСЬ текст без сокращений, я разобью его на {n} частей: {n} запросов (плюс один для синтеза ответа, если тема обсуждалась в нескольких частях).\n\nПродолжить?"
+  ],
+  "search interrupted: completed parts remain saved": [
+   "поиск прерван: завершенные части сохранены"
+  ],
+  "request {k} of {tot} ({t})": [
+   "запрос {k} из {tot} ({t})"
+  ],
+  "<span style='color:{CYA}'>⟳ AI is searching in {blocchi} blocks{passo}…</span>": [
+   "<span style='color:{CYA}'>⟳ ИИ выполняет поиск в {blocchi} блоках{passo}…</span>"
+  ],
+  "▌ RESULTS · {per_file} FILES · {tot} POINTS": [
+   "▌ РЕЗУЛЬТАТЫ · ФАЙЛОВ: {per_file} · ТОЧЕК: {tot}"
+  ],
+  "<b style='color:{MAG}'>AI:</b>": [
+   "<b style='color:{MAG}'>ИИ:</b>"
+  ],
+  "<span style='color:{DIM}'>Also searched for: {alt}</span>": [
+   "<span style='color:{DIM}'>Также производился поиск по запросу: {alt}</span>"
+  ],
+  "<p><span style='color:{YEL}'>{et}</span>: {pezzi}</p>": [
+   "<p><span style='color:{YEL}'>{et}</span>: {pezzi}</p>"
+  ],
+  "<p style='color:{CYA}'>IN THE SUMMARY</p>": [
+   "<p style='color:{CYA}'>В СВОДКЕ</p>"
+  ],
+  "(summary not done yet)": [
+   "(сводка еще не создана)"
+  ],
+  "<p style='color:{DIM}'>In the summary: no matches{x}.</p>": [
+   "<p style='color:{DIM}'>В сводке: совпадений не найдено{x}.</p>"
+  ],
+  "No results": [
+   "Нет результатов"
+  ],
+  "Already listened": [
+   "Уже прослушано"
+  ],
+  "Checkmark = verified file · points already listened to / found": [
+   "Галочка = проверенный файл · прослушанные / найденные точки"
+  ],
+  "Perform a search first.": [
+   "Сначала выполните поиск."
+  ],
+  "Export results": [
+   "Экспортировать результаты"
+  ],
+  "# Search: {strip}": [
+   "# Поиск: {strip}"
+  ],
+  "Archive: {nome}": [
+   "Архив: {nome}"
+  ],
+  "## AI Answer": [
+   "## Ответ ИИ"
+  ],
+  "results saved to {dest}": [
+   "результаты сохранены в {dest}"
+  ],
+  "SETTINGS": [
+   "НАСТРОЙКИ"
+  ],
+  "Artificial intelligence (summary and AI search)": [
+   "Искусственный интеллект (сводка и поиск с помощью ИИ)"
+  ],
+  "Only the text of the transcripts reaches the AI (never the audio), in a request for summary or search. The answers are saved in the archive: the same request is not made again.": [
+   "ИИ получает только текст транскрипций (но никогда не аудио) при запросе сводки или поиска. Ответы сохраняются в архиве: повторный запрос для того же содержимого не отправляется."
+  ],
+  "Manual copy  ·  free (paste the request into claude.ai / gemini.google.com)": [
+   "Ручное копирование · бесплатно (вставьте запрос в claude.ai / gemini.google.com)"
+  ],
+  "Gemini API  ·  free Google AI Studio key": [
+   "Gemini API · бесплатный ключ Google AI Studio"
+  ],
+  "Claude Code  ·  use your plan limit": [
+   "Claude Code · используйте лимит вашего тарифного плана"
+  ],
+  "Google AI Studio API key (aistudio.google.com/apikey)": [
+   "Ключ API Google AI Studio (aistudio.google.com/apikey)"
+  ],
+  "Reload the list of models from Google": [
+   "Обновить список моделей от Google"
+  ],
+  "Test": [
+   "Тест"
+  ],
+  "Test key and model with a minimal request": [
+   "Проверить ключ и модель с помощью минимального запроса"
+  ],
+  "Model": [
+   "Модель"
+  ],
+  "thousand characters": [
+   "тысяч символов"
+  ],
+  "Beyond this limit the text is split into multiple requests to the AI (nothing is shortened)": [
+   "Превышающий этот лимит текст разбивается на несколько запросов к ИИ (ничего не сокращается)"
+  ],
+  "Maximum text per request": [
+   "Максимальный объем текста за один запрос"
+  ],
+  "Check": [
+   "Проверить"
+  ],
+  "URL": [
+   "URL"
+  ],
+  "At the end of the queue, free up the video card memory (unload models)": [
+   "В конце очереди освободить память видеокарты (выгрузить модели)"
+  ],
+  "Tools for difficult parts": [
+   "Инструменты для сложных участков"
+  ],
+  "Used to re-transcribe a part with little text (TRANSCRIPTIONS → Parts): noise cleaning and a second transcription engine without voice filter. They download once and stay on the PC (in {STRUMENTI}; Whisper PyTorch in the VoiceStudio models folder).": [
+   "Используется для повторной транскрипции фрагмента с небольшим количеством текста (ТРАСКРИПЦИИ → Фрагменты): очистка от шума и второй движок распознавания речи без голосового фильтра. Они скачиваются один раз и остаются на ПК (в {STRUMENTI}; Whisper PyTorch в папке моделей VoiceStudio)."
+  ],
+  "⬇ Download missing ones": [
+   "⬇ Скачать недостающие"
+  ],
+  "↻ Recheck": [
+   "↻ Перепроверить"
+  ],
+  "Vault (protected archives)": [
+   "Хранилище (защищенные архивы)"
+  ],
+  "Protected archives are stored here, encrypted, each in its own subfolder (with audio copies: space is required). The folder applies to archives you protect from now on; already protected ones stay where they are.": [
+   "Здесь хранятся зашифрованные защищенные архивы, каждый в своей подпапке (с копиями аудио: требуется место). Эта папка применяется к архивам, которые ты защищаешь с этого момента; уже защищенные остаются на своих местах."
+  ],
+  "Install Dokany": [
+   "Установить Dokany"
+  ],
+  "The driver for protected folders: requests administrator permission": [
+   "Драйвер для защищенных папок: запрашивает права администратора"
+  ],
+  "Appearance": [
+   "Внешний вид"
+  ],
+  "Text size throughout the window (default {DIM_PREDEFINITA} px)": [
+   "Размер текста во всем окне (по умолчанию {DIM_PREDEFINITA} px)"
+  ],
+  "Text size": [
+   "Размер текста"
+  ],
+  "Default": [
+   "По умолчанию"
+  ],
+  "Language…": [
+   "Язык…"
+  ],
+  "Choose the language of the program, or add one": [
+   "Выберите язык программы или добавьте новый"
+  ],
+  "Program": [
+   "Программа"
+  ],
+  "Check for updates on startup (GitHub)": [
+   "Проверять обновления при запуске (GitHub)"
+  ],
+  "Start at system login (hidden in tray)": [
+   "Запускать при входе в систему (скрывать в трей)"
+  ],
+  "When I press ✕, minimize to tray instead of closing (transcription continues)": [
+   "При нажатии ✕ сворачивать в трей вместо закрытия (транскрипция продолжается)"
+  ],
+  "To truly exit: tray icon menu → Exit, or Ctrl+Q.": [
+   "Для полного выхода: меню значка в трее → Выход или Ctrl+Q."
+  ],
+  "Use system window frame instead of themed buttons (applies from next startup)": [
+   "Использовать рамку окна системы вместо кнопок темы (применяется со следующего запуска)"
+  ],
+  "↻ Check for updates now": [
+   "↻ Проверить обновления"
+  ],
+  "📂 Data folder": [
+   "📂 Папка данных"
+  ],
+  "Key:": [
+   "Ключ:"
+  ],
+  "Version {VERSIONE} · code in {SORGENTE} · data in {DATI}": [
+   "Версия {VERSIONE} · код в {SORGENTE} · данные в {DATI}"
+  ],
+  "Could not change automatic startup: {e}": [
+   "Не удалось изменить автозапуск: {e}"
+  ],
+  "Dokany installed: archives can now be protected.": [
+   "Dokany установлен: теперь архивы можно защищать."
+  ],
+  "<span style='color:{GRN}'>✔</span>": [
+   "<span style='color:{GRN}'>✔</span>"
+  ],
+  "<span style='color:{DIM}'>?</span>": [
+   "<span style='color:{DIM}'>?</span>"
+  ],
+  "<span style='color:{ORG}'>✖</span>": [
+   "<span style='color:{ORG}'>✖</span>"
+  ],
+  "{segno} <b>{x}</b> <span style='color:{DIM}'>· {descr}</span>": [
+   "{segno} <b>{x}</b> <span style='color:{DIM}'>· {descr}</span>"
+  ],
+  "Resemble Enhance takes about 5 GB (torch with GPU + model) and installation takes several minutes. Download everything?": [
+   "Resemble Enhance занимает около 5 ГБ (torch с видеокартой + модель), установка займет несколько минут. Скачать все?"
+  ],
+  "Tools": [
+   "Инструменты"
+  ],
+  "Download all": [
+   "Скачать все"
+  ],
+  "{x}: starting…": [
+   "{x}: запуск…"
+  ],
+  "all downloaded": [
+   "все скачано"
+  ],
+  "Failed to download:\n\n": [
+   "Не удалось скачать:\n\n"
+  ],
+  "fast": [
+   "быстро"
+  ],
+  "<span style='color:{RED}'>✖ models list not read: {e}</span>": [
+   "<span style='color:{RED}'>✖ список моделей не прочитан: {e}</span>"
+  ],
+  "key saved": [
+   "ключ сохранен"
+  ],
+  "<span style='color:{ORG}'>Enter the key</span>, then choose the model and press ✔ Test.": [
+   "<span style='color:{ORG}'>Введи ключ</span>, затем выбери модель и нажми ✔ Тест."
+  ],
+  "<span style='color:{GRN}'>✔ Test passed with {mod}</span>": [
+   "<span style='color:{GRN}'>✔ Тест успешно пройден с {mod}</span>"
+  ],
+  "<span style='color:{ORG}'>Press ✔ Test</span> to try {mod} (use is enabled after the test).": [
+   "<span style='color:{ORG}'>Нажми ✔ Тест</span>, чтобы попробовать {mod} (использование станет доступно после теста)."
+  ],
+  "Enter your Gemini API key first.": [
+   "Сначала введи свой API-ключ Gemini."
+  ],
+  "<span style='color:{DIM}'>⟳ trying {mod}…</span>": [
+   "<span style='color:{DIM}'>⟳ пробую {mod}…</span>"
+  ],
+  "Gemini test successful ({mod}: «{t}»)": [
+   "Тест Gemini успешен ({mod}: «{t}»)"
+  ],
+  "<span style='color:{RED}'>✖ Test failed with {mod}: {e}</span>": [
+   "<span style='color:{RED}'>✖ Сбой теста с {mod}: {e}</span>"
+  ],
+  "Create, open, or delete an archive": [
+   "Создать, открыть или удалить архив"
+  ],
+  "🗂 Archives": [
+   "🗂 Архивы"
+  ],
+  "🔒 Protected": [
+   "🔒 Защищено"
+  ],
+  "Encrypt the archive with a password or security key (YubiKey, Token2)": [
+   "Зашифровать архив паролем или ключом безопасности (YubiKey, Token2)"
+  ],
+  "Show / hide": [
+   "Показать / скрыть"
+  ],
+  "Settings…": [
+   "Настройки…"
+  ],
+  "Exit": [
+   "Выход"
+  ],
+  "Welcome to Transcriber": [
+   "Добро пожаловать в Transcriber"
+  ],
+  "To begin, create an archive (e.g. «Meetings», «Classes»).\nArchive name:": [
+   "Для начала создай архив (например, «Встречи», «Лекции»).\nИмя архива:"
+  ],
+  "Opening the protected archive": [
+   "Открытие защищенного архива"
+  ],
+  "Archive opened with the recovery key. Set a new password or key immediately using the «🔒 Protected» button (for password: «Change method or key»).": [
+   "Архив открыт с помощью ключа восстановления. Сразу установи новый пароль или ключ с помощью кнопки «🔒 Защищенные» (для пароля: «Изменить метод или ключ»)."
+  ],
+  "The archive will close as soon as the programs that have opened its files release them.": [
+   "Архив закроется, как только программы, открывшие его файлы, освободят их."
+  ],
+  "Open an archive first.": [
+   "Сначала открой архив."
+  ],
+  "Audio in the vault": [
+   "Аудио в хранилище"
+  ],
+  "The archive is protected: audio files are copied into the encrypted vault and checked. Afterwards, the cleartext originals:": [
+   "Архив защищен: аудиофайлы копируются в зашифрованное хранилище и проверяются. После этого оригиналы в открытом виде:"
+  ],
+  "are deleted": [
+   "удаляются"
+  ],
+  "go to trash (recommended)": [
+   "отправляются в корзину (рекомендуется)"
+  ],
+  "stay where they are": [
+   "остаются на своих местах"
+  ],
+  "Copy to vault": [
+   "Копировать в хранилище"
+  ],
+  "Copying audio to the vault": [
+   "Копирование аудио в хранилище"
+  ],
+  "{n} audio files copied to the vault": [
+   "аудиофайлов скопировано в хранилище: {n}"
+  ],
+  "Some originals were not removed:\n": [
+   "Некоторые оригиналы не были удалены:\n"
+  ],
+  "empty archive: add a folder of audio files with «+ Folder»": [
+   "пустой архив: добавь папку с аудиофайлами с помощью «+ Папка»"
+  ],
+  "{da_fare} pending": [
+   "осталось: {da_fare}"
+  ],
+  "REDO": [
+   "ПЕРЕДЕЛАТЬ"
+  ],
+  "{n} AI": [
+   "{n} ИИ"
+  ],
+  "AI ✔": [
+   "ИИ ✔"
+  ],
+  "TEST": [
+   "TEST"
+  ],
+  "transcription finished · in SUMMARY you can generate topics and percentages": [
+   "транскрипция завершена · в СВОДКЕ можно создать темы и проценты"
+  ],
+  "starting VoiceStudio… (this may take a minute the first time)": [
+   "запуск VoiceStudio… (в первый раз это может занять минуту)"
+  ],
+  "reading duration of new files… {x}/{x2}": [
+   "чтение длительности новых файлов… {x}/{x2}"
+  ],
+  "duration of new files read": [
+   "длительность новых файлов прочитана"
+  ],
+  "<span style='color:{CYA}'>▸</span> {t}": [
+   "<span style='color:{CYA}'>▸</span> {t}"
+  ],
+  "Version {installata} · on GitHub: {ultima}": [
+   "Версия {installata} · на GitHub: {ultima}"
+  ],
+  "up to date": [
+   "актуальна"
+  ],
+  "update available": [
+   "доступно обновление"
+  ],
+  "Transcriber is up to date ({installata}).": [
+   "Transcriber обновлен ({installata})."
+  ],
+  "A new version is available ({ultima}): update with transcriber-update.": [
+   "Доступна новая версия ({ultima}): обновись с помощью transcriber-update."
+  ],
+  "Update available": [
+   "Доступно обновление"
+  ],
+  "Transcriber {ultima} is available (installed: {installata}).": [
+   "Доступен Transcriber {ultima} (установлен: {installata})."
+  ],
+  "\n\nUpdate now? The application will restart on the same data folder.": [
+   "\n\nОбновить сейчас? Приложение перезапустится в той же папке данных."
+  ],
+  "\n\nWhat's new:\n{novita}": [
+   "\n\nЧто нового:\n{novita}"
+  ],
+  "Update": [
+   "Обновить"
+  ],
+  "Please wait for the transcription to finish.": [
+   "Подожди окончания транскрипции."
+  ],
+  "updating…": [
+   "обновление…"
+  ],
+  "Running in the tray: click the icon to reopen, right-click → Quit to close.": [
+   "Работает в трее: щелкни значок, чтобы открыть, или нажмите правой кнопкой мыши → Выход для закрытия."
+  ],
+  "A transcription is in progress. Do you want to close? The current file will need to be redone; completed ones are saved.": [
+   "Выполняется транскрипция. Хочешь закрыть? Текущий файл придется переделать; завершенные сохранены."
+  ],
+  "Transcription in progress": [
+   "Идет транскрипция"
+  ],
+  "Get new and corrected translations from GitHub": [
+   "Получить новые и исправленные переводы с GitHub"
+  ],
+  "Look for them now": [
+   "Проверить сейчас"
+  ],
+  "Add a language": [
+   "Добавить язык"
+  ],
+  "New language:": [
+   "Новый язык:"
+  ],
+  "Translated by:": [
+   "Переводит:"
+  ],
+  "Forget the key": [
+   "Забыть ключ"
+  ],
+  "Get one": [
+   "Получить"
+  ],
+  "Your key:": [
+   "Ваш ключ:"
+  ],
+  "Translate and add": [
+   "Перевести и добавить"
+  ],
+  "The texts of the app go to the service you choose, with your key: any cost is yours. The language stays on this computer.": [
+   "Тексты приложения отправляются в выбранный вами сервис с вашим ключом: все расходы за ваш счёт. Язык остаётся на этом компьютере."
+  ],
+  "Change the key…": [
+   "Изменить ключ…"
+  ],
+  "Enter the key…": [
+   "Введите ключ…"
+  ],
+  "%1 (texts in English: %2)": [
+   "%1 (тексты на английском: %2)"
+  ],
+  "Complete": [
+   "Дополнить"
+  ],
+  "Save to a file…": [
+   "Сохранить в файл…"
+  ],
+  "The key is not valid.": [
+   "Ключ недействителен."
+  ],
+  "The service is overloaded: try again in a while.": [
+   "Служба перегружена: повторите попытку позже."
+  ],
+  "The credit is over.": [
+   "Кредит исчерпан."
+  ],
+  "The key is missing.": [
+   "Ключ отсутствует."
+  ],
+  "The limit of this key is reached: try again later.": [
+   "Достигнут лимит этого ключа: повторите попытку позже."
+  ],
+  "It did not work: try again, or with another service.": [
+   "Не удалось выполнить: повторите попытку или воспользуйтесь другой службой."
+  ],
+  "No answer: check the connection.": [
+   "Нет ответа: проверьте подключение."
+  ],
+  "Working…": [
+   "Выполняется…"
+  ],
+  "Updated: %1": [
+   "Обновлено: %1"
+  ],
+  "The translations are up to date.": [
+   "Переводы актуальны."
+  ],
+  "%1 added. Texts still in English: %2.": [
+   "Добавлено: %1. Текстов на английском: %2."
+  ],
+  "%1 is ready: choose it above.": [
+   "%1 готов: выберите его выше."
+  ],
+  "API key of %1:": [
+   "API-ключ для %1:"
+  ],
+  "Key saved in the keyring.": [
+   "Ключ сохранен в связке ключей."
+  ],
+  "There is no keyring: the key is in a file only you can read.": [
+   "Связки ключей нет: ключ хранится в файле, который можете прочитать только вы."
+  ],
+  "Where should the language be saved?": [
+   "Где следует сохранить язык?"
+  ],
+  "Language saved.": [
+   "Язык сохранен."
+  ],
+  "Language of the system": [
+   "Язык системы"
+  ],
+  "Valid from the next time you open the program.": [
+   "Вступит в силу при следующем открытии программы."
+  ],
+  "The language was not saved:\n{e}": [
+   "Не удалось сохранить язык:\n{e}"
+  ],
+  "invalid value for {id}: {testo}": [
+   "недопустимое значение для {id}: {testo}"
+  ],
+  "unknown option: {a}": [
+   "неизвестная опция: {a}"
+  ]
+ }
+}

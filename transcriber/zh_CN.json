@@ -1,0 +1,2661 @@
+{
+ "language": "zh_CN",
+ "revision": 10,
+ "texts": {
+  "to open «{nome}» you need the password or the security key": [
+   "打开 «{nome}» 需要密码或安全密钥"
+  ],
+  "The item is protected and must be unlocked (password or key) before opening.": [
+   "此项目受保护，打开前必须先解锁（密码或密钥）。"
+  ],
+  "Locked": [
+   "已锁定"
+  ],
+  "Dokany installer not found: download it from github.com/dokan-dev/dokany/releases": [
+   "未找到 Dokany 安装程序：请从 github.com/dokan-dev/dokany/releases 下载"
+  ],
+  "(code {returncode})": [
+   "({returncode} 代码)"
+  ],
+  "(permission denied?)": [
+   "(拒绝访问？)"
+  ],
+  "Dokany not installed": [
+   "未安装 Dokany"
+  ],
+  "cppcryptfs is missing": [
+   "缺少 cppcryptfs"
+  ],
+  "cppcryptfs failed to start": [
+   "cppcryptfs 启动失败"
+  ],
+  "incorrect password": [
+   "密码错误"
+  ],
+  "no message": [
+   "无消息"
+  ],
+  "{cosa} failed (cppcryptfs): {ultima}": [
+   "{cosa} 失败 (cppcryptfs): {ultima}"
+  ],
+  "cppcryptfs opened the vault but is not responding": [
+   "cppcryptfs 已打开保险库但无响应"
+  ],
+  "incorrect recovery key (or from another vault)": [
+   "恢复密钥错误（或属于其他保险库）"
+  ],
+  "cppcryptfs is missing (github.com/bailey27/cppcryptfs): required for protection": [
+   "缺少 cppcryptfs (github.com/bailey27/cppcryptfs)：保护功能所需"
+  ],
+  "Dokany is missing, the driver required by cppcryptfs to open protected folders": [
+   "缺少 Dokany，这是 cppcryptfs 打开受保护文件夹所需的驱动程序"
+  ],
+  "protection is only available on Linux and Windows": [
+   "保护功能仅在 Linux 和 Windows 上可用"
+  ],
+  "gocryptfs is missing («gocryptfs» package): required for protection": [
+   "缺少 gocryptfs（“gocryptfs”软件包）：保护功能所需"
+  ],
+  "FUSE is missing («fuse3» package): required to open protected folders": [
+   "缺少 FUSE（“fuse3”软件包）：打开受保护文件夹所需"
+  ],
+  "«script» is missing («util-linux» package): required to provide the password to gocryptfs": [
+   "缺少 “script”（“util-linux”软件包）：向 gocryptfs 提供密码所需"
+  ],
+  "no response in time (was the key touched?)": [
+   "未及时响应（是否触摸了密钥？）"
+  ],
+  "touch the security key (it is blinking)": [
+   "请触摸安全密钥（正在闪烁）"
+  ],
+  "gocryptfs is requesting a PIN or password that was not provided:": [
+   "gocryptfs 请求未提供的 PIN 或密码："
+  ],
+  "incorrect key PIN (after too many attempts the key will lock)": [
+   "密钥 PIN 错误（尝试次数过多后密钥将被锁定）"
+  ],
+  "{cosa} failed (gocryptfs {codice}): {x}": [
+   "{cosa} 失败 (gocryptfs {codice}): {x}"
+  ],
+  "no security key connected (YubiKey, Token2…): connect it and try again": [
+   "未连接安全密钥 (YubiKey, Token2…)：请连接后重试"
+  ],
+  "the selected key is no longer connected: reconnect it and select it again": [
+   "所选密钥已断开连接：请重新连接并重新选择"
+  ],
+  "multiple security keys are connected: choose which one to use": [
+   "已连接多个安全密钥：请选择要使用的密钥"
+  ],
+  "Which key to use? Number:": [
+   "使用哪个密钥？编号："
+  ],
+  "no key selected: enter one of the numbers from the list": [
+   "未选择密钥：请输入列表中的一个编号"
+  ],
+  "the selected key is incorrect (the PIN was not sent to it: no attempt used)": [
+   "所选密钥不正确（未向其发送 PIN：未消耗尝试次数）"
+  ],
+  "unknown protection method: {metodo}": [
+   "未知保护方法：{metodo}"
+  ],
+  "the password must be at least 8 characters long": [
+   "密码长度必须至少为 8 个字符"
+  ],
+  "the password cannot contain a line break": [
+   "密码不能包含换行符"
+  ],
+  "on Windows, protection is only supported with a password (cppcryptfs does not support security keys)": [
+   "在 Windows 上，仅支持使用密码保护（cppcryptfs 不支持安全密钥）"
+  ],
+  "on Windows, the password cannot contain these characters: {strani}": [
+   "在 Windows 上，密码不能包含这些字符：{strani}"
+  ],
+  "the recovery key must be 64 hexadecimal digits (8 groups of 8, with hyphens)": [
+   "恢复密钥必须是 64 位十六进制数字（8 个一组，每组 8 位，带连字符）"
+  ],
+  "vault creation": [
+   "创建保险库"
+  ],
+  "the vault is missing: {cif} (drive disconnected or folder moved?)": [
+   "保险库丢失：{cif}（驱动器已断开或文件夹已移动？）"
+  ],
+  "the opening folder {mp} is not empty": [
+   "打开文件夹 {mp} 不为空"
+  ],
+  "it is protected with a security key: on Windows it only opens with the recovery key": [
+   "已受安全密钥保护：在 Windows 上只能使用恢复密钥打开"
+  ],
+  "the security key does not open this vault (is it the right one?)": [
+   "安全密钥无法打开此保险库（是正确的密钥吗？）"
+  ],
+  "passwords can only be changed in password-protected vaults (for the key: «change method»)": [
+   "密码只能在密码保护的保险库中更改（对于密钥：使用“更改方法”）"
+  ],
+  "password change": [
+   "更改密码"
+  ],
+  "not enough space in {p}: {libero} free, about {serve} needed (you can choose another folder for the vault)": [
+   "{p} 空间不足：可用 {libero}，约需 {serve}（你可以为保险库选择其他文件夹）"
+  ],
+  "operation cancelled: nothing changed": [
+   "操作已取消：未作任何更改"
+  ],
+  "{dst} already exists": [
+   "{dst} 已存在"
+  ],
+  "the copy of {src} does not match the original": [
+   "{src} 的副本与原件不符"
+  ],
+  "it is still in use: close programs that have its files open and try again": [
+   "仍在占用中：请关闭打开其文件的程序后重试"
+  ],
+  "«{nome}» is not protected": [
+   "“{nome}”未受保护"
+  ],
+  "«{nome}» is already protected": [
+   "“{nome}”已受保护"
+  ],
+  "«{nome}» does not exist": [
+   "“{nome}”不存在"
+  ],
+  "a folder «{name}» already exists in the vault: {cif}": [
+   "保险库中已存在名为“{name}”的文件夹：{cif}"
+  ],
+  "«{nome}» is not protected (or is not open)": [
+   "“{nome}”未受保护（或未打开）"
+  ],
+  "only protected items can be hidden": [
+   "只能隐藏受保护的项目"
+  ],
+  "{dest} already exists": [
+   "{dest} 已存在"
+  ],
+  "the name «{nuovo}» is not available: choose another one": [
+   "名称“{nuovo}”不可用：请选择其他名称"
+  ],
+  "The archive «{nome}» is protected.": [
+   "归档 «{nome}» 已受保护。"
+  ],
+  "PIN for the chosen key (then touch it when it blinks):": [
+   "所选密钥的PIN码（随后在其闪烁时触摸它）："
+  ],
+  "Password:": [
+   "密码："
+  ],
+  "Archive": [
+   "归档"
+  ],
+  "no archive: create one with «transcriber trascrivi FOLDER -a NAME»": [
+   "无归档：使用 «transcriber trascrivi FOLDER -a NAME» 创建一个"
+  ],
+  "Protected archive: copying audio to the vault (originals stay where they are)…": [
+   "受保护的归档：正在将音频复制到保险库（原始文件保留在原处）…"
+  ],
+  "Archive «{nome}»: {nuovi} new files, {cambiati} changed, {da_fare} to transcribe": [
+   "归档 «{nome}»：{nuovi} 个新文件，{cambiati} 个已更改，{da_fare} 个待转写"
+  ],
+  ", {doppi} duplicates of already transcribed files": [
+   "，{doppi} 个已转写文件的重复项"
+  ],
+  ", {spostati} past transcriptions transferred to the remaining copy": [
+   "，{spostati} 个过去的转写已转移到剩余的副本"
+  ],
+  "Starting VoiceStudio…": [
+   "正在启动 VoiceStudio…"
+  ],
+  "VoiceStudio is not responding": [
+   "VoiceStudio 无响应"
+  ],
+  "part {x}/{n}…": [
+   "第 {x}/{n} 部分…"
+  ],
+  "{durata} in {secondi_lavoro} s": [
+   "{durata}，耗时 {secondi_lavoro} 秒"
+  ],
+  "\n{e}\nTrying to activate an already downloaded model…": [
+   "\n{e}\n正在尝试激活已下载的模型…"
+  ],
+  "Model:": [
+   "模型："
+  ],
+  "Done: {fatti} transcribed, {errori} errors.": [
+   "完成：已转写 {fatti} 个，{errori} 个错误。"
+  ],
+  "AI not ready ({motivo}): configure it in the window (SETTINGS)": [
+   "AI 尚未就绪（{motivo}）：请在窗口中配置它（设置）"
+  ],
+  "Summarizing with {motivo}…": [
+   "正在使用 {motivo} 总结…"
+  ],
+  "request {k} of {n}: {t}": [
+   "请求 {k} / {n}：{t}"
+  ],
+  "Decision:": [
+   "决定："
+  ],
+  "To do:": [
+   "待办："
+  ],
+  "Also searched for:": [
+   "还搜索了："
+  ],
+  "verified": [
+   "已验证"
+  ],
+  "\nIn the summary · {et}: {frase}": [
+   "\n在总结中 · {et}：{frase}"
+  ],
+  "No results.": [
+   "无结果。"
+  ],
+  "{nome:30s} 🔒 protected": [
+   "{nome:30s} 🔒 已保护"
+  ],
+  "{nome:30s} {fatti}/{file} transcribed  {secondi}": [
+   "{nome:30s} 已转写 {fatti}/{file}  {secondi}"
+  ],
+  "🔓 protected, open": [
+   "🔓 已保护，已打开"
+  ],
+  "closed": [
+   "已关闭"
+  ],
+  "still in use: it will close as soon as the files are released": [
+   "仍在占用：文件释放后将立即关闭"
+  ],
+  "off": [
+   "关闭"
+  ],
+  "ready": [
+   "就绪"
+  ],
+  "starting": [
+   "正在启动"
+  ],
+  "Archive «{nome}»: protected (closed)": [
+   "归档 «{nome}»：已受保护（已关闭）"
+  ],
+  "Archive «{nome}»: {fatti}/{file} transcribed, {da_fare} to do, {errori} errors, {secondi} of audio": [
+   "归档 «{nome}»：已转写 {fatti}/{file}，待办 {da_fare}，错误 {errori}，音频时长 {secondi}"
+  ],
+  "AI:": [
+   "AI："
+  ],
+  "Transcribes audio folders with VoiceStudio, summarizes and searches with AI.": [
+   "使用 VoiceStudio 转写音频文件夹，并通过 AI 进行总结和搜索。"
+  ],
+  "transcribes new files in folders": [
+   "转写文件夹中的新文件"
+  ],
+  "do not split files over 20 min into 15 min parts (default: they are split)": [
+   "不要将超过 20 分钟的文件拆分为 15 分钟的片段（默认：会拆分）"
+  ],
+  "topics and percentages with AI": [
+   "使用 AI 生成主题和百分比"
+  ],
+  "searches in transcriptions": [
+   "在转写中搜索"
+  ],
+  "search with AI (understands meaning)": [
+   "使用 AI 搜索（理解语义）"
+  ],
+  "tolerates typos": [
+   "容忍拼写错误"
+  ],
+  "closes open protected archives": [
+   "关闭打开的受保护归档"
+  ],
+  "simple settings in JSON; with id=value it changes them (used by Eraser Launcher)": [
+   "JSON 格式的简单设置；通过 id=value 可更改它们（由 Eraser Launcher 使用）"
+  ],
+  "FILE": [
+   "文件"
+  ],
+  "writes the response to a file": [
+   "将响应写入文件"
+  ],
+  "ERROR: {e}": [
+   "错误：{e}"
+  ],
+  "\nInterrupted: already transcribed files remain saved.": [
+   "\n已中断：已转写的文件已保留保存。"
+  ],
+  "Automatic": [
+   "自动"
+  ],
+  "English": [
+   "英语"
+  ],
+  "French": [
+   "法语"
+  ],
+  "German": [
+   "德语"
+  ],
+  "Italian": [
+   "意大利语"
+  ],
+  "Dutch": [
+   "荷兰语"
+  ],
+  "Polish": [
+   "波兰语"
+  ],
+  "Portuguese": [
+   "葡萄牙语"
+  ],
+  "Russian": [
+   "俄语"
+  ],
+  "Spanish": [
+   "西班牙语"
+  ],
+  "Arabic": [
+   "阿拉伯语"
+  ],
+  "Chinese": [
+   "中文"
+  ],
+  "Japanese": [
+   "日语"
+  ],
+  "Romanian": [
+   "罗马尼亚语"
+  ],
+  "Ukrainian": [
+   "乌克兰语"
+  ],
+  "{x} min {x2:02d} s": [
+   "{x} 分 {x2:02d} 秒"
+  ],
+  "{x} h {x2:02d} min": [
+   "{x} 小时 {x2:02d} 分"
+  ],
+  "Language": [
+   "语言"
+  ],
+  "Start at system login (hidden in system tray)": [
+   "系统登录时启动（隐藏在系统托盘中）"
+  ],
+  "Minimize to system tray on ✕ instead of closing": [
+   "点击 ✕ 时最小化到系统托盘而不是关闭"
+  ],
+  "Check for updates on startup": [
+   "启动时检查更新"
+  ],
+  "Release GPU memory at the end of the queue": [
+   "队列结束时释放 GPU 内存"
+  ],
+  "System window frame (starting from next launch)": [
+   "系统窗口边框（从下次启动开始生效）"
+  ],
+  "unreadable archive: {file}": [
+   "不可读的归档：{file}"
+  ],
+  "invalid archive name (no / \\ : * ? \" < > |, 80 characters maximum)": [
+   "无效的归档名称（不能包含 / \\ : * ? \" < > |，最多 80 个字符）"
+  ],
+  "an archive named «{nome}» already exists": [
+   "名为 «{nome}» 的归档已存在"
+  ],
+  "the name «{nome}» is not available: choose another one": [
+   "名称 «{nome}» 不可用：请选择其他名称"
+  ],
+  "the archive «{nome}» does not exist": [
+   "归档 «{nome}» 不存在"
+  ],
+  "the archive «{nome}» is still in use: close programs that have its files open": [
+   "归档 «{nome}» 仍在使用中：请关闭打开其文件的程序"
+  ],
+  "protected archive: external audio files must be copied into the vault (importa_audio)": [
+   "受保护的归档：外部音频文件必须复制到保险库中 (importa_audio)"
+  ],
+  "{parent} is not writable ({strerror}): {est} saved in {riserva}": [
+   "{parent} 不可写 ({strerror})：{est} 已保存到 {riserva}"
+  ],
+  "the archive «{nome}» is protected: password or security key required to open it": [
+   "归档 «{nome}» 已受保护：需要密码或安全密钥才能打开它"
+  ],
+  "only protected (and open) archives can be hidden": [
+   "只能隐藏受保护的（且已打开的）归档"
+  ],
+  "the archive is still in use: close programs that have its files open and try again": [
+   "归档仍在使用中：请关闭打开其文件的程序后重试"
+  ],
+  "the name is the same": [
+   "名称相同"
+  ],
+  "to rename a protected archive, open it first (password or security key required)": [
+   "要重命名受保护的归档，请先将其打开（需要密码或安全密钥）"
+  ],
+  "the archive «{nome}» is not protected": [
+   "归档 «{nome}» 未受保护"
+  ],
+  "Windows Recycle Bin: error {codice}": [
+   "Windows 回收站：错误 {codice}"
+  ],
+  "missing «gio» to move files to the trash: original files remain where they were": [
+   "缺少 «gio» 以将文件移至回收站：原始文件保留在原处"
+  ],
+  "the archive is not protected": [
+   "归档未受保护"
+  ],
+  "the archive is already protected": [
+   "归档已受保护"
+  ],
+  "a folder named «{name}» already exists in the vault: {cif}": [
+   "保险库中已存在名为 «{name}» 的文件夹：{cif}"
+  ],
+  "the archive is not protected (or is not unlocked)": [
+   "归档未受保护（或未解锁）"
+  ],
+  "the audio folder must be outside the vault": [
+   "音频文件夹必须位于保险库之外"
+  ],
+  "in {dest} there is already a different file with the same name: {d}": [
+   "{dest} 中已存在同名的不同文件：{d}"
+  ],
+  "the password can only be changed in password-protected archives (for the key: «change method»)": [
+   "只能在密码保护的归档中更改密码（对于密钥：使用 «更改方法»）"
+  ],
+  "VoiceStudio is not responding ({e}): open it and try again.": [
+   "VoiceStudio 无响应 ({e})：请将其打开后重试。"
+  ],
+  "HTTP {code}": [
+   "HTTP {code}"
+  ],
+  "VoiceStudio does not have a transcription model ready:": [
+   "VoiceStudio 没有就绪的转写模型："
+  ],
+  "VoiceStudio is still starting: try again in a few seconds.": [
+   "VoiceStudio 仍在启动：请在几秒钟后重试。"
+  ],
+  "VoiceStudio HTTP {code}: {x}": [
+   "VoiceStudio HTTP {code}：{x}"
+  ],
+  "AUR package voicestudio-git": [
+   "AUR 软件包 voicestudio-git"
+  ],
+  "download it from voicestudio.sh/download": [
+   "从 voicestudio.sh/download 下载"
+  ],
+  "VoiceStudio is not installed ({dove}): install it and try again.": [
+   "未安装 VoiceStudio ({dove})：请安装后重试。"
+  ],
+  "no transcription model has been downloaded in VoiceStudio.": [
+   "VoiceStudio 中未下载任何转写模型。"
+  ],
+  "model download is not finished: try again or download it from VoiceStudio (Model Catalogue).": [
+   "模型下载未完成：请重试或从 VoiceStudio（模型目录）下载。"
+  ],
+  "ffmpeg cannot extract the audio: {x}": [
+   "ffmpeg 无法提取音频：{x}"
+  ],
+  "VoiceStudio did not finish in time: file too long?": [
+   "VoiceStudio 未能在规定时间内完成：文件太长？"
+  ],
+  "VoiceStudio is not responding ({e}): is it open?": [
+   "VoiceStudio 无响应 ({e})：它是否已打开？"
+  ],
+  "VoiceStudio response not readable": [
+   "VoiceStudio 响应不可读"
+  ],
+  "Voice": [
+   "语音"
+  ],
+  "speaker not recognized ({diarization_error}): VoiceStudio requires the pyannote model and a Hugging Face token": [
+   "说话人无法识别 ({diarization_error})：VoiceStudio 需要 pyannote 模型和 Hugging Face 令牌"
+  ],
+  "Left channel only": [
+   "仅左声道"
+  ],
+  "Normal (mixed channels)": [
+   "正常（混合声道）"
+  ],
+  "Channel difference (L − R)": [
+   "声道差 (左 − 右)"
+  ],
+  "Right channel only": [
+   "仅右声道"
+  ],
+  "Isolated voice (Demucs)": [
+   "独立人声 (Demucs)"
+  ],
+  "None": [
+   "无"
+  ],
+  "DeepFilterNet — removes noise (recommended)": [
+   "DeepFilterNet — 去除噪声（推荐）"
+  ],
+  "RNNoise — removes noise, lightweight": [
+   "RNNoise — 去除噪声，轻量"
+  ],
+  "Demucs (VoiceStudio) — isolates voice from music": [
+   "Demucs (VoiceStudio) — 从音乐中分离人声"
+  ],
+  "Resemble Enhance — removes noise": [
+   "Resemble Enhance — 去除噪声"
+  ],
+  "Resemble Enhance — reconstructs voice (very slow)": [
+   "Resemble Enhance — 重建人声（非常慢）"
+  ],
+  "Faster-Whisper — with voice filter (normal)": [
+   "Faster-Whisper — 带语音过滤（正常）"
+  ],
+  "Whisper PyTorch — without voice filter": [
+   "Whisper PyTorch — 不带语音过滤"
+  ],
+  "DeepFilterNet 0.5.6: removes noise from speech (36 MB, CPU)": [
+   "DeepFilterNet 0.5.6：去除语音噪声（36 MB，CPU）"
+  ],
+  "RNNoise: «sh» model for ffmpeg arnndn filter (0.3 MB)": [
+   "RNNoise：用于 ffmpeg arnndn 滤镜的 «sh» 模型（0.3 MB）"
+  ],
+  "Resemble Enhance: Python separate with torch + model (approx. 5 GB)": [
+   "Resemble Enhance：包含 torch + 模型的独立 Python（约 5 GB）"
+  ],
+  "Demucs: already included in VoiceStudio": [
+   "Demucs：已包含在 VoiceStudio 中"
+  ],
+  "Whisper PyTorch in VoiceStudio ({MODELLO_PYTORCH}, 1.6 GB)": [
+   "VoiceStudio 中的 Whisper PyTorch（{MODELLO_PYTORCH}，1.6 GB）"
+  ],
+  "— VoiceStudio offline: unknown status": [
+   "— VoiceStudio 离线：状态未知"
+  ],
+  "downloading DeepFilterNet…": [
+   "正在下载 DeepFilterNet…"
+  ],
+  "downloading the RNNoise model…": [
+   "正在下载 RNNoise 模型…"
+  ],
+  "VoiceStudio is downloading {MODELLO_PYTORCH}…": [
+   "VoiceStudio 正在下载 {MODELLO_PYTORCH}…"
+  ],
+  "unknown tool: {nome}": [
+   "未知工具：{nome}"
+  ],
+  "Resemble Enhance requires Python 3.10, 3.11, or 3.12 (e.g., AUR python312 package)": [
+   "Resemble Enhance 需要 Python 3.10、3.11 或 3.12（例如 AUR python312 软件包）"
+  ],
+  "creating the Python environment…": [
+   "正在创建 Python 环境…"
+  ],
+  "installing resemble-enhance…": [
+   "正在安装 resemble-enhance…"
+  ],
+  "pip failed to install resemble-enhance: {x}": [
+   "pip 安装 resemble-enhance 失败：{x}"
+  ],
+  "installing torch and other libraries (several GBs, this may take a while)…": [
+   "正在安装 torch 及其他库（共计数 GB，这可能需要一会儿）…"
+  ],
+  "pip failed to install torch: {x}": [
+   "pip 安装 torch 失败：{x}"
+  ],
+  "downloading the model: {name}…": [
+   "正在下载模型：{name}…"
+  ],
+  "testing startup…": [
+   "正在测试启动…"
+  ],
+  "Resemble Enhance failed to start: {x}": [
+   "Resemble Enhance 启动失败：{x}"
+  ],
+  "cleaning up: {metodo}…": [
+   "正在清理：{metodo}…"
+  ],
+  "not downloaded: SETTINGS → Tools for difficult parts": [
+   "未下载：设置 → 困难部分工具"
+  ],
+  "DeepFilterNet failed: {x}": [
+   "DeepFilterNet 失败：{x}"
+  ],
+  "Resemble Enhance {manca}": [
+   "Resemble Enhance {manca}"
+  ],
+  "Resemble Enhance failed: {x}": [
+   "Resemble Enhance 失败：{x}"
+  ],
+  "unknown cleanup method: {metodo}": [
+   "未知清理方法：{metodo}"
+  ],
+  "VoiceStudio is not responding: is it open?": [
+   "VoiceStudio 无响应：它打开了吗？"
+  ],
+  "freeing up the video card for Whisper PyTorch…": [
+   "正在为 Whisper PyTorch 释放显卡…"
+  ],
+  "VoiceStudio switching to Whisper PyTorch…": [
+   "VoiceStudio 正在切换到 Whisper PyTorch…"
+  ],
+  "VoiceStudio returning to the previous engine…": [
+   "VoiceStudio 正在返回先前的引擎…"
+  ],
+  "ffmpeg failed to trim the part from {inizio}: {x}": [
+   "ffmpeg 无法剪裁来自 {inizio} 的部分：{x}"
+  ],
+  "VoiceStudio did not finish isolating the voice in time": [
+   "VoiceStudio 未能在规定时间内完成人声隔离"
+  ],
+  "VoiceStudio is using the CPU (video card full): very slow": [
+   "VoiceStudio 正在使用 CPU（显卡已满）：非常慢"
+  ],
+  "video card almost full: Whisper is processing {x} part at a time instead of 8, which is slower (closing programs using the video card helps)": [
+   "显卡几乎已满：Whisper 每次处理 {x} 个部分而不是 8 个，这较慢（关闭使用显卡的程序会有所帮助）"
+  ],
+  "transcribing with Whisper PyTorch…": [
+   "正在使用 Whisper PyTorch 转录…"
+  ],
+  "transcribing…": [
+   "正在转录…"
+  ],
+  "Whisper PyTorch: removed {tolti} hallucinated phrases in silences («Grazie.», «Thank you»…)": [
+   "Whisper PyTorch：在静音中移除了 {tolti} 个幻听短语（“Grazie.”、“Thank you”等）"
+  ],
+  "low recognized text: trying «{x}»…": [
+   "识别出的文本较少：正在尝试 “{x}”…"
+  ],
+  "little speech: {dove}: speech recognized {perc}% of the time, {parole} useful words per minute. In TRANSCRIPTIONS → Parts you can transcribe it again with another cleanup or with Whisper PyTorch (without the voice filter)": [
+   "语音较少：{dove}：识别出的语音占时间的 {perc}%，每分钟有 {parole} 个有用单词。在“转录 → 部分”中，你可以使用其他清理方式或 Whisper PyTorch（无语音过滤器）重新转录"
+  ],
+  "part {n}: transcribed with «{metodo}»": [
+   "部分 {n}：已使用“{metodo}”转录"
+  ],
+  "transcribed with «{metodo}»": [
+   "已使用“{metodo}”转录"
+  ],
+  "part {n} ({da}–{a})": [
+   "部分 {n} （{da}–{a}）"
+  ],
+  "the file": [
+   "文件"
+  ],
+  "looking for pauses where to cut…": [
+   "正在寻找可用于切割的停顿…"
+  ],
+  "stopped after {k} of {n} parts": [
+   "已在 {n} 个部分中的第 {k} 个之后停止"
+  ],
+  "joining parts…": [
+   "正在合并部分…"
+  ],
+  "saving…": [
+   "正在保存…"
+  ],
+  "speakers are recognized part by part: «Voice 1» in one part may not be the same person in another": [
+   "说话人是逐段识别的：某一部分中的“语音 1”在另一部分中可能不是同一人"
+  ],
+  "this file does not have a transcript yet": [
+   "此文件尚无转录"
+  ],
+  "the audio file is gone (disconnected drive?)": [
+   "音频文件已丢失（驱动器断开连接？）"
+  ],
+  "ffmpeg is required to trim the part": [
+   "需要 ffmpeg 来剪裁此部分"
+  ],
+  "part does not exist": [
+   "部分不存在"
+  ],
+  "this part does not have another version": [
+   "此部分没有其他版本"
+  ],
+  "phrase does not exist": [
+   "短语不存在"
+  ],
+  "file not found": [
+   "未找到文件"
+  ],
+  "variable GEMINI_API_KEY": [
+   "变量 GEMINI_API_KEY"
+  ],
+  "saved in {CHIAVE_GEMINI} (readable only by you)": [
+   "已保存在 {CHIAVE_GEMINI} 中（仅你可读）"
+  ],
+  "retrieved from Tidy My Cloud ({CHIAVE_TIDY})": [
+   "已从 Tidy My Cloud （{CHIAVE_TIDY}）检索"
+  ],
+  "no key saved": [
+   "未保存密钥"
+  ],
+  "(empty response)": [
+   "（空响应）"
+  ],
+  "(model not available for your key: choose another one from the menu)": [
+   "（此模型对你的密钥不可用：请从菜单中选择另一个）"
+  ],
+  "(free quota exhausted: try again later, choose a «lite» model, or use manual copy)": [
+   "（免费额度已用尽：请稍后重试、选择“lite”模型或使用手动复制）"
+  ],
+  "(request rejected: incorrect key or text too long?)": [
+   "（请求被拒绝：密钥错误或文本太长？）"
+  ],
+  "(invalid key)": [
+   "（无效密钥）"
+  ],
+  "(invalid or unauthorized key)": [
+   "（无效或未经授权的密钥）"
+  ],
+  "(model overloaded at the moment: try again shortly or choose another one)": [
+   "（模型当前过载：请稍后重试或选择另一个）"
+  ],
+  "Gemini HTTP {code}{hint}: {x}": [
+   "Gemini HTTP {code}{hint}：{x}"
+  ],
+  "missing Gemini API key (SETTINGS)": [
+   "缺少 Gemini API 密钥（设置）"
+  ],
+  "Gemini unreachable: {e}": [
+   "无法连接到 Gemini：{e}"
+  ],
+  "Gemini response unreadable": [
+   "Gemini 响应无法读取"
+  ],
+  "Gemini response empty or unexpected: {x}": [
+   "Gemini 响应为空或意外：{x}"
+  ],
+  "command 'claude' (Claude Code) not found": [
+   "未找到命令 'claude' （Claude Code）"
+  ],
+  "Claude Code did not respond in 15 minutes": [
+   "Claude Code 在 15 分钟内未响应"
+  ],
+  "Claude Code failed: {x}": [
+   "Claude Code 失败：{x}"
+  ],
+  "Gemini key is missing": [
+   "缺少 Gemini 密钥"
+  ],
+  "click ✔ Test in SETTINGS to test {modello_gemini}": [
+   "点击设置中的 ✔ 测试以测试 {modello_gemini}"
+  ],
+  "Gemini · {modello_gemini}": [
+   "Gemini · {modello_gemini}"
+  ],
+  "Claude Code · {modello_claude}": [
+   "Claude Code · {modello_claude}"
+  ],
+  "Claude Code is not installed": [
+   "未安装 Claude Code"
+  ],
+  "manual copy": [
+   "手动复制"
+  ],
+  "with manual copy, the prompt must be pasted into an AI chat": [
+   "使用手动复制时，必须将提示词粘贴到 AI 聊天中"
+  ],
+  "the AI response does not contain the expected JSON": [
+   "AI 响应不包含预期的 JSON"
+  ],
+  "Invalid response JSON: {primo_errore}": [
+   "无效的响应 JSON：{primo_errore}"
+  ],
+  "no transcription available: transcribe some files first": [
+   "无可用转录：请先转录一些文件"
+  ],
+  "the AI response does not contain any topics": [
+   "AI 响应不包含任何主题"
+  ],
+  "summary": [
+   "摘要"
+  ],
+  "Summary": [
+   "摘要"
+  ],
+  "part {k} of {n} ({x} files)": [
+   "第 {k} 部分，共 {n} 部分（{x} 个文件）"
+  ],
+  "Summary · part {k} of {n}": [
+   "摘要 · 第 {k} 部分，共 {n} 部分"
+  ],
+  "merging part topics": [
+   "正在合并部分主题"
+  ],
+  "Summary · merge parts": [
+   "摘要 · 合并部分"
+  ],
+  "For {p:.0f}% of the time ({x}) the subject is {nome}": [
+   "在 {p:.0f}% 的时间（{x}）里，主题是 {nome}"
+  ],
+  "For {x:.0f}% of the time: altro (saluti, pause, parti non classificate)": [
+   "在 {x:.0f}% 的时间里：其他（问候语、停顿、未分类部分）"
+  ],
+  "{fatti} transcribed files · {secondi} of audio": [
+   "{fatti} 个已转录文件 · {secondi} 的音频"
+  ],
+  "Generated by Transcriber {VERSIONE} on {x}": [
+   "由 Transcriber {VERSIONE} 于 {x} 生成"
+  ],
+  "## Summary": [
+   "## 摘要"
+  ],
+  "## Topics (percentage of time)": [
+   "## 主题（时间百分比）"
+  ],
+  "Decisions": [
+   "决定"
+  ],
+  "To-do list": [
+   "待办事项列表"
+  ],
+  "Keywords:": [
+   "关键词："
+  ],
+  "## Files": [
+   "## 文件"
+  ],
+  "(summary not generated yet)": [
+   "（尚未生成摘要）"
+  ],
+  "Topic {i} ({x:.0f}%)": [
+   "主题 {i} （{x:.0f}%）"
+  ],
+  "Decision": [
+   "决定"
+  ],
+  "To-do": [
+   "待办"
+  ],
+  "enter what to search for": [
+   "输入要搜索的内容"
+  ],
+  "search": [
+   "搜索"
+  ],
+  "AI search": [
+   "AI 搜索"
+  ],
+  "part {k} of {n}": [
+   "第 {k} 部分，共 {n} 部分"
+  ],
+  "AI search · part {k} of {n}": [
+   "AI 搜索 · 第 {k} 部分，共 {n} 部分"
+  ],
+  "Not mentioned in the recordings.": [
+   "录音中未提及。"
+  ],
+  "final answer": [
+   "最终回答"
+  ],
+  "AI search · final answer": [
+   "AI 搜索 · 最终回答"
+  ],
+  "Part {k}: {r}": [
+   "第 {k} 部分：{r}"
+  ],
+  "updates require the gh command (GitHub CLI) connected: gh auth login": [
+   "更新需要连接 gh 命令（GitHub CLI）：gh auth login"
+  ],
+  "GitHub did not respond in time": [
+   "GitHub 未在规定时间内响应"
+  ],
+  "cannot read releases for {REPO_ORG} (organization invitation and «gh auth login» are required):\n{x}": [
+   "无法读取 {REPO_ORG} 的发布版本（需要组织邀请和“gh auth login”）：\n{x}"
+  ],
+  "release {ultima} is missing {nome_f}": [
+   "发布版本 {ultima} 缺少 {nome_f}"
+  ],
+  "download failed: {x}": [
+   "下载失败：{x}"
+  ],
+  "installer fingerprint does not match: update canceled": [
+   "安装程序指纹不匹配：已取消更新"
+  ],
+  "GitHub unreachable or access denied («gh auth login» required):\n": [
+   "GitHub 无法访问或拒绝访问（需要运行 «gh auth login»）：\n"
+  ],
+  "transcriber-update is missing in the installed copy": [
+   "安装副本中缺少 transcriber-update"
+  ],
+  "the update did not finish within 10 minutes": [
+   "更新未在 10 分钟内完成"
+  ],
+  "update failed (code {returncode}):\n{x}": [
+   "更新失败（代码 {returncode}）：\n{x}"
+  ],
+  "Close": [
+   "关闭"
+  ],
+  "Maximize / restore": [
+   "最大化 / 还原"
+  ],
+  "Minimize": [
+   "最小化"
+  ],
+  "{nome}: unexpected error": [
+   "{nome}：发生意外错误"
+  ],
+  "Something went wrong, but {nome} remains open.\n\n{breve}\n\nDetails in {registro}": [
+   "出错了，但 {nome} 保持打开状态。\n\n{breve}\n\n详细信息请参见 {registro}"
+  ],
+  "DONE": [
+   "完成"
+  ],
+  "ERROR": [
+   "错误"
+  ],
+  "PENDING": [
+   "待办"
+  ],
+  "DUPLICATE": [
+   "重复"
+  ],
+  "IN PROGRESS": [
+   "进行中"
+  ],
+  "MISSING": [
+   "缺失"
+  ],
+  "🎧 Original audio": [
+   "🎧 原始音频"
+  ],
+  "📄 .txt transcription": [
+   "📄 .txt 转录"
+  ],
+  "🎬 .srt subtitles": [
+   "🎬 .srt 字幕"
+  ],
+  "🗂 Timings data (archive JSON)": [
+   "🗂 时间数据（存档 JSON）"
+  ],
+  "📁 Archive folder": [
+   "📁 存档文件夹"
+  ],
+  "No longer exists: {x}": [
+   "不复存在：{x}"
+  ],
+  "Where the original audio, .txt, and transcription data are located…": [
+   "原始音频、.txt 和转录数据所在的位置…"
+  ],
+  "📂 Open folder": [
+   "📂 打开文件夹"
+  ],
+  "no file selected": [
+   "未选择文件"
+  ],
+  "Cancel": [
+   "取消"
+  ],
+  "//AUDIO → TEXT": [
+   "//音频 → 文本"
+  ],
+  "ARCHIVE": [
+   "存档"
+  ],
+  "● VOICESTUDIO READY": [
+   "● VOICESTUDIO 已就绪"
+  ],
+  "◐ VOICESTUDIO STARTING…": [
+   "◐ VOICESTUDIO 正在启动…"
+  ],
+  "○ VOICESTUDIO OFF": [
+   "○ VOICESTUDIO 已关闭"
+  ],
+  "● VOICESTUDIO WORKING": [
+   "● VOICESTUDIO 运行中"
+  ],
+  "Other / unclassified": [
+   "其他 / 未分类"
+  ],
+  "No summary: press «Generate summary».": [
+   "无摘要：请点击“生成摘要”。"
+  ],
+  "<p style='color:{DIM}'>No transcription.</p>": [
+   "<p style='color:{DIM}'>暂无转录。</p>"
+  ],
+  "Pause / resume  (SPACE)": [
+   "暂停 / 继续  (空格)"
+  ],
+  "⏸ Pause": [
+   "⏸ 暂停"
+  ],
+  "Stop": [
+   "停止"
+  ],
+  "No audio · click a timestamp ▶ in a transcription to play from there": [
+   "无音频 · 点击转录文本中的时间戳 ▶ 可从该处开始播放"
+  ],
+  "<span style='color:{RED}'>cannot read audio: {errorString}</span>": [
+   "<span style='color:{RED}'>无法读取音频：{errorString}</span>"
+  ],
+  "<span style='color:{RED}'>file not found: {percorso}</span>": [
+   "<span style='color:{RED}'>找不到文件：{percorso}</span>"
+  ],
+  "<span style='color:{CYA}'>{name}</span>  from {sec}": [
+   "<span style='color:{CYA}'>{name}</span>  自 {sec}"
+  ],
+  "▶ Resume": [
+   "▶ 继续"
+  ],
+  "Archives": [
+   "档案"
+  ],
+  "An archive collects audio folders to transcribe, transcriptions, summaries, and searches. You can have as many as you want (e.g. «2026 Meetings», «Lectures»).": [
+   "一个存档可收集待转录的音频文件夹、转录文本、摘要和搜索内容。你可以创建任意数量的存档（例如“2026年会议”、“讲座”）。"
+  ],
+  "+ New archive": [
+   "+ 新建存档"
+  ],
+  "Open": [
+   "打开"
+  ],
+  "Open hidden…": [
+   "打开隐藏…"
+  ],
+  "Opens a protected archive hidden from the list: exact name required": [
+   "打开列表里隐藏的受保护存档：需输入准确名称"
+  ],
+  "Change the name of the selected archive": [
+   "更改所选存档的名称"
+  ],
+  "Rename": [
+   "重命名"
+  ],
+  "Delete": [
+   "删除"
+  ],
+  "Removes the archive from the app: audio and .txt files remain where they are": [
+   "从应用中移除存档：音频和 .txt 文件会保留在原地"
+  ],
+  "🔒 {nome}    ·    protected": [
+   "🔒 {nome}    ·    已保护"
+  ],
+  "{nome}    ·    {fatti}/{file} transcribed    ·    {secondi}": [
+   "{nome}    ·    已转录 {fatti}/{file}    ·    {secondi}"
+  ],
+  "Archive name:": [
+   "存档名称："
+  ],
+  "New archive": [
+   "新建存档"
+  ],
+  "Protect the new archive with a password or a security key (YubiKey, Token2)?\n\nYou can also do this later using the «🔒 Protected» button.": [
+   "是否要使用密码或安全密钥（YubiKey、Token2）保护新存档？\n\n你也可以稍后通过“🔒 已保护”按钮进行设置。"
+  ],
+  "Wait for transcription to finish (or press Stop).": [
+   "请等待转录完成（或点击停止）。"
+  ],
+  "New name for «{nome}»:": [
+   "为“{nome}”输入新名称："
+  ],
+  "Rename archive": [
+   "重命名存档"
+  ],
+  "«{nome}» is protected: it must be opened (password or key) to rename it. Afterwards it locks again and you can reopen it with the new name.": [
+   "“{nome}”已受保护：必须先将其打开（通过密码或密钥）才能重命名。重命名后它会重新锁上，你可以用新名称再次打开它。"
+  ],
+  "Exact archive name:": [
+   "准确的存档名称："
+  ],
+  "Open hidden": [
+   "打开隐藏项"
+  ],
+  "No hidden archive with this name.": [
+   "没有找到以此名称命名的隐藏存档。"
+  ],
+  "Delete the protected archive «{nome}» with its encrypted vault?\n\nThe vault also contains AUDIO COPIES and .txt files: if the originals no longer exist, you will lose them forever.": [
+   "是否删除受保护的存档“{nome}”及其加密保险库？\n\n保险库中还包含音频副本和 .txt 文件：如果原文件已不存在，你将永久丢失它们。"
+  ],
+  "Delete the archive «{nome}» from the app (saved transcriptions, summary, searches)?\n\nAudio files and .txt files next to the audio are NOT touched.": [
+   "是否从应用中删除存档“{nome}”（已保存的转录、摘要、搜索记录）？\n\n音频文件以及音频旁边的 .txt 文件**不会**被触碰。"
+  ],
+  "Delete archive": [
+   "删除存档"
+  ],
+  "Stops without changing anything": [
+   "停止且不作任何更改"
+  ],
+  "copying and checking {nome}  ·  {fatti} of {totale}": [
+   "正在复制并检查 {nome}  ·  {fatti} / {totale}"
+  ],
+  "stopping…": [
+   "正在停止…"
+  ],
+  "choose the key…": [
+   "选择密钥…"
+  ],
+  "no key connected: connect it and press ↻": [
+   "未连接密钥：请连接并按 ↻"
+  ],
+  "Password": [
+   "密码"
+  ],
+  "Security key (YubiKey, Token2…: touch + PIN)": [
+   "安全密钥 (YubiKey, Token2…：触摸 + PIN)"
+  ],
+  "at least 8 characters": [
+   "至少 8 个字符"
+  ],
+  "repeat password": [
+   "重复密码"
+  ],
+  "Repeat": [
+   "重复"
+  ],
+  "Key": [
+   "密钥"
+  ],
+  "Search connected keys again": [
+   "重新查找已连接的密钥"
+  ],
+  "Key FIDO2 PIN": [
+   "密钥 FIDO2 PIN"
+  ],
+  "The FIDO2 PIN of the key is required (set it up with Yubico Authenticator or the Token2 app). After clicking «OK», touch the key when it flashes, even multiple times. To open the archive, you will need the key and its PIN.": [
+   "需要该密钥的 FIDO2 PIN码（可通过 Yubico Authenticator 或 Token2 应用进行设置）。点击“确定”后，请在密钥闪烁时触摸它，可能需要触摸多次。要打开存档，你需要该密钥及其 PIN 码。"
+  ],
+  "Plain original audio": [
+   "未加密的原始音频"
+  ],
+  "Audio files are copied into the vault and checked byte by byte. Afterwards:": [
+   "音频将被复制到保险库中，并进行逐字节校验。之后："
+  ],
+  "Move originals to trash (recommended: you can still recover them)": [
+   "将原文件移至回收站（推荐：你仍然可以恢复它们）"
+  ],
+  "Delete originals (they remain only in the vault)": [
+   "删除原文件（它们将仅保留在保险库中）"
+  ],
+  "Leave originals where they are (they remain readable by anyone)": [
+   "将原文件留在原地（任何人都可读取）"
+  ],
+  "List of archives": [
+   "存档列表"
+  ],
+  "Hide from the list (reopen with «Open hidden…» by typing the exact name)": [
+   "从列表中隐藏（通过输入准确名称使用“打开隐藏…”重新打开）"
+  ],
+  "The password must be at least 8 characters long.": [
+   "密码长度必须至少为 8 个字符。"
+  ],
+  "The two passwords do not match.": [
+   "两次输入的密码不一致。"
+  ],
+  "Choose the key from the list (if it is not there, connect it and press ↻).": [
+   "从列表中选择密钥（如果不在列表中，请连接它并按 ↻）。"
+  ],
+  "Type the FIDO2 PIN of the key (at least 4 characters).": [
+   "请输入密钥的 FIDO2 PIN 码（至少 4 个字符）。"
+  ],
+  "Recovery key": [
+   "恢复密钥"
+  ],
+  "Recovery key · {nome}": [
+   "恢复密钥 · {nome}"
+  ],
+  "The recovery key was not shown: without a password or security key, the archive cannot be reopened.": [
+   "未显示恢复密钥：如果没有密码或安全密钥，将无法重新打开该存档。"
+  ],
+  "Write it down on paper and keep it in a safe place. It opens the archive even if you forget your password or lose your security key. <b>It will not be shown again.</b> Anyone who has it can read the archive: do not save it in a plain text file.": [
+   "请将其写在纸上并妥善保管。即使你忘记密码或丢失安全密钥，它也能用来打开存档。<b>它不会再次显示。</b>任何拥有它的人都可以读取该存档：请勿将其保存在纯文本文件中。"
+  ],
+  "⧉ Copy": [
+   "⧉ 复制"
+  ],
+  "Copy to clipboard (to print it or save it in a password manager)": [
+   "复制到剪贴板（用于打印或保存在密码管理器中）"
+  ],
+  "I have written down the recovery key in a safe place": [
+   "我已将恢复密钥抄写在安全的地方"
+  ],
+  "Protected archive": [
+   "受保护的存档"
+  ],
+  "This archive is encrypted.": [
+   "此存档已加密。"
+  ],
+  "Choose the security key you protected it with, type its PIN, and press «Open»: then touch it when it flashes.": [
+   "选择用于保护它的安全密钥，输入其 PIN 码，然后点击“打开”：随后在它闪烁时触摸它。"
+  ],
+  "Type the password to open it.": [
+   "输入密码以将其打开。"
+  ],
+  "Key PIN": [
+   "密钥 PIN"
+  ],
+  "password": [
+   "密码"
+  ],
+  "I forgot the password: use the recovery key": [
+   "我忘记了密码：使用恢复密钥"
+  ],
+  "I lost the key or the PIN: use the recovery key": [
+   "我丢失了密钥或 PIN：使用恢复密钥"
+  ],
+  "xxxxxxxx-xxxxxxxx-… (64 digits)": [
+   "xxxxxxxx-xxxxxxxx-…（64 位数字）"
+  ],
+  "🔓 Open": [
+   "🔓 打开"
+  ],
+  "Type the PIN of the chosen key (at least 4 characters).": [
+   "输入所选密钥的 PIN 码（至少 4 个字符）。"
+  ],
+  "Protected": [
+   "受保护"
+  ],
+  "Protected · {nome}": [
+   "受保护 · {nome}"
+  ],
+  "security key (FIDO2) + PIN": [
+   "安全密钥 (FIDO2) + PIN"
+  ],
+  "<span style='color:{GRN}'>● protected</span> with {metodo}. It is now open (unencrypted only in memory, for you): it closes when you exit the program, open another archive, or click «Lock now».": [
+   "<span style='color:{GRN}'>● 已保护</span>（使用 {metodo}）。它现在已打开（仅在内存中为明文，专属于你）：当你退出程序、打开其他存档或点击“立即锁定”时，它会关闭。"
+  ],
+  "Encrypted vault": [
+   "加密保险库"
+  ],
+  "Closes the archive and makes it unreadable": [
+   "关闭存档并使其无法读取"
+  ],
+  "🔒 Lock now": [
+   "🔒 立即锁定"
+  ],
+  "Change password": [
+   "更改密码"
+  ],
+  "Change method or key…": [
+   "更改方法或密钥…"
+  ],
+  "Switch from password to security key (or vice versa), or use another key": [
+   "从密码切换到安全密钥（反之亦然），或使用其他密钥"
+  ],
+  "<span style='color:%s'>● hidden</span>: does not appear in the archive list; reopen with \"Open hidden…\" by typing the exact name.": [
+   "<span style='color:%s'>● 已隐藏</span>：不会显示在存档列表中；可通过“打开隐藏…”并输入准确名称来重新打开。"
+  ],
+  "Show in list": [
+   "在列表中显示"
+  ],
+  "🙈 Hide from list and close": [
+   "🙈 从列表中隐藏并关闭"
+  ],
+  "No longer appears among archives: to reopen it, you need the exact name": [
+   "不再显示在存档中：要重新打开它，你需要准确的名称"
+  ],
+  "By protecting the archive, everything goes into an encrypted folder (the vault, AES-256): archive, transcriptions, summaries, searches, .txt files, and a copy of the audio. Without the password or security key, it is unreadable. Audio added later is also copied into the vault.": [
+   "通过保护存档，所有内容都将进入加密文件夹（保险库，AES-256）：存档、转录、摘要、搜索、.txt 文件以及音频副本。如果没有密码或安全密钥，它将无法读取。之后添加的音频也会被复制到保险库中。"
+  ],
+  "Vault folder": [
+   "保险库文件夹"
+  ],
+  "(change folder in SETTINGS)": [
+   "（在“设置”中更改文件夹）"
+  ],
+  "To copy: {x} audio files, {byte}.": [
+   "待复制：{x} 个音频文件，{byte}。"
+  ],
+  "🔒 Protect this archive…": [
+   "🔒 保护此存档…"
+  ],
+  "Remove protection…": [
+   "移除保护…"
+  ],
+  "Choose how to open it from now on.": [
+   "选择从今以后如何打开它。"
+  ],
+  "Protect archive": [
+   "保护存档"
+  ],
+  "Protecting archive": [
+   "正在保护存档"
+  ],
+  "Archive not protected, nothing has changed:\n{e}": [
+   "存档未受保护，没有任何改变：\n{e}"
+  ],
+  "Archive protected, but some originals were not removed:\n": [
+   "存档已受保护，但某些原文件未被移除：\n"
+  ],
+  "Hide archive": [
+   "隐藏存档"
+  ],
+  "The archive «{nome}» disappears from the list and closes. To reopen it: Archives → «Open hidden…» and type the EXACT name (including uppercase), then password or key.\n\nIf you forget the name, the archive can no longer be found from the program.": [
+   "存档“{nome}”将从列表中消失并关闭。要重新打开它：存档 → “打开隐藏…”并输入准确名称（区分大小写），然后输入密码或密钥。\n\n如果你忘记了名称，将无法再从程序中找到该存档。"
+  ],
+  "Hide": [
+   "隐藏"
+  ],
+  "The archive is back in the list.": [
+   "存档已重新回到列表中。"
+  ],
+  "Current password:": [
+   "当前密码："
+  ],
+  "New password": [
+   "新密码"
+  ],
+  "Password changed. The recovery key remains the same.": [
+   "密码已更改。恢复密钥保持不变。"
+  ],
+  "Change method or key": [
+   "更改方法或密钥"
+  ],
+  "The vault is recreated with the new method (copy everything, then swap): you will receive a NEW recovery key, the old one will no longer work.": [
+   "保险库将使用新方法重建（复制所有内容，然后替换）：你将收到一个新的恢复密钥，旧密钥将失效。"
+  ],
+  "Recreating vault": [
+   "正在重新创建保险库"
+  ],
+  "Method not changed:\n{e}": [
+   "方法未更改：\n{e}"
+  ],
+  "Remove protection": [
+   "移除保护"
+  ],
+  "The archive becomes unencrypted again: data and transcriptions in the program folder, audio (and .txt files) in the folder you choose now. Then the encrypted vault is deleted.": [
+   "存档将恢复为未加密状态：数据和转录保存在程序文件夹中，音频（和 .txt 文件）保存在你现在选择的文件夹中。随后，加密保险库将被删除。"
+  ],
+  "Choose folder…": [
+   "选择文件夹…"
+  ],
+  "Where to place the unencrypted audio": [
+   "将未加密的音频放在哪里"
+  ],
+  "Removing protection": [
+   "正在移除保护"
+  ],
+  "Protection not removed, nothing has changed:\n{e}": [
+   "保护未移除，没有任何更改：\n{e}"
+  ],
+  "Archive unencrypted again. Audio in {dest}.": [
+   "存档已恢复为明文。音频保存在 {dest}。"
+  ],
+  "1. Press <b>Copy request</b> (~{x:,} tokens) and paste it into an AI chat (claude.ai, gemini.google.com, chatgpt.com).<br>2. Copy the response (the JSON) and paste it below.": [
+   "1. 点击<b>复制请求</b>（~{x:,} 个 Token）并将其粘贴到 AI 聊天中（claude.ai、gemini.google.com、chatgpt.com）。<br>2. 复制回复（JSON 格式）并将其粘贴到下方。"
+  ],
+  "⧉ Copy request": [
+   "⧉ 复制请求"
+  ],
+  "Paste the AI response here": [
+   "在此处粘贴 AI 回复"
+  ],
+  "⇣ Use this response": [
+   "⇣ 使用此回复"
+  ],
+  "copied": [
+   "已复制"
+  ],
+  "TRANSCRIBE": [
+   "转录"
+  ],
+  "Audio files": [
+   "音频文件"
+  ],
+  "Transcribed": [
+   "已转录"
+  ],
+  "Audio transcribed": [
+   "音频已转录"
+  ],
+  "Errors": [
+   "错误"
+  ],
+  "Folders and files to transcribe": [
+   "待转录的文件夹和文件"
+  ],
+  "+ Folder": [
+   "+ 文件夹"
+  ],
+  "An entire folder (including subfolders, if enabled below)": [
+   "整个文件夹（如果下方已启用，则包含子文件夹）"
+  ],
+  "+ File": [
+   "+ 文件"
+  ],
+  "− Remove": [
+   "− 移除"
+  ],
+  "Include subfolders": [
+   "包含子文件夹"
+  ],
+  "Include videos (mp4, mkv…: audio will be transcribed)": [
+   "包含视频（mp4、mkv…：将转录其中的音频）"
+  ],
+  "Options": [
+   "选项"
+  ],
+  "Language for all files in the archive. «Automatic»: Whisper detects it automatically for each file (and for each part). A fixed language prevents the model from slipping into English or Spanish during difficult passages. For a single file: right-click the file → Language.": [
+   "存档中所有文件的语言。“自动”：Whisper 会自动为每个文件（以及每个片段）识别语言。固定的语言可防止模型在遇到困难段落时滑落为英语或西班牙语。对于单个文件：右键点击文件 → 语言。"
+  ],
+  "Recognize speakers (Voice 1, Voice 2…)": [
+   "识别说话人（声音 1、声音 2…）"
+  ],
+  "Requires the pyannote model in VoiceStudio and a Hugging Face token. With this option, the language is always automatic.": [
+   "需要在 VoiceStudio 中安装 pyannote 模型并提供 Hugging Face 令牌。使用此选项时，语言始终为自动。"
+  ],
+  "Split files longer than 20 min into 15 min parts": [
+   "将超过 20 分钟的文件拆分为 15 分钟的片段"
+  ],
+  "Low text in a part: retry with Whisper PyTorch": [
+   "片段中文本过少：使用 Whisper PyTorch 重试"
+  ],
+  "The standard VoiceStudio engine has a filter that skips «voice-free» parts: on difficult recordings, it may also skip speech. If a part still has little text even after trying channels, VoiceStudio switches that part to Whisper PyTorch (without filter, slower) and then returns to the standard engine. Requires Whisper PyTorch to be downloaded (SETTINGS → Tools).": [
+   "标准 VoiceStudio 引擎带有一个跳过“无语音”部分的过滤器：在困难的录音中，它也可能会跳过语音。如果某个片段在尝试了各个声道后仍然文本很少，VoiceStudio 会将该片段切换到 Whisper PyTorch（无过滤器，较慢），然后再切回标准引擎。需要下载 Whisper PyTorch（设置 → 工具）。"
+  ],
+  "Engine for all files in the archive.\nFaster-Whisper: fast, with a filter that skips voice-free parts (on distant recordings it may also skip speech).\nWhisper PyTorch: no filter, suitable for distant recordings; about 10 times slower. VoiceStudio uses it for the queue and then returns to the previous engine. Requires downloading (SETTINGS → Tools).": [
+   "存档中所有文件的引擎。\nFaster-Whisper：速度快，带有跳过无语音部分的过滤器（在远距离录音中可能会跳过语音）。\nWhisper PyTorch：无过滤器，适合远距离录音；速度约慢 10 倍。VoiceStudio 会在队列中使用它，然后切回之前的引擎。需要下载（设置 → 工具）。"
+  ],
+  "Engine": [
+   "引擎"
+  ],
+  "Timestamp for each word (word-by-word karaoke)": [
+   "每个单词的时间戳（逐字卡拉OK）"
+  ],
+  "When listening in TRANSCRIPTIONS, the exact word being spoken is highlighted. Applies to files transcribed from now on; transcription is slightly slower.": [
+   "在“转录”中收听时，会高亮显示当前正在播放的准确单词。适用于从现在开始转录的文件；转录速度会稍慢。"
+  ],
+  "Where to save .txt files": [
+   "保存 .txt 文件的位置"
+  ],
+  "Next to each audio file (same name)": [
+   "保存在每个音频文件旁（同名）"
+  ],
+  "In a folder:": [
+   "保存在文件夹中："
+  ],
+  "(default: inside the archive)": [
+   "（默认：在存档内部）"
+  ],
+  "Timestamps in .txt  [00:01:23]": [
+   ".txt 中的时间戳  [00:01:23]"
+  ],
+  "Include .srt subtitles": [
+   "包含 .srt 字幕"
+  ],
+  "↻ Rewrite .txt": [
+   "↻ 重新生成 .txt"
+  ],
+  "Rewrites .txt (and .srt) files already transcribed using current options, without transcribing again": [
+   "使用当前选项重写已转录的 .txt（和 .srt）文件，无需重新转录"
+  ],
+  "⏻ Start VoiceStudio": [
+   "⏻ 启动 VoiceStudio"
+  ],
+  "⚙ Prepare model": [
+   "⚙ 准备模型"
+  ],
+  "Makes VoiceStudio use an already downloaded transcription model, or downloads it": [
+   "让 VoiceStudio 使用已下载的转录模型，或者下载它"
+  ],
+  "Files": [
+   "文件"
+  ],
+  "filter by name…": [
+   "按名称过滤…"
+  ],
+  "Duration": [
+   "时长"
+  ],
+  "Folder": [
+   "文件夹"
+  ],
+  "Name": [
+   "名称"
+  ],
+  "Size": [
+   "大小"
+  ],
+  "Status": [
+   "状态"
+  ],
+  "↻ Check for new files": [
+   "↻ 检查新文件"
+  ],
+  "Rescans folders: adds new files, flags changed or missing ones": [
+   "重新扫描文件夹：添加新文件，标记已更改或丢失的文件"
+  ],
+  "▶ Transcribe": [
+   "▶ 转写"
+  ],
+  "■ Stop": [
+   "■ 停止"
+  ],
+  "Stops after the current file (or after the current part, if the file is split)": [
+   "在当前文件（若已拆分，则为当前部分）完成后停止"
+  ],
+  "The file currently being processed, split into its parts: green = done, orange = low speech detected, scrolling lines = in progress (estimated progress)": [
+   "当前正在处理的文件，已拆分为多个部分：绿色 = 已完成，橙色 = 检测到语音较少，滚动线条 = 进行中（估算进度）"
+  ],
+  "not found (disconnected drive?)": [
+   "未找到（驱动器断开连接？）"
+  ],
+  "1 file lasts": [
+   "1 个文件时长"
+  ],
+  "{n_lunghi} files last": [
+   "{n_lunghi} 个文件时长"
+  ],
+  "{quanti} more than 20 minutes: split into parts of about 15 (cut at pauses), transcribed one at a time, and then joined back together into a single transcription with the correct timestamps. Each finished part is saved: «Stop» or an interruption do not restart from the beginning.": [
+   "{quanti} 个超过 20 分钟：已拆分为约 15 分钟的片段（在停顿处切割），逐个转写，然后重新组合为带有正确时间戳的单个转写。每个完成的片段都会保存：「停止」或中断不会从头重新开始。"
+  ],
+  "It activates when there is a file longer than 20 minutes in the archive.": [
+   "当归档中存在长于 20 分钟的文件时激活。"
+  ],
+  "CHANGED": [
+   "已更改"
+  ],
+  "IN PROGRESS {x}/{n}": [
+   "进行中 {x}/{n}"
+  ],
+  "identical to {altro}, already transcribed: it will not be transcribed. If that one is deleted, the transcription will switch to this file.": [
+   "与 {altro} 相同，已转写：将不会转写。如果删除了那个文件，转写将切换到此文件。"
+  ],
+  "{x} (chosen: {lingua_scelta})": [
+   "{x}（已选：{lingua_scelta}）"
+  ],
+  "manually chosen for this file": [
+   "为此文件手动选择"
+  ],
+  "recognized language": [
+   "识别出的语言"
+  ],
+  "hover over «ERROR» for details": [
+   "将鼠标悬停在「错误」上查看详情"
+  ],
+  "▶ Transcribe {n} files": [
+   "▶ 转写 {n} 个文件"
+  ],
+  "<span style='color:{GRN}'>● ready</span> · engine {x}<br><span style='color:{DIM}'>{x2}</span>": [
+   "<span style='color:{GRN}'>● 就绪</span> · 引擎 {x}<br><span style='color:{DIM}'>{x2}</span>"
+  ],
+  "<span style='color:{ORG}'>◐ starting up…</span>": [
+   "<span style='color:{ORG}'>◐ 正在启动…</span>"
+  ],
+  "<span style='color:{RED}'>○ offline</span> · press «Start VoiceStudio» (or open it from the menu)": [
+   "<span style='color:{RED}'>○ 离线</span> · 请按“启动 VoiceStudio”（或从菜单中打开）"
+  ],
+  "Folder with audio files": [
+   "包含音频文件的文件夹"
+  ],
+  "Audio and video ({est})": [
+   "音频和视频（{est}）"
+  ],
+  "Remove from archive": [
+   "从归档中移除"
+  ],
+  "Remove «{s}» from the archive?\n\nThe files and .txt files on disk will remain; files that came only from there will disappear from the archive.": [
+   "从归档中移除“{s}”？\n\n磁盘上的文件和 .txt 文件将保留；仅来自该处的文件将从归档中消失。"
+  ],
+  "Remove": [
+   "移除"
+  ],
+  "Folder for .txt files": [
+   ".txt 文件文件夹"
+  ],
+  "rewrote {n} .txt files with current options": [
+   "已使用当前选项重写了 {n} 个 .txt 文件"
+  ],
+  "folders rescanned · {nuovi} new, {cambiati} changed, {mancanti} missing": [
+   "已重新扫描文件夹 · {nuovi} 个新文件，{cambiati} 个已更改，{mancanti} 个丢失"
+  ],
+  "{doppi} duplicates of already transcribed files": [
+   "{doppi} 个已转写文件的重复项"
+  ],
+  "{spostati} transcriptions transferred to the remaining copy": [
+   "转写已转移至剩余的副本中：{spostati}"
+  ],
+  "{n} files over 20 min: can be split into 15-minute parts": [
+   "{n} 个超过 20 分钟的文件：可拆分为 15 分钟的片段"
+  ],
+  "▶ Listen": [
+   "▶ 听取"
+  ],
+  "☰ View transcription": [
+   "☰ 查看转写"
+  ],
+  "No .txt file.": [
+   "无 .txt 文件。"
+  ],
+  "📄 Open the .txt file": [
+   "📄 打开 .txt 文件"
+  ],
+  "Mark as verified ({ids})": [
+   "标记为已验证（{ids}）"
+  ],
+  "☐ Unmark «verified» ({ids})": [
+   "☐ 取消“已验证”标记（{ids}）"
+  ],
+  "↻ Transcribe again ({ids})": [
+   "↻ 重新转写（{ids}）"
+  ],
+  "🌐 Language ({ids})": [
+   "🌐 语言（{ids}）"
+  ],
+  "Same as archive ({nome_arch})": [
+   "与归档相同（{nome_arch}）"
+  ],
+  "Automatic (recognized)": [
+   "自动（已识别）"
+  ],
+  "Remove from archive ({ids})": [
+   "从归档中移除（{ids}）"
+  ],
+  "{fatti} of these files are already transcribed. Do you want to set them to be transcribed again with the new language?": [
+   "这些文件中有 {fatti} 个已经转写。是否要将它们设置为使用新语言重新转写？"
+  ],
+  "Yes, re-transcribe": [
+   "是，重新转写"
+  ],
+  "Remove {ids} files from the archive (not from disk)? They will reappear with «Search for new files» if they remain in the folders.": [
+   "从归档中移除 {ids} 个文件（而非从磁盘）？如果它们保留在文件夹中，将通过“搜索新文件”重新出现。"
+  ],
+  "VoiceStudio is offline: starting it up…": [
+   "VoiceStudio 处于离线状态：正在启动…"
+  ],
+  "VoiceStudio did not start within 4 minutes.": [
+   "VoiceStudio 未能在 4 分钟内启动。"
+  ],
+  "VoiceStudio does not have an active transcription model: trying to use a pre-downloaded one…": [
+   "VoiceStudio 没有活动的转写模型：正在尝试使用已预下载的模型…"
+  ],
+  "model activated: {repo}": [
+   "模型已激活：{repo}"
+  ],
+  "starting…": [
+   "正在启动…"
+  ],
+  "about {x} remaining": [
+   "剩余约 {x}"
+  ],
+  "preparing file…": [
+   "正在准备文件…"
+  ],
+  "✂ {fid}: split into {tagli} parts ({x})": [
+   "✂ {fid}：已拆分为 {tagli} 个部分（{x}）"
+  ],
+  "part {x}/{n} ·": [
+   "第 {x}/{n} 部分 ·"
+  ],
+  "part {x}/{n}": [
+   "第 {x}/{n} 部分"
+  ],
+  "{inizio}–{fine}: spoken {perc:.0f}% · {x:.0f} words/min": [
+   "{inizio}–{fine}：语音 {perc:.0f}% · {x:.0f} 字/分钟"
+  ],
+  "already done": [
+   "已完成"
+  ],
+  "{fid} · {durata} of audio in {secondi_lavoro} s · {x}": [
+   "{fid} · {durata} 音频用时 {secondi_lavoro} 秒 · {x}"
+  ],
+  "{pezzi} parts merged": [
+   "已合并 {pezzi} 个部分"
+  ],
+  "done · {durata} of audio in {secondi_lavoro:.0f} s": [
+   "完成 · {durata} 音频用时 {secondi_lavoro:.0f} 秒"
+  ],
+  "error: see below": [
+   "错误：见下方"
+  ],
+  "about {resto:.0f} s": [
+   "约 {resto:.0f} 秒"
+  ],
+  "almost done…": [
+   "即将完成…"
+  ],
+  "file {x} of {n} · this file {x2:.0f}%": [
+   "第 {x} 个文件（共 {n} 个）· 当前文件 {x2:.0f}%"
+  ],
+  ", {errori} errors": [
+   "，{errori} 个错误"
+  ],
+  "finished · {fatti} transcribed": [
+   "已完成 · 已转写 {fatti}"
+  ],
+  "stopped · {fatti} transcribed": [
+   "已停止 · 已转写 {fatti}"
+  ],
+  "<span style='color:{RED}'>✖ {e}</span>": [
+   "<span style='color:{RED}'>✖ {e}</span>"
+  ],
+  "Transcription model": [
+   "转写模型"
+  ],
+  "Download": [
+   "下载"
+  ],
+  "{e}\n\nDownload the recommended model in VoiceStudio (Whisper large-v3 Turbo, about 1.6 GB)?": [
+   "{e}\n\n是否要在 VoiceStudio 中下载推荐的模型（Whisper large-v3 Turbo，约 1.6 GB）？"
+  ],
+  "stopping after the current file (or part)…": [
+   "正在当前文件（或部分）完成后停止…"
+  ],
+  "VoiceStudio is now transcribing with {repo}.": [
+   "VoiceStudio 现在正使用 {repo} 进行转写。"
+  ],
+  "No transcription model is downloaded in VoiceStudio.\n\nDownload Whisper large-v3 Turbo (about 1.6 GB, fast and accurate, 99 languages)?": [
+   "VoiceStudio 中未下载转写模型。\n\n是否下载 Whisper large-v3 Turbo（约 1.6 GB，快速且准确，支持 99 种语言）？"
+  ],
+  "⟳ downloading model in VoiceStudio…": [
+   "⟳ 正在 VoiceStudio 中下载模型…"
+  ],
+  "⟳ downloading model… {fatto}": [
+   "⟳ 正在下载模型… {fatto}"
+  ],
+  "model ready: {repo}": [
+   "模型就绪：{repo}"
+  ],
+  "TRANSCRIPTIONS": [
+   "转写"
+  ],
+  "Transcribed files": [
+   "已转写的文件"
+  ],
+  "Main topic": [
+   "主要主题"
+  ],
+  "Verified: transcription checked or audio listened to (reminder for you)": [
+   "已验证：已检查转写或听过音频（给你的提醒）"
+  ],
+  "📄 Open .txt": [
+   "📄 打开 .txt"
+  ],
+  "⧉ Copy text": [
+   "⧉ 复制文本"
+  ],
+  "Verified": [
+   "已验证"
+  ],
+  "Reminder: transcription checked or audio already listened to": [
+   "提醒：已检查转写或已听过音频"
+  ],
+  "Click on a part: selects it and jumps the text to its start. Green = ok, orange = low speech detected (might need re-transcription)": [
+   "点击某个部分：选中它并将文本跳转到其开头。绿色 = 正常，橙色 = 检测到的语音较少（可能需要重新转写）"
+  ],
+  "From": [
+   "从"
+  ],
+  "Method": [
+   "方法"
+  ],
+  "Spoken": [
+   "语音"
+  ],
+  "Starts with…": [
+   "开头为…"
+  ],
+  "To": [
+   "到"
+  ],
+  "Words/min": [
+   "字/分钟"
+  ],
+  "Useful words per minute (without repetitions and hallucinated phrases)": [
+   "每分钟有效字数（不含重复和幻觉短语）"
+  ],
+  "Which audio to use (for stereo files):\n• Automatic: normal; if little speech is recognized, tries the channels and, if downloaded, DeepFilterNet\n• Left / Right only: useful if one channel has mostly noise\n• Difference L − R: removes what is identical in both channels (centered noise)": [
+   "使用哪个音频（适用于立体声音频文件）：\n• 自动：正常；如果识别出的语音较少，会尝试各个声道，如果已下载则尝试 DeepFilterNet\n• 仅左声道 / 右声道：当某个声道主要包含噪声时很有用\n• 差分 L − R：移除两个声道中相同的部分（中心噪声）"
+  ],
+  "Audio cleaning before transcription (for this part only, the original is untouched):\n• DeepFilterNet: removes hiss, wind, hum; best suited for speech\n• RNNoise: similar, lighter, and less effective\n• Demucs: separates voice from music\n": [
+   "转写前的音频清理（仅针对此部分，不影响原音频）：\n• DeepFilterNet：去除沙沙声、风声、嗡嗡声；最适合语音\n• RNNoise：类似，更轻量，效果稍差\n• Demucs：分离人声与音乐\n"
+  ],
+  "Resemble Enhance: removes noise; «rebuilds» and re-synthesizes the voice (very slow)\n": [
+   "Resemble Enhance：去除噪声；“重建”并重新合成人声（非常慢）\n"
+  ],
+  "With Whisper PyTorch, no cleaning is usually better: on cleaned audio it tends to hallucinate phrases.": [
+   "使用 Whisper PyTorch 时，通常不做清理效果更好：在清理过的音频上它容易产生幻觉短语。"
+  ],
+  "Faster-Whisper: the standard VoiceStudio engine, with a filter that skips non-vocal parts: on difficult recordings it may discard speech too.\nWhisper PyTorch: the same Whisper Turbo model without that filter (slower). VoiceStudio switches to this engine only for the part and then automatically reverts to the previous one.": [
+   "Faster-Whisper：VoiceStudio 的标准引擎，带有跳过非人声部分的过滤器：在困难的录音中，它也可能会丢弃语音。\nWhisper PyTorch：没有该过滤器的同款 Whisper Turbo 模型（较慢）。VoiceStudio 仅针对该部分切换到此引擎，随后会自动恢复为之前的引擎。"
+  ],
+  "▶ Listen to part": [
+   "▶ 听取此部分"
+  ],
+  "↻ Retranscribe part": [
+   "↻ 重新转写此部分"
+  ],
+  "Transcribe only this part again and put it back in place (also in the .txt)": [
+   "仅重新转写此部分并将其放回原位（同时更新 .txt）"
+  ],
+  "Channels": [
+   "声道"
+  ],
+  "Cleanup": [
+   "清理"
+  ],
+  "⇄ Other version": [
+   "⇄ 其他版本"
+  ],
+  "Follow audio": [
+   "跟随音频"
+  ],
+  "While playing, the text scrolls automatically to keep the currently heard sentence in view": [
+   "播放时，文本会自动滚动以使当前听到的句子保持在视野中"
+  ],
+  "pause (space) or double-click a sentence to correct it here": [
+   "暂停（空格）或双击某句以在此处对其进行更正"
+  ],
+  "Listen to this sentence again from the beginning": [
+   "从头重新听取此句"
+  ],
+  "Previous sentence": [
+   "上一句"
+  ],
+  "Next sentence": [
+   "下一句"
+  ],
+  "Save": [
+   "保存"
+  ],
+  "Save correction (ENTER). ESC cancels. Empty text removes the sentence.": [
+   "保存更正（回车）。ESC 取消。文本为空则删除该句子。"
+  ],
+  "Verified (reminder)": [
+   "已验证（提醒）"
+  ],
+  "language {codice}": [
+   "语言 {codice}"
+  ],
+  "{n} sentences": [
+   "{n} 个句子"
+  ],
+  "corrected": [
+   "已更正"
+  ],
+  "transcribed: {testo}": [
+   "已转写：{testo}"
+  ],
+  "Remove sentence": [
+   "移除句子"
+  ],
+  "The text is empty: remove this sentence from the transcription?": [
+   "文本为空：是否从转写中移除此句子？"
+  ],
+  "sentence corrected · .txt updated": [
+   "句子已更正 · .txt 已更新"
+  ],
+  "sentence removed · .txt updated": [
+   "句子已移除 · .txt 已更新"
+  ],
+  "<b style='color:{YEL}'>PARTS</b>": [
+   "<b style='color:{YEL}'>部分</b>"
+  ],
+  "the whole file is a single part": [
+   "整个文件为一个整体"
+  ],
+  "{n} parts": [
+   "{n} 个部分"
+  ],
+  "<span style='color:{ORG}'>{sospetti} with little recognized text (orange)</span>": [
+   "<span style='color:{ORG}'>{sospetti} 个识别文本较少（橙色）</span>"
+  ],
+  "{parole} words; without repetitions about {x} (people usually speak at 100–150 words per minute)": [
+   "{parole} 词；关于 {x} 的无重复词数（人们通常说话速度为每分钟 100–150 词）"
+  ],
+  "{nome_c}  (to be downloaded in SETTINGS)": [
+   "{nome_c}  （请在“设置”中下载）"
+  ],
+  "Restores the other version of this part: {i}, {x} useful words (now: {x2}). The current version remains as the other: switch back by pressing it again.": [
+   "恢复此片段的另一个版本：{i}，{x} 个有效词（当前：{x2}）。当前版本将保留为另一版本：再次点击即可切回。"
+  ],
+  "After a retranscription, the previous version of the part can be restored here": [
+   "重新转写后，可在此处恢复该片段之前的版本"
+  ],
+  "part {x}: other version restored · {info} · {x2} useful words": [
+   "片段 {x}：已恢复另一个版本 · {info} · {x2} 个有效词"
+  ],
+  "A transcription is already in progress (TRANSCRIBE): please wait until it finishes.": [
+   "转写正在进行中（“转写”）：请等待其完成。"
+  ],
+  "Retranscribe part": [
+   "重新转写片段"
+  ],
+  "You manually corrected {corretti} sentences in this part: retranscribing the part will discard the corrections. Continue?": [
+   "你已手动纠正了此片段中的 {corretti} 个句子：重新转写该片段将丢弃这些更改。是否继续？"
+  ],
+  "Retranscribe": [
+   "重新转写"
+  ],
+  "«Reconstruct voice» is very slow: about 2 minutes of work for every minute of audio (this part: about {x}). Usually «remove noise» is enough. Continue?": [
+   "“重建语音”非常慢：每分钟音频大约需要 2 分钟的处理时间（此片段：大约 {x}）。通常“去除噪声”就足够了。是否继续？"
+  ],
+  "Continue": [
+   "继续"
+  ],
+  "part {x} · {inizio}–{fine}": [
+   "片段 {x} · {inizio}–{fine}"
+  ],
+  "The new result ({ris_ok}) seems worse: {utili} useful words against {utili_prima} previously (repeated or invented sentences count very little). The previous version has been kept.\n\nDo you still want to use the new one? You can always switch between them using «⇄ Other version».": [
+   "新结果 ({ris_ok}) 似乎更差：有效词为 {utili} 个，而之前为 {utili_prima} 个（重复或编造的句子权重很低）。已保留之前的版本。\n\n你仍然想使用新版本吗？你随时可以通过“⇄ 另一个版本”在它们之间切换。"
+  ],
+  "Use new one": [
+   "使用新版本"
+  ],
+  "part {x} retranscribed · {utili} useful words (previously {x2}) · spoken {x3:.0f}% · {ris_ok} · «⇄ Other version» restores the previous one": [
+   "片段 {x} 已重新转写 · {utili} 个有效词（之前为 {x2}）· 语音占比 {x3:.0f}% · {ris_ok} · “⇄ 另一个版本”可恢复之前的版本"
+  ],
+  "The .txt file is missing: press «Rewrite .txt files» in TRANSCRIBE.": [
+   "缺少 .txt 文件：请点击“转写”中的“重写 .txt 文件”。"
+  ],
+  "text copied to clipboard": [
+   "文本已复制到剪贴板"
+  ],
+  "SUMMARY": [
+   "摘要"
+  ],
+  "optional instructions for the AI (e.g. «focus on decisions made»)": [
+   "AI 的可选指令（例如：“聚焦于做出的决定”）"
+  ],
+  "automatic": [
+   "自动"
+  ],
+  "Number of topics: automatic = AI decides": [
+   "话题数量：自动 = 由 AI 决定"
+  ],
+  "⚡ Generate summary": [
+   "⚡ 生成摘要"
+  ],
+  "⇩ Export report": [
+   "⇩ 导出报告"
+  ],
+  "Summary, decisions and to-dos, topics with percentages and bullet points, file summaries (Markdown)": [
+   "摘要、决定与待办事项、带有百分比和要点的各话题、文件摘要（Markdown）"
+  ],
+  "Topics": [
+   "话题"
+  ],
+  "What is discussed (percentage of time)": [
+   "讨论的内容（占用的时间百分比）"
+  ],
+  "General summary": [
+   "综合摘要"
+  ],
+  "Where it is discussed": [
+   "讨论地点"
+  ],
+  "Click a topic on the left.": [
+   "点击左侧的一个话题。"
+  ],
+  "Text": [
+   "文本"
+  ],
+  "☰ Open in transcription": [
+   "☰ 在转写中打开"
+  ],
+  "Decisions and to-dos": [
+   "决定与待办事项"
+  ],
+  "Due": [
+   "截止"
+  ],
+  "Point": [
+   "要点"
+  ],
+  "What": [
+   "内容"
+  ],
+  "Who": [
+   "人员"
+  ],
+  "Double-click: listen to the part where this is discussed": [
+   "双击：收听讨论此内容的片段"
+  ],
+  "AI: <b style='color:{x}'>{motivo}</b>": [
+   "AI：<b style='color:{x}'>{motivo}</b>"
+  ],
+  "you can use manual copy, or configure the AI in SETTINGS": [
+   "你可以使用手动复制，或者在“设置”中配置 AI"
+  ],
+  "⧉ Summary with manual copy": [
+   "⧉ 通过手动复制生成摘要"
+  ],
+  "<span style='color:{DIM}'>Transcribe some files first (TRANSCRIBE).</span>": [
+   "<span style='color:{DIM}'>请先转写一些文件（“转写”）。</span>"
+  ],
+  "<span style='color:{DIM}'>{n_tr} files transcribed · summary not done yet.</span>": [
+   "<span style='color:{DIM}'>已转写 {n_tr} 个文件 · 尚未生成摘要。</span>"
+  ],
+  "<span style='color:{ORG}'>▲ Files were transcribed after this summary (or removed): click «Generate» to redo it.</span>": [
+   "<span style='color:{ORG}'>▲ 文件在此摘要生成后已被转写（或移除）：点击“生成”以重新生成。</span>"
+  ],
+  "<span style='color:{GRN}'>✔ Summary updated</span> <span style='color:{DIM}'>({x}, {totale_secondi} of audio)</span>": [
+   "<span style='color:{GRN}'>✔ 摘要已更新</span> <span style='color:{DIM}'>（{x}，{totale_secondi} 音频）</span>"
+  ],
+  "<span style='color:{DIM}'>AI notes: {note}</span>": [
+   "<span style='color:{DIM}'>AI 笔记：{note}</span>"
+  ],
+  "<ul style='color:{YEL}'>{frasi}</ul>{corpo}{note}": [
+   "<ul style='color:{YEL}'>{frasi}</ul>{corpo}{note}"
+  ],
+  "NONE": [
+   "无"
+  ],
+  "REDO THE SUMMARY TO GET THEM": [
+   "重新生成摘要以获取它们"
+  ],
+  "▌ DECISIONS AND TO-DOS": [
+   "▌ 决定与待办事项"
+  ],
+  "Decided": [
+   "已决定"
+  ],
+  "▌ WHERE IT IS DISCUSSED · {upper}": [
+   "▌ 讨论位置 · {upper}"
+  ],
+  "{descrizione}<br><span style='color:{CYA}'>{parole_chiave}</span> · {x:.0f}% of time ({x2})": [
+   "{descrizione}<br><span style='color:{CYA}'>{parole_chiave}</span> · 占时间的 {x:.0f}% ({x2})"
+  ],
+  "▌ OTHER / UNCLASSIFIED": [
+   "▌ 其他 / 未分类"
+  ],
+  "Greetings, pauses, and parts that the AI did not link to a topic.": [
+   "问候、停顿以及 AI 未能关联到某个话题的片段。"
+  ],
+  "Long archive": [
+   "长归档"
+  ],
+  "Transcriptions are too long for a single AI request (~{mila} thousand characters). To ensure ALL text is included without shortening anything, I will read it in {parti} parts: {x} requests (one per part and a final one combining the topics).\n\nThe response for each part is saved as soon as it arrives: if something is interrupted, the next «Genera» will resume from the missing part.\n\nContinue?": [
+   "对于单次 AI 请求而言，转写内容过长（约 {mila} 千字符）。为确保包含所有文本而不做任何缩减，我将分 {parti} 部分进行读取：共 {x} 个请求（每个部分一个请求，最后再有一个请求用于整合话题）。\n\n每个部分的响应一到达就会保存：如果某个环节中断，下一次点击“Generate”（生成）将从缺失的部分继续。\n\n是否继续？"
+  ],
+  "{titolo} · manual copy": [
+   "{titolo} · 手动复制"
+  ],
+  "interrupted: already completed parts remain saved": [
+   "已中断：已完成的部分将保持保存状态"
+  ],
+  "{n} blocks": [
+   "{n} 个块"
+  ],
+  "summary ready": [
+   "摘要已就绪"
+  ],
+  "\n\nAlready read parts remain saved: click «Generate» again to continue from where it stopped.": [
+   "\n\n已读取的部分将保持保存状态：再次点击“生成”以从中断处继续。"
+  ],
+  "request {k} of {n}:": [
+   "请求 {k} / {n}："
+  ],
+  "<span style='color:{CYA}'>⟳ AI is reading… {passo}{t} (this may take a few minutes)</span>": [
+   "<span style='color:{CYA}'>⟳ AI 正在读取… {passo}{t}（这可能需要几分钟）</span>"
+  ],
+  "Export report": [
+   "导出报告"
+  ],
+  "Markdown (*.md);;Text (*.txt)": [
+   "Markdown (*.md);;文本 (*.txt)"
+  ],
+  "report saved to {dest}": [
+   "报告已保存至 {dest}"
+  ],
+  "SEARCH": [
+   "搜索"
+  ],
+  "what are you looking for? (e.g., quote · \"delivery date\" · what was discussed about costs?)": [
+   "你在找什么？（例如：报价 · “交付日期” · 讨论了哪些关于成本的内容？）"
+  ],
+  "Standard": [
+   "标准"
+  ],
+  "With AI (understands the meaning)": [
+   "使用 AI（理解语义）"
+  ],
+  "Approximate (tolerates typos)": [
+   "近似（容忍拼写错误）"
+  ],
+  "⌕ Search": [
+   "⌕ 搜索"
+  ],
+  "⇩ Export results": [
+   "⇩ 导出结果"
+  ],
+  "All results": [
+   "所有结果"
+  ],
+  "Already listened only": [
+   "仅限已收听"
+  ],
+  "To listen only": [
+   "仅限待收听"
+  ],
+  "A point is listened to if checked; a file if marked as verified or if all its points are checked": [
+   "如果勾选了某个要点，则视为已收听；如果文件被标记为已验证，或其所有要点均已勾选，则该文件视为已收听"
+  ],
+  "Previous AI searches": [
+   "先前的 AI 搜索"
+  ],
+  "Standard: all words must be in the file · \"exact phrase\" · -excluded word · uppercase and accents are ignored. AI: type a topic or a question, it also finds points where it is discussed using different words.": [
+   "标准：“文件必须包含所有单词” · “精确短语” · -排除的单词 · 忽略大小写和重音符号。AI：输入一个话题或问题，它还能找到用不同词语讨论该话题的要点。"
+  ],
+  "Results": [
+   "结果"
+  ],
+  "Found": [
+   "已找到"
+  ],
+  "Listened": [
+   "已收听"
+  ],
+  "Checkmark = verified file · number = found points already listened to": [
+   "勾选 = 已验证的文件 · 数字 = 已收听/找到的要点"
+  ],
+  "Points in file": [
+   "文件中的要点"
+  ],
+  "Time": [
+   "时间"
+  ],
+  "Already listened (reminder: saved for future searches)": [
+   "已收听（提醒：将保留用于下次搜索）"
+  ],
+  "▶ Play from here": [
+   "▶ 从此处播放"
+  ],
+  "Check (or uncheck) the selected point": [
+   "勾选（或取消勾选）所选要点"
+  ],
+  "☰ Open in TRANSCRIPTIONS": [
+   "☰ 在“转写”中打开"
+  ],
+  "There are no transcriptions in this archive yet.": [
+   "此归档中尚无转写。"
+  ],
+  "search already done: result retrieved without new requests": [
+   "搜索已完成：无需发起新请求即可恢复结果"
+  ],
+  "The transcriptions are too long for a single AI request. To ensure the search checks ALL the text without shortening anything, I will split it into {n} parts: {n} requests (plus one to synthesize the answer if discussed across multiple parts).\n\nContinue?": [
+   "转写内容对单次 AI 请求而言过长。为确保搜索检查所有文本而不缩减任何内容，我将把它拆分为 {n} 部分：共 {n} 个请求（如果跨多个部分讨论，则外加一个用于综合答案的请求）。\n\n是否继续？"
+  ],
+  "search interrupted: completed parts remain saved": [
+   "搜索已中断：已完成的部分保持保存状态"
+  ],
+  "request {k} of {tot} ({t})": [
+   "请求 {k} / {tot} ({t})"
+  ],
+  "<span style='color:{CYA}'>⟳ AI is searching in {blocchi} blocks{passo}…</span>": [
+   "<span style='color:{CYA}'>⟳ AI 正在 {blocchi} 个块中搜索{passo}…</span>"
+  ],
+  "▌ RESULTS · {per_file} FILES · {tot} POINTS": [
+   "▌ 结果 · {per_file} 个文件 · {tot} 个要点"
+  ],
+  "<b style='color:{MAG}'>AI:</b>": [
+   "<b style='color:{MAG}'>AI：</b>"
+  ],
+  "<span style='color:{DIM}'>Also searched for: {alt}</span>": [
+   "<span style='color:{DIM}'>同时搜索了：{alt}</span>"
+  ],
+  "<p><span style='color:{YEL}'>{et}</span>: {pezzi}</p>": [
+   "<p><span style='color:{YEL}'>{et}</span>: {pezzi}</p>"
+  ],
+  "<p style='color:{CYA}'>IN THE SUMMARY</p>": [
+   "<p style='color:{CYA}'>在摘要中</p>"
+  ],
+  "(summary not done yet)": [
+   "（尚未生成摘要）"
+  ],
+  "<p style='color:{DIM}'>In the summary: no matches{x}.</p>": [
+   "<p style='color:{DIM}'>在摘要中：无匹配项{x}。</p>"
+  ],
+  "No results": [
+   "无结果"
+  ],
+  "Already listened": [
+   "已收听"
+  ],
+  "Checkmark = verified file · points already listened to / found": [
+   "勾选 = 已验证的文件 · 已收听/找到的要点"
+  ],
+  "Perform a search first.": [
+   "请先执行搜索。"
+  ],
+  "Export results": [
+   "导出结果"
+  ],
+  "# Search: {strip}": [
+   "# 搜索：{strip}"
+  ],
+  "Archive: {nome}": [
+   "归档：{nome}"
+  ],
+  "## AI Answer": [
+   "## AI 回答"
+  ],
+  "results saved to {dest}": [
+   "结果已保存至 {dest}"
+  ],
+  "SETTINGS": [
+   "设置"
+  ],
+  "Artificial intelligence (summary and AI search)": [
+   "人工智能（摘要与 AI 搜索）"
+  ],
+  "Only the text of the transcripts reaches the AI (never the audio), in a request for summary or search. The answers are saved in the archive: the same request is not made again.": [
+   "在生成摘要或搜索请求时，仅转写文本会发送给 AI（绝不发送音频）。答案会保存在归档中：不会重复发起相同的请求。"
+  ],
+  "Manual copy  ·  free (paste the request into claude.ai / gemini.google.com)": [
+   "手动复制 · 免费（将请求粘贴到 claude.ai / gemini.google.com 中）"
+  ],
+  "Gemini API  ·  free Google AI Studio key": [
+   "Gemini API · 免费的 Google AI Studio 密钥"
+  ],
+  "Claude Code  ·  use your plan limit": [
+   "Claude Code · 使用你的套餐额度"
+  ],
+  "Google AI Studio API key (aistudio.google.com/apikey)": [
+   "Google AI Studio API 密钥 (aistudio.google.com/apikey)"
+  ],
+  "Reload the list of models from Google": [
+   "从 Google 重新加载模型列表"
+  ],
+  "Test": [
+   "测试"
+  ],
+  "Test key and model with a minimal request": [
+   "使用最小请求测试密钥和模型"
+  ],
+  "Model": [
+   "模型"
+  ],
+  "thousand characters": [
+   "千字符"
+  ],
+  "Beyond this limit the text is split into multiple requests to the AI (nothing is shortened)": [
+   "超出此限制后，文本将被分割为多个对 AI 的请求（不会缩减任何内容）"
+  ],
+  "Maximum text per request": [
+   "每个请求的最大文本量"
+  ],
+  "Check": [
+   "检查"
+  ],
+  "URL": [
+   "URL"
+  ],
+  "At the end of the queue, free up the video card memory (unload models)": [
+   "在队列末尾时，释放显卡内存（卸载模型）"
+  ],
+  "Tools for difficult parts": [
+   "困难片段工具"
+  ],
+  "Used to re-transcribe a part with little text (TRANSCRIPTIONS → Parts): noise cleaning and a second transcription engine without voice filter. They download once and stay on the PC (in {STRUMENTI}; Whisper PyTorch in the VoiceStudio models folder).": [
+   "用于重新转写文字较少的片段（转写 → 片段）：降噪以及不带语音过滤的第二个转写引擎。它们下载一次后会保留在电脑上（在 {STRUMENTI} 中；Whisper PyTorch 位于 VoiceStudio 模型文件夹中）。"
+  ],
+  "⬇ Download missing ones": [
+   "⬇ 下载缺失项"
+  ],
+  "↻ Recheck": [
+   "↻ 重新检查"
+  ],
+  "Vault (protected archives)": [
+   "保险库（受保护的档案）"
+  ],
+  "Protected archives are stored here, encrypted, each in its own subfolder (with audio copies: space is required). The folder applies to archives you protect from now on; already protected ones stay where they are.": [
+   "受保护的档案存储在此处并经过加密，每个档案拥有自己的子文件夹（包含音频副本：需要占用空间）。此文件夹适用于从现在开始保护的档案；已经受保护的档案会保留在原处。"
+  ],
+  "Install Dokany": [
+   "安装 Dokany"
+  ],
+  "The driver for protected folders: requests administrator permission": [
+   "受保护文件夹的驱动程序：需要管理员权限"
+  ],
+  "Appearance": [
+   "外观"
+  ],
+  "Text size throughout the window (default {DIM_PREDEFINITA} px)": [
+   "整个窗口中的文字大小（默认 {DIM_PREDEFINITA} 像素）"
+  ],
+  "Text size": [
+   "文字大小"
+  ],
+  "Default": [
+   "默认"
+  ],
+  "Language…": [
+   "语言…"
+  ],
+  "Choose the language of the program, or add one": [
+   "选择程序语言或添加新语言"
+  ],
+  "Program": [
+   "程序"
+  ],
+  "Check for updates on startup (GitHub)": [
+   "启动时检查更新 (GitHub)"
+  ],
+  "Start at system login (hidden in tray)": [
+   "在系统登录时启动（在托盘中隐藏）"
+  ],
+  "When I press ✕, minimize to tray instead of closing (transcription continues)": [
+   "当我按下 ✕ 时，最小化到托盘而不是关闭（转写将继续进行）"
+  ],
+  "To truly exit: tray icon menu → Exit, or Ctrl+Q.": [
+   "要真正退出：托盘图标菜单 → 退出，或按 Ctrl+Q。"
+  ],
+  "Use system window frame instead of themed buttons (applies from next startup)": [
+   "使用系统窗口边框代替主题按钮（从下次启动时生效）"
+  ],
+  "↻ Check for updates now": [
+   "↻ 立即检查更新"
+  ],
+  "📂 Data folder": [
+   "📂 数据文件夹"
+  ],
+  "Key:": [
+   "密钥："
+  ],
+  "Version {VERSIONE} · code in {SORGENTE} · data in {DATI}": [
+   "版本 {VERSIONE} · 代码位于 {SORGENTE} · 数据位于 {DATI}"
+  ],
+  "Could not change automatic startup: {e}": [
+   "无法更改自动启动：{e}"
+  ],
+  "Dokany installed: archives can now be protected.": [
+   "Dokany 已安装：现在可以保护档案了。"
+  ],
+  "<span style='color:{GRN}'>✔</span>": [
+   "<span style='color:{GRN}'>✔</span>"
+  ],
+  "<span style='color:{DIM}'>?</span>": [
+   "<span style='color:{DIM}'>?</span>"
+  ],
+  "<span style='color:{ORG}'>✖</span>": [
+   "<span style='color:{ORG}'>✖</span>"
+  ],
+  "{segno} <b>{x}</b> <span style='color:{DIM}'>· {descr}</span>": [
+   "{segno} <b>{x}</b> <span style='color:{DIM}'>· {descr}</span>"
+  ],
+  "Resemble Enhance takes about 5 GB (torch with GPU + model) and installation takes several minutes. Download everything?": [
+   "Resemble Enhance 大约需要 5 GB（带 GPU 的 torch + 模型），安装需要几分钟。要下载全部内容吗？"
+  ],
+  "Tools": [
+   "工具"
+  ],
+  "Download all": [
+   "全部下载"
+  ],
+  "{x}: starting…": [
+   "{x}：正在开始…"
+  ],
+  "all downloaded": [
+   "已全部下载"
+  ],
+  "Failed to download:\n\n": [
+   "下载失败：\n\n"
+  ],
+  "fast": [
+   "快速"
+  ],
+  "<span style='color:{RED}'>✖ models list not read: {e}</span>": [
+   "<span style='color:{RED}'>✖ 未读取到模型列表：{e}</span>"
+  ],
+  "key saved": [
+   "密钥已保存"
+  ],
+  "<span style='color:{ORG}'>Enter the key</span>, then choose the model and press ✔ Test.": [
+   "<span style='color:{ORG}'>输入密钥</span>，然后选择模型并按 ✔ 测试。"
+  ],
+  "<span style='color:{GRN}'>✔ Test passed with {mod}</span>": [
+   "<span style='color:{GRN}'>✔ 使用 {mod} 测试通过</span>"
+  ],
+  "<span style='color:{ORG}'>Press ✔ Test</span> to try {mod} (use is enabled after the test).": [
+   "<span style='color:{ORG}'>按 ✔ 测试</span>以尝试 {mod}（测试后方可使用）。"
+  ],
+  "Enter your Gemini API key first.": [
+   "请先输入你的 Gemini API 密钥。"
+  ],
+  "<span style='color:{DIM}'>⟳ trying {mod}…</span>": [
+   "<span style='color:{DIM}'>⟳ 正在尝试 {mod}…</span>"
+  ],
+  "Gemini test successful ({mod}: «{t}»)": [
+   "Gemini 测试成功（{mod}：«{t}»）"
+  ],
+  "<span style='color:{RED}'>✖ Test failed with {mod}: {e}</span>": [
+   "<span style='color:{RED}'>✖ 使用 {mod} 测试失败：{e}</span>"
+  ],
+  "Create, open, or delete an archive": [
+   "创建、打开或删除档案"
+  ],
+  "🗂 Archives": [
+   "🗂 档案"
+  ],
+  "🔒 Protected": [
+   "🔒 已保护"
+  ],
+  "Encrypt the archive with a password or security key (YubiKey, Token2)": [
+   "使用密码或安全密钥（YubiKey、Token2）加密档案"
+  ],
+  "Show / hide": [
+   "显示 / 隐藏"
+  ],
+  "Settings…": [
+   "设置…"
+  ],
+  "Exit": [
+   "退出"
+  ],
+  "Welcome to Transcriber": [
+   "欢迎使用 Transcriber"
+  ],
+  "To begin, create an archive (e.g. «Meetings», «Classes»).\nArchive name:": [
+   "若要开始，请创建一个档案（例如“会议”、“课程”）。\n档案名称："
+  ],
+  "Opening the protected archive": [
+   "正在打开受保护的档案"
+  ],
+  "Archive opened with the recovery key. Set a new password or key immediately using the «🔒 Protected» button (for password: «Change method or key»).": [
+   "已使用恢复密钥打开档案。请立即通过“🔒 受保护”按钮设置新密码或密钥（对于密码：选择“更改方法或密钥”）。"
+  ],
+  "The archive will close as soon as the programs that have opened its files release them.": [
+   "一旦打开其文件的程序释放这些文件，档案就会关闭。"
+  ],
+  "Open an archive first.": [
+   "请先打开一个档案。"
+  ],
+  "Audio in the vault": [
+   "保险库中的音频"
+  ],
+  "The archive is protected: audio files are copied into the encrypted vault and checked. Afterwards, the cleartext originals:": [
+   "档案已受保护：音频文件已被复制到加密保险库中并经过检查。之后，明文原件将："
+  ],
+  "are deleted": [
+   "被删除"
+  ],
+  "go to trash (recommended)": [
+   "移至回收站（推荐）"
+  ],
+  "stay where they are": [
+   "保留在原处"
+  ],
+  "Copy to vault": [
+   "复制到保险库"
+  ],
+  "Copying audio to the vault": [
+   "正在将音频复制到保险库"
+  ],
+  "{n} audio files copied to the vault": [
+   "已将 {n} 个音频文件复制到保险库"
+  ],
+  "Some originals were not removed:\n": [
+   "部分原件未被移除：\n"
+  ],
+  "empty archive: add a folder of audio files with «+ Folder»": [
+   "空档案：使用“+ 文件夹”添加音频文件文件夹"
+  ],
+  "{da_fare} pending": [
+   "还有 {da_fare} 项待办"
+  ],
+  "REDO": [
+   "重做"
+  ],
+  "{n} AI": [
+   "{n} 个 AI"
+  ],
+  "AI ✔": [
+   "AI ✔"
+  ],
+  "TEST": [
+   "TEST"
+  ],
+  "transcription finished · in SUMMARY you can generate topics and percentages": [
+   "转写已完成 · 在“摘要”中你可以生成主题和百分比"
+  ],
+  "starting VoiceStudio… (this may take a minute the first time)": [
+   "正在启动 VoiceStudio…（首次运行可能需要一分钟）"
+  ],
+  "reading duration of new files… {x}/{x2}": [
+   "正在读取新文件的时长… {x}/{x2}"
+  ],
+  "duration of new files read": [
+   "已读取新文件的时长"
+  ],
+  "<span style='color:{CYA}'>▸</span> {t}": [
+   "<span style='color:{CYA}'>▸</span> {t}"
+  ],
+  "Version {installata} · on GitHub: {ultima}": [
+   "版本 {installata} · GitHub 上的版本：{ultima}"
+  ],
+  "up to date": [
+   "已是最新"
+  ],
+  "update available": [
+   "有可用更新"
+  ],
+  "Transcriber is up to date ({installata}).": [
+   "Transcriber 已是最新版本（{installata}）。"
+  ],
+  "A new version is available ({ultima}): update with transcriber-update.": [
+   "有新版本可用（{ultima}）：请使用 transcriber-update 更新。"
+  ],
+  "Update available": [
+   "有可用更新"
+  ],
+  "Transcriber {ultima} is available (installed: {installata}).": [
+   "Transcriber {ultima} 可用（已安装：{installata}）。"
+  ],
+  "\n\nUpdate now? The application will restart on the same data folder.": [
+   "\n\n要立即更新吗？应用程序将在相同的数据文件夹上重新启动。"
+  ],
+  "\n\nWhat's new:\n{novita}": [
+   "\n\n更新内容：\n{novita}"
+  ],
+  "Update": [
+   "更新"
+  ],
+  "Please wait for the transcription to finish.": [
+   "请等待转写完成。"
+  ],
+  "updating…": [
+   "正在更新…"
+  ],
+  "Running in the tray: click the icon to reopen, right-click → Quit to close.": [
+   "正在托盘中运行：单击图标可重新打开，右键单击 → 退出可关闭。"
+  ],
+  "A transcription is in progress. Do you want to close? The current file will need to be redone; completed ones are saved.": [
+   "转写正在进行中。要关闭吗？当前文件需要重新处理；已完成的文件已保存。"
+  ],
+  "Transcription in progress": [
+   "正在转写"
+  ],
+  "Get new and corrected translations from GitHub": [
+   "从 GitHub 获取最新及更正的翻译"
+  ],
+  "Look for them now": [
+   "立即检查"
+  ],
+  "Add a language": [
+   "添加语言"
+  ],
+  "New language:": [
+   "新语言："
+  ],
+  "Translated by:": [
+   "翻译者："
+  ],
+  "Forget the key": [
+   "清除密钥"
+  ],
+  "Get one": [
+   "获取密钥"
+  ],
+  "Your key:": [
+   "您的密钥："
+  ],
+  "Translate and add": [
+   "翻译并添加"
+  ],
+  "The texts of the app go to the service you choose, with your key: any cost is yours. The language stays on this computer.": [
+   "应用文本将发送至您选择的服务并使用您的密钥：相关费用由您承担。语言将保留在此计算机上。"
+  ],
+  "Change the key…": [
+   "更改密钥…"
+  ],
+  "Enter the key…": [
+   "输入密钥…"
+  ],
+  "%1 (texts in English: %2)": [
+   "%1（英文文本：%2）"
+  ],
+  "Complete": [
+   "补全"
+  ],
+  "Save to a file…": [
+   "保存到文件…"
+  ],
+  "The key is not valid.": [
+   "密钥无效。"
+  ],
+  "The service is overloaded: try again in a while.": [
+   "服务负载过高：请稍后重试。"
+  ],
+  "The credit is over.": [
+   "额度已用完。"
+  ],
+  "The key is missing.": [
+   "缺少密钥。"
+  ],
+  "The limit of this key is reached: try again later.": [
+   "此密钥已达到使用限制：请稍后重试。"
+  ],
+  "It did not work: try again, or with another service.": [
+   "操作失败：请重试，或更换其他服务。"
+  ],
+  "No answer: check the connection.": [
+   "无响应：请检查网络连接。"
+  ],
+  "Working…": [
+   "处理中…"
+  ],
+  "Updated: %1": [
+   "已更新：%1"
+  ],
+  "The translations are up to date.": [
+   "翻译已是最新。"
+  ],
+  "%1 added. Texts still in English: %2.": [
+   "已添加 %1。仍为英文的文本：%2。"
+  ],
+  "%1 is ready: choose it above.": [
+   "%1 已就绪：请在上方选择。"
+  ],
+  "API key of %1:": [
+   "%1 的 API 密钥："
+  ],
+  "Key saved in the keyring.": [
+   "密钥已保存在密钥环中。"
+  ],
+  "There is no keyring: the key is in a file only you can read.": [
+   "未找到密钥环：密钥已保存在仅您可读的文件中。"
+  ],
+  "Where should the language be saved?": [
+   "语言文件应保存到哪里？"
+  ],
+  "Language saved.": [
+   "语言已保存。"
+  ],
+  "Language of the system": [
+   "系统语言"
+  ],
+  "Valid from the next time you open the program.": [
+   "将在下次打开程序时生效。"
+  ],
+  "The language was not saved:\n{e}": [
+   "语言设置保存失败：\n{e}"
+  ],
+  "invalid value for {id}: {testo}": [
+   "{id} 的值无效：{testo}"
+  ],
+  "unknown option: {a}": [
+   "未知选项：{a}"
+  ]
+ }
+}

@@ -1,0 +1,2661 @@
+{
+ "language": "ja",
+ "revision": 11,
+ "texts": {
+  "to open «{nome}» you need the password or the security key": [
+   "「{nome}」を開くにはパスワードまたはセキュリティキーが必要です"
+  ],
+  "The item is protected and must be unlocked (password or key) before opening.": [
+   "このアイテムは保護されています。開く前にロックを解除 (パスワードまたはキー) する必要があります。"
+  ],
+  "Locked": [
+   "ロック中"
+  ],
+  "Dokany installer not found: download it from github.com/dokan-dev/dokany/releases": [
+   "Dokany インストーラーが見つかりません: github.com/dokan-dev/dokany/releases からダウンロードしてください"
+  ],
+  "(code {returncode})": [
+   "({returncode})"
+  ],
+  "(permission denied?)": [
+   "(権限がありませんか？)"
+  ],
+  "Dokany not installed": [
+   "Dokanyがインストールされていません"
+  ],
+  "cppcryptfs is missing": [
+   "cppcryptfsが見つかりません"
+  ],
+  "cppcryptfs failed to start": [
+   "cppcryptfsの起動に失敗しました"
+  ],
+  "incorrect password": [
+   "パスワードが間違っています"
+  ],
+  "no message": [
+   "メッセージはありません"
+  ],
+  "{cosa} failed (cppcryptfs): {ultima}": [
+   "{cosa}に失敗しました (cppcryptfs): {ultima}"
+  ],
+  "cppcryptfs opened the vault but is not responding": [
+   "cppcryptfsはヴォールトを開きましたが応答しません"
+  ],
+  "incorrect recovery key (or from another vault)": [
+   "リカバリキーが間違っています（または別のヴォールトのものです）"
+  ],
+  "cppcryptfs is missing (github.com/bailey27/cppcryptfs): required for protection": [
+   "cppcryptfsが見つかりません (github.com/bailey27/cppcryptfs): 保護のために必要です"
+  ],
+  "Dokany is missing, the driver required by cppcryptfs to open protected folders": [
+   "Dokanyが見つかりません。これはcppcryptfsが保護されたフォルダを開くために必要なドライバです"
+  ],
+  "protection is only available on Linux and Windows": [
+   "保護機能はLinuxとWindowsでのみ利用可能です"
+  ],
+  "gocryptfs is missing («gocryptfs» package): required for protection": [
+   "gocryptfsが見つかりません（「gocryptfs」パッケージ）: 保護のために必要です"
+  ],
+  "FUSE is missing («fuse3» package): required to open protected folders": [
+   "FUSEが見つかりません（「fuse3」パッケージ）: 保護されたフォルダを開くために必要です"
+  ],
+  "«script» is missing («util-linux» package): required to provide the password to gocryptfs": [
+   "「script」が見つかりません（「util-linux」パッケージ）: gocryptfsにパスワードを渡すために必要です"
+  ],
+  "no response in time (was the key touched?)": [
+   "時間内に応答がありませんでした（キーに触れましたか？）"
+  ],
+  "touch the security key (it is blinking)": [
+   "セキュリティキーに触れてください（点滅しています）"
+  ],
+  "gocryptfs is requesting a PIN or password that was not provided:": [
+   "gocryptfsが提供されていないPINまたはパスワードを要求しています:"
+  ],
+  "incorrect key PIN (after too many attempts the key will lock)": [
+   "キーのPINが間違っています（試行回数が多すぎるとキーがロックされます）"
+  ],
+  "{cosa} failed (gocryptfs {codice}): {x}": [
+   "{cosa}に失敗しました (gocryptfs {codice}): {x}"
+  ],
+  "no security key connected (YubiKey, Token2…): connect it and try again": [
+   "セキュリティキーが接続されていません (YubiKey, Token2…): 接続してやり直してください"
+  ],
+  "the selected key is no longer connected: reconnect it and select it again": [
+   "選択したキーが接続されていません: 再接続してもう一度選択してください"
+  ],
+  "multiple security keys are connected: choose which one to use": [
+   "複数のセキュリティキーが接続されています: 使用するキーを選択してください"
+  ],
+  "Which key to use? Number:": [
+   "どのキーを使用しますか？ 番号:"
+  ],
+  "no key selected: enter one of the numbers from the list": [
+   "キーが選択されていません: リストから番号を入力してください"
+  ],
+  "the selected key is incorrect (the PIN was not sent to it: no attempt used)": [
+   "選択したキーが正しくありません（PINが送信されませんでした: 試行回数は消費されません）"
+  ],
+  "unknown protection method: {metodo}": [
+   "不明な保護方法: {metodo}"
+  ],
+  "the password must be at least 8 characters long": [
+   "パスワードは8文字以上である必要があります"
+  ],
+  "the password cannot contain a line break": [
+   "パスワードに改行を含めることはできません"
+  ],
+  "on Windows, protection is only supported with a password (cppcryptfs does not support security keys)": [
+   "Windowsでは、パスワードでのみ保護がサポートされます（cppcryptfsはセキュリティキーをサポートしていません）"
+  ],
+  "on Windows, the password cannot contain these characters: {strani}": [
+   "Windowsでは、パスワードに次の文字を含めることはできません: {strani}"
+  ],
+  "the recovery key must be 64 hexadecimal digits (8 groups of 8, with hyphens)": [
+   "リカバリキーは64桁の16進数（ハイフン付きの8文字×8グループ）である必要があります"
+  ],
+  "vault creation": [
+   "ヴォールトの作成"
+  ],
+  "the vault is missing: {cif} (drive disconnected or folder moved?)": [
+   "ヴォールトが見つかりません: {cif} (ドライブが切断されたか、フォルダが移動されましたか？)"
+  ],
+  "the opening folder {mp} is not empty": [
+   "開き先のフォルダ {mp} は空ではありません"
+  ],
+  "it is protected with a security key: on Windows it only opens with the recovery key": [
+   "セキュリティキーで保護されています: Windowsではリカバリキーでのみ開きます"
+  ],
+  "the security key does not open this vault (is it the right one?)": [
+   "セキュリティキーはこのヴォールトを開きません（正しいキーですか？）"
+  ],
+  "passwords can only be changed in password-protected vaults (for the key: «change method»)": [
+   "パスワードは、パスワードで保護されたヴォールトでのみ変更できます（キーの場合は「メソッドを変更」）"
+  ],
+  "password change": [
+   "パスワードの変更"
+  ],
+  "not enough space in {p}: {libero} free, about {serve} needed (you can choose another folder for the vault)": [
+   "{p}の空き容量が不足しています: 空き容量 {libero}、約 {serve} 必要です（ヴォールト用に別のフォルダを選択できます）"
+  ],
+  "operation cancelled: nothing changed": [
+   "操作がキャンセルされました: 何も変更されていません"
+  ],
+  "{dst} already exists": [
+   "{dst} はすでに存在します"
+  ],
+  "the copy of {src} does not match the original": [
+   "{src} のコピーがオリジナルト一致しません"
+  ],
+  "it is still in use: close programs that have its files open and try again": [
+   "現在使用中です: そのファイルを開いているプログラムを閉じてからやり直してください"
+  ],
+  "«{nome}» is not protected": [
+   "「{nome}」は保護されていません"
+  ],
+  "«{nome}» is already protected": [
+   "「{nome}」はすでに保護されています"
+  ],
+  "«{nome}» does not exist": [
+   "「{nome}」は存在しません"
+  ],
+  "a folder «{name}» already exists in the vault: {cif}": [
+   "ヴォールト内にフォルダ「{name}」がすでに存在します: {cif}"
+  ],
+  "«{nome}» is not protected (or is not open)": [
+   "「{nome}」は保護されていません（または開いていません）"
+  ],
+  "only protected items can be hidden": [
+   "保護されたアイテムのみ非表示にできます"
+  ],
+  "{dest} already exists": [
+   "{dest} はすでに存在します"
+  ],
+  "the name «{nuovo}» is not available: choose another one": [
+   "名前「{nuovo}」は使用できません: 別の名前を選んでください"
+  ],
+  "The archive «{nome}» is protected.": [
+   "アーカイブ「{nome}」は保護されています。"
+  ],
+  "PIN for the chosen key (then touch it when it blinks):": [
+   "選択したキーのPIN（点滅したらタッチしてください）:"
+  ],
+  "Password:": [
+   "パスワード:"
+  ],
+  "Archive": [
+   "アーカイブ"
+  ],
+  "no archive: create one with «transcriber trascrivi FOLDER -a NAME»": [
+   "アーカイブがありません: 「transcriber trascrivi FOLDER -a NAME」で作成してください"
+  ],
+  "Protected archive: copying audio to the vault (originals stay where they are)…": [
+   "保護されたアーカイブ: 音声をボルトにコピー中（元のファイルはそのまま残ります）…"
+  ],
+  "Archive «{nome}»: {nuovi} new files, {cambiati} changed, {da_fare} to transcribe": [
+   "アーカイブ「{nome}」: 新規 {nuovi} 件、変更 {cambiati} 件、文字起こし予定 {da_fare} 件"
+  ],
+  ", {doppi} duplicates of already transcribed files": [
+   "、文字起こし済みファイルの重複 {doppi} 件"
+  ],
+  ", {spostati} past transcriptions transferred to the remaining copy": [
+   "、残りのコピーに移行された過去の文字起こし {spostati} 件"
+  ],
+  "Starting VoiceStudio…": [
+   "VoiceStudioを起動中…"
+  ],
+  "VoiceStudio is not responding": [
+   "VoiceStudioからの応答がありません"
+  ],
+  "part {x}/{n}…": [
+   "パート {x}/{n}…"
+  ],
+  "{durata} in {secondi_lavoro} s": [
+   "{durata}（{secondi_lavoro} 秒）"
+  ],
+  "\n{e}\nTrying to activate an already downloaded model…": [
+   "\n{e}\nダウンロード済みのモデルを有効化しています…"
+  ],
+  "Model:": [
+   "モデル:"
+  ],
+  "Done: {fatti} transcribed, {errori} errors.": [
+   "完了: 文字起こし済み {fatti} 件、エラー {errori} 件。"
+  ],
+  "AI not ready ({motivo}): configure it in the window (SETTINGS)": [
+   "AIの準備ができていません（{motivo}）: ウィンドウ（設定）で設定してください"
+  ],
+  "Summarizing with {motivo}…": [
+   "{motivo}で要約中…"
+  ],
+  "request {k} of {n}: {t}": [
+   "リクエスト {k}/{n}: {t}"
+  ],
+  "Decision:": [
+   "判定:"
+  ],
+  "To do:": [
+   "タスク:"
+  ],
+  "Also searched for:": [
+   "検索された関連ワード:"
+  ],
+  "verified": [
+   "検証済み"
+  ],
+  "\nIn the summary · {et}: {frase}": [
+   "\n要約内 · {et}: {frase}"
+  ],
+  "No results.": [
+   "結果なし。"
+  ],
+  "{nome:30s} 🔒 protected": [
+   "{nome:30s} 🔒 保護済み"
+  ],
+  "{nome:30s} {fatti}/{file} transcribed  {secondi}": [
+   "{nome:30s} 文字起こし済み {fatti}/{file}  {secondi}"
+  ],
+  "🔓 protected, open": [
+   "🔓 保護済み、オープン"
+  ],
+  "closed": [
+   "閉じる"
+  ],
+  "still in use: it will close as soon as the files are released": [
+   "使用中: ファイルが解放され次第閉じます"
+  ],
+  "off": [
+   "オフ"
+  ],
+  "ready": [
+   "準備完了"
+  ],
+  "starting": [
+   "起動中"
+  ],
+  "Archive «{nome}»: protected (closed)": [
+   "アーカイブ「{nome}」: 保護済み（クローズ）"
+  ],
+  "Archive «{nome}»: {fatti}/{file} transcribed, {da_fare} to do, {errori} errors, {secondi} of audio": [
+   "アーカイブ「{nome}」: 文字起こし済み {fatti}/{file}、残り {da_fare}、エラー {errori}、音声 {secondi}"
+  ],
+  "AI:": [
+   "AI:"
+  ],
+  "Transcribes audio folders with VoiceStudio, summarizes and searches with AI.": [
+   "VoiceStudioで音声フォルダを文字起こしし、AIで要約・検索を行います。"
+  ],
+  "transcribes new files in folders": [
+   "フォルダ内の新規ファイルを文字起こしする"
+  ],
+  "do not split files over 20 min into 15 min parts (default: they are split)": [
+   "20分を超えるファイルを15分のパートに分割しない（デフォルト: 分割する）"
+  ],
+  "topics and percentages with AI": [
+   "AIによるトピックと割合の分析"
+  ],
+  "searches in transcriptions": [
+   "文字起こし内を検索する"
+  ],
+  "search with AI (understands meaning)": [
+   "AIで検索する（意味を理解します）"
+  ],
+  "tolerates typos": [
+   "入力ミスを許容する"
+  ],
+  "closes open protected archives": [
+   "開いている保護されたアーカイブを閉じる"
+  ],
+  "simple settings in JSON; with id=value it changes them (used by Eraser Launcher)": [
+   "JSONによるシンプルな設定。id=valueで変更可能（Eraser Launcherで使用）"
+  ],
+  "FILE": [
+   "ファイル"
+  ],
+  "writes the response to a file": [
+   "ファイルに応答を書き込む"
+  ],
+  "ERROR: {e}": [
+   "エラー: {e}"
+  ],
+  "\nInterrupted: already transcribed files remain saved.": [
+   "\n中断しました: 文字起こし済みのファイルは保存されています。"
+  ],
+  "Automatic": [
+   "自動"
+  ],
+  "English": [
+   "英語"
+  ],
+  "French": [
+   "フランス語"
+  ],
+  "German": [
+   "ドイツ語"
+  ],
+  "Italian": [
+   "イタリア語"
+  ],
+  "Dutch": [
+   "オランダ語"
+  ],
+  "Polish": [
+   "ポーランド語"
+  ],
+  "Portuguese": [
+   "ポルトガル語"
+  ],
+  "Russian": [
+   "ロシア語"
+  ],
+  "Spanish": [
+   "スペイン語"
+  ],
+  "Arabic": [
+   "アラビア語"
+  ],
+  "Chinese": [
+   "中国語"
+  ],
+  "Japanese": [
+   "日本語"
+  ],
+  "Romanian": [
+   "ルーマニア語"
+  ],
+  "Ukrainian": [
+   "ウクライナ語"
+  ],
+  "{x} min {x2:02d} s": [
+   "{x} 分 {x2:02d} 秒"
+  ],
+  "{x} h {x2:02d} min": [
+   "{x} 時間 {x2:02d} 分"
+  ],
+  "Language": [
+   "言語"
+  ],
+  "Start at system login (hidden in system tray)": [
+   "システムログイン時に起動（システムトレイに格納）"
+  ],
+  "Minimize to system tray on ✕ instead of closing": [
+   "閉じる代わりに ✕ でシステムトレイに最小化"
+  ],
+  "Check for updates on startup": [
+   "起動時にアップデートを確認"
+  ],
+  "Release GPU memory at the end of the queue": [
+   "キューの終了時にGPUメモリを解放"
+  ],
+  "System window frame (starting from next launch)": [
+   "システムのウィンドウフレームを使用（次回起動時から適用）"
+  ],
+  "unreadable archive: {file}": [
+   "読み込めないアーカイブ: {file}"
+  ],
+  "invalid archive name (no / \\ : * ? \" < > |, 80 characters maximum)": [
+   "無効なアーカイブ名（/ \\ : * ? \" < > | は使用不可、最大80文字）"
+  ],
+  "an archive named «{nome}» already exists": [
+   "アーカイブ「{nome}」はすでに存在します"
+  ],
+  "the name «{nome}» is not available: choose another one": [
+   "名前「{nome}」は使用できません: 別の名前を選んでください"
+  ],
+  "the archive «{nome}» does not exist": [
+   "アーカイブ「{nome}」は存在しません"
+  ],
+  "the archive «{nome}» is still in use: close programs that have its files open": [
+   "アーカイブ「{nome}」は現在使用中です: ファイルを開いているプログラムを終了してください"
+  ],
+  "protected archive: external audio files must be copied into the vault (importa_audio)": [
+   "保護されたアーカイブ: 外部の音声ファイルはボルトにコピーする必要があります（importa_audio）"
+  ],
+  "{parent} is not writable ({strerror}): {est} saved in {riserva}": [
+   "{parent} に書き込めません（{strerror}）: {est} を {riserva} に保存しました"
+  ],
+  "the archive «{nome}» is protected: password or security key required to open it": [
+   "アーカイブ「{nome}」は保護されています: 開くにはパスワードまたはセキュリティキーが必要です"
+  ],
+  "only protected (and open) archives can be hidden": [
+   "非表示にできるのは、保護された（かつオープンな）アーカイブのみです"
+  ],
+  "the archive is still in use: close programs that have its files open and try again": [
+   "アーカイブは現在使用中です: ファイルを開いているプログラムを終了して、もう一度お試しください"
+  ],
+  "the name is the same": [
+   "同じ名前です"
+  ],
+  "to rename a protected archive, open it first (password or security key required)": [
+   "保護されたアーカイブの名前を変更するには、事前に開いてください（パスワードまたはセキュリティキーが必要）"
+  ],
+  "the archive «{nome}» is not protected": [
+   "アーカイブ「{nome}」は保護されていません"
+  ],
+  "Windows Recycle Bin: error {codice}": [
+   "Windowsごみ箱: エラー {codice}"
+  ],
+  "missing «gio» to move files to the trash: original files remain where they were": [
+   "ファイルをゴミ箱に移動するための「gio」がありません: 元のファイルはそのまま残ります"
+  ],
+  "the archive is not protected": [
+   "アーカイブは保護されていません"
+  ],
+  "the archive is already protected": [
+   "アーカイブはすでに保護されています"
+  ],
+  "a folder named «{name}» already exists in the vault: {cif}": [
+   "ボルト内に「{name}」という名前のフォルダがすでに存在します: {cif}"
+  ],
+  "the archive is not protected (or is not unlocked)": [
+   "アーカイブが保護されていない（またはロック解除されていません）"
+  ],
+  "the audio folder must be outside the vault": [
+   "音声フォルダはボルトの外に配置する必要があります"
+  ],
+  "in {dest} there is already a different file with the same name: {d}": [
+   "{dest} には同じ名前の異なるファイルがすでに存在します: {d}"
+  ],
+  "the password can only be changed in password-protected archives (for the key: «change method»)": [
+   "パスワードを変更できるのはパスワード保護されたアーカイブのみです（キーの場合は「メソッドの変更」を使用）"
+  ],
+  "VoiceStudio is not responding ({e}): open it and try again.": [
+   "VoiceStudioからの応答がありません（{e}）: アプリを開いてからもう一度お試しください。"
+  ],
+  "HTTP {code}": [
+   "HTTP {code}"
+  ],
+  "VoiceStudio does not have a transcription model ready:": [
+   "VoiceStudioに準備完了した文字起こしモデルがありません:"
+  ],
+  "VoiceStudio is still starting: try again in a few seconds.": [
+   "VoiceStudioはまだ起動中です: 数秒後にもう一度お試しください。"
+  ],
+  "VoiceStudio HTTP {code}: {x}": [
+   "VoiceStudio HTTP {code}: {x}"
+  ],
+  "AUR package voicestudio-git": [
+   "AURパッケージ voicestudio-git"
+  ],
+  "download it from voicestudio.sh/download": [
+   "voicestudio.sh/download からダウンロードしてください"
+  ],
+  "VoiceStudio is not installed ({dove}): install it and try again.": [
+   "VoiceStudioがインストールされていません（{dove}）: インストールしてからもう一度お試しください。"
+  ],
+  "no transcription model has been downloaded in VoiceStudio.": [
+   "VoiceStudioに文字起こしモデルがダウンロードされていません。"
+  ],
+  "model download is not finished: try again or download it from VoiceStudio (Model Catalogue).": [
+   "モデルのダウンロードが完了していません: 再試行するか、VoiceStudio（モデルカタログ）からダウンロードしてください。"
+  ],
+  "ffmpeg cannot extract the audio: {x}": [
+   "ffmpegが音声を抽出できません: {x}"
+  ],
+  "VoiceStudio did not finish in time: file too long?": [
+   "VoiceStudioが時間内に終了しませんでした: ファイルが長すぎますか？"
+  ],
+  "VoiceStudio is not responding ({e}): is it open?": [
+   "VoiceStudioからの応答がありません（{e}）: アプリは開いていますか？"
+  ],
+  "VoiceStudio response not readable": [
+   "VoiceStudioの応答を読み込めません"
+  ],
+  "Voice": [
+   "音声"
+  ],
+  "speaker not recognized ({diarization_error}): VoiceStudio requires the pyannote model and a Hugging Face token": [
+   "話者が認識されませんでした（{diarization_error}）: VoiceStudioにはpyannoteモデルとHugging Faceトークンが必要です"
+  ],
+  "Left channel only": [
+   "左チャンネルのみ"
+  ],
+  "Normal (mixed channels)": [
+   "通常（チャンネルミックス）"
+  ],
+  "Channel difference (L − R)": [
+   "チャンネル差分（L − R）"
+  ],
+  "Right channel only": [
+   "右チャンネルのみ"
+  ],
+  "Isolated voice (Demucs)": [
+   "音声を分離（Demucs）"
+  ],
+  "None": [
+   "なし"
+  ],
+  "DeepFilterNet — removes noise (recommended)": [
+   "DeepFilterNet — ノイズを除去（推奨）"
+  ],
+  "RNNoise — removes noise, lightweight": [
+   "RNNoise — ノイズを除去、軽量"
+  ],
+  "Demucs (VoiceStudio) — isolates voice from music": [
+   "Demucs (VoiceStudio) — 音楽からボーカルを分離"
+  ],
+  "Resemble Enhance — removes noise": [
+   "Resemble Enhance — ノイズを除去"
+  ],
+  "Resemble Enhance — reconstructs voice (very slow)": [
+   "Resemble Enhance — 音声を再構築（非常に低速）"
+  ],
+  "Faster-Whisper — with voice filter (normal)": [
+   "Faster-Whisper — 音声フィルター付き（通常）"
+  ],
+  "Whisper PyTorch — without voice filter": [
+   "Whisper PyTorch — 音声フィルターなし"
+  ],
+  "DeepFilterNet 0.5.6: removes noise from speech (36 MB, CPU)": [
+   "DeepFilterNet 0.5.6: 音声からノイズを除去（36 MB、CPU）"
+  ],
+  "RNNoise: «sh» model for ffmpeg arnndn filter (0.3 MB)": [
+   "RNNoise: ffmpeg arnndnフィルター用「sh」モデル（0.3 MB）"
+  ],
+  "Resemble Enhance: Python separate with torch + model (approx. 5 GB)": [
+   "Resemble Enhance: torch + モデルを含む独立したPython環境（約5 GB）"
+  ],
+  "Demucs: already included in VoiceStudio": [
+   "Demucs: VoiceStudioにすでに含まれています"
+  ],
+  "Whisper PyTorch in VoiceStudio ({MODELLO_PYTORCH}, 1.6 GB)": [
+   "VoiceStudio内のWhisper PyTorch（{MODELLO_PYTORCH}、1.6 GB）"
+  ],
+  "— VoiceStudio offline: unknown status": [
+   "— VoiceStudioオフライン: ステータス不明"
+  ],
+  "downloading DeepFilterNet…": [
+   "DeepFilterNetをダウンロード中…"
+  ],
+  "downloading the RNNoise model…": [
+   "RNNoiseモデルをダウンロード中…"
+  ],
+  "VoiceStudio is downloading {MODELLO_PYTORCH}…": [
+   "VoiceStudioが {MODELLO_PYTORCH} をダウンロード中…"
+  ],
+  "unknown tool: {nome}": [
+   "不明なツール: {nome}"
+  ],
+  "Resemble Enhance requires Python 3.10, 3.11, or 3.12 (e.g., AUR python312 package)": [
+   "Resemble EnhanceにはPython 3.10、3.11、または3.12が必要です（例: AURのpython312パッケージ）"
+  ],
+  "creating the Python environment…": [
+   "Python環境を作成中…"
+  ],
+  "installing resemble-enhance…": [
+   "resemble-enhanceをインストール中…"
+  ],
+  "pip failed to install resemble-enhance: {x}": [
+   "pipによるresemble-enhanceのインストールに失敗しました: {x}"
+  ],
+  "installing torch and other libraries (several GBs, this may take a while)…": [
+   "torchとその他のライブラリをインストール中（数GBのため、しばらく時間がかかります）…"
+  ],
+  "pip failed to install torch: {x}": [
+   "pipによるtorchのインストールに失敗しました: {x}"
+  ],
+  "downloading the model: {name}…": [
+   "モデルをダウンロード中: {name}…"
+  ],
+  "testing startup…": [
+   "起動テスト中…"
+  ],
+  "Resemble Enhance failed to start: {x}": [
+   "Resemble Enhanceの起動に失敗しました: {x}"
+  ],
+  "cleaning up: {metodo}…": [
+   "クリーンアップ中: {metodo}…"
+  ],
+  "not downloaded: SETTINGS → Tools for difficult parts": [
+   "未ダウンロード: 設定 → 困難な部分用のツール"
+  ],
+  "DeepFilterNet failed: {x}": [
+   "DeepFilterNetの処理に失敗しました: {x}"
+  ],
+  "Resemble Enhance {manca}": [
+   "Resemble Enhance {manca}"
+  ],
+  "Resemble Enhance failed: {x}": [
+   "Resemble Enhanceの処理に失敗しました: {x}"
+  ],
+  "unknown cleanup method: {metodo}": [
+   "不明なクリーンアップ方法: {metodo}"
+  ],
+  "VoiceStudio is not responding: is it open?": [
+   "VoiceStudioが応答しません: 開いていますか？"
+  ],
+  "freeing up the video card for Whisper PyTorch…": [
+   "Whisper PyTorch用のビデオカードのメモリを解放中…"
+  ],
+  "VoiceStudio switching to Whisper PyTorch…": [
+   "VoiceStudioをWhisper PyTorchに切り替え中…"
+  ],
+  "VoiceStudio returning to the previous engine…": [
+   "VoiceStudioを前のエンジンに戻しています…"
+  ],
+  "ffmpeg failed to trim the part from {inizio}: {x}": [
+   "{inizio}からの部分のトリミングにffmpegが失敗しました: {x}"
+  ],
+  "VoiceStudio did not finish isolating the voice in time": [
+   "VoiceStudioが時間内に音声の分離を完了しませんでした"
+  ],
+  "VoiceStudio is using the CPU (video card full): very slow": [
+   "VoiceStudioはCPUを使用しています（ビデオカードのメモリがいっぱいです）: 非常に低速です"
+  ],
+  "video card almost full: Whisper is processing {x} part at a time instead of 8, which is slower (closing programs using the video card helps)": [
+   "ビデオカードの空き容量が不足しています: Whisper は 8 つではなく一度に {x} 個のパートを処理するため、処理速度が低下します (ビデオカードを使用している他のプログラムを終了すると改善されます)"
+  ],
+  "transcribing with Whisper PyTorch…": [
+   "Whisper PyTorchで文字起こし中…"
+  ],
+  "transcribing…": [
+   "文字起こし中…"
+  ],
+  "Whisper PyTorch: removed {tolti} hallucinated phrases in silences («Grazie.», «Thank you»…)": [
+   "Whisper PyTorch: 無音部分のハルシネーションフレーズを{tolti}個削除しました（「Grazie.」、「Thank you」など）"
+  ],
+  "low recognized text: trying «{x}»…": [
+   "認識されたテキストが少なくなっています: 「{x}」を試行中…"
+  ],
+  "little speech: {dove}: speech recognized {perc}% of the time, {parole} useful words per minute. In TRANSCRIPTIONS → Parts you can transcribe it again with another cleanup or with Whisper PyTorch (without the voice filter)": [
+   "発話が少ないです: {dove}: 発話が認識された時間は{perc}%、1分あたりの有効単語数は{parole}語です。「文字起こし」→「パーツ」で、別のクリーンアップやWhisper PyTorch（音声フィルターなし）を使用して再文字起こしできます"
+  ],
+  "part {n}: transcribed with «{metodo}»": [
+   "パーツ {n}: 「{metodo}」で文字起こし済み"
+  ],
+  "transcribed with «{metodo}»": [
+   "「{metodo}」で文字起こし済み"
+  ],
+  "part {n} ({da}–{a})": [
+   "パーツ {n} ({da}–{a})"
+  ],
+  "the file": [
+   "ファイル"
+  ],
+  "looking for pauses where to cut…": [
+   "カットする一時停止位置を検索中…"
+  ],
+  "stopped after {k} of {n} parts": [
+   "{n}個のパーツ中{k}個の後に停止しました"
+  ],
+  "joining parts…": [
+   "パーツを結合中…"
+  ],
+  "saving…": [
+   "保存中…"
+  ],
+  "speakers are recognized part by part: «Voice 1» in one part may not be the same person in another": [
+   "話者はパーツごとに認識されます: あるパーツの「ボイス 1」が別のパーツの同一人物とは限りません"
+  ],
+  "this file does not have a transcript yet": [
+   "このファイルにはまだ文字起こしがありません"
+  ],
+  "the audio file is gone (disconnected drive?)": [
+   "音声ファイルが見つかりません（ドライブが取り外されましたか？）"
+  ],
+  "ffmpeg is required to trim the part": [
+   "パーツをトリミングするにはffmpegが必要です"
+  ],
+  "part does not exist": [
+   "パーツが存在しません"
+  ],
+  "this part does not have another version": [
+   "このパーツには別のバージョンがありません"
+  ],
+  "phrase does not exist": [
+   "フレーズが存在しません"
+  ],
+  "file not found": [
+   "ファイルが見つかりません"
+  ],
+  "variable GEMINI_API_KEY": [
+   "変数 GEMINI_API_KEY"
+  ],
+  "saved in {CHIAVE_GEMINI} (readable only by you)": [
+   "{CHIAVE_GEMINI}に保存されました（自分のみ読み取り可能）"
+  ],
+  "retrieved from Tidy My Cloud ({CHIAVE_TIDY})": [
+   "Tidy My Cloudから取得しました ({CHIAVE_TIDY})"
+  ],
+  "no key saved": [
+   "保存されたキーはありません"
+  ],
+  "(empty response)": [
+   "（空の応答）"
+  ],
+  "(model not available for your key: choose another one from the menu)": [
+   "（お使いのキーで使用できるモデルではありません: メニューから別のモデルを選択してください）"
+  ],
+  "(free quota exhausted: try again later, choose a «lite» model, or use manual copy)": [
+   "（無料枠が上限に達しました: 後でやり直すか、「lite」モデルを選択するか、手動コピーを使用してください）"
+  ],
+  "(request rejected: incorrect key or text too long?)": [
+   "（リクエストが拒否されました: キーが間違っているか、テキストが長すぎますか？）"
+  ],
+  "(invalid key)": [
+   "（無効なキー）"
+  ],
+  "(invalid or unauthorized key)": [
+   "（無効または権限のないキー）"
+  ],
+  "(model overloaded at the moment: try again shortly or choose another one)": [
+   "（現在モデルが過負荷状態です: 少し待ってからやり直すか、別のモデルを選択してください）"
+  ],
+  "Gemini HTTP {code}{hint}: {x}": [
+   "Gemini HTTP {code}{hint}: {x}"
+  ],
+  "missing Gemini API key (SETTINGS)": [
+   "Gemini APIキーがありません（設定）"
+  ],
+  "Gemini unreachable: {e}": [
+   "Geminiに接続できません: {e}"
+  ],
+  "Gemini response unreadable": [
+   "Geminiの応答を読み込めません"
+  ],
+  "Gemini response empty or unexpected: {x}": [
+   "Geminiの応答が空か、予期しない内容です: {x}"
+  ],
+  "command 'claude' (Claude Code) not found": [
+   "コマンド 'claude' (Claude Code) が見つかりません"
+  ],
+  "Claude Code did not respond in 15 minutes": [
+   "Claude Codeが15分以内に応答しませんでした"
+  ],
+  "Claude Code failed: {x}": [
+   "Claude Codeの処理に失敗しました: {x}"
+  ],
+  "Gemini key is missing": [
+   "Geminiキーがありません"
+  ],
+  "click ✔ Test in SETTINGS to test {modello_gemini}": [
+   "設定の「✔ テスト」をクリックして{modello_gemini}をテストしてください"
+  ],
+  "Gemini · {modello_gemini}": [
+   "Gemini · {modello_gemini}"
+  ],
+  "Claude Code · {modello_claude}": [
+   "Claude Code · {modello_claude}"
+  ],
+  "Claude Code is not installed": [
+   "Claude Codeがインストールされていません"
+  ],
+  "manual copy": [
+   "手動コピー"
+  ],
+  "with manual copy, the prompt must be pasted into an AI chat": [
+   "手動コピーの場合、プロンプトをAIチャットに貼り付ける必要があります"
+  ],
+  "the AI response does not contain the expected JSON": [
+   "AIの応答に必要なJSONが含まれていません"
+  ],
+  "Invalid response JSON: {primo_errore}": [
+   "無効な応答JSON: {primo_errore}"
+  ],
+  "no transcription available: transcribe some files first": [
+   "利用可能な文字起こしがありません: まずいくつかのファイルを文字起こししてください"
+  ],
+  "the AI response does not contain any topics": [
+   "AIの応答にトピックが含まれていません"
+  ],
+  "summary": [
+   "概要"
+  ],
+  "Summary": [
+   "概要"
+  ],
+  "part {k} of {n} ({x} files)": [
+   "パーツ {k} / {n} ({x}ファイル)"
+  ],
+  "Summary · part {k} of {n}": [
+   "概要 · パーツ {k} / {n}"
+  ],
+  "merging part topics": [
+   "パーツのトピックを統合中"
+  ],
+  "Summary · merge parts": [
+   "概要 · パーツの統合"
+  ],
+  "For {p:.0f}% of the time ({x}) the subject is {nome}": [
+   "時間の{p:.0f}% ({x})の間、主題は{nome}です"
+  ],
+  "For {x:.0f}% of the time: altro (saluti, pause, parti non classificate)": [
+   "時間の{x:.0f}%の間: その他（挨拶、一時停止、未分類の部分）"
+  ],
+  "{fatti} transcribed files · {secondi} of audio": [
+   "{fatti}個の文字起こし済みファイル · {secondi}の音声"
+  ],
+  "Generated by Transcriber {VERSIONE} on {x}": [
+   "Transcriber {VERSIONE}により{x}に生成されました"
+  ],
+  "## Summary": [
+   "## 概要"
+  ],
+  "## Topics (percentage of time)": [
+   "## トピック（時間の割合）"
+  ],
+  "Decisions": [
+   "決定事項"
+  ],
+  "To-do list": [
+   "ToDoリスト"
+  ],
+  "Keywords:": [
+   "キーワード:"
+  ],
+  "## Files": [
+   "## ファイル"
+  ],
+  "(summary not generated yet)": [
+   "（概要はまだ生成されていません）"
+  ],
+  "Topic {i} ({x:.0f}%)": [
+   "トピック {i} ({x:.0f}%)"
+  ],
+  "Decision": [
+   "決定事項"
+  ],
+  "To-do": [
+   "ToDo"
+  ],
+  "enter what to search for": [
+   "検索する内容を入力してください"
+  ],
+  "search": [
+   "検索"
+  ],
+  "AI search": [
+   "AI検索"
+  ],
+  "part {k} of {n}": [
+   "パーツ {k} / {n}"
+  ],
+  "AI search · part {k} of {n}": [
+   "AI検索 · パーツ {k} / {n}"
+  ],
+  "Not mentioned in the recordings.": [
+   "録音内では言及されていません。"
+  ],
+  "final answer": [
+   "最終回答"
+  ],
+  "AI search · final answer": [
+   "AI検索 · 最終回答"
+  ],
+  "Part {k}: {r}": [
+   "パーツ {k}: {r}"
+  ],
+  "updates require the gh command (GitHub CLI) connected: gh auth login": [
+   "アップデートには接続されたghコマンド（GitHub CLI）が必要です: gh auth login"
+  ],
+  "GitHub did not respond in time": [
+   "GitHubから時間内に応答がありませんでした"
+  ],
+  "cannot read releases for {REPO_ORG} (organization invitation and «gh auth login» are required):\n{x}": [
+   "{REPO_ORG}のリリースを読み込めません（組織への招待と「gh auth login」が必要です）:\n{x}"
+  ],
+  "release {ultima} is missing {nome_f}": [
+   "リリース {ultima} に {nome_f} がありません"
+  ],
+  "download failed: {x}": [
+   "ダウンロード失敗: {x}"
+  ],
+  "installer fingerprint does not match: update canceled": [
+   "インストーラーのフィンガープリントが一致しません: アップデートをキャンセルしました"
+  ],
+  "GitHub unreachable or access denied («gh auth login» required):\n": [
+   "GitHubにアクセスできないか、アクセスが拒否されました («gh auth login» が必要です):\n"
+  ],
+  "transcriber-update is missing in the installed copy": [
+   "インストールされたコピーに transcriber-update がありません"
+  ],
+  "the update did not finish within 10 minutes": [
+   "アップデートが10分以内に完了しませんでした"
+  ],
+  "update failed (code {returncode}):\n{x}": [
+   "更新に失敗しました (コード {returncode}):\n{x}"
+  ],
+  "Close": [
+   "閉じる"
+  ],
+  "Maximize / restore": [
+   "最大化 / 元に戻す"
+  ],
+  "Minimize": [
+   "最小化"
+  ],
+  "{nome}: unexpected error": [
+   "{nome}: 予期せぬエラー"
+  ],
+  "Something went wrong, but {nome} remains open.\n\n{breve}\n\nDetails in {registro}": [
+   "問題が発生しましたが、{nome} は開いたままになります。\n\n{breve}\n\n詳細は {registro} を確認してください"
+  ],
+  "DONE": [
+   "完了"
+  ],
+  "ERROR": [
+   "エラー"
+  ],
+  "PENDING": [
+   "未完了"
+  ],
+  "DUPLICATE": [
+   "重複"
+  ],
+  "IN PROGRESS": [
+   "処理中"
+  ],
+  "MISSING": [
+   "不足"
+  ],
+  "🎧 Original audio": [
+   "🎧 オリジナル音声"
+  ],
+  "📄 .txt transcription": [
+   "📄 .txt文字起こし"
+  ],
+  "🎬 .srt subtitles": [
+   "🎬 .srt字幕"
+  ],
+  "🗂 Timings data (archive JSON)": [
+   "🗂 タイミングデータ（アーカイブJSON）"
+  ],
+  "📁 Archive folder": [
+   "📁 アーカイブフォルダー"
+  ],
+  "No longer exists: {x}": [
+   "存在しなくなりました: {x}"
+  ],
+  "Where the original audio, .txt, and transcription data are located…": [
+   "オリジナルの音声、.txt、文字起こしデータが保存されている場所…"
+  ],
+  "📂 Open folder": [
+   "📂 フォルダーを開く"
+  ],
+  "no file selected": [
+   "ファイルが選択されていません"
+  ],
+  "Cancel": [
+   "キャンセル"
+  ],
+  "//AUDIO → TEXT": [
+   "//音声 → テキスト"
+  ],
+  "ARCHIVE": [
+   "ARCHIVE"
+  ],
+  "● VOICESTUDIO READY": [
+   "● VoiceStudio 準備完了"
+  ],
+  "◐ VOICESTUDIO STARTING…": [
+   "◐ VoiceStudio 起動中…"
+  ],
+  "○ VOICESTUDIO OFF": [
+   "○ VoiceStudio 停止"
+  ],
+  "● VOICESTUDIO WORKING": [
+   "● VoiceStudio 処理中"
+  ],
+  "Other / unclassified": [
+   "その他 / 未分類"
+  ],
+  "No summary: press «Generate summary».": [
+   "要約なし：「要約を生成」を押してください。"
+  ],
+  "<p style='color:{DIM}'>No transcription.</p>": [
+   "<p style='color:{DIM}'>文字起こしはありません。</p>"
+  ],
+  "Pause / resume  (SPACE)": [
+   "一時停止 / 再開  (スペース)"
+  ],
+  "⏸ Pause": [
+   "⏸ Pause"
+  ],
+  "Stop": [
+   "停止"
+  ],
+  "No audio · click a timestamp ▶ in a transcription to play from there": [
+   "音声なし · 文字起こしのタイムスタンプ ▶ をクリックするとその位置から再生されます"
+  ],
+  "<span style='color:{RED}'>cannot read audio: {errorString}</span>": [
+   "<span style='color:{RED}'>音声を読み込めません: {errorString}</span>"
+  ],
+  "<span style='color:{RED}'>file not found: {percorso}</span>": [
+   "<span style='color:{RED}'>ファイルが見つかりません: {percorso}</span>"
+  ],
+  "<span style='color:{CYA}'>{name}</span>  from {sec}": [
+   "<span style='color:{CYA}'>{name}</span>  from {sec}"
+  ],
+  "▶ Resume": [
+   "▶ Resume"
+  ],
+  "Archives": [
+   "アーカイブ"
+  ],
+  "An archive collects audio folders to transcribe, transcriptions, summaries, and searches. You can have as many as you want (e.g. «2026 Meetings», «Lectures»).": [
+   "アーカイブには、文字起こしする音声フォルダー、文字起こしデータ、要約、検索結果がまとめられます。「2026年会議」「講義」など、いくつでも作成できます。"
+  ],
+  "+ New archive": [
+   "+ 新規アーカイブ"
+  ],
+  "Open": [
+   "開く"
+  ],
+  "Open hidden…": [
+   "非表示を開く…"
+  ],
+  "Opens a protected archive hidden from the list: exact name required": [
+   "一覧から隠された保護されたアーカイブを開きます（正確な名前が必要）"
+  ],
+  "Change the name of the selected archive": [
+   "選択したアーカイブの名前を変更"
+  ],
+  "Rename": [
+   "Rename"
+  ],
+  "Delete": [
+   "削除"
+  ],
+  "Removes the archive from the app: audio and .txt files remain where they are": [
+   "アプリからアーカイブを削除します（音声および .txt ファイルは元の場所に残ります）"
+  ],
+  "🔒 {nome}    ·    protected": [
+   "🔒 {nome}    ·    protected"
+  ],
+  "{nome}    ·    {fatti}/{file} transcribed    ·    {secondi}": [
+   "{nome}    ·    {fatti}/{file} transcribed    ·    {secondi}"
+  ],
+  "Archive name:": [
+   "アーカイブ名:"
+  ],
+  "New archive": [
+   "新規アーカイブ"
+  ],
+  "Protect the new archive with a password or a security key (YubiKey, Token2)?\n\nYou can also do this later using the «🔒 Protected» button.": [
+   "新しいアーカイブをパスワードまたはセキュリティキー（YubiKey、Token2）で保護しますか？\n\n後から「🔒 保護済み」ボタンを使って設定することもできます。"
+  ],
+  "Wait for transcription to finish (or press Stop).": [
+   "文字起こしが完了するまでお待ちください（または「停止」を押してください）。"
+  ],
+  "New name for «{nome}»:": [
+   "「{nome}」の新しい名前："
+  ],
+  "Rename archive": [
+   "アーカイブの名前を変更"
+  ],
+  "«{nome}» is protected: it must be opened (password or key) to rename it. Afterwards it locks again and you can reopen it with the new name.": [
+   "「{nome}」は保護されています：名前を変更するには、ロックを解除（パスワードまたはキー）する必要があります。その後、再びロックされ、新しい名前で開き直すことができます。"
+  ],
+  "Exact archive name:": [
+   "正確なアーカイブ名："
+  ],
+  "Open hidden": [
+   "非表示を開く"
+  ],
+  "No hidden archive with this name.": [
+   "この名前の隠しアーカイブはありません。"
+  ],
+  "Delete the protected archive «{nome}» with its encrypted vault?\n\nThe vault also contains AUDIO COPIES and .txt files: if the originals no longer exist, you will lose them forever.": [
+   "保護されたアーカイブ「{nome}」を暗号化vaultごと削除しますか？\n\nvaultには音声のコピーと.txtファイルも含まれています：元のファイルが存在しない場合、永遠に失われます。"
+  ],
+  "Delete the archive «{nome}» from the app (saved transcriptions, summary, searches)?\n\nAudio files and .txt files next to the audio are NOT touched.": [
+   "アーカイブ「{nome}」をアプリから削除しますか（保存された文字起こし、要約、検索）？\n\n音声ファイルと音声の横にある.txtファイルは変更されません。"
+  ],
+  "Delete archive": [
+   "アーカイブを削除"
+  ],
+  "Stops without changing anything": [
+   "何も変更せずに停止します"
+  ],
+  "copying and checking {nome}  ·  {fatti} of {totale}": [
+   "{nome} をコピーして確認中  ·  {totale} 中 {fatti}"
+  ],
+  "stopping…": [
+   "停止中…"
+  ],
+  "choose the key…": [
+   "キーを選択…"
+  ],
+  "no key connected: connect it and press ↻": [
+   "キーが接続されていません: 接続して ↻ を押してください"
+  ],
+  "Password": [
+   "パスワード"
+  ],
+  "Security key (YubiKey, Token2…: touch + PIN)": [
+   "セキュリティキー (YubiKey, Token2…: タッチ + PIN)"
+  ],
+  "at least 8 characters": [
+   "8文字以上"
+  ],
+  "repeat password": [
+   "パスワードを再入力"
+  ],
+  "Repeat": [
+   "再入力"
+  ],
+  "Key": [
+   "キー"
+  ],
+  "Search connected keys again": [
+   "接続されているキーを再検索"
+  ],
+  "Key FIDO2 PIN": [
+   "キー FIDO2 PIN"
+  ],
+  "The FIDO2 PIN of the key is required (set it up with Yubico Authenticator or the Token2 app). After clicking «OK», touch the key when it flashes, even multiple times. To open the archive, you will need the key and its PIN.": [
+   "キーのFIDO2 PINが必要です（Yubico AuthenticatorまたはToken2アプリで設定してください）。「OK」をクリックした後、キーが点滅したら（複数回の場合もあり）タッチしてください。アーカイブを開くには、キーとそのPINが必要です。"
+  ],
+  "Plain original audio": [
+   "プレーンな元の音声"
+  ],
+  "Audio files are copied into the vault and checked byte by byte. Afterwards:": [
+   "音声ファイルはvaultにコピーされ、バイト単位でチェックされます。その後："
+  ],
+  "Move originals to trash (recommended: you can still recover them)": [
+   "元のファイルをゴミ箱に移動する（推奨：後から復元できます）"
+  ],
+  "Delete originals (they remain only in the vault)": [
+   "元のファイルを削除する（vaultにのみ残ります）"
+  ],
+  "Leave originals where they are (they remain readable by anyone)": [
+   "元のファイルをそのままにする（誰でも読み取り可能です）"
+  ],
+  "List of archives": [
+   "アーカイブの一覧"
+  ],
+  "Hide from the list (reopen with «Open hidden…» by typing the exact name)": [
+   "リストから非表示にする（正確な名前を入力して「非表示を開く…」から再オープン）"
+  ],
+  "The password must be at least 8 characters long.": [
+   "パスワードは8文字以上である必要があります。"
+  ],
+  "The two passwords do not match.": [
+   "パスワードが一致しません。"
+  ],
+  "Choose the key from the list (if it is not there, connect it and press ↻).": [
+   "リストからキーを選択してください（見つからない場合は接続して ↻ を押してください）。"
+  ],
+  "Type the FIDO2 PIN of the key (at least 4 characters).": [
+   "キーのFIDO2 PINを入力してください（4文字以上）。"
+  ],
+  "Recovery key": [
+   "リカバリキー"
+  ],
+  "Recovery key · {nome}": [
+   "リカバリキー · {nome}"
+  ],
+  "The recovery key was not shown: without a password or security key, the archive cannot be reopened.": [
+   "回復キーが表示されませんでした。パスワードやセキュリティキーがないと、アーカイブを再度開くことはできません。"
+  ],
+  "Write it down on paper and keep it in a safe place. It opens the archive even if you forget your password or lose your security key. <b>It will not be shown again.</b> Anyone who has it can read the archive: do not save it in a plain text file.": [
+   "紙に書き留めて安全な場所に保管してください。パスワードを忘れた場合やセキュリティキーを紛失した場合でも、アーカイブを開くことができます。<b>この情報は二度と表示されません。</b>持っている人は誰でもアーカイブを読むことができるため、プレーンテキストのファイルとして保存しないでください。"
+  ],
+  "⧉ Copy": [
+   "⧉ コピー"
+  ],
+  "Copy to clipboard (to print it or save it in a password manager)": [
+   "クリップボードにコピー（印刷するか、パスワードマネージャーに保存するため）"
+  ],
+  "I have written down the recovery key in a safe place": [
+   "回復キーを安全な場所に書き留めました"
+  ],
+  "Protected archive": [
+   "保護されたアーカイブ"
+  ],
+  "This archive is encrypted.": [
+   "このアーカイブは暗号化されています。"
+  ],
+  "Choose the security key you protected it with, type its PIN, and press «Open»: then touch it when it flashes.": [
+   "保護に使用したセキュリティキーを選択し、PINを入力して「開く」を押します。その後、キーが点滅したらタッチしてください。"
+  ],
+  "Type the password to open it.": [
+   "パスワードを入力して開きます。"
+  ],
+  "Key PIN": [
+   "キーのPIN"
+  ],
+  "password": [
+   "パスワード"
+  ],
+  "I forgot the password: use the recovery key": [
+   "パスワードを忘れました: 回復キーを使用する"
+  ],
+  "I lost the key or the PIN: use the recovery key": [
+   "キーまたはPINを紛失しました: リカバリキーを使用する"
+  ],
+  "xxxxxxxx-xxxxxxxx-… (64 digits)": [
+   "xxxxxxxx-xxxxxxxx-… (64桁)"
+  ],
+  "🔓 Open": [
+   "🔓 開く"
+  ],
+  "Type the PIN of the chosen key (at least 4 characters).": [
+   "選択したキーのPINを入力してください（4文字以上）。"
+  ],
+  "Protected": [
+   "保護済み"
+  ],
+  "Protected · {nome}": [
+   "保護済み · {nome}"
+  ],
+  "security key (FIDO2) + PIN": [
+   "セキュリティキー (FIDO2) + PIN"
+  ],
+  "<span style='color:{GRN}'>● protected</span> with {metodo}. It is now open (unencrypted only in memory, for you): it closes when you exit the program, open another archive, or click «Lock now».": [
+   "<span style='color:{GRN}'>● 保護されています</span>（{metodo}）。現在開いています（メモリ上のみ復号され、あなただけがアクセスできます）。プログラムを終了するか、別のアーカイブを開くか、「今すぐロック」をクリックすると閉じます。"
+  ],
+  "Encrypted vault": [
+   "暗号化されたヴォールト"
+  ],
+  "Closes the archive and makes it unreadable": [
+   "アーカイブを閉じ、読み取り不可にします"
+  ],
+  "🔒 Lock now": [
+   "🔒 今すぐロック"
+  ],
+  "Change password": [
+   "パスワードを変更"
+  ],
+  "Change method or key…": [
+   "メソッドまたはキーを変更…"
+  ],
+  "Switch from password to security key (or vice versa), or use another key": [
+   "パスワードからセキュリティキー（またはその逆）に切り替えるか、別のキーを使用します"
+  ],
+  "<span style='color:%s'>● hidden</span>: does not appear in the archive list; reopen with \"Open hidden…\" by typing the exact name.": [
+   "<span style='color:%s'>● 非表示</span>: アーカイブ一覧に表示されません。「非表示を開く…」から正確な名前を入力して再度開きます。"
+  ],
+  "Show in list": [
+   "リストに表示"
+  ],
+  "🙈 Hide from list and close": [
+   "🙈 リストから非表示にして閉じる"
+  ],
+  "No longer appears among archives: to reopen it, you need the exact name": [
+   "アーカイブ一覧に表示されなくなります。再度開くには正確な名前が必要です"
+  ],
+  "By protecting the archive, everything goes into an encrypted folder (the vault, AES-256): archive, transcriptions, summaries, searches, .txt files, and a copy of the audio. Without the password or security key, it is unreadable. Audio added later is also copied into the vault.": [
+   "アーカイブを保護すると、すべてのデータ（アーカイブ、文字起こし、要約、検索結果、.txtファイル、および音声のコピー）が暗号化フォルダ（vault、AES-256）に格納されます。パスワードやセキュリティキーがないと読み取ることはできません。後から追加された音声もvaultにコピーされます。"
+  ],
+  "Vault folder": [
+   "ヴォールトフォルダ"
+  ],
+  "(change folder in SETTINGS)": [
+   "（設定でフォルダを変更）"
+  ],
+  "To copy: {x} audio files, {byte}.": [
+   "コピー対象: {x} 個の音声ファイル、{byte}。"
+  ],
+  "🔒 Protect this archive…": [
+   "🔒 このアーカイブを保護…"
+  ],
+  "Remove protection…": [
+   "保護を解除…"
+  ],
+  "Choose how to open it from now on.": [
+   "今後どのように開くかを選択してください。"
+  ],
+  "Protect archive": [
+   "アーカイブを保護"
+  ],
+  "Protecting archive": [
+   "アーカイブを保護中"
+  ],
+  "Archive not protected, nothing has changed:\n{e}": [
+   "アーカイブは保護されていません。何も変更されませんでした：\n{e}"
+  ],
+  "Archive protected, but some originals were not removed:\n": [
+   "アーカイブは保護されましたが、一部のオリジナルファイルが削除されませんでした：\n"
+  ],
+  "Hide archive": [
+   "アーカイブを非表示"
+  ],
+  "The archive «{nome}» disappears from the list and closes. To reopen it: Archives → «Open hidden…» and type the EXACT name (including uppercase), then password or key.\n\nIf you forget the name, the archive can no longer be found from the program.": [
+   "アーカイブ「{nome}」がリストから消去され、閉じられます。再度開くには：「アーカイブ」→「非表示を開く…」を選び、大文字小文字を含めて正確な名前を入力してから、パスワードまたはキーを入力してください。\n\n名前を忘れた場合、プログラムからこのアーカイブを見つけることはできなくなります。"
+  ],
+  "Hide": [
+   "非表示"
+  ],
+  "The archive is back in the list.": [
+   "アーカイブがリストに戻りました。"
+  ],
+  "Current password:": [
+   "現在のパスワード:"
+  ],
+  "New password": [
+   "新しいパスワード"
+  ],
+  "Password changed. The recovery key remains the same.": [
+   "パスワードを変更しました。リカバリキーは変わりません。"
+  ],
+  "Change method or key": [
+   "方式またはキーを変更"
+  ],
+  "The vault is recreated with the new method (copy everything, then swap): you will receive a NEW recovery key, the old one will no longer work.": [
+   "新しい方式（すべてコピーしてからスワップ）でボルトが再作成されます。新しい回復キーが発行され、古いキーは使用できなくなります。"
+  ],
+  "Recreating vault": [
+   "ボルトを再作成中"
+  ],
+  "Method not changed:\n{e}": [
+   "方式は変更されませんでした:\n{e}"
+  ],
+  "Remove protection": [
+   "保護を解除"
+  ],
+  "The archive becomes unencrypted again: data and transcriptions in the program folder, audio (and .txt files) in the folder you choose now. Then the encrypted vault is deleted.": [
+   "アーカイブの暗号化が解除されます。データと文字起こしはプログラムフォルダに、音声（および .txt ファイル）はこれから選択するフォルダに保存されます。その後、暗号化されたボルトは削除されます。"
+  ],
+  "Choose folder…": [
+   "フォルダを選択…"
+  ],
+  "Where to place the unencrypted audio": [
+   "暗号化解除された音声を配置する場所"
+  ],
+  "Removing protection": [
+   "保護を解除中"
+  ],
+  "Protection not removed, nothing has changed:\n{e}": [
+   "保護は解除されず、何も変更されませんでした:\n{e}"
+  ],
+  "Archive unencrypted again. Audio in {dest}.": [
+   "アーカイブの暗号化が解除されました。音声の保存先：{dest}"
+  ],
+  "1. Press <b>Copy request</b> (~{x:,} tokens) and paste it into an AI chat (claude.ai, gemini.google.com, chatgpt.com).<br>2. Copy the response (the JSON) and paste it below.": [
+   "1. <b>リクエストをコピー</b>（約 {x:,} トークン）を押して、AIチャット（claude.ai、gemini.google.com、chatgpt.com など）に貼り付けます。<br>2. AIからの応答（JSON）をコピーし、下の欄に貼り付けます。"
+  ],
+  "⧉ Copy request": [
+   "⧉ リクエストをコピー"
+  ],
+  "Paste the AI response here": [
+   "ここにAIの応答を貼り付け"
+  ],
+  "⇣ Use this response": [
+   "⇣ この応答を使用"
+  ],
+  "copied": [
+   "copied"
+  ],
+  "TRANSCRIBE": [
+   "TRANSCRIBE"
+  ],
+  "Audio files": [
+   "音声ファイル"
+  ],
+  "Transcribed": [
+   "Transcribed"
+  ],
+  "Audio transcribed": [
+   "文字起こし済み音声"
+  ],
+  "Errors": [
+   "Errors"
+  ],
+  "Folders and files to transcribe": [
+   "文字起こしするフォルダとファイル"
+  ],
+  "+ Folder": [
+   "+ Folder"
+  ],
+  "An entire folder (including subfolders, if enabled below)": [
+   "フォルダー全体（下の設定が有効な場合はサブフォルダーも含む）"
+  ],
+  "+ File": [
+   "+ File"
+  ],
+  "− Remove": [
+   "− Remove"
+  ],
+  "Include subfolders": [
+   "サブフォルダーを含める"
+  ],
+  "Include videos (mp4, mkv…: audio will be transcribed)": [
+   "動画を含める（mp4、mkvなど：音声が文字起こしされます）"
+  ],
+  "Options": [
+   "Options"
+  ],
+  "Language for all files in the archive. «Automatic»: Whisper detects it automatically for each file (and for each part). A fixed language prevents the model from slipping into English or Spanish during difficult passages. For a single file: right-click the file → Language.": [
+   "アーカイブ内のすべてのファイルの言語。「自動」：Whisperがファイル（およびパーツ）ごとに自動で検出します。固定の言語に設定すると、難解な箇所でモデルが英語やスペイン語に引っ張られるのを防げます。単一ファイルの場合：ファイルを右クリック → 言語。"
+  ],
+  "Recognize speakers (Voice 1, Voice 2…)": [
+   "話者を識別する（音声 1、音声 2…）"
+  ],
+  "Requires the pyannote model in VoiceStudio and a Hugging Face token. With this option, the language is always automatic.": [
+   "VoiceStudioのpyannoteモデルとHugging Faceトークンが必要です。このオプションを使用する場合、言語は常に自動になります。"
+  ],
+  "Split files longer than 20 min into 15 min parts": [
+   "20分を超えるファイルを15分のパーツに分割する"
+  ],
+  "Low text in a part: retry with Whisper PyTorch": [
+   "パーツ内のテキストが少ない場合：Whisper PyTorchで再試行する"
+  ],
+  "The standard VoiceStudio engine has a filter that skips «voice-free» parts: on difficult recordings, it may also skip speech. If a part still has little text even after trying channels, VoiceStudio switches that part to Whisper PyTorch (without filter, slower) and then returns to the standard engine. Requires Whisper PyTorch to be downloaded (SETTINGS → Tools).": [
+   "標準のVoiceStudioエンジンには、「音声なし」の部分をスキップするフィルターがあります。難解な録音では、発話までスキップされてしまうことがあります。チャンネルを試してもパーツのテキストが少ない場合、VoiceStudioはそのパーツをWhisper PyTorch（フィルターなし、低速）に切り替え、その後標準エンジンに戻します。Whisper PyTorchのダウンロードが必要です（設定 → ツール）。"
+  ],
+  "Engine for all files in the archive.\nFaster-Whisper: fast, with a filter that skips voice-free parts (on distant recordings it may also skip speech).\nWhisper PyTorch: no filter, suitable for distant recordings; about 10 times slower. VoiceStudio uses it for the queue and then returns to the previous engine. Requires downloading (SETTINGS → Tools).": [
+   "アーカイブ内のすべてのファイルのエンジン。\nFaster-Whisper：高速で、音声なし部分をスキップするフィルター付き（遠くからの録音では発話もスキップされる場合があります）。\nWhisper PyTorch：フィルターなし、遠くからの録音に適しています。約10倍低速です。VoiceStudioはキューの処理にこれを使用し、前のエンジンに戻ります。ダウンロードが必要です（設定 → ツール）。"
+  ],
+  "Engine": [
+   "エンジン"
+  ],
+  "Timestamp for each word (word-by-word karaoke)": [
+   "単語ごとのタイムスタンプ（単語ごとのカラオケ表示）"
+  ],
+  "When listening in TRANSCRIPTIONS, the exact word being spoken is highlighted. Applies to files transcribed from now on; transcription is slightly slower.": [
+   "「文字起こし」で聴取する際、今まさに話されている単語がハイライトされます。今から文字起こしされるファイルに適用され、文字起こし速度が少し低下します。"
+  ],
+  "Where to save .txt files": [
+   ".txtファイルの保存先"
+  ],
+  "Next to each audio file (same name)": [
+   "各音声ファイルの横（同じ名前）"
+  ],
+  "In a folder:": [
+   "フォルダー内："
+  ],
+  "(default: inside the archive)": [
+   "（デフォルト：アーカイブ内）"
+  ],
+  "Timestamps in .txt  [00:01:23]": [
+   ".txt内のタイムスタンプ [00:01:23]"
+  ],
+  "Include .srt subtitles": [
+   ".srt字幕を含める"
+  ],
+  "↻ Rewrite .txt": [
+   "↻ Rewrite .txt"
+  ],
+  "Rewrites .txt (and .srt) files already transcribed using current options, without transcribing again": [
+   "もう一度文字起こしすることなく、現在のオプションを使用してすでに文字起こしされた.txt（および.srt）ファイルを書き直す"
+  ],
+  "⏻ Start VoiceStudio": [
+   "⏻ Start VoiceStudio"
+  ],
+  "⚙ Prepare model": [
+   "⚙ モデルを準備"
+  ],
+  "Makes VoiceStudio use an already downloaded transcription model, or downloads it": [
+   "VoiceStudioにすでにダウンロードされた文字起こしモデルを使用させるか、ダウンロードします"
+  ],
+  "Files": [
+   "ファイル"
+  ],
+  "filter by name…": [
+   "名前でフィルター…"
+  ],
+  "Duration": [
+   "Duration"
+  ],
+  "Folder": [
+   "フォルダー"
+  ],
+  "Name": [
+   "名前"
+  ],
+  "Size": [
+   "サイズ"
+  ],
+  "Status": [
+   "ステータス"
+  ],
+  "↻ Check for new files": [
+   "↻ 新しいファイルをチェック"
+  ],
+  "Rescans folders: adds new files, flags changed or missing ones": [
+   "フォルダーを再スキャン: 新しいファイルを追加し、変更されたファイルや見つからないファイルにフラグを立てます"
+  ],
+  "▶ Transcribe": [
+   "▶ 文字起こし"
+  ],
+  "■ Stop": [
+   "■ 停止"
+  ],
+  "Stops after the current file (or after the current part, if the file is split)": [
+   "現在のファイルの処理後（ファイルが分割されている場合は現在のパートの処理後）に停止します"
+  ],
+  "The file currently being processed, split into its parts: green = done, orange = low speech detected, scrolling lines = in progress (estimated progress)": [
+   "現在処理中のファイル（パートごとに分割）：緑 = 完了、オレンジ = 音声が少ない可能性、スクロール線 = 処理中（推定進捗）"
+  ],
+  "not found (disconnected drive?)": [
+   "見つかりません（ドライブが外れていませんか？）"
+  ],
+  "1 file lasts": [
+   "1ファイルの長さ"
+  ],
+  "{n_lunghi} files last": [
+   "{n_lunghi}ファイルの長さ"
+  ],
+  "{quanti} more than 20 minutes: split into parts of about 15 (cut at pauses), transcribed one at a time, and then joined back together into a single transcription with the correct timestamps. Each finished part is saved: «Stop» or an interruption do not restart from the beginning.": [
+   "20分を超えるファイルが{quanti}件あります：約15分ずつのパートに分割（ポーズでカット）し、1つずつ文字起こしを行った後、正しいタイムスタンプを持つ1つの文字起こしに結合します。完了したパートは保存されるため、「停止」や中断が発生しても最初からやり直す必要はありません。"
+  ],
+  "It activates when there is a file longer than 20 minutes in the archive.": [
+   "アーカイブ内に20分を超えるファイルがある場合に有効になります。"
+  ],
+  "CHANGED": [
+   "変更済み"
+  ],
+  "IN PROGRESS {x}/{n}": [
+   "処理中 {x}/{n}"
+  ],
+  "identical to {altro}, already transcribed: it will not be transcribed. If that one is deleted, the transcription will switch to this file.": [
+   "{altro}と同一のため、既に文字起こし済みです：文字起こしは行われません。元ファイルを削除すると、このファイルに文字起こしが引き継がれます。"
+  ],
+  "{x} (chosen: {lingua_scelta})": [
+   "{x}（選択済み：{lingua_scelta}）"
+  ],
+  "manually chosen for this file": [
+   "このファイル用に手動で選択"
+  ],
+  "recognized language": [
+   "認識された言語"
+  ],
+  "hover over «ERROR» for details": [
+   "「エラー」にマウスを合わせると詳細が表示されます"
+  ],
+  "▶ Transcribe {n} files": [
+   "▶ {n}件のファイルを文字起こし"
+  ],
+  "<span style='color:{GRN}'>● ready</span> · engine {x}<br><span style='color:{DIM}'>{x2}</span>": [
+   "<span style='color:{GRN}'>● 準備完了</span> · エンジン {x}<br><span style='color:{DIM}'>{x2}</span>"
+  ],
+  "<span style='color:{ORG}'>◐ starting up…</span>": [
+   "<span style='color:{ORG}'>◐ 起動中…</span>"
+  ],
+  "<span style='color:{RED}'>○ offline</span> · press «Start VoiceStudio» (or open it from the menu)": [
+   "<span style='color:{RED}'>○ オフライン</span> · 「VoiceStudioを起動」を押してください（またはメニューから開いてください）"
+  ],
+  "Folder with audio files": [
+   "音声ファイルのフォルダー"
+  ],
+  "Audio and video ({est})": [
+   "音声と動画（{est}）"
+  ],
+  "Remove from archive": [
+   "アーカイブから削除"
+  ],
+  "Remove «{s}» from the archive?\n\nThe files and .txt files on disk will remain; files that came only from there will disappear from the archive.": [
+   "「{s}」をアーカイブから削除しますか？\n\nディスク上のファイルと.txtファイルは残ります。そこからのみ追加されていたファイルはアーカイブから消去されます。"
+  ],
+  "Remove": [
+   "削除"
+  ],
+  "Folder for .txt files": [
+   ".txtファイルのフォルダー"
+  ],
+  "rewrote {n} .txt files with current options": [
+   "現在のオプションで{n}件の.txtファイルを書き直しました"
+  ],
+  "folders rescanned · {nuovi} new, {cambiati} changed, {mancanti} missing": [
+   "フォルダーを再スキャンしました · 新規 {nuovi}件、変更 {cambiati}件、不明 {mancanti}件"
+  ],
+  "{doppi} duplicates of already transcribed files": [
+   "既定の文字起こし済みのファイルの重複 {doppi}件"
+  ],
+  "{spostati} transcriptions transferred to the remaining copy": [
+   "残りのコピーに転送された文字起こし {spostati}件"
+  ],
+  "{n} files over 20 min: can be split into 15-minute parts": [
+   "20分を超えるファイルが{n}件：15分のパートに分割できます"
+  ],
+  "▶ Listen": [
+   "▶ 再生"
+  ],
+  "☰ View transcription": [
+   "☰ 文字起こしを表示"
+  ],
+  "No .txt file.": [
+   ".txtファイルがありません。"
+  ],
+  "📄 Open the .txt file": [
+   "📄 .txtファイルを開く"
+  ],
+  "Mark as verified ({ids})": [
+   "確認済みとしてマーク ({ids})"
+  ],
+  "☐ Unmark «verified» ({ids})": [
+   "☐ 「確認済み」のマークを外す ({ids})"
+  ],
+  "↻ Transcribe again ({ids})": [
+   "↻ もう一度文字起こし ({ids})"
+  ],
+  "🌐 Language ({ids})": [
+   "🌐 言語 ({ids})"
+  ],
+  "Same as archive ({nome_arch})": [
+   "アーカイブと同じ（{nome_arch}）"
+  ],
+  "Automatic (recognized)": [
+   "自動（認識）"
+  ],
+  "Remove from archive ({ids})": [
+   "アーカイブから削除 ({ids})"
+  ],
+  "{fatti} of these files are already transcribed. Do you want to set them to be transcribed again with the new language?": [
+   "これらのファイルのうち{fatti}件はすでに文字起こしされています。新しい言語で再度文字起こしするように設定しますか？"
+  ],
+  "Yes, re-transcribe": [
+   "はい、再文字起こしする"
+  ],
+  "Remove {ids} files from the archive (not from disk)? They will reappear with «Search for new files» if they remain in the folders.": [
+   "{ids}件のファイルをアーカイブから削除しますか（ディスクからは削除されません）？フォルダー内に残っている場合、「新しいファイルを検索」で再び表示されます。"
+  ],
+  "VoiceStudio is offline: starting it up…": [
+   "VoiceStudioはオフラインです：起動中…"
+  ],
+  "VoiceStudio did not start within 4 minutes.": [
+   "VoiceStudioが4分以内に起動しませんでした。"
+  ],
+  "VoiceStudio does not have an active transcription model: trying to use a pre-downloaded one…": [
+   "VoiceStudioにアクティブな文字起こしモデルがありません：ダウンロード済みのモデルの使用を試行中…"
+  ],
+  "model activated: {repo}": [
+   "モデルが有効になりました: {repo}"
+  ],
+  "starting…": [
+   "起動中…"
+  ],
+  "about {x} remaining": [
+   "残り約 {x}"
+  ],
+  "preparing file…": [
+   "ファイルを準備中…"
+  ],
+  "✂ {fid}: split into {tagli} parts ({x})": [
+   "✂ {fid}: {tagli}個のパートに分割 ({x})"
+  ],
+  "part {x}/{n} ·": [
+   "パート {x}/{n} ·"
+  ],
+  "part {x}/{n}": [
+   "パート {x}/{n}"
+  ],
+  "{inizio}–{fine}: spoken {perc:.0f}% · {x:.0f} words/min": [
+   "{inizio}–{fine}: 音声 {perc:.0f}% · {x:.0f} 語/分"
+  ],
+  "already done": [
+   "完了済み"
+  ],
+  "{fid} · {durata} of audio in {secondi_lavoro} s · {x}": [
+   "{fid} · {durata} の音声（処理時間 {secondi_lavoro} 秒）· {x}"
+  ],
+  "{pezzi} parts merged": [
+   "{pezzi}個のパートを結合しました"
+  ],
+  "done · {durata} of audio in {secondi_lavoro:.0f} s": [
+   "完了 · {durata} の音声（処理時間 {secondi_lavoro:.0f} 秒）"
+  ],
+  "error: see below": [
+   "エラー：下記を参照してください"
+  ],
+  "about {resto:.0f} s": [
+   "約 {resto:.0f} 秒"
+  ],
+  "almost done…": [
+   "もうすぐ完了…"
+  ],
+  "file {x} of {n} · this file {x2:.0f}%": [
+   "ファイル {x}/{n} · このファイル {x2:.0f}%"
+  ],
+  ", {errori} errors": [
+   "、エラー {errori}件"
+  ],
+  "finished · {fatti} transcribed": [
+   "終了 · {fatti}件を文字起こし済み"
+  ],
+  "stopped · {fatti} transcribed": [
+   "停止しました · {fatti}件を文字起こし済み"
+  ],
+  "<span style='color:{RED}'>✖ {e}</span>": [
+   "<span style='color:{RED}'>✖ {e}</span>"
+  ],
+  "Transcription model": [
+   "文字起こしモデル"
+  ],
+  "Download": [
+   "ダウンロード"
+  ],
+  "{e}\n\nDownload the recommended model in VoiceStudio (Whisper large-v3 Turbo, about 1.6 GB)?": [
+   "{e}\n\nVoiceStudioで推奨モデル（Whisper large-v3 Turbo、約 1.6 GB）をダウンロードしますか？"
+  ],
+  "stopping after the current file (or part)…": [
+   "現在のファイル（またはパート）の処理後に停止します…"
+  ],
+  "VoiceStudio is now transcribing with {repo}.": [
+   "VoiceStudioは現在 {repo} で文字起こしを行っています。"
+  ],
+  "No transcription model is downloaded in VoiceStudio.\n\nDownload Whisper large-v3 Turbo (about 1.6 GB, fast and accurate, 99 languages)?": [
+   "VoiceStudioに文字起こしモデルがダウンロードされていません。\n\nWhisper large-v3 Turbo（約 1.6 GB、高速で高精度、99言語対応）をダウンロードしますか？"
+  ],
+  "⟳ downloading model in VoiceStudio…": [
+   "⟳ VoiceStudioでモデルをダウンロード中…"
+  ],
+  "⟳ downloading model… {fatto}": [
+   "⟳ モデルをダウンロード中… {fatto}"
+  ],
+  "model ready: {repo}": [
+   "モデルの準備ができました: {repo}"
+  ],
+  "TRANSCRIPTIONS": [
+   "文字起こし"
+  ],
+  "Transcribed files": [
+   "文字起こし済みファイル"
+  ],
+  "Main topic": [
+   "主なトピック"
+  ],
+  "Verified: transcription checked or audio listened to (reminder for you)": [
+   "確認済み：文字起こしを確認したか、音声を聴き終えました（リマインダー）"
+  ],
+  "📄 Open .txt": [
+   "📄 .txtを開く"
+  ],
+  "⧉ Copy text": [
+   "⧉ テキストをコピー"
+  ],
+  "Verified": [
+   "確認済み"
+  ],
+  "Reminder: transcription checked or audio already listened to": [
+   "リマインダー：文字起こしを確認済み、または音声を聞き済み"
+  ],
+  "Click on a part: selects it and jumps the text to its start. Green = ok, orange = low speech detected (might need re-transcription)": [
+   "パートをクリック：選択してその開始位置へテキストをジャンプします。緑 = OK、オレンジ = 音声が少ない可能性（再文字起こしが必要な場合があります）"
+  ],
+  "From": [
+   "開始"
+  ],
+  "Method": [
+   "方式"
+  ],
+  "Spoken": [
+   "音声"
+  ],
+  "Starts with…": [
+   "前方一致…"
+  ],
+  "To": [
+   "終了"
+  ],
+  "Words/min": [
+   "語/分"
+  ],
+  "Useful words per minute (without repetitions and hallucinated phrases)": [
+   "1分あたりの有効単語数（繰り返しやハルシネーションフレーズを除く）"
+  ],
+  "Which audio to use (for stereo files):\n• Automatic: normal; if little speech is recognized, tries the channels and, if downloaded, DeepFilterNet\n• Left / Right only: useful if one channel has mostly noise\n• Difference L − R: removes what is identical in both channels (centered noise)": [
+   "使用する音声チャンネル（ステレオファイルの場合）：\n• 自動：通常。認識された音声が少ない場合、チャンネルを切り替え、ダウンロード済みであればDeepFilterNetを試します\n• 左 / 右のみ：どちらかのチャンネルにノイズが多い場合に便利です\n• L − Rの差分：両方のチャンネルで共通する成分（中央のノイズ）を除去します"
+  ],
+  "Audio cleaning before transcription (for this part only, the original is untouched):\n• DeepFilterNet: removes hiss, wind, hum; best suited for speech\n• RNNoise: similar, lighter, and less effective\n• Demucs: separates voice from music\n": [
+   "文字起こし前の音声クリーンアップ（このパートのみ、オリジナルは変更されません）：\n• DeepFilterNet：サーというノイズ、風切り音、ハム音を除去；音声に最適\n• RNNoise：同様ですが、より軽量で効果は控えめ\n• Demucs：音声と音楽を分離\n"
+  ],
+  "Resemble Enhance: removes noise; «rebuilds» and re-synthesizes the voice (very slow)\n": [
+   "Resemble Enhance：ノイズを除去し、音声を「再構築」して再合成します（非常に低速）\n"
+  ],
+  "With Whisper PyTorch, no cleaning is usually better: on cleaned audio it tends to hallucinate phrases.": [
+   "Whisper PyTorchを使用する場合、通常はクリーンアップを行わない方が良好な結果が得られます。クリーンアップされた音声ではフレーズのハルシネーションが発生しやすくなります。"
+  ],
+  "Faster-Whisper: the standard VoiceStudio engine, with a filter that skips non-vocal parts: on difficult recordings it may discard speech too.\nWhisper PyTorch: the same Whisper Turbo model without that filter (slower). VoiceStudio switches to this engine only for the part and then automatically reverts to the previous one.": [
+   "Faster-Whisper：VoiceStudioの標準エンジンで、音声のない部分をスキップするフィルターを備えています。困難な録音では音声まで破棄してしまうことがあります。\nWhisper PyTorch：そのフィルターを除いた同じWhisper Turboモデルです（低速）。VoiceStudioはこのパートでのみこのエンジンに切り替え、その後自動的に前のエンジンに戻ります。"
+  ],
+  "▶ Listen to part": [
+   "▶ パートを再生"
+  ],
+  "↻ Retranscribe part": [
+   "↻ パートを再文字起こし"
+  ],
+  "Transcribe only this part again and put it back in place (also in the .txt)": [
+   "このパートのみ再度文字起こしを行い、元の場所（.txt内も）に戻します"
+  ],
+  "Channels": [
+   "チャンネル"
+  ],
+  "Cleanup": [
+   "クリーンアップ"
+  ],
+  "⇄ Other version": [
+   "⇄ 他のバージョン"
+  ],
+  "Follow audio": [
+   "音声を追従"
+  ],
+  "While playing, the text scrolls automatically to keep the currently heard sentence in view": [
+   "再生中、現在聴いている文が常に表示されるようにテキストが自動スクロールします"
+  ],
+  "pause (space) or double-click a sentence to correct it here": [
+   "一時停止（スペース）するか、文をダブルクリックしてここで修正します"
+  ],
+  "Listen to this sentence again from the beginning": [
+   "この文を最初からもう一度聴く"
+  ],
+  "Previous sentence": [
+   "前の文"
+  ],
+  "Next sentence": [
+   "次の文"
+  ],
+  "Save": [
+   "保存"
+  ],
+  "Save correction (ENTER). ESC cancels. Empty text removes the sentence.": [
+   "修正を保存（ENTER）。ESCでキャンセル。空のテキストにすると文が削除されます。"
+  ],
+  "Verified (reminder)": [
+   "確認済み（リマインダー）"
+  ],
+  "language {codice}": [
+   "言語 {codice}"
+  ],
+  "{n} sentences": [
+   "{n}文"
+  ],
+  "corrected": [
+   "修正済み"
+  ],
+  "transcribed: {testo}": [
+   "文字起こし: {testo}"
+  ],
+  "Remove sentence": [
+   "文を削除"
+  ],
+  "The text is empty: remove this sentence from the transcription?": [
+   "テキストが空です：この文を文字起こしから削除しますか？"
+  ],
+  "sentence corrected · .txt updated": [
+   "文を修正しました · .txtを更新しました"
+  ],
+  "sentence removed · .txt updated": [
+   "文を削除しました · .txtを更新しました"
+  ],
+  "<b style='color:{YEL}'>PARTS</b>": [
+   "<b style='color:{YEL}'>パート</b>"
+  ],
+  "the whole file is a single part": [
+   "ファイル全体が1つのパートです"
+  ],
+  "{n} parts": [
+   "{n}パート"
+  ],
+  "<span style='color:{ORG}'>{sospetti} with little recognized text (orange)</span>": [
+   "<span style='color:{ORG}'>認識されたテキストが少ない ({sospetti}件、オレンジ)</span>"
+  ],
+  "{parole} words; without repetitions about {x} (people usually speak at 100–150 words per minute)": [
+   "{parole} 語; 繰り返しなしで約 {x} (通常、人は1分間に100〜150語話します)"
+  ],
+  "{nome_c}  (to be downloaded in SETTINGS)": [
+   "{nome_c}  ([設定] でダウンロードする必要があります)"
+  ],
+  "Restores the other version of this part: {i}, {x} useful words (now: {x2}). The current version remains as the other: switch back by pressing it again.": [
+   "このパートのもう一方のバージョンを復元: {i}、有効な単語数 {x} (現在: {x2})。現在のバージョンがもう一方になります。もう一度押すと切り替わります。"
+  ],
+  "After a retranscription, the previous version of the part can be restored here": [
+   "再文字起こしの後、このパートの以前のバージョンをここで復元できます"
+  ],
+  "part {x}: other version restored · {info} · {x2} useful words": [
+   "パート {x}: もう一方のバージョンを復元しました · {info} · 有効な単語数 {x2}"
+  ],
+  "A transcription is already in progress (TRANSCRIBE): please wait until it finishes.": [
+   "すでに文字起こしが進行中です (文字起こし): 終了するまでお待ちください。"
+  ],
+  "Retranscribe part": [
+   "パートを再文字起こし"
+  ],
+  "You manually corrected {corretti} sentences in this part: retranscribing the part will discard the corrections. Continue?": [
+   "このパートの文を {corretti} 件手動で修正しました: パートを再文字起こしすると、修正内容が破棄されます。続行しますか？"
+  ],
+  "Retranscribe": [
+   "Retranscribe"
+  ],
+  "«Reconstruct voice» is very slow: about 2 minutes of work for every minute of audio (this part: about {x}). Usually «remove noise» is enough. Continue?": [
+   "「声を再構築」は非常に低速です: オーディオ1分あたり約2分の作業がかかります (このパート: 約 {x})。通常は「ノイズを除去」だけで十分です。続行しますか？"
+  ],
+  "Continue": [
+   "再開"
+  ],
+  "part {x} · {inizio}–{fine}": [
+   "part {x} · {inizio}–{fine}"
+  ],
+  "The new result ({ris_ok}) seems worse: {utili} useful words against {utili_prima} previously (repeated or invented sentences count very little). The previous version has been kept.\n\nDo you still want to use the new one? You can always switch between them using «⇄ Other version».": [
+   "新しい結果 ({ris_ok}) は悪化しているようです: 今回は有効な単語数 {utili} 語に対し、以前は {utili_prima} 語でした (繰り返された文や作られた文はほとんどカウントされません)。前のバージョンが維持されました。\n\nそれでも新しいバージョンを使用しますか？「⇄ 他のバージョン」を使用していつでも切り替えることができます。"
+  ],
+  "Use new one": [
+   "新しいものを使用"
+  ],
+  "part {x} retranscribed · {utili} useful words (previously {x2}) · spoken {x3:.0f}% · {ris_ok} · «⇄ Other version» restores the previous one": [
+   "パート {x} を再文字起こししました · 有効な単語数 {utili} (以前は {x2}) · 発話 {x3:.0f}% · {ris_ok} · 「⇄ 他のバージョン」で以前のバージョンに戻します"
+  ],
+  "The .txt file is missing: press «Rewrite .txt files» in TRANSCRIBE.": [
+   ".txt ファイルが見つかりません: [文字起こし] で「.txt ファイルを再書き込み」を押してください。"
+  ],
+  "text copied to clipboard": [
+   "テキストをクリップボードにコピーしました"
+  ],
+  "SUMMARY": [
+   "SUMMARY"
+  ],
+  "optional instructions for the AI (e.g. «focus on decisions made»)": [
+   "AI 用のオプションの指示 (例: 「決定事項に焦点を当てる」)"
+  ],
+  "automatic": [
+   "automatic"
+  ],
+  "Number of topics: automatic = AI decides": [
+   "トピックの数: 自動 = AI が決定"
+  ],
+  "⚡ Generate summary": [
+   "⚡ 要約を生成"
+  ],
+  "⇩ Export report": [
+   "⇩ レポートをエクスポート"
+  ],
+  "Summary, decisions and to-dos, topics with percentages and bullet points, file summaries (Markdown)": [
+   "概要、決定事項とTODO、割合と箇条書き付きのトピック、ファイルごとの概要 (Markdown)"
+  ],
+  "Topics": [
+   "Topics"
+  ],
+  "What is discussed (percentage of time)": [
+   "議論された内容 (時間の割合)"
+  ],
+  "General summary": [
+   "一般的な概要"
+  ],
+  "Where it is discussed": [
+   "議論された場所"
+  ],
+  "Click a topic on the left.": [
+   "左側のトピックをクリックしてください。"
+  ],
+  "Text": [
+   "テキスト"
+  ],
+  "☰ Open in transcription": [
+   "☰ 文字起こしで開く"
+  ],
+  "Decisions and to-dos": [
+   "決定事項とTODO"
+  ],
+  "Due": [
+   "Due"
+  ],
+  "Point": [
+   "Point"
+  ],
+  "What": [
+   "What"
+  ],
+  "Who": [
+   "Who"
+  ],
+  "Double-click: listen to the part where this is discussed": [
+   "ダブルクリック: これが議論された部分を聞く"
+  ],
+  "AI: <b style='color:{x}'>{motivo}</b>": [
+   "AI: <b style='color:{x}'>{motivo}</b>"
+  ],
+  "you can use manual copy, or configure the AI in SETTINGS": [
+   "手動コピーを使用するか、設定でAIを設定してください"
+  ],
+  "⧉ Summary with manual copy": [
+   "⧉ 手動コピーによる概要"
+  ],
+  "<span style='color:{DIM}'>Transcribe some files first (TRANSCRIBE).</span>": [
+   "<span style='color:{DIM}'>最初にいくつかのファイルを文字起こししてください (文字起こし)。</span>"
+  ],
+  "<span style='color:{DIM}'>{n_tr} files transcribed · summary not done yet.</span>": [
+   "<span style='color:{DIM}'>{n_tr} 件のファイルが文字起こしされました · 概要はまだ作成されていません。</span>"
+  ],
+  "<span style='color:{ORG}'>▲ Files were transcribed after this summary (or removed): click «Generate» to redo it.</span>": [
+   "<span style='color:{ORG}'>▲ この概要の後にファイルが文字起こしされたか、削除されました。「生成」をクリックしてやり直してください。</span>"
+  ],
+  "<span style='color:{GRN}'>✔ Summary updated</span> <span style='color:{DIM}'>({x}, {totale_secondi} of audio)</span>": [
+   "<span style='color:{GRN}'>✔ 概要が更新されました</span> <span style='color:{DIM}'>({x}、音声 {totale_secondi})</span>"
+  ],
+  "<span style='color:{DIM}'>AI notes: {note}</span>": [
+   "<span style='color:{DIM}'>AIメモ: {note}</span>"
+  ],
+  "<ul style='color:{YEL}'>{frasi}</ul>{corpo}{note}": [
+   "<ul style='color:{YEL}'>{frasi}</ul>{corpo}{note}"
+  ],
+  "NONE": [
+   "NONE"
+  ],
+  "REDO THE SUMMARY TO GET THEM": [
+   "取得するには概要をやり直してください"
+  ],
+  "▌ DECISIONS AND TO-DOS": [
+   "▌ 決定事項とTODO"
+  ],
+  "Decided": [
+   "Decided"
+  ],
+  "▌ WHERE IT IS DISCUSSED · {upper}": [
+   "▌ 議論された場所 · {upper}"
+  ],
+  "{descrizione}<br><span style='color:{CYA}'>{parole_chiave}</span> · {x:.0f}% of time ({x2})": [
+   "{descrizione}<br><span style='color:{CYA}'>{parole_chiave}</span> · 時間の {x:.0f}% ({x2})"
+  ],
+  "▌ OTHER / UNCLASSIFIED": [
+   "▌ その他 / 未分類"
+  ],
+  "Greetings, pauses, and parts that the AI did not link to a topic.": [
+   "あいさつ、ポーズ、およびAIがトピックに関連付けなかった部分。"
+  ],
+  "Long archive": [
+   "長いアーカイブ"
+  ],
+  "Transcriptions are too long for a single AI request (~{mila} thousand characters). To ensure ALL text is included without shortening anything, I will read it in {parti} parts: {x} requests (one per part and a final one combining the topics).\n\nThe response for each part is saved as soon as it arrives: if something is interrupted, the next «Genera» will resume from the missing part.\n\nContinue?": [
+   "文字起こしが長すぎて、1回のAIリクエストに収まりません（約 {mila} 千文字）。何も省略せずにすべてのテキストが含まれるようにするため、{parti} 個の部分に分けて読み取ります：{x} 回のリクエスト（各部分に1回と、トピックを結合するための最後の1回）。\n\n各部分の応答は届き次第保存されます。中断された場合、次の「生成」で不足している部分から再開されます。\n\n続行しますか？"
+  ],
+  "{titolo} · manual copy": [
+   "{titolo} · 手動コピー"
+  ],
+  "interrupted: already completed parts remain saved": [
+   "中断されました: 完了済みの部分は保存されたままになります"
+  ],
+  "{n} blocks": [
+   "{n} blocks"
+  ],
+  "summary ready": [
+   "概要の準備ができました"
+  ],
+  "\n\nAlready read parts remain saved: click «Generate» again to continue from where it stopped.": [
+   "\n\n読み取り済みの部分は保存されたままになります: 停止したところから続けるには、もう一度「生成」をクリックしてください。"
+  ],
+  "request {k} of {n}:": [
+   "リクエスト {k} / {n}:"
+  ],
+  "<span style='color:{CYA}'>⟳ AI is reading… {passo}{t} (this may take a few minutes)</span>": [
+   "<span style='color:{CYA}'>⟳ AIが読み取り中… {passo}{t} (数分かかる場合があります)</span>"
+  ],
+  "Export report": [
+   "レポートをエクスポート"
+  ],
+  "Markdown (*.md);;Text (*.txt)": [
+   "Markdown (*.md);;テキスト (*.txt)"
+  ],
+  "report saved to {dest}": [
+   "レポートの保存先: {dest}"
+  ],
+  "SEARCH": [
+   "SEARCH"
+  ],
+  "what are you looking for? (e.g., quote · \"delivery date\" · what was discussed about costs?)": [
+   "何をお探しですか？ (例: 見積もり · \"納期\" · コストについて何が議論されたか？)"
+  ],
+  "Standard": [
+   "Standard"
+  ],
+  "With AI (understands the meaning)": [
+   "AIを使用する (意味を理解します)"
+  ],
+  "Approximate (tolerates typos)": [
+   "近似 (誤字を許容します)"
+  ],
+  "⌕ Search": [
+   "⌕ Search"
+  ],
+  "⇩ Export results": [
+   "⇩ 結果をエクスポート"
+  ],
+  "All results": [
+   "すべての結果"
+  ],
+  "Already listened only": [
+   "リスニング済みのみ"
+  ],
+  "To listen only": [
+   "リスニング予定のみ"
+  ],
+  "A point is listened to if checked; a file if marked as verified or if all its points are checked": [
+   "チェックされている場合はポイントがリスニングされたとみなされ、確認済みとマークされている場合や、すべてのポイントがチェックされている場合はファイルがリスニングされたとみなされます"
+  ],
+  "Previous AI searches": [
+   "以前のAI検索"
+  ],
+  "Standard: all words must be in the file · \"exact phrase\" · -excluded word · uppercase and accents are ignored. AI: type a topic or a question, it also finds points where it is discussed using different words.": [
+   "標準: すべての単語がファイルに含まれている必要があります · \"正確なフレーズ\" · -除外ワード · 大文字小文字とアクセントは無視されます。AI: トピックや質問を入力すると、別の言葉で議論されているポイントも見つかります。"
+  ],
+  "Results": [
+   "Results"
+  ],
+  "Found": [
+   "Found"
+  ],
+  "Listened": [
+   "Listened"
+  ],
+  "Checkmark = verified file · number = found points already listened to": [
+   "チェックマーク = 確認済みファイル · すでにリスニングされた見つかったポイントの数"
+  ],
+  "Points in file": [
+   "ファイル内のポイント"
+  ],
+  "Time": [
+   "Time"
+  ],
+  "Already listened (reminder: saved for future searches)": [
+   "リスニング済み (リマインダー: 次回の検索のために保存されます)"
+  ],
+  "▶ Play from here": [
+   "▶ ここから再生"
+  ],
+  "Check (or uncheck) the selected point": [
+   "選択したポイントをチェック (またはチェック解除)"
+  ],
+  "☰ Open in TRANSCRIPTIONS": [
+   "☰ 文字起こしで開く"
+  ],
+  "There are no transcriptions in this archive yet.": [
+   "このアーカイブにはまだ文字起こしがありません。"
+  ],
+  "search already done: result retrieved without new requests": [
+   "検索はすでに完了しています: 新しいリクエストなしで結果が取得されました"
+  ],
+  "The transcriptions are too long for a single AI request. To ensure the search checks ALL the text without shortening anything, I will split it into {n} parts: {n} requests (plus one to synthesize the answer if discussed across multiple parts).\n\nContinue?": [
+   "文字起こしが長すぎて、1回のAIリクエストに収まりません。何も省略せずに検索がすべてのテキストを確認できるように、{n} 個の部分に分割します：{n} 回のリクエスト（複数部分にわたって議論されている場合に答えを合成するためにもう1回）。\n\n続行しますか？"
+  ],
+  "search interrupted: completed parts remain saved": [
+   "検索が中断されました: 完了済みの部分は保存されたままになります"
+  ],
+  "request {k} of {tot} ({t})": [
+   "リクエスト {k} / {tot} ({t})"
+  ],
+  "<span style='color:{CYA}'>⟳ AI is searching in {blocchi} blocks{passo}…</span>": [
+   "<span style='color:{CYA}'>⟳ AIが {blocchi} 個のブロックで検索中 {passo}…</span>"
+  ],
+  "▌ RESULTS · {per_file} FILES · {tot} POINTS": [
+   "▌ 結果 · {per_file} ファイル · {tot} ポイント"
+  ],
+  "<b style='color:{MAG}'>AI:</b>": [
+   "<b style='color:{MAG}'>AI:</b>"
+  ],
+  "<span style='color:{DIM}'>Also searched for: {alt}</span>": [
+   "<span style='color:{DIM}'>こちらも検索されました: {alt}</span>"
+  ],
+  "<p><span style='color:{YEL}'>{et}</span>: {pezzi}</p>": [
+   "<p><span style='color:{YEL}'>{et}</span>: {pezzi}</p>"
+  ],
+  "<p style='color:{CYA}'>IN THE SUMMARY</p>": [
+   "<p style='color:{CYA}'>概要内</p>"
+  ],
+  "(summary not done yet)": [
+   "(概要はまだ作成されていません)"
+  ],
+  "<p style='color:{DIM}'>In the summary: no matches{x}.</p>": [
+   "<p style='color:{DIM}'>概要内: 一致する項目はありません{x}。</p>"
+  ],
+  "No results": [
+   "結果なし"
+  ],
+  "Already listened": [
+   "リスニング済み"
+  ],
+  "Checkmark = verified file · points already listened to / found": [
+   "チェックマーク = 確認済みファイル · すでにリスニングされた/見つかったポイント"
+  ],
+  "Perform a search first.": [
+   "最初に検索を実行してください。"
+  ],
+  "Export results": [
+   "結果をエクスポート"
+  ],
+  "# Search: {strip}": [
+   "# Search: {strip}"
+  ],
+  "Archive: {nome}": [
+   "Archive: {nome}"
+  ],
+  "## AI Answer": [
+   "## AIの回答"
+  ],
+  "results saved to {dest}": [
+   "結果の保存先: {dest}"
+  ],
+  "SETTINGS": [
+   "設定"
+  ],
+  "Artificial intelligence (summary and AI search)": [
+   "人工知能 (概要とAI検索)"
+  ],
+  "Only the text of the transcripts reaches the AI (never the audio), in a request for summary or search. The answers are saved in the archive: the same request is not made again.": [
+   "概要または検索のリクエストでは、文字起こしのテキストのみがAIに送信されます（音声は決して送信されません）。回答はアーカイブに保存されるため、同じリクエストが再度行われることはありません。"
+  ],
+  "Manual copy  ·  free (paste the request into claude.ai / gemini.google.com)": [
+   "手動コピー · 無料 (claude.ai / gemini.google.com にリクエストを貼り付け)"
+  ],
+  "Gemini API  ·  free Google AI Studio key": [
+   "Gemini API · 無料の Google AI Studio キー"
+  ],
+  "Claude Code  ·  use your plan limit": [
+   "Claude Code · プランの上限を使用"
+  ],
+  "Google AI Studio API key (aistudio.google.com/apikey)": [
+   "Google AI Studio API キー (aistudio.google.com/apikey)"
+  ],
+  "Reload the list of models from Google": [
+   "Google からモデルのリストを再読み込みする"
+  ],
+  "Test": [
+   "テスト"
+  ],
+  "Test key and model with a minimal request": [
+   "最小限のリクエストでキーとモデルをテストする"
+  ],
+  "Model": [
+   "モデル"
+  ],
+  "thousand characters": [
+   "千文字"
+  ],
+  "Beyond this limit the text is split into multiple requests to the AI (nothing is shortened)": [
+   "この制限を超えると、テキストはAIへの複数のリクエストに分割されます（何も省略されません）"
+  ],
+  "Maximum text per request": [
+   "リクエストあたりの最大テキスト量"
+  ],
+  "Check": [
+   "確認"
+  ],
+  "URL": [
+   "URL"
+  ],
+  "At the end of the queue, free up the video card memory (unload models)": [
+   "キューの最後にビデオカードのメモリを解放する (モデルをアンロード)"
+  ],
+  "Tools for difficult parts": [
+   "困難な部分のためのツール"
+  ],
+  "Used to re-transcribe a part with little text (TRANSCRIPTIONS → Parts): noise cleaning and a second transcription engine without voice filter. They download once and stay on the PC (in {STRUMENTI}; Whisper PyTorch in the VoiceStudio models folder).": [
+   "テキストの少ない部分を再文字起こしするために使用します (文字起こし → パート): ノイズ除去および音声フィルターなしの2つ目の文字起こしエンジン。一度ダウンロードするとPC上に保存されます ({STRUMENTI} 内; VoiceStudioのモデルフォルダー内の Whisper PyTorch)。"
+  ],
+  "⬇ Download missing ones": [
+   "⬇ 不足しているものをダウンロード"
+  ],
+  "↻ Recheck": [
+   "↻ 再確認"
+  ],
+  "Vault (protected archives)": [
+   "ボルト (保護されたアーカイブ)"
+  ],
+  "Protected archives are stored here, encrypted, each in its own subfolder (with audio copies: space is required). The folder applies to archives you protect from now on; already protected ones stay where they are.": [
+   "保護されたアーカイブは、それぞれ独自のサブフォルダー内に暗号化されてここに保存されます (音声のコピーが含まれるため、空き容量が必要です)。このフォルダーは今後保護するアーカイブに適用されます。すでに保護されているものはそのままの位置に保持されます。"
+  ],
+  "Install Dokany": [
+   "Dokanyをインストール"
+  ],
+  "The driver for protected folders: requests administrator permission": [
+   "保護されたフォルダー用のドライバー: 管理者権限を要求します"
+  ],
+  "Appearance": [
+   "外観"
+  ],
+  "Text size throughout the window (default {DIM_PREDEFINITA} px)": [
+   "ウィンドウ全体のテキストサイズ (デフォルト: {DIM_PREDEFINITA} px)"
+  ],
+  "Text size": [
+   "テキストサイズ"
+  ],
+  "Default": [
+   "デフォルト"
+  ],
+  "Language…": [
+   "言語…"
+  ],
+  "Choose the language of the program, or add one": [
+   "プログラムの言語を選択するか、追加する"
+  ],
+  "Program": [
+   "プログラム"
+  ],
+  "Check for updates on startup (GitHub)": [
+   "起動時にアップデートを確認（GitHub）"
+  ],
+  "Start at system login (hidden in tray)": [
+   "システムログイン時に起動 (トレイに非表示)"
+  ],
+  "When I press ✕, minimize to tray instead of closing (transcription continues)": [
+   "✕を押したとき、閉じる代わりにトレイに最小化する (文字起こしは継続)"
+  ],
+  "To truly exit: tray icon menu → Exit, or Ctrl+Q.": [
+   "完全に終了するには: トレイアイコンのメニュー → 終了、または Ctrl+Q。"
+  ],
+  "Use system window frame instead of themed buttons (applies from next startup)": [
+   "テーマ付きボタンの代わりにシステムのウィンドウ枠を使用する (次回の起動から適用)"
+  ],
+  "↻ Check for updates now": [
+   "↻ 今すぐアップデートを確認"
+  ],
+  "📂 Data folder": [
+   "📂 データフォルダー"
+  ],
+  "Key:": [
+   "キー:"
+  ],
+  "Version {VERSIONE} · code in {SORGENTE} · data in {DATI}": [
+   "バージョン {VERSIONE} · コード: {SORGENTE} · データ: {DATI}"
+  ],
+  "Could not change automatic startup: {e}": [
+   "自動起動を変更できませんでした: {e}"
+  ],
+  "Dokany installed: archives can now be protected.": [
+   "Dokanyがインストールされました: アーカイブを保護できるようになりました。"
+  ],
+  "<span style='color:{GRN}'>✔</span>": [
+   "<span style='color:{GRN}'>✔</span>"
+  ],
+  "<span style='color:{DIM}'>?</span>": [
+   "<span style='color:{DIM}'>?</span>"
+  ],
+  "<span style='color:{ORG}'>✖</span>": [
+   "<span style='color:{ORG}'>✖</span>"
+  ],
+  "{segno} <b>{x}</b> <span style='color:{DIM}'>· {descr}</span>": [
+   "{segno} <b>{x}</b> <span style='color:{DIM}'>· {descr}</span>"
+  ],
+  "Resemble Enhance takes about 5 GB (torch with GPU + model) and installation takes several minutes. Download everything?": [
+   "Resemble Enhanceは約5 GB (GPU用torch + モデル) を消費し、インストールには数分かかります。すべてダウンロードしますか？"
+  ],
+  "Tools": [
+   "ツール"
+  ],
+  "Download all": [
+   "すべてダウンロード"
+  ],
+  "{x}: starting…": [
+   "{x}: 開始中…"
+  ],
+  "all downloaded": [
+   "すべてダウンロード済み"
+  ],
+  "Failed to download:\n\n": [
+   "ダウンロードに失敗しました:\n\n"
+  ],
+  "fast": [
+   "高速"
+  ],
+  "<span style='color:{RED}'>✖ models list not read: {e}</span>": [
+   "<span style='color:{RED}'>✖ モデルリストを読み込めませんでした: {e}</span>"
+  ],
+  "key saved": [
+   "キーを保存しました"
+  ],
+  "<span style='color:{ORG}'>Enter the key</span>, then choose the model and press ✔ Test.": [
+   "<span style='color:{ORG}'>キーを入力</span>し、モデルを選択して ✔ テスト を押してください。"
+  ],
+  "<span style='color:{GRN}'>✔ Test passed with {mod}</span>": [
+   "<span style='color:{GRN}'>✔ {mod} でのテストに成功しました</span>"
+  ],
+  "<span style='color:{ORG}'>Press ✔ Test</span> to try {mod} (use is enabled after the test).": [
+   "<span style='color:{ORG}'>✔ テスト を押して</span> {mod} を試してください (使用はテスト後に有効になります)。"
+  ],
+  "Enter your Gemini API key first.": [
+   "最初にGemini APIキーを入力してください。"
+  ],
+  "<span style='color:{DIM}'>⟳ trying {mod}…</span>": [
+   "<span style='color:{DIM}'>⟳ {mod} を試行中…</span>"
+  ],
+  "Gemini test successful ({mod}: «{t}»)": [
+   "Geminiテスト成功 ({mod}: «{t}»)"
+  ],
+  "<span style='color:{RED}'>✖ Test failed with {mod}: {e}</span>": [
+   "<span style='color:{RED}'>✖ {mod} でのテストに失敗しました: {e}</span>"
+  ],
+  "Create, open, or delete an archive": [
+   "アーカイブの作成、開く、または削除"
+  ],
+  "🗂 Archives": [
+   "🗂 アーカイブ"
+  ],
+  "🔒 Protected": [
+   "🔒 保護済み"
+  ],
+  "Encrypt the archive with a password or security key (YubiKey, Token2)": [
+   "パスワードまたはセキュリティキー (YubiKey、Token2) でアーカイブを暗号化する"
+  ],
+  "Show / hide": [
+   "表示 / 非表示"
+  ],
+  "Settings…": [
+   "設定…"
+  ],
+  "Exit": [
+   "終了"
+  ],
+  "Welcome to Transcriber": [
+   "Transcriber へようこそ"
+  ],
+  "To begin, create an archive (e.g. «Meetings», «Classes»).\nArchive name:": [
+   "始めるには、アーカイブを作成してください (例: «会議», «授業»)。\nアーカイブ名:"
+  ],
+  "Opening the protected archive": [
+   "保護されたアーカイブを開いています"
+  ],
+  "Archive opened with the recovery key. Set a new password or key immediately using the «🔒 Protected» button (for password: «Change method or key»).": [
+   "リカバリキーを使用してアーカイブが開きました。「🔒 保護」ボタンを使用して、すぐに新しいパスワードまたはキーを設定してください (パスワードの場合は「メソッドまたはキーを変更」)。"
+  ],
+  "The archive will close as soon as the programs that have opened its files release them.": [
+   "ファイルを開いているプログラムが解放し次第、アーカイブは閉じられます。"
+  ],
+  "Open an archive first.": [
+   "最初にアーカイブを開いてください。"
+  ],
+  "Audio in the vault": [
+   "ボルト内の音声"
+  ],
+  "The archive is protected: audio files are copied into the encrypted vault and checked. Afterwards, the cleartext originals:": [
+   "アーカイブが保護されています: 音声ファイルが暗号化されたボルトにコピーされ、検証されます。その後、クリアテキストのオリジナルは:"
+  ],
+  "are deleted": [
+   "削除されます"
+  ],
+  "go to trash (recommended)": [
+   "ゴミ箱に移動されます (推奨)"
+  ],
+  "stay where they are": [
+   "そのままの位置に保持されます"
+  ],
+  "Copy to vault": [
+   "ボルトにコピー"
+  ],
+  "Copying audio to the vault": [
+   "音声をボルトにコピー中"
+  ],
+  "{n} audio files copied to the vault": [
+   "{n} 個の音声ファイルがボルトにコピーされました"
+  ],
+  "Some originals were not removed:\n": [
+   "一部のオリジナルが削除されませんでした:\n"
+  ],
+  "empty archive: add a folder of audio files with «+ Folder»": [
+   "空のアーカイブ: «+ フォルダー» で音声ファイルのフォルダーを追加してください"
+  ],
+  "{da_fare} pending": [
+   "残り {da_fare}"
+  ],
+  "REDO": [
+   "やり直し"
+  ],
+  "{n} AI": [
+   "{n}件のAI"
+  ],
+  "AI ✔": [
+   "AI ✔"
+  ],
+  "TEST": [
+   "TEST"
+  ],
+  "transcription finished · in SUMMARY you can generate topics and percentages": [
+   "文字起こしが完了しました · 要約 (SUMMARY) でトピックと割合を生成できます"
+  ],
+  "starting VoiceStudio… (this may take a minute the first time)": [
+   "VoiceStudioを起動中… (初回は1分ほどかかることがあります)"
+  ],
+  "reading duration of new files… {x}/{x2}": [
+   "新しいファイルの長さを読み込み中… {x}/{x2}"
+  ],
+  "duration of new files read": [
+   "新しいファイルの長さを読み込みました"
+  ],
+  "<span style='color:{CYA}'>▸</span> {t}": [
+   "<span style='color:{CYA}'>▸</span> {t}"
+  ],
+  "Version {installata} · on GitHub: {ultima}": [
+   "バージョン {installata} · GitHub上: {ultima}"
+  ],
+  "up to date": [
+   "最新です"
+  ],
+  "update available": [
+   "アップデート利用可能"
+  ],
+  "Transcriber is up to date ({installata}).": [
+   "Transcriber は最新版です ({installata})。"
+  ],
+  "A new version is available ({ultima}): update with transcriber-update.": [
+   "新しいバージョンが利用可能です ({ultima}): transcriber-update でアップデートしてください。"
+  ],
+  "Update available": [
+   "アップデートがあります"
+  ],
+  "Transcriber {ultima} is available (installed: {installata}).": [
+   "Transcriber {ultima} が利用可能です (インストール済み: {installata})。"
+  ],
+  "\n\nUpdate now? The application will restart on the same data folder.": [
+   "\n\n今すぐアップデートしますか？ アプリケーションは同じデータフォルダーで再起動します。"
+  ],
+  "\n\nWhat's new:\n{novita}": [
+   "\n\n新機能:\n{novita}"
+  ],
+  "Update": [
+   "アップデート"
+  ],
+  "Please wait for the transcription to finish.": [
+   "文字起こしが完了するまでお待ちください。"
+  ],
+  "updating…": [
+   "アップデート中…"
+  ],
+  "Running in the tray: click the icon to reopen, right-click → Quit to close.": [
+   "トレイで実行中: アイコンをクリックして再開、右クリック → 終了 で閉じます。"
+  ],
+  "A transcription is in progress. Do you want to close? The current file will need to be redone; completed ones are saved.": [
+   "文字起こしが進行中です。閉じますか？ 現在のファイルはやり直す必要があります; 完了したものは保存されています。"
+  ],
+  "Transcription in progress": [
+   "文字起こし進行中"
+  ],
+  "Get new and corrected translations from GitHub": [
+   "GitHubから新しい修正された翻訳を取得する"
+  ],
+  "Look for them now": [
+   "今すぐ確認する"
+  ],
+  "Add a language": [
+   "言語を追加"
+  ],
+  "New language:": [
+   "新しい言語:"
+  ],
+  "Translated by:": [
+   "翻訳者:"
+  ],
+  "Forget the key": [
+   "キーを忘れる"
+  ],
+  "Get one": [
+   "取得する"
+  ],
+  "Your key:": [
+   "あなたのキー:"
+  ],
+  "Translate and add": [
+   "翻訳して追加"
+  ],
+  "The texts of the app go to the service you choose, with your key: any cost is yours. The language stays on this computer.": [
+   "アプリのテキストは、お使いのキーを使用して選択したサービスに送信されます。費用は自己負担となります。言語はこのコンピューター上に保持されます。"
+  ],
+  "Change the key…": [
+   "キーを変更…"
+  ],
+  "Enter the key…": [
+   "キーを入力…"
+  ],
+  "%1 (texts in English: %2)": [
+   "%1 (英語テキスト: %2)"
+  ],
+  "Complete": [
+   "残りを翻訳"
+  ],
+  "Save to a file…": [
+   "ファイルに保存…"
+  ],
+  "The key is not valid.": [
+   "キーが無効です。"
+  ],
+  "The service is overloaded: try again in a while.": [
+   "サービスが混雑しています。しばらくしてからもう一度お試しください。"
+  ],
+  "The credit is over.": [
+   "クレジットが終了しました。"
+  ],
+  "The key is missing.": [
+   "キーがありません。"
+  ],
+  "The limit of this key is reached: try again later.": [
+   "このキーの制限に達しました。後で再度お試しください。"
+  ],
+  "It did not work: try again, or with another service.": [
+   "機能しませんでした。もう一度試すか、別のサービスを使用してください。"
+  ],
+  "No answer: check the connection.": [
+   "応答がありません。接続を確認してください。"
+  ],
+  "Working…": [
+   "処理中…"
+  ],
+  "Updated: %1": [
+   "更新日: %1"
+  ],
+  "The translations are up to date.": [
+   "翻訳は最新の状態です。"
+  ],
+  "%1 added. Texts still in English: %2.": [
+   "%1 が追加されました。まだ英語のテキスト: %2。"
+  ],
+  "%1 is ready: choose it above.": [
+   "%1 の準備ができました: 上から選択してください。"
+  ],
+  "API key of %1:": [
+   "%1 のAPIキー:"
+  ],
+  "Key saved in the keyring.": [
+   "キーがキーリングに保存されました。"
+  ],
+  "There is no keyring: the key is in a file only you can read.": [
+   "キーリングがありません。キーはあなただけが読み取れるファイルに保存されます。"
+  ],
+  "Where should the language be saved?": [
+   "言語をどこに保存しますか？"
+  ],
+  "Language saved.": [
+   "言語が保存されました。"
+  ],
+  "Language of the system": [
+   "システムの言語"
+  ],
+  "Valid from the next time you open the program.": [
+   "プログラムを次回起動したときから有効になります。"
+  ],
+  "The language was not saved:\n{e}": [
+   "言語が保存されませんでした:\n{e}"
+  ],
+  "invalid value for {id}: {testo}": [
+   "{id} の値が無効です: {testo}"
+  ],
+  "unknown option: {a}": [
+   "不明なオプション: {a}"
+  ]
+ }
+}
