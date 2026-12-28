@@ -1,6 +1,6 @@
 {
  "language": "ja",
- "revision": 8,
+ "revision": 12,
  "texts": {
   "Example: colored veil": [
    "例：カラーヴェール"
@@ -1712,6 +1712,135 @@
   "Upload videos of different versions as separate content: they are distinct animations.": [
    "異なるバージョンの動画は別々のコンテンツとしてアップロードしてください。これらは異なるアニメーションです。"
   ],
+  "effect skipped ({name}): {e}": [
+   "エフェクトをスキップしました ({name}): {e}"
+  ],
+  "Available effects ({effetti})": [
+   "利用可能なエフェクト ({effetti})"
+  ],
+  "\n{MAGENTA}PRESET{FINE}  {GRIGIO}(soul-spark crea foto.jpg -p NAME){FINE}": [
+   "\n{MAGENTA}PRESET{FINE}  {GRIGIO}(soul-spark crea foto.jpg -p NAME){FINE}"
+  ],
+  "{GRIGIO}with Invoke: soul-spark invoke variante PHOTO --stile {invoke_variante}{FINE}": [
+   "{GRIGIO}Invokeを使用: soul-spark invoke variante PHOTO --stile {invoke_variante}{FINE}"
+  ],
+  "\n{MAGENTA}PLATFORMS{FINE}  {GRIGIO}(soul-spark crea foto.jpg --piattaforma NAME){FINE}": [
+   "\n{MAGENTA}PLATFORMS{FINE}  {GRIGIO}(soul-spark crea foto.jpg --piattaforma NAME){FINE}"
+  ],
+  "\n{MAGENTA}TRANSITIONS{FINE}  {GRIGIO}(soul-spark slideshow … -t NAME){FINE}": [
+   "\n{MAGENTA}TRANSITIONS{FINE}  {GRIGIO}(soul-spark slideshow … -t NAME){FINE}"
+  ],
+  "\n{MAGENTA}PHOTO MOTIONS{FINE}  {GRIGIO}(soul-spark slideshow … -m NAME){FINE}": [
+   "\n{MAGENTA}PHOTO MOTIONS{FINE}  {GRIGIO}(soul-spark slideshow … -m NAME){FINE}"
+  ],
+  "transition skipped ({name}): {e}": [
+   "トランジションをスキップしました ({name}): {e}"
+  ],
+  "\n{MAGENTA}GRID LAYOUTS{FINE}  {GRIGIO}(soul-spark griglia … -l NAME){FINE}": [
+   "\n{MAGENTA}GRID LAYOUTS{FINE}  {GRIGIO}(soul-spark griglia … -l NAME){FINE}"
+  ],
+  "\n{MAGENTA}TEMPLATES{FINE}  {GRIGIO}(soul-spark slideshow|griglia --modello NAME foto…){FINE}": [
+   "\n{MAGENTA}TEMPLATES{FINE}  {GRIGIO}(soul-spark slideshow|griglia --modello NAME foto…){FINE}"
+  ],
+  ", yours": [
+   "、作成者"
+  ],
+  "\n{MAGENTA}COLOR VARIANTS{FINE}  {GRIGIO}(--colori caldo,bn,t120 · groups: {GRUPPI}){FINE}": [
+   "\n{MAGENTA}COLOR VARIANTS{FINE}  {GRIGIO}(--colori caldo,bn,t120 · グループ: {GRUPPI}){FINE}"
+  ],
+  "\n{GRIGIO}Parameters for each effect and transition: soul-spark elenco --dettagli{FINE}": [
+   "\n{GRIGIO}各エフェクトおよびトランジションのパラメータ: soul-spark elenco --dettagli{FINE}"
+  ],
+  "parameter without value: «{pezzo}» (write name=value)": [
+   "値のないパラメータ: «{pezzo}» (name=value形式で記述してください)"
+  ],
+  "no effect chosen: the video will be a still image (use -e zoom, -e particelle:tipo=neve…)": [
+   "エフェクトが選択されていません: 動画は静止画になります (-e zoom, -e particelle:tipo=neve などを指定してください)"
+  ],
+  "): add --ordina to arrange them automatically": [
+   "): 自動で整列するには --ordina を追加してください"
+  ],
+  "effects are not in the recommended order (": [
+   "エフェクトが推奨順序になっていません ("
+  ],
+  "--ritaglio requires two 0–1 numbers separated by a comma (e.g., 0.5,0.3) or «auto»": [
+   "--ritaglioには、カンマで区切られた0～1の2つの数値 (例: 0.5,0.3)、または «auto» が必要です"
+  ],
+  "music not found: {audio}": [
+   "音楽が見つかりません: {audio}"
+  ],
+  "{GRIGIO}  ✦ {info} (crop {x:.2f},{x2:.2f}){FINE}": [
+   "{GRIGIO}  ✦ {info} (トリミング {x:.2f},{x2:.2f}){FINE}"
+  ],
+  "automatic framing failed: {ex}": [
+   "自動フレーミングに失敗しました: {ex}"
+  ],
+  "\r  {prima}{CIANO}{barra}{FINE} {x:5.1f}%  {i}/{tot}  remaining ~{resto:.0f} s": [
+   "\r  {prima}{CIANO}{barra}{FINE} {x:5.1f}%  {i}/{tot}  残り ~{resto:.0f} 秒"
+  ],
+  "Creating {x} videos in {destinazione}": [
+   "{destinazione} に {x} 個の動画を作成中"
+  ],
+  "chosen for each photo": [
+   "写真ごとに選択"
+  ],
+  "{GRIGIO}  {x}×{x2}, {fps} fps, {durata:g} s, effects: {x3}{FINE}": [
+   "{GRIGIO}  {x}×{x2}, {fps} fps, {durata:g} s, エフェクト: {x3}{FINE}"
+  ],
+  "interrupted: the partial video was deleted, completed ones remain": [
+   "中断されました: 途中の動画は削除され、完了した動画は残ります"
+  ],
+  "{name}: skipped ({err})": [
+   "{name}: スキップされました（{err}）"
+  ],
+  "{x}  ✓ {ok} of {risultati} videos in {destinazione}{FINE}": [
+   "{x}  ✓ {risultati} 本中 {ok} 本の動画が {destinazione} に完了しました{FINE}"
+  ],
+  "Downloading depth model ({NOME_MODELLO}, ~{DIMENSIONE_MB} MB, one-time)": [
+   "深度モデルをダウンロード中 ({NOME_MODELLO}, ~{DIMENSIONE_MB} MB、初回のみ)"
+  ],
+  "model not downloaded ({e}): using a simple depth estimation": [
+   "モデルがダウンロードされていません ({e}): 簡易的な深度推定を使用します"
+  ],
+  "Depth (2.5D parallax)": [
+   "深度 (2.5D視差)"
+  ],
+  "not downloaded yet": [
+   "まだダウンロードされていません"
+  ],
+  "missing (run ./install.sh again)": [
+   "見つかりません (./install.sh を再実行してください)"
+  ],
+  "{VERDE}  ✓ downloaded and checked (SHA-256){FINE}": [
+   "{VERDE}  ✓ ダウンロードと確認が完了しました (SHA-256){FINE}"
+  ],
+  "model required: soul-spark profondita --scarica": [
+   "モデルが必要です: soul-spark profondita --scarica"
+  ],
+  "already exists, will not overwrite: {uscita}": [
+   "すでに存在するため上書きしません: {uscita}"
+  ],
+  "{VERDE}  ✓ map saved: {uscita} (white = close){FINE}": [
+   "{VERDE}  ✓ マップを保存しました: {uscita} (白 = 近距離){FINE}"
+  ],
+  "{VERDE}  ✓ preset saved: {salva_preset}{FINE}": [
+   "{VERDE}  ✓ プリセットを保存しました: {salva_preset}{FINE}"
+  ],
+  "--colori cannot be used with --varianti: creating the variants only": [
+   "--colori は --varianti と同時に使用できません: バリアントのみを作成します"
+  ],
+  "({n_fotogrammi} frames), effects: {x}": [
+   "({n_fotogrammi} フレーム)、エフェクト: {x}"
+  ],
+  "no PNG, JPG, or WebP images in {cartella}": [
+   "{cartella} に PNG、JPG、または WebP 画像がありません"
+  ],
+  "unreadable image: {percorso}": [
+   "読み取り不可能な画像: {percorso}"
+  ],
+  "the window does not open: PyQt6 is missing ({e}). Run ./install.sh again": [
+   "ウィンドウが開きません: PyQt6 がありません ({e})。./install.sh を再実行してください"
+  ],
   "PC idle: the queue starts after": [
    "PCアイドル時：キューの開始時間"
   ],
@@ -1735,6 +1864,960 @@
   ],
   "Process the queue when the PC is idle": [
    "PCがアイドルのときにキューを処理"
+  ],
+  "PyQt6 is missing ({e}). Run ./install.sh again": [
+   "PyQt6 がありません ({e})。./install.sh を再実行してください"
+  ],
+  "Finishing current video, then the queue will stop.": [
+   "現在の動画を完了した後、キューを停止します。"
+  ],
+  "Soul Spark is closed: the queue is already stopped.": [
+   "Soul Spark は閉じられています: キューはすでに停止しています。"
+  ],
+  "Check of {f}": [
+   "{f} の確認"
+  ],
+  "{VERDE}  → effect ready{FINE}": [
+   "{VERDE}  → エフェクトの準備完了{FINE}"
+  ],
+  "{ROSSO}  → needs fixing{FINE}": [
+   "{ROSSO}  → 修正が必要です{FINE}"
+  ],
+  "{VERDE}✓ declaration correct: «{nome}», {parametri} parameters{FINE}": [
+   "{VERDE}✓ 宣言が正しいです: «{nome}»、パラメータ数 {parametri}{FINE}"
+  ],
+  "{VERDE}  ✓ starts with outgoing photo and ends with incoming photo (no cuts){FINE}": [
+   "{VERDE}  ✓ 出力側の写真で始まり入力側の写真で終わります (カットなし){FINE}"
+  ],
+  "{VERDE}  → transition ready{FINE}": [
+   "{VERDE}  → トランジションの準備完了{FINE}"
+  ],
+  "--modello and --progetto cannot be used together: the template requires photos": [
+   "--modello と --progetto は同時に使用できません: テンプレートには写真が必要です"
+  ],
+  "unknown transition «{transizione}» (see: soul-spark elenco)": [
+   "不明なトランジション «{transizione}» (参照: soul-spark elenco)"
+  ],
+  "no photos: provide images (or a folder) or --progetto FILE.json": [
+   "写真がありません: 画像 (またはフォルダ) または --progetto FILE.json を指定してください"
+  ],
+  "single photo only: no transitions (use «crea» for an animated image)": [
+   "写真が1枚のみです: トランジションはありません (アニメーション画像には «crea» を使用してください)"
+  ],
+  "--a-tempo requires music (--audio)": [
+   "--a-tempo には音楽 (--audio) が必要です"
+  ],
+  "♩ {bpm:.0f} beats per minute: each photo {a_tempo} beats ({d:.2f} s), music from second {audio_inizio:.2f}": [
+   "♩ {bpm:.0f} BPM: 各写真 {a_tempo} ビート ({d:.2f} s)、音楽の開始位置 {audio_inizio:.2f} 秒から"
+  ],
+  "{VERDE}  ✓ project saved: {salva_progetto}{FINE}": [
+   "{VERDE}  ✓ プロジェクトを保存しました: {salva_progetto}{FINE}"
+  ],
+  ", music: {name}": [
+   "、音楽: {name}"
+  ],
+  ", {foto} photos": [
+   "、写真 {foto} 枚"
+  ],
+  "unknown layout «{layout}» (see: soul-spark elenco)": [
+   "不明なレイアウト «{layout}» (参照: soul-spark elenco)"
+  ],
+  "the project is not a grid (for slideshows: soul-spark slideshow --progetto)": [
+   "プロジェクトがグリッドではありません (スライドショーの場合: soul-spark slideshow --progetto)"
+  ],
+  "the model requires photos: provide images (or a folder)": [
+   "モデルには写真が必要です: 画像 (またはフォルダ) を指定してください"
+  ],
+  "maximum {MAX_CELLE} photos: using the first {MAX_CELLE}": [
+   "最大 {MAX_CELLE} 枚の写真: 最初の {MAX_CELLE} 枚を使用します"
+  ],
+  "the layout has {n} cells and there are fewer photos: empty cells will show the background": [
+   "レイアウトのセル数が {n} 個ですが写真が不足しています: 空のセルには背景が表示されます"
+  ],
+  "{VERDE}  ✓ image: {uscita}{FINE}": [
+   "{VERDE}  ✓ 画像: {uscita}{FINE}"
+  ],
+  ", {n} cells": [
+   "、セル {n} 個"
+  ],
+  "{GRIGIO}  ✦ auto framing: {fatti} photos ({visi} with faces){FINE}": [
+   "{GRIGIO}  ✦ 自動フレーミング: 写真 {fatti} 枚 (顔検出 {visi} 枚){FINE}"
+  ],
+  "color variants require the «filtro_colore» effect (effetti/filtro_colore.py), which is missing": [
+   "カラーバリアントには «filtro_colore» エフェクト (effetti/filtro_colore.py) が必要ですが、見つかりません"
+  ],
+  "× original": [
+   "× オリジナル"
+  ],
+  "Creating {name}": [
+   "{name} を作成中"
+  ],
+  ", GPU encoding": [
+   "、GPUエンコード"
+  ],
+  ", colors: {lower}": [
+   "、色: {lower}"
+  ],
+  "interrupted: partial file deleted": [
+   "中断されました: 途中のファイルは削除されました"
+  ],
+  "{chiave} encountered an error and was skipped: {e}": [
+   "{chiave} でエラーが発生したためスキップされました: {e}"
+  ],
+  "{VERDE}  ✓ done: {uscita} ({x:.1f} MB){FINE}": [
+   "{VERDE}  ✓ 完了: {uscita} ({x:.1f} MB){FINE}"
+  ],
+  "{GRIGIO}  check for {nome}: {voci}{FINE}": [
+   "{GRIGIO}  {nome} の確認: {voci}{FINE}"
+  ],
+  "Invoke address [{url}]:": [
+   "Invoke アドレス [{url}]:"
+  ],
+  "Invoke email [{email}]:": [
+   "Invoke メールアドレス [{email}]:"
+  ],
+  "Invoke password (stored in system keychain):": [
+   "Invoke パスワード (システムキーチェーンに保存されます):"
+  ],
+  "Invoke {versione} on {url} · {x}": [
+   "{url}上の Invoke {versione} · {x}"
+  ],
+  "single user": [
+   "シングルユーザー"
+  ],
+  "none (requires SD 1.5 or SDXL)": [
+   "なし (SD 1.5 または SDXL が必要)"
+  ],
+  "{VERDE}  ✓ connected{FINE} · models for infill: {x}": [
+   "{VERDE}  ✓ 接続しました{FINE} · インフィル用モデル: {x}"
+  ],
+  "the image is required": [
+   "画像が必要です"
+  ],
+  "model «{modello}» not found in Invoke": [
+   "モデル «{modello}» が Invoke 内に見つかりません"
+  ],
+  "--stile is required: {VARIANTI}": [
+   "--stile が必要です: {VARIANTI}"
+  ],
+  "--maschera is required (PNG: white = area to redo)": [
+   "--maschera が必要です (PNG: 白 = 再生成する領域)"
+  ],
+  "{VERDE}  ✓ done: {f}{FINE}": [
+   "{VERDE}  ✓ 完了: {f}{FINE}"
+  ],
+  "not a readable JSON: {e}": [
+   "有効なJSONではありません: {e}"
+  ],
+  "image not found: {m}": [
+   "画像が見つかりません: {m}"
+  ],
+  "not recommended {no} · doubtful {dubbio} · good {ok} · to check {x}": [
+   "非推奨 {no} · 要確認 {dubbio} · 良好 {ok} · チェック対象 {x}"
+  ],
+  "not understood: {cambi}": [
+   "理解できませんでした: {cambi}"
+  ],
+  "(not set)": [
+   "(未設定)"
+  ],
+  "--scheda and --file are required": [
+   "--scheda と --file が必要です"
+  ],
+  "--file is required (a .txt with one prompt per line, a .csv, or a .json)": [
+   "--file が必要です (1行に1つのプロンプトが書かれた .txt、.csv、または .json)"
+  ],
+  "one from the same file": [
+   "同じファイルから1つ"
+  ],
+  "{quanto:.0%} similar to {x}: {x2}": [
+   "{x} と {quanto:.0%} 似ています: {x2}"
+  ],
+  "similar: {simili} · with rules not met: {x} · test: nothing imported": [
+   "類似: {simili} · ルールを満たさないもの: {x} · テスト: 何もインポートされませんでした"
+  ],
+  "already present: {doppi}": [
+   "すでに存在します: {doppi}"
+  ],
+  "{VERDE}  ✓ queued: {aggiunte}{FINE}": [
+   "{VERDE}  ✓ キューに追加しました: {aggiunte}{FINE}"
+  ],
+  "similar skipped: {tranne}": [
+   "類似のためスキップ: {tranne}"
+  ],
+  "model to choose": [
+   "使用するモデル"
+  ],
+  "off": [
+   "オフ"
+  ],
+  "no key: add them from Officina, Settings → «AI Keys…»": [
+   "キーがありません: Officina の設定 (「AI Keys…」) から追加してください"
+  ],
+  "written {n} of {su}…": [
+   "{su} 件中 {n} 件を書き込み中…"
+  ],
+  "{VERDE}  ✓ {voci} prompts in {f}{FINE}\n  to queue them: soul-spark officina importa --file \"{f}\"": [
+   "{VERDE}  ✓ {f} に {voci} 件のプロンプト{FINE}\n  キューに追加するには: soul-spark officina importa --file \"{f}\""
+  ],
+  "{VERDE}  ✓ {righe} copies in {cartella}{FINE}\n  {x} out of site limits: see controllo.txt": [
+   "{VERDE}  ✓ {cartella}に {righe} 個のコピーを作成しました{FINE}\n  サイト制限外: {x}（controllo.txt を参照）"
+  ],
+  ": the queue is empty": [
+   ": キューは空です"
+  ],
+  "nothing to do": [
+   "処理はありません"
+  ],
+  ": no image chosen to upscale": [
+   ": アップスケールする画像が選択されていません"
+  ],
+  "another process is already generating (remaining {restano}): wait for it to finish": [
+   "別のプロセスがすでに生成中です (残り {restano}): 終了するまでお待ちください"
+  ],
+  "\n  interrupted: what was done is saved, the rest is queued": [
+   "\n  中断されました: 完了した分は保存され、残りはキューに入れられます"
+  ],
+  "not a folder: {controlla}": [
+   "フォルダではありません: {controlla}"
+  ],
+  "\r{n} videos reviewed{x}": [
+   "\r{n} 件の動画を確認しました{x}"
+  ],
+  "reviews not read: {ex}": [
+   "レビューを読み込めませんでした: {ex}"
+  ],
+  "{n} reviews marked": [
+   "{n} 件のレビューにマークしました"
+  ],
+  "all good": [
+   "すべて良好"
+  ],
+  "{tutti} videos, {male} to review": [
+   "動画 {tutti} 件、要レビュー {male} 件"
+  ],
+  "{giorno:%d/%m/%Y}  {nome:<18} in {fra:>3} days  {x}{testo}{FINE}": [
+   "{giorno:%d/%m/%Y}  {nome:<18} あと {fra:>3} 日  {x}{testo}{FINE}"
+  ],
+  "Checking {name}": [
+   "{name} を確認中"
+  ],
+  "interrupted: the partial video was deleted": [
+   "中断されました: 途中の動画は削除されました"
+  ],
+  "{GRIGIO}  the project:{FINE}": [
+   "{GRIGIO}  プロジェクト:{FINE}"
+  ],
+  "{colore}  → {file} videos in {cartella}  (ratio: {name}){FINE}": [
+   "{colore}  → {cartella} に {file} 本の動画  (比率: {name}){FINE}"
+  ],
+  "Delivery for {nome}: {piattaforma}": [
+   "{nome} の配信先: {piattaforma}"
+  ],
+  "Catalog for {nome}": [
+   "{nome} のカタログ"
+  ],
+  "{colore}  ✓ {nome}: {file} videos ({peggiore}){FINE}": [
+   "{colore}  ✓ {nome}: {file} ビデオ ({peggiore}){FINE}"
+  ],
+  "{VERDE}  → {file} videos in {cartella}{FINE}": [
+   "{VERDE}  → {file} ビデオ ({cartella}内){FINE}"
+  ],
+  "does not come from Officina: with --ia a service views it (the photo leaves the computer)": [
+   "Officina からではありません: --ia を使用するとサービスが確認します (写真はコンピュータから送信されます)"
+  ],
+  "{GRIGIO}Adobe category: {categoria} · {x}{FINE}": [
+   "{GRIGIO}Adobe カテゴリ: {categoria} · {x}{FINE}"
+  ],
+  "no PNG, JPG, or WebP image": [
+   "PNG、JPG、または WebP 画像ではありません"
+  ],
+  "{GRIGIO}  no photos yet: it fills up by itself at each delivery or export from the queue{FINE}": [
+   "{GRIGIO}  写真がまだありません: キューからの配信またはエクスポート時に自動的に追加されます{FINE}"
+  ],
+  "never used": [
+   "未使用"
+  ],
+  "{n} uses, last {x}": [
+   "使用回数: {n}、最後: {x}"
+  ],
+  "{VERDE}{nome}{FINE}  {GRIGIO}(resembles {x}% of what you have already made){FINE}": [
+   "{VERDE}{nome}{FINE}  {GRIGIO}(作成済みのコンテンツと {x}% 似ています){FINE}"
+  ],
+  "Sale check: {name}": [
+   "販売確認: {name}"
+  ],
+  "--consegna also requires --piattaforma (zedge or adobe-stock)": [
+   "--consegna には --piattaforma (zedge または adobe-stock) も必要です"
+  ],
+  "(Ctrl+C to stop)": [
+   "(Ctrl+C で停止)"
+  ],
+  "(once only)": [
+   "(1回のみ)"
+  ],
+  "Watching {cartella}": [
+   "{cartella} を監視中"
+  ],
+  "{GRIGIO}  videos go to {cartella}{FINE}": [
+   "{GRIGIO}  ビデオの保存先: {cartella}{FINE}"
+  ],
+  "{GRIGIO}  nothing new{FINE}": [
+   "{GRIGIO}  新しいアイテムはありません{FINE}"
+  ],
+  "{GRIGIO}  stopping watching ({fatte} photos made){FINE}": [
+   "{GRIGIO}  監視を停止しています (作成された写真: {fatte}枚){FINE}"
+  ],
+  "next to the video: English title, description, and keywords (-scheda.txt), JPG cover, and a row in adobe-stock.csv": [
+   "ビデオの隣: 英語のタイトル、説明、キーワード (-scheda.txt)、JPG カバー、adobe-stock.csv の行"
+  ],
+  "TEXT": [
+   "テキスト"
+  ],
+  "what is in the image, in English with commas (e.g. \"sunset, beach\"); for the Italian sheet add after a slash: \"sunset, beach | tramonto, spiaggia\"": [
+   "画像の内容を英語でカンマ区切りで入力します (例: \"sunset, beach\")。イタリア語のシート用にはスラッシュの後に追記します: \"sunset, beach | tramonto, spiaggia\""
+  ],
+  "Adobe Stock category in the CSV (1–21, default 8 = Graphic Resources)": [
+   "CSV 内の Adobe Stock カテゴリ (1〜21、デフォルトは 8 = Graphic Resources)"
+  ],
+  "creates color variants too, e.g., caldo,freddo,bn,t120 or arcobaleno, filtri, tutte (list: soul-spark elenco)": [
+   "カラーバリエーションも作成します (例: caldo,freddo,bn,t120 または arcobaleno, filtri, tutte。一覧: soul-spark elenco)"
+  ],
+  "effect to add, in order (repeatable)": [
+   "追加する効果 (順番に指定、複数指定可)"
+  ],
+  "preset: name (see list) or JSON file; -e options are added afterwards": [
+   "プリセット: 名前 (一覧を参照) または JSON ファイル。-e オプションは後から追加されます"
+  ],
+  "puts effects in the recommended order (camera at the top, grain and glitch at the bottom)": [
+   "効果を推奨される順序に配置します (上部にカメラ、下部にグレインとグリッチ)"
+  ],
+  "size, fps, and duration right for the platform, with limit checking": [
+   "プラットフォームに適したサイズ、fps、および長さを設定し、制限を確認します"
+  ],
+  "music (mp3, wav, m4a…) in the video and for \"music-driven\" effects (light, zoom, and sparks following bass and treble)": [
+   "ビデオ内の音楽 (mp3、wav、m4a…) および「音楽連動」効果 (低音と高音に追従する光、ズーム、スパーク)"
+  ],
+  "second of the music to start from": [
+   "音楽の再生開始秒数"
+  ],
+  "width:height aspect ratio (default 9:16): 9:20 is vertical 20:9, 21:9 is horizontal": [
+   "幅と高さのアスペクト比 (デフォルトは 9:16): 9:20 は縦長の 20:9、21:9 は横長"
+  ],
+  "px (default 1080 in 9:16)": [
+   "px (9:16 の場合はデフォルト 1080)"
+  ],
+  "px (default 1920 in 9:16)": [
+   "px (9:16 の場合はデフォルト 1920)"
+  ],
+  "frames per second (default 30)": [
+   "フレームレート (秒間フレーム数、デフォルト 30)"
+  ],
+  "seconds (default 8)": [
+   "秒 (デフォルト 8)"
+  ],
+  "long loop: splits the duration into N parts with different seeds (e.g. --durata 40 --segmenti 5: five 8s loops that blend together, without noticeable repetition)": [
+   "ロングロ―プ: 長さを異なるシードを持つ N 個の部分に分割します (例: --durata 40 --segmenti 5: 目立つ繰り返しなしで自然にブレンドされる 5 つの 8 秒ループ)"
+  ],
+  "where to crop, 0–1 (0.5,0.5 = center), or \"auto\": centered on the face or subject of each image": [
+   "切り抜き位置、0〜1 (0.5,0.5 = 中央)、または「auto」(各画像2の顔や被写体に中央合わせ)"
+  ],
+  "tightens the crop (1 = as wide as possible)": [
+   "切り抜きを狭める (1 = できるだけ広く)"
+  ],
+  "crop (default): the image fills the format; blurred: the image stays whole and empty spaces are filled with a magnified, blurred version of itself": [
+   "切り抜き (デフォルト): 画像がフォーマット全体を満たします。ぼかし: 画像全体が維持され、空いたスペースには拡大・ぼかし加工された自身の画像が配置されます"
+  ],
+  "changes random arrangement (particles…)": [
+   "ランダムな配置を変更します (パーティクル…)"
+  ],
+  "encode with NVIDIA graphics card (faster)": [
+   "NVIDIA グラフィックカードでエンコードする (高速)"
+  ],
+  "CRF: lower = better (default 17; 15 maximum, 20 balanced, 24 small files, 28 minimum)": [
+   "CRF: 値が低いほど高画質 (デフォルト 17、最大 15、バランス 20、ファイルサイズ小 24、最小 28)"
+  ],
+  "h264 works everywhere (default); h265 makes files about 40%% smaller; gif and webp: animated images without audio (short side reduced to 480 and 720 px)": [
+   "h264 はどこでも動作します (デフォルト); h265 はファイルを約 40%% 小型化します; gif と webp: 音声なしのアニメーション画像 (短辺を 480 および 720 px に縮小)"
+  ],
+  "also create in other formats, same short side (e.g. 1:1, 16:9)": [
+   "他のフォーマットでも作成します。短辺は同じです (例: 1:1、16:9)"
+  ],
+  "output folder (default: program's output/)": [
+   "出力フォルダ (デフォルト: プログラムの output/)"
+  ],
+  "no wallpaper of Soul Spark is running": [
+   "Soul Spark の壁紙が実行されていません"
+  ],
+  "wallpaper stopped": [
+   "壁紙が停止しました"
+  ],
+  "--schermo requires a dimension like 2560x1440": [
+   "--schermo には 2560x1440 のような解像度を指定する必要があります"
+  ],
+  "{GRIGIO}  cannot read screen size: using 1920×1080 (change with --schermo){FINE}": [
+   "{GRIGIO}  画面サイズを読み込めません: 1920×1080 を使用します (--schermo で変更可能){FINE}"
+  ],
+  "screen {x}×{x2} → video {w}×{h}, {durata:g} s, no audio": [
+   "画面 {x}×{x2} → ビデオ {w}×{h}、{durata:g} 秒、音声なし"
+  ],
+  "{VERDE}  ✓ wallpaper started{FINE} (to stop it: soul-spark sfondo --ferma)": [
+   "{VERDE}  ✓ 壁紙が開始されました{FINE} (停止するには: soul-spark sfondo --ferma)"
+  ],
+  "error: unknown platform «{k}» ({PAGINE})": [
+   "エラー: 不明なプラットフォーム «{k}» ({PAGINE})"
+  ],
+  "required: registro aggiungi FILE PLATFORM": [
+   "必須: registro aggiungi FILE PLATFORM"
+  ],
+  "added {id}  {nome}  ({piattaforma})": [
+   "{id}  {nome}  ({piattaforma}) を追加しました"
+  ],
+  "required: registro segna ID STATUS [--motivo ...]": [
+   "必須: registro segna ID STATUS [--motivo ...]"
+  ],
+  "{k}: {accettati} accepted, {rifiutati} rejected ({tasso:.0%})": [
+   "{k}: 承認 {accettati} 件、拒否 {rifiutati} 件 ({tasso:.0%})"
+  ],
+  "effects (accepted / rejected):": [
+   "効果 (承認 / 拒否):"
+  ],
+  "rejection «{m}» × {n}": [
+   "拒否 «{m}» × {n}"
+  ],
+  "no videos «{stato}»": [
+   "«{stato}» のビデオはありません"
+  ],
+  "the registry is empty": [
+   "レジストリが空です"
+  ],
+  "Soul Spark: from a still image to a perfect looping video.": [
+   "Soul Spark: 静止画を完璧なループビデオに変換します。"
+  ],
+  "available effects, transitions, presets, and platforms": [
+   "利用可能な効果、トランジション、プリセット、プラットフォーム"
+  ],
+  "also show parameters": [
+   "パラメータも表示する"
+  ],
+  "create the video from an image": [
+   "画像からビデオを作成する"
+  ],
+  "Example: soul-spark crea foto.jpg -e zoom:intensita=0.2 -e particelle:tipo=neve,quantita=300": [
+   "例: soul-spark crea foto.jpg -e zoom:intensita=0.2 -e particelle:tipo=neve,quantita=300"
+  ],
+  "PNG, JPG, or WebP (never modified)": [
+   "PNG、JPG、または WebP (変更されることはありません)"
+  ],
+  "also save settings as preset": [
+   "設定をプリセットとしても保存する"
+  ],
+  "create N videos with different random layouts (consecutive seeds)": [
+   "異なるランダムなレイアウト (連続するシード) で N 個のビデオを作成する"
+  ],
+  "create a video for each image in a folder, with the same settings": [
+   "フォルダ内の各画像に対して、同じ設定でビデオを作成する"
+  ],
+  "Example: soul-spark cartella ~/Pictures/backgrounds -p neve-incantata --piattaforma zedge. Videos go into a new subfolder in output/.": [
+   "例: soul-spark cartella ~/Pictures/backgrounds -p neve-incantata --piattaforma zedge. ビデオは output/ 内の新しいサブフォルダに保存されます。"
+  ],
+  "folder containing images (never modified)": [
+   "画像を含むフォルダ (変更されません)"
+  ],
+  "also images in subfolders": [
+   "サブフォルダ内の画像も含める"
+  ],
+  "N videos per image (different seeds)": [
+   "画像ごとのビデオ数: N (異なるシード)"
+  ],
+  "video with multiple photos in a row, transitions, and effects (stories)": [
+   "複数の写真を連続して配置し、トランジションと効果を適用したビデオ (ストーリーズ)"
+  ],
+  "Examples: soul-spark slideshow a.jpg b.jpg c.jpg -t tendina --audio music.mp3 · soul-spark slideshow ~/Pictures/trip -d 2.5 -m zoom_avanti -e grana · soul-spark slideshow --progetto trip.json (saved from the window or with --salva-progetto)": [
+   "例: soul-spark slideshow a.jpg b.jpg c.jpg -t tendina --audio music.mp3 · soul-spark slideshow ~/Pictures/trip -d 2.5 -m zoom_avanti -e grana · soul-spark slideshow --progetto trip.json (ウィンドウから保存、または --salva-progetto を使用)"
+  ],
+  "images in order (or folders: all images inside)": [
+   "順番に並べられた画像 (またはフォルダ: 内包するすべての画像)"
+  ],
+  "saved slideshow (photos, effects per photo, transitions)": [
+   "保存されたスライドショー (写真、写真ごとの効果、トランジション)"
+  ],
+  "NAME": [
+   "名前"
+  ],
+  "ready template (timing, movements, transitions, effects): photos take their places in order (list: soul-spark elenco)": [
+   "準備済みテンプレート (タイミング、動き、トランジション、効果): 写真が順番にそれぞれの位置に配置されます (一覧: soul-spark elenco)"
+  ],
+  "seconds per photo, transition included (default 3)": [
+   "写真ごとの秒数 (トランジションを含む、デフォルト 3)"
+  ],
+  "transition between photos (see list; default dissolve)": [
+   "写真間のトランジション (一覧を参照、デフォルトはディゾルブ)"
+  ],
+  "seconds (default 0.7)": [
+   "秒 (デフォルト 0.7)"
+  ],
+  "slow movement of each photo (default random)": [
+   "各写真のゆっくりとした動き (デフォルトはランダム)"
+  ],
+  "how much the photo moves (default 0.15)": [
+   "写真の移動量 (デフォルト 0.15)"
+  ],
+  "effect common to the whole video (repeatable)": [
+   "ビデオ全体に共通の効果 (複数指定可)"
+  ],
+  "music (mp3, wav, m4a…): trimmed to duration, with fades": [
+   "音楽 (mp3、wav、m4a…): 長さに合わせてトリミングされ、フェードが適用されます"
+  ],
+  "to the beat of the music: each photo lasts N beats and the music starts from the first beat (with -e a_ritmo also zoom and light hits on the beats)": [
+   "音楽のビートに合わせて: 各写真が N ビート続き、最初のビートから音楽が再生されます (-e a_ritmo を使用すると、ビートに合わせてズームやフラッシュの効果も適用されます)"
+  ],
+  "automatic framing of each photo, centered on the face or subject": [
+   "顔や被写体に中央合わせされた、各写真の自動フレーミング"
+  ],
+  "each photo in full, with empty spaces filled by itself blurred (no cropping)": [
+   "各写真を全体表示し、余白にはぼかし加工された自身の画像を満たします (切り抜きなし)"
+  ],
+  "the last photo does not loop back to the first (normally the video restarts without jumps)": [
+   "最後の写真から最初の写真へループしません (通常、ビデオはジャンプなしで最初に戻ります)"
+  ],
+  "aspect ratio (default 9:16, like stories)": [
+   "アスペクト比 (デフォルト 9:16、ストーリーズなど)"
+  ],
+  "change random choices («random» movements, particles…)": [
+   "ランダムな選択 («ランダム» な動き、パーティクルなど) を変更する"
+  ],
+  "save the slideshow to reopen or edit it": [
+   "スライドショーを保存して、後から開き直したり編集したりできるようにする"
+  ],
+  "output folder": [
+   "出力フォルダ"
+  ],
+  "collage of multiple photos (up to 10) in a layout, animated in a loop or static": [
+   "複数の写真 (最大 10 枚) をレイアウトに配置したコラージュ。ループアニメーションまたは静止画"
+  ],
+  "Examples: soul-spark griglia a.jpg b.jpg c.jpg -l 3-grande-sopra · soul-spark griglia ~/Immagini/mare -l 6-mosaico --angoli 0.05 --immagine png · soul-spark griglia --progetto collage.json (layout: soul-spark elenco)": [
+   "例: soul-spark griglia a.jpg b.jpg c.jpg -l 3-grande-sopra · soul-spark griglia ~/Immagini/mare -l 6-mosaico --angoli 0.05 --immagine png · soul-spark griglia --progetto collage.json (レイアウト: soul-spark elenco)"
+  ],
+  "images in cell order (or folders)": [
+   "セル順の画像 (またはフォルダ)"
+  ],
+  "grid saved from the window or with --salva-progetto": [
+   "ウィンドウから保存、または --salva-progetto で保存されたグリッド"
+  ],
+  "ready model (layout, style, movements, effects): one photo per cell (list: soul-spark elenco)": [
+   "準備済みモデル (レイアウト、スタイル、動き、効果): 1 セルにつき 1 枚の写真 (一覧: soul-spark elenco)"
+  ],
+  "ready layout (default: the first one with enough cells)": [
+   "準備済みレイアウト (デフォルト: 十分なセルを持つ最初のレイアウト)"
+  ],
+  "space between cells, fraction of the short side (e.g., 0.012)": [
+   "セル間のスペース、短辺に対する割合 (例: 0.012)"
+  ],
+  "no space along the canvas edges": [
+   "キャンバスの端にスペースを設けない"
+  ],
+  "rounded corners, 0–0.5 (e.g., 0.06)": [
+   "角の丸み、0〜0.5 (例: 0.06)"
+  ],
+  "frame around each photo, fraction of the short side (e.g., 0.015)": [
+   "各写真の周りの枠線、短辺に対する割合 (例: 0.015)"
+  ],
+  "frame color, #rrggbb": [
+   "枠線の色、#rrggbb"
+  ],
+  "background color, #rrggbb": [
+   "背景の色、#rrggbb"
+  ],
+  "background: blurred first photo": [
+   "背景: ぼかした最初の写真"
+  ],
+  "soft shadow under the photos": [
+   "写真の下のソフトな影"
+  ],
+  "automatic framing of each cell, centered on the face or subject": [
+   "顔や被写体に中央合わせされた、各セルの自動フレーミング"
+  ],
+  "each full photo in its cell, with empty spaces filled by its blurred self": [
+   "各セル内に写真を全体表示し、余白にはぼかし加工された自身の画像を満たします"
+  ],
+  "slow movement of each photo, back and forth (default random)": [
+   "各写真のゆっくりとした往復運動 (デフォルトはランダム)"
+  ],
+  "how much it moves (default 0.08)": [
+   "移動量 (デフォルト 0.08)"
+  ],
+  "effect on everything (repeatable)": [
+   "すべての要素に対する効果 (複数指定可)"
+  ],
+  "save a still image instead of a video": [
+   "ビデオの代わりに静止画像を保存する"
+  ],
+  "with --immagine: also create the video": [
+   "--immagine と併用: ビデオも作成する"
+  ],
+  "aspect ratio (default 9:16)": [
+   "アスペクト比 (デフォルト 9:16)"
+  ],
+  "loop seconds (default 8)": [
+   "ループの秒数 (デフォルト 8)"
+  ],
+  "CRF: lower = better (default 17)": [
+   "CRF: 値が低いほど高画質 (デフォルト 17)"
+  ],
+  "h265: smaller files; gif, webp: animated images": [
+   "h265: 小さなファイルサイズ; gif、webp: アニメーション画像"
+  ],
+  "save the grid to reopen it in the window": [
+   "ウィンドウで開き直せるようにグリッドを保存する"
+  ],
+  "Invoke AI locally: expand a photo to fit the format or redraw an area": [
+   "ローカルでの Invoke AI: 写真を引き伸ばしてフォーマットに合わせるか、領域を再描画します"
+  ],
+  "Examples: soul-spark invoke accedi · soul-spark invoke stato · soul-spark invoke allarga foto.jpg -f 9:16 --testo \"blue sky, sea\" · soul-spark invoke zona foto.jpg --maschera zona.png --testo \"a sailing boat\" · soul-spark invoke variante foto.jpg --stile inverno. The result is a new PNG in output/invoke/ (the original is untouched).": [
+   "例：soul-spark invoke accedi · soul-spark invoke stato · soul-spark invoke allarga foto.jpg -f 9:16 --testo \"blue sky, sea\" · soul-spark invoke zona foto.jpg --maschera zona.png --testo \"a sailing boat\" · soul-spark invoke variante foto.jpg --stile inverno。結果は output/invoke/ に新しい PNG として出力されます（元の画像は変更されません）。"
+  ],
+  "format to expand to (default 9:16)": [
+   "拡張先のフォーマット（デフォルト：9:16）"
+  ],
+  "area: grayscale PNG, white = to redraw": [
+   "エリア：グレースケール PNG、白 = 再描画する部分"
+  ],
+  "variant: inverno, autunno, primavera, estate, notte, tramonto, alba, pioggia, nebbia, natale (winter, autumn, spring, summer, night, sunset, dawn, rain, fog, Christmas)": [
+   "バリエーション：inverno, autunno, primavera, estate, notte, tramonto, alba, pioggia, nebbia, natale (winter, autumn, spring, summer, night, sunset, dawn, rain, fog, Christmas)"
+  ],
+  "what should be in it (better in English)": [
+   "含める内容（英語を推奨）"
+  ],
+  "1 = all new, 0.5 = retouch (expand: 0.7, area: 1)": [
+   "1 = すべて新しく生成、0.5 = レタッチ（拡大：0.7、エリア：1）"
+  ],
+  "part of the Invoke model name (default: the first suitable one)": [
+   "Invoke モデル名の一部（デフォルト：適した最初のモデル）"
+  ],
+  "output folder (the PNG goes to <folder>/invoke/)": [
+   "出力先フォルダ（PNG は <folder>/invoke/ に保存されます）"
+  ],
+  "your prompts and the images born from each: generate with Invoke, compare with other sites, choose": [
+   "プロンプトと、それぞれから生成された画像：Invoke で生成し、他のサイトと比較して選択する"
+  ],
+  "Without arguments, opens the window. Examples: soul-spark officina · soul-spark officina nuovo --gruppo natura --testo \"misty forest\" · soul-spark officina importa --file prompt.txt · soul-spark officina coda · soul-spark officina genera (the queue, in order) · soul-spark officina ingrandisci --scheda natura-001 · soul-spark officina aggiungi --scheda natura-001 --file foto.png --fonte gemini · soul-spark officina vendita (which are not recommended, which to check) · soul-spark officina richiesta --quante 30 (the text to give to an AI) · soul-spark officina scrivi --quante 30 --gruppo natura,neon (with your keys) · soul-spark officina rapporto": [
+   "引数なしの場合、ウィンドウを開きます。例：soul-spark officina · soul-spark officina nuovo --gruppo natura --testo \"misty forest\" · soul-spark officina importa --file prompt.txt · soul-spark officina coda · soul-spark officina genera (キュー、順番通り) · soul-spark officina ingrandisci --scheda natura-001 · soul-spark officina aggiungi --scheda natura-001 --file foto.png --fonte gemini · soul-spark officina vendita (非推奨のもの、確認すべきもの) · soul-spark officina richiesta --quante 30 (AIに渡すテキスト) · soul-spark officina scrivi --quante 30 --gruppo natura,neon (自分のキーを使用) · soul-spark officina rapporto"
+  ],
+  "options: the choices to change (used by Eraser Launcher)": [
+   "オプション：変更する選択肢（Eraser Launcher が使用）"
+  ],
+  "options: writes the response to a file": [
+   "オプション：応答をファイルに書き込む"
+  ],
+  "the window starts hidden in the tray": [
+   "ウィンドウをトレイに隠した状態で起動する"
+  ],
+  "opens settings immediately": [
+   "すぐに設定を開く"
+  ],
+  "opens the window and starts the queue immediately": [
+   "ウィンドウを開き、すぐにキューを開始する"
+  ],
+  "nuovo: the prompt (better in English); richiesta, scrivi: a special request": [
+   "nuovo：プロンプト（英語を推奨）；richiesta, scrivi：特別なリクエスト"
+  ],
+  "nuovo: natura, neon, città… (default: varie); copie: only this group; richiesta, scrivi: more than one too, separated by commas (default: the AI chooses)": [
+   "nuovo：natura, neon, città…（デフォルト：varie）；copie：このグループのみ；richiesta, scrivi：カンマ区切りで複数指定も可能（デフォルト：AIが選択）"
+  ],
+  "nuovo: near-black background → true black (AMOLED screens)": [
+   "nuovo：ほぼ黒の背景 → 真の黒（AMOLED画面用）"
+  ],
+  "genera, ingrandisci, copie: only this card, for example natura-001": [
+   "genera, ingrandisci, copie：このカードのみ（例：natura-001）"
+  ],
+  "genera: how many images per --scheda, or how many queue items at most (default: all)": [
+   "genera：--scheda ごとの画像の枚数、またはキューの最大アイテム数（デフォルト：すべて）"
+  ],
+  "genera: to make the same image again": [
+   "genera：同じ画像を再生成する"
+  ],
+  "genera: only this time; imposta: for all the new images (from the window too)": [
+   "genera：今回のみ；imposta：すべての新しい画像に適用（ウィンドウからの生成も含む）"
+  ],
+  "aggiungi: the downloaded image (it is copied); importa: the file with the prompts; vendita: the judgments, JSON [{file, esito: no|dubbio|ok, motivo}]": [
+   "aggiungi：ダウンロードした画像（コピーされます）；importa：プロンプトが含まれるファイル；vendita：判定結果、JSON [{file, esito: no|dubbio|ok, motivo}]"
+  ],
+  "importa: leaves out the prompts similar to others": [
+   "importa：他のプロンプトと類似しているものを除外する"
+  ],
+  "importa: only says which ones have problems or are similar, without importing; chiavi: asks each one a question": [
+   "importa：インポートせずに、問題があるものや類似しているものを表示するのみ；chiavi：それぞれに質問する"
+  ],
+  "ingrandisci: ×2, ×3, ×4, or long side 3840 (default: 4k)": [
+   "ingrandisci：×2、×3、×4、または長辺 3840（デフォルト：4k）"
+  ],
+  "aggiungi: gemini, qwen, canva, copilot, altro": [
+   "aggiungi：gemini, qwen, canva, copilot, altro"
+  ],
+  "where prompts and images are kept (with «imposta» it is saved)": [
+   "プロンプトと画像が保存される場所（「imposta」で保存されます）"
+  ],
+  "imposta: the folder where the browser saves the files": [
+   "imposta：ブラウザがファイルを保存するフォルダ"
+  ],
+  "imposta: the folder of Invoke, to start it from here when needed": [
+   "imposta：Invoke のフォルダ（必要な時にここから起動するため）"
+  ],
+  "the package for a platform: all requested formats, card, controls, and report": [
+   "プラットフォーム用パッケージ：要求されるすべてのフォーマット、カード、コントロール、およびレポート"
+  ],
+  "Examples: soul-spark consegna foto.jpg -p neve-incantata --piattaforma adobe-stock --soggetto \"snowy forest, winter\" · soul-spark consegna foto.jpg -e zoom --piattaforma zedge. Creates a new folder with the videos (correct size and weight), the listing sheet, and rapporto.txt.": [
+   "例：soul-spark consegna foto.jpg -p neve-incantata --piattaforma adobe-stock --soggetto \"snowy forest, winter\" · soul-spark consegna foto.jpg -e zoom --piattaforma zedge。動画（適切なサイズとファイルサイズ）、出品シート、rapposto.txt を含む新しいフォルダを作成します。"
+  ],
+  "skip sales check (faces, text, noise, bands): faster": [
+   "販売チェック（顔、テキスト、ノイズ、帯状の不具合）をスキップ：高速化"
+  ],
+  "from a photo, multiple delivery packages with different recipes": [
+   "1枚の写真から、異なるレシピを使用した複数の納品パッケージを作成する"
+  ],
+  "Examples: soul-spark catalogo foto.jpg --piattaforma adobe-stock --quante 4 · soul-spark catalogo foto.jpg --piattaforma zedge --ricette neve-incantata,matrix-verde. Chooses recipes from different themes (or uses yours), creates a package for each, and a catalogo.txt.": [
+   "例：soul-spark catalogo foto.jpg --piattaforma adobe-stock --quante 4 · soul-spark catalogo foto.jpg --piattaforma zedge --ricette neve-incantata,matrix-verde。異なるテーマからレシピを選択し（または独自のレシピを使用）、それぞれに対してパッケージと catalogo.txt を作成します。"
+  ],
+  "how many different recipes (default 4)": [
+   "異なるレシピの数（デフォルト：4）"
+  ],
+  "names of presets to use, instead of choosing them automatically": [
+   "自動選択の代わりに使用するプリセットの名前"
+  ],
+  "do not include the version with your chosen effects": [
+   "自分で選んだエフェクトを適用したバージョンを含めない"
+  ],
+  "skip sales check": [
+   "販売チェックをスキップする"
+  ],
+  "subject and category for sale, derived from the photo": [
+   "写真から抽出された、販売用の被写体とカテゴリ"
+  ],
+  "If the photo was created in the Officina, the words come from its prompt, locally. With --ia, Gemini or Mistral looks at it (Officina keys): a small copy of the photo leaves the computer. The result can be passed to --soggetto.": [
+   "写真が Officina で作成された場合、言葉はそのプロンプトからローカルに取得されます。--ia を使用すると、Gemini または Mistral が写真を確認します（Officina のキーを使用）：写真の縮小コピーがコンピューター外に送信されます。結果は --soggetto に渡すことができます。"
+  ],
+  "PNG, JPG or WebP": [
+   "PNG、JPG、または WebP"
+  ],
+  "have an external service look at the photo": [
+   "外部サービスに写真を確認させる"
+  ],
+  "effects suited to each photo: chosen by looking at what is in it": [
+   "写真の内容を分析して選択された、各写真に最適なエフェクト"
+  ],
+  "Looks at the photo (and its prompt, if it comes from the Officina) and proposes four combinations: delicata, viva, spettacolare, sorpresa. Everything locally. With --crea, creates videos immediately, one per photo. Example: soul-spark consigli ~/Pictures/backgrounds --stile spettacolare --crea": [
+   "写真（および Officina 由来の場合はそのプロンプト）を確認し、4つの組み合わせ（delicata, viva, spettacolare, sorpresa）を提案します。すべてローカルで処理されます。--crea を指定すると、写真ごとに1つずつ動画をすぐに作成します。例：soul-spark consigli ~/Pictures/backgrounds --stile spettacolare --crea"
+  ],
+  "photos or folders": [
+   "写真またはフォルダ"
+  ],
+  "a single proposal (with --crea: spettacolare)": [
+   "単一の提案（--crea 使用時：spettacolare）"
+  ],
+  "1, 2, 3…: other ideas for the same photos": [
+   "1, 2, 3…：同じ写真に対する他のアイデア"
+  ],
+  "create videos": [
+   "動画を作成する"
+  ],
+  "proposals are made by an AI: a small copy of the photo leaves the computer": [
+   "AIによる提案：写真の縮小コピーがコンピューター外に送信されます"
+  ],
+  "a wish for the AI («darker», «magical»…)": [
+   "AIへの要望（「よりダークに」、「魔法のように」など）"
+  ],
+  "print text to give to an AI manually, along with the photo": [
+   "写真と一緒に、手動でAIに渡すためのテキストを出力する"
+  ],
+  "use AI response saved in a file": [
+   "ファイルに保存されたAIの応答を使用する"
+  ],
+  "already animated photos and new recipes to try on each": [
+   "すでにアニメーション化された写真と、それぞれで試すための新しいレシピ"
+  ],
+  "Without arguments: recently used photos with recipes you have not tried yet (least similar to those already made). With a photo: for that photo only.": [
+   "引数なしの場合：まだ試していないレシピが含まれる、最近使用した写真（すでに作成したものと最も似ていないもの）。写真を指定した場合：その写真のみ。"
+  ],
+  "one specific photo": [
+   "特定の写真1枚"
+  ],
+  "recipes to propose per photo (default 3)": [
+   "写真ごとに提案するレシピの数（デフォルト：3）"
+  ],
+  "how many photos to list (default 10)": [
+   "リストする写真の数（デフォルト：10）"
+  ],
+  "rejection risks before exporting: faces, text, noise, bands, upscaling, text effects": [
+   "エクスポート前の却下リスク：顔、テキスト、ノイズ、帯状の不具合、アップスケール、テキストエフェクト"
+  ],
+  "Example: soul-spark vendita foto.jpg -p neve-incantata --piattaforma adobe-stock": [
+   "例：soul-spark vendita foto.jpg -p neve-incantata --piattaforma adobe-stock"
+  ],
+  "images to check (never modified)": [
+   "チェックする画像（決して変更されません）"
+  ],
+  "does not measure noise and bands on frames (faster)": [
+   "フレームのノイズと帯状の不具合を測定しない（高速化）"
+  ],
+  "watch a folder: every new photo automatically becomes a video": [
+   "フォルダを監視：新しい写真はすべて自動的に動画に変換されます"
+  ],
+  "Example: soul-spark osserva ~/Pictures/to-animate -p neve-incantata --consegna --piattaforma zedge. Starts only with new photos arriving later (use --esistenti to include existing ones). Ctrl+C to stop.": [
+   "例：soul-spark osserva ~/Pictures/to-animate -p neve-incantata --consegna --piattaforma zedge。後から到着する新しい写真でのみ開始します（既存の写真を含めるには --esistenti を使用してください）。停止するには Ctrl+C を押します。"
+  ],
+  "the folder to watch (never modified)": [
+   "監視するフォルダ（決して変更されません）"
+  ],
+  "include subfolders": [
+   "サブフォルダも含める"
+  ],
+  "for each photo, creates the delivery package for the --piattaforma instead of a single video": [
+   "単一の動画の代わりに、各写真の --piattaforma 用の納品パッケージを作成する"
+  ],
+  "polling interval in seconds (default 3)": [
+   "ポーリング間隔（秒）（デフォルト：3）"
+  ],
+  "perform the task (including existing photos) and exit": [
+   "タスクを実行して（既存の写真を含む）終了する"
+  ],
+  "process photos already in the folder at startup": [
+   "起動時にすでにフォルダ内にある写真を処理する"
+  ],
+  "video for animated desktop background, sized to your screen": [
+   "お使いの画面サイズに合わせた、デスクトップの背景用アニメーション動画"
+  ],
+  "Examples: soul-spark sfondo foto.jpg -p neve-incantata (creates the video) · soul-spark sfondo foto.jpg -p neve-incantata --avvia (and sets it behind icons if mpvpaper or xwinwrap+mpv is available) · soul-spark sfondo --ferma": [
+   "例：soul-spark sfondo foto.jpg -p neve-incantata (動画を作成) · soul-spark sfondo foto.jpg -p neve-incantata --avvia (mpvpaper または xwinwrap+mpv が利用可能な場合、アイコンの背後に設定する) · soul-spark sfondo --ferma"
+  ],
+  "the photo (never modified)": [
+   "写真（決して変更されません）"
+  ],
+  "screen resolution, e.g. 2560x1440 (default: auto-detected)": [
+   "画面解像度（例：2560x1440、デフォルト：自動検出）"
+  ],
+  "start it as background (requires mpvpaper or xwinwrap+mpv)": [
+   "背景として起動する（mpvpaper または xwinwrap+mpv が必要）"
+  ],
+  "stop the background started by Soul Spark": [
+   "Soul Spark が開始した背景を停止する"
+  ],
+  "do not create anything: report what is needed on this desktop": [
+   "何も作成せず、このデスクトップに必要なものを報告する"
+  ],
+  "re-read official platform pages and warn if limits have changed": [
+   "公式プラットフォームのページを再読み込みし、制限が変更されている場合に警告する"
+  ],
+  "only these (default: all)": [
+   "これらのみ（デフォルト：すべて）"
+  ],
+  "sales log: what you uploaded and how it went": [
+   "販売ログ：アップロードした内容とその結果"
+  ],
+  "Examples: soul-spark registro · soul-spark registro segna neve accettato · soul-spark registro segna neve rifiutato --motivo \"captions\" · soul-spark registro statistiche": [
+   "例：soul-spark registro · soul-spark registro segna neve accettato · soul-spark registro segna neve rifiutato --motivo \"captions\" · soul-spark registro statistiche"
+  ],
+  "aggiungi: the file; segna/togli: the id or a part of the name": [
+   "aggiungi：ファイル；segna/togli：ID または名前の一部"
+  ],
+  "segna: the status (da caricare, caricato, accettato, rifiutato); aggiungi: the platform": [
+   "segna：ステータス（da caricare, caricato, accettato, rifiutato）；aggiungi：プラットフォーム"
+  ],
+  "segna rifiutato: what the platform wrote": [
+   "segna rifiutato：プラットフォームからのメッセージ"
+  ],
+  "elenco: only this status": [
+   "elenco：このステータスのみ"
+  ],
+  "add: the subject": [
+   "add：被写体"
+  ],
+  "aggiungi: ids of the effects separated by commas": [
+   "aggiungi：カンマ区切りのエフェクト ID"
+  ],
+  "finished videos: those to review, or checking an entire folder": [
+   "完成した動画：レビュー対象の動画、またはフォルダ全体のチェック"
+  ],
+  "Examples: soul-spark finiti · soul-spark finiti --controlla ~/Videos/Soul\\ Spark · soul-spark finiti --tutti": [
+   "例：soul-spark finiti · soul-spark finiti --controlla ~/Videos/Soul\\ Spark · soul-spark finiti --tutti"
+  ],
+  "FOLDER": [
+   "フォルダ"
+  ],
+  "re-check videos in this folder and add them to the list": [
+   "このフォルダ内の動画を再チェックしてリストに追加する"
+  ],
+  "open videos using the NVIDIA card (faster)": [
+   "NVIDIA カードを使用して動画を開く（高速化）"
+  ],
+  "list correct ones as well": [
+   "問題のない動画もリストする"
+  ],
+  "the judgments of who watched them, JSON [{file, esito: stona|ok, motivo}]": [
+   "視聴者による評価、JSON [{file, esito: stona|ok, motivo}]"
+  ],
+  "upcoming events and best times to upload": [
+   "今後のイベントとアップロードに最適な時間"
+  ],
+  "check a finished video before uploading it (resolution, duration, codec, size, loop seam, card)": [
+   "アップロードする前に完成した動画をチェックする（解像度、長さ、コーデック、サイズ、ループの継ぎ目、カード）"
+  ],
+  "Example: soul-spark controlla output/photo_9x16.mp4 --piattaforma zedge. Exits with 1 if something would get the file rejected.": [
+   "例：soul-spark controlla output/photo_9x16.mp4 --piattaforma zedge。ファイルが却下される要因がある場合は終了コード 1 で終了します。"
+  ],
+  "MP4/MOV video, GIF, or WebP (even those not made with Soul Spark)": [
+   "MP4/MOV 動画、GIF、または WebP（Soul Spark で作成されていないものも可）"
+  ],
+  "also check platform limits": [
+   "プラットフォームの制限もチェックする"
+  ],
+  "do not check loop seam (faster)": [
+   "ループの継ぎ目をチェックしない（高速化）"
+  ],
+  "depth model for the 2.5D parallax: state, download, map": [
+   "2.5D 視差効果用の深度モデル：ステータス、ダウンロード、マップ"
+  ],
+  "Examples: soul-spark profondita --scarica · soul-spark profondita photo.jpg (saves the map in output/, white = near)": [
+   "例：soul-spark profondita --scarica · soul-spark profondita photo.jpg (output/ にマップを保存、白 = 手前)"
+  ],
+  "calculate and save the depth map for this image": [
+   "この画像の深度マップを計算して保存する"
+  ],
+  "download the model (~100 MB, once only)": [
+   "モデルをダウンロード（約 100 MB、初回のみ）"
+  ],
+  "folder for the map (default: output/)": [
+   "マップ用フォルダ（デフォルト：output/）"
+  ],
+  "open the preview window (even without a command)": [
+   "プレビューウィンドウを開く（コマンドなしでも可）"
+  ],
+  "image to open immediately": [
+   "すぐに開く画像"
+  ],
+  "run hidden in the tray (start with system)": [
+   "トレイに隠して実行する（システムとともに起動）"
+  ],
+  "pause or resume the export queue (used by the Job Ring widget)": [
+   "エクスポートキューを一時停止または再開する（Job Ring ウィジェットで使用）"
+  ],
+  "pausa: finishes the current video and stops; avvia: starts again": [
+   "pausa：現在の動画の処理を完了して停止する；avvia：再開する"
+  ],
+  "simple settings in JSON; changes them with id=value (used by Eraser Launcher)": [
+   "JSON 形式のシンプルな設定；id=value で変更する（Eraser Launcher が使用）"
+  ],
+  "write the response to a file": [
+   "応答をファイルに書き込む"
+  ],
+  "check an effect or a transition (declaration and loop)": [
+   "エフェクトまたはトランジションをチェックする（宣言とループ）"
+  ],
+  "file of the effect or of the transition, e.g. effetti/onde.py, transizioni/tendina.py": [
+   "エフェクトまたはトランジションのファイル（例：effetti/onde.py、transizioni/tendina.py）"
+  ],
+  "only default and maximum parameters": [
+   "デフォルトパラメータと最大パラメータのみ"
   ],
   "{n} in progress": [
    "{n} 件進行中"
@@ -1762,9 +2845,6 @@
   ],
   "video {k} of {tot}: {nome}": [
    "動画 {k} / {tot}: {nome}"
-  ],
-  "{name}: skipped ({err})": [
-   "{name}: スキップされました（{err}）"
   ],
   "folder {nome}": [
    "フォルダ {nome}"
@@ -1876,9 +2956,6 @@
   ],
   "Result:": [
    "結果:"
-  ],
-  "all good": [
-   "すべて良好"
   ],
   "there are warnings: read them before uploading": [
    "警告があります: アップロードする前に確認してください"
@@ -2323,12 +3400,6 @@
   ],
   "install it (sudo pacman -S ffmpeg)": [
    "インストールしてください (sudo pacman -S ffmpeg)"
-  ],
-  "already exists, will not overwrite: {uscita}": [
-   "すでに存在するため上書きしません: {uscita}"
-  ],
-  "music not found: {audio}": [
-   "音楽が見つかりません: {audio}"
   ],
   "unknown codec: {codec} (use {CODEC})": [
    "不明なコーデック: {codec} ({CODEC} を使用してください)"
@@ -6335,9 +7406,6 @@
   "AI keys, in order ({n} ready)": [
    "AIキー、順次適用（{n}個準備完了）"
   ],
-  "model to choose": [
-   "使用するモデル"
-  ],
   "Invoke on this PC · {name}": [
    "このPCでInvoke · {name}"
   ],
@@ -7043,9 +8111,6 @@
   "movimento() must return a 3×3 or 2×3 matrix of numbers, not {shape}": [
    "movimento() は {shape} ではなく、3×3または2×3の数値行列を返す必要があります"
   ],
-  "unreadable image: {percorso}": [
-   "読み取り不可能な画像: {percorso}"
-  ],
   "not a folder: {cartella}": [
    "フォルダではありません: {cartella}"
   ],
@@ -7058,8 +8123,8 @@
   "this is not a Soul Spark template": [
    "Soul Sparkのテンプレートではありません"
   ],
-  "model «{nome}» not found (see: soul-spark list)": [
-   "モデル「{nome}」が見つかりません (参照: soul-spark list)"
+  "model «{nome}» not found (see: soul-spark elenco)": [
+   "モデル「{nome}」が見つかりません (参照: soul-spark elenco)"
   ],
   "«{nome}» is a {tipo} model, not a {tipo2} one": [
    "「{nome}」は {tipo} モデルであり、{tipo2} モデルではありません"
@@ -7100,8 +8165,8 @@
   "depth not calculated ({e}): using a simple estimate": [
    "深度が計算されていません ({e}): 簡単な推定を使用します"
   ],
-  "depth model not downloaded: using a simple estimate (download it from the window or via: soul-spark depth --download)": [
-   "深度モデルがダウンロードされていません: 簡単な推定を使用します（ウィンドウから、または soul-spark depth --download でダウンロードしてください）"
+  "depth model not downloaded: using a simple estimate (download it from the window or via: soul-spark profondita --scarica)": [
+   "深度モデルがダウンロードされていません: 簡単な推定を使用します（ウィンドウから、または soul-spark profondita --scarica でダウンロードしてください）"
   ],
   "render returned shape {shape}, expected {shape2}": [
    "レンダーが形状 {shape} を返しましたが、{shape2} が期待されていました"
@@ -7856,8 +8921,8 @@
   "Pick a music track (③ → Music): light, zoom, and sparks follow it.": [
    "音楽トラックを選択します（③ → 音楽）：光、ズーム、スパークがそれに追従します。"
   ],
-  "preset «{nome}» not found (see: soul-spark list)": [
-   "プリセット「{nome}」が見つかりません（参照：soul-spark list）"
+  "preset «{nome}» not found (see: soul-spark elenco)": [
+   "プリセット「{nome}」が見つかりません（参照：soul-spark elenco）"
   ],
   "Automatic": [
    "自動"
@@ -8506,6 +9571,60 @@
   ],
   "bitrate {mbps:.1f} Mbit/s: good quality": [
    "ビットレート {mbps:.1f} Mbit/s: 良好な画質"
+  ],
+  "{k}=test png": [
+   "{k}=テスト用 PNG"
+  ],
+  "seam {x:.2f}, typical step {x2:.2f}, maximum {x3:.2f} (out of 255)": [
+   "継ぎ目 {x:.2f}、典型的なステップ {x2:.2f}、最大 {x3:.2f} （255段階中）"
+  ],
+  "at t=1 the frame is not equal to t=0 (diff {x:.2f}/255)": [
+   "t=1 におけるフレームが t=0 と一致しません（差 {x:.2f}/255）"
+  ],
+  "visible jump between the last and the first frame": [
+   "最後のフレームと最初のフレームの間に目に見えるジャンプがあります"
+  ],
+  "movement at t=1 different from t=0: the loop does not close": [
+   "t=1 における動きが t=0 と異なります：ループが正しく接続されていません"
+  ],
+  "[{nome}] movement: {name}: {e}": [
+   "[{nome}] 動き: {name}: {e}"
+  ],
+  "valid movement(): combines with other Camera effects (a single zoom)": [
+   "有効な movement(): 他のCameraエフェクトと組み合わせます（ズームは1つのみ）"
+  ],
+  "valid declaration: «{nome}» ({categoria}), id «{id}», {parametri} parameters": [
+   "有効な宣言: 「{nome}」（{categoria}）、ID「{id}」、{parametri}個のパラメータ"
+  ],
+  "«{k}» without 'etichetta': the technical name will be shown in the window": [
+   "「etichètta」のない「{k}」: ウィンドウには技術名が表示されます"
+  ],
+  "shape {shape} instead of {shape2}": [
+   "{shape2} の代わりに形状 {shape}"
+  ],
+  "invalid values (NaN or infinite)": [
+   "無効な値（NaNまたは無限大）"
+  ],
+  "[{nome}] values out of 0–1 ({x:.2f}…{x2:.2f}): the engine clips them, but it is better to avoid them": [
+   "[{nome}] 0〜1の範囲外の値（{x:.2f}…{x2:.2f}）: エンジンによってクリップされますが、避ける方が望ましいです"
+  ],
+  "two renderings of the same instant are different: use loop.generatore(parametri['_seme'], …) instead of random": [
+   "同じ瞬間の2つのレンダリングが異なります: randomの代わりに loop.generatore(parametri['_seme'], …) を使用してください"
+  ],
+  "[{nome}] render failed: {name}: {e}": [
+   "[{nome}] レンダリングに失敗しました: {name}: {e}"
+  ],
+  "[{nome}] perfect loop — {dettagli}": [
+   "[{nome}] パーフェクトループ — {dettagli}"
+  ],
+  "(slow for preview)": [
+   "（プレビューには時間がかかります）"
+  ],
+  "speed: {ms:.0f} ms per frame at 1080×1920 → about {x:.0f} s for 8 s of video": [
+   "速度: 1080×1920で1フレームあたり {ms:.0f} ミリ秒 → 8秒の動画で約 {x:.0f} 秒"
+  ],
+  "render at 1080×1920 failed: {name}: {e}": [
+   "1080×1920でのレンダリングに失敗しました: {name}: {e}"
   ],
   "Example: fade": [
    "例: フェード"

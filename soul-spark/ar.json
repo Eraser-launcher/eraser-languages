@@ -1,6 +1,6 @@
 {
  "language": "ar",
- "revision": 5,
+ "revision": 8,
  "texts": {
   "Example: colored veil": [
    "مثال: حجاب ملون"
@@ -1712,6 +1712,135 @@
   "Upload videos of different versions as separate content: they are distinct animations.": [
    "ارفع فيديوهات الإصدارات المختلفة كمحتويات منفصلة: فهي رسوم متحركة متميزة."
   ],
+  "effect skipped ({name}): {e}": [
+   "تم تخطي التأثير ({name}): {e}"
+  ],
+  "Available effects ({effetti})": [
+   "التأثيرات المتاحة ({effetti})"
+  ],
+  "\n{MAGENTA}PRESET{FINE}  {GRIGIO}(soul-spark crea foto.jpg -p NAME){FINE}": [
+   "\n{MAGENTA}PRESET{FINE}  {GRIGIO}(soul-spark crea foto.jpg -p NAME){FINE}"
+  ],
+  "{GRIGIO}with Invoke: soul-spark invoke variante PHOTO --stile {invoke_variante}{FINE}": [
+   "{GRIGIO}مع Invoke: soul-spark invoke variante PHOTO --stile {invoke_variante}{FINE}"
+  ],
+  "\n{MAGENTA}PLATFORMS{FINE}  {GRIGIO}(soul-spark crea foto.jpg --piattaforma NAME){FINE}": [
+   "\n{MAGENTA}PLATFORMS{FINE}  {GRIGIO}(soul-spark crea foto.jpg --piattaforma NAME){FINE}"
+  ],
+  "\n{MAGENTA}TRANSITIONS{FINE}  {GRIGIO}(soul-spark slideshow … -t NAME){FINE}": [
+   "\n{MAGENTA}TRANSITIONS{FINE}  {GRIGIO}(soul-spark slideshow … -t NAME){FINE}"
+  ],
+  "\n{MAGENTA}PHOTO MOTIONS{FINE}  {GRIGIO}(soul-spark slideshow … -m NAME){FINE}": [
+   "\n{MAGENTA}PHOTO MOTIONS{FINE}  {GRIGIO}(soul-spark slideshow … -m NAME){FINE}"
+  ],
+  "transition skipped ({name}): {e}": [
+   "تم تخطي الانتقال ({name}): {e}"
+  ],
+  "\n{MAGENTA}GRID LAYOUTS{FINE}  {GRIGIO}(soul-spark griglia … -l NAME){FINE}": [
+   "\n{MAGENTA}GRID LAYOUTS{FINE}  {GRIGIO}(soul-spark griglia … -l NAME){FINE}"
+  ],
+  "\n{MAGENTA}TEMPLATES{FINE}  {GRIGIO}(soul-spark slideshow|griglia --modello NAME foto…){FINE}": [
+   "\n{MAGENTA}TEMPLATES{FINE}  {GRIGIO}(soul-spark slideshow|griglia --modello NAME foto…){FINE}"
+  ],
+  ", yours": [
+   "، لك"
+  ],
+  "\n{MAGENTA}COLOR VARIANTS{FINE}  {GRIGIO}(--colori caldo,bn,t120 · groups: {GRUPPI}){FINE}": [
+   "\n{MAGENTA}COLOR VARIANTS{FINE}  {GRIGIO}(--colori caldo,bn,t120 · groups: {GRUPPI}){FINE}"
+  ],
+  "\n{GRIGIO}Parameters for each effect and transition: soul-spark elenco --dettagli{FINE}": [
+   "\n{GRIGIO}معلمات كل تأثير وانتقال: soul-spark elenco --dettagli{FINE}"
+  ],
+  "parameter without value: «{pezzo}» (write name=value)": [
+   "معلمة بدون قيمة: «{pezzo}» (اكتب name=value)"
+  ],
+  "no effect chosen: the video will be a still image (use -e zoom, -e particelle:tipo=neve…)": [
+   "لم يتم اختيار أي تأثير: سيكون الفيديو صورة ثابتة (استخدم -e zoom، -e particelle:tipo=neve…)"
+  ],
+  "): add --ordina to arrange them automatically": [
+   "): أضف --ordina لت مرتبة تلقائياً"
+  ],
+  "effects are not in the recommended order (": [
+   "التأثيرات ليست بالترتيب الموصى به ("
+  ],
+  "--ritaglio requires two 0–1 numbers separated by a comma (e.g., 0.5,0.3) or «auto»": [
+   "--ritaglio يتطلب رقمين بين 0 و1 مفصولين بفصلة (مثال: 0.5,0.3) أو «auto»"
+  ],
+  "music not found: {audio}": [
+   "الموسيقى غير موجودة: {audio}"
+  ],
+  "{GRIGIO}  ✦ {info} (crop {x:.2f},{x2:.2f}){FINE}": [
+   "{GRIGIO}  ✦ {info} (crop {x:.2f},{x2:.2f}){FINE}"
+  ],
+  "automatic framing failed: {ex}": [
+   "فشل التأطير التلقائي: {ex}"
+  ],
+  "\r  {prima}{CIANO}{barra}{FINE} {x:5.1f}%  {i}/{tot}  remaining ~{resto:.0f} s": [
+   "\r  {prima}{CIANO}{barra}{FINE} {x:5.1f}%  {i}/{tot}  المتبقي ~{resto:.0f} ث"
+  ],
+  "Creating {x} videos in {destinazione}": [
+   "جاري إنشاء {x} من الفيديوهات في {destinazione}"
+  ],
+  "chosen for each photo": [
+   "تم اختيارها لكل صورة"
+  ],
+  "{GRIGIO}  {x}×{x2}, {fps} fps, {durata:g} s, effects: {x3}{FINE}": [
+   "{GRIGIO}  {x}×{x2}, {fps} إطار/ث, {durata:g} ث, التأثيرات: {x3}{FINE}"
+  ],
+  "interrupted: the partial video was deleted, completed ones remain": [
+   "تم المقاطعة: تم حذف الفيديو الجزئي، وبقيت الفيديوهات المكتملة"
+  ],
+  "{name}: skipped ({err})": [
+   "{name}: تم التخطي ({err})"
+  ],
+  "{x}  ✓ {ok} of {risultati} videos in {destinazione}{FINE}": [
+   "{x}  ✓ {ok} من {risultati} فيديو في {destinazione}{FINE}"
+  ],
+  "Downloading depth model ({NOME_MODELLO}, ~{DIMENSIONE_MB} MB, one-time)": [
+   "جاري تنزيل نموذج العمق ({NOME_MODELLO}, ~{DIMENSIONE_MB} ميجابايت، لمرة واحدة)"
+  ],
+  "model not downloaded ({e}): using a simple depth estimation": [
+   "لم يتم تنزيل النموذج ({e}): يتم استخدام تقدير بسيط للعمق"
+  ],
+  "Depth (2.5D parallax)": [
+   "العمق (منظور 2.5D)"
+  ],
+  "not downloaded yet": [
+   "لم يتم التنزيل بعد"
+  ],
+  "missing (run ./install.sh again)": [
+   "مفقود (أعد تشغيل ./install.sh)"
+  ],
+  "{VERDE}  ✓ downloaded and checked (SHA-256){FINE}": [
+   "{VERDE}  ✓ تم التنزيل والتحقق (SHA-256){FINE}"
+  ],
+  "model required: soul-spark profondita --scarica": [
+   "النموذج مطلوب: soul-spark profondita --scarica"
+  ],
+  "already exists, will not overwrite: {uscita}": [
+   "موجود بالفعل، لن يتم استبداله: {uscita}"
+  ],
+  "{VERDE}  ✓ map saved: {uscita} (white = close){FINE}": [
+   "{VERDE}  ✓ تم حفظ الخريطة: {uscita} (الأبيض = قريب){FINE}"
+  ],
+  "{VERDE}  ✓ preset saved: {salva_preset}{FINE}": [
+   "{VERDE}  ✓ تم حفظ الإعداد المسبق: {salva_preset}{FINE}"
+  ],
+  "--colori cannot be used with --varianti: creating the variants only": [
+   "لا يمكن استخدام --colori مع --varianti: يتم إنشاء البدائل فقط"
+  ],
+  "({n_fotogrammi} frames), effects: {x}": [
+   "({n_fotogrammi} إطار)، التأثيرات: {x}"
+  ],
+  "no PNG, JPG, or WebP images in {cartella}": [
+   "لا توجد صور PNG أو JPG أو WebP في {cartella}"
+  ],
+  "unreadable image: {percorso}": [
+   "صورة غير قابلة للقراءة: {percorso}"
+  ],
+  "the window does not open: PyQt6 is missing ({e}). Run ./install.sh again": [
+   "لا تُفتح النافذة: PyQt6 مفقود ({e}). أعد تشغيل ./install.sh"
+  ],
   "PC idle: the queue starts after": [
    "الجهاز خامد: تبدأ القائمة بعد"
   ],
@@ -1740,6 +1869,960 @@
   ],
   "Process the queue when the PC is idle": [
    "معالجة قائمة الانتظار عندما يكون الكمبيوتر خاملاً"
+  ],
+  "PyQt6 is missing ({e}). Run ./install.sh again": [
+   "PyQt6 مفقود ({e}). أعد تشغيل ./install.sh"
+  ],
+  "Finishing current video, then the queue will stop.": [
+   "جاري إنهاء الفيديو الحالي، ثم ستتوقف القائمة."
+  ],
+  "Soul Spark is closed: the queue is already stopped.": [
+   "Soul Spark مغلق: القائمة متوقفة بالفعل."
+  ],
+  "Check of {f}": [
+   "التحقق من {f}"
+  ],
+  "{VERDE}  → effect ready{FINE}": [
+   "{VERDE}  → التأثير جاهز{FINE}"
+  ],
+  "{ROSSO}  → needs fixing{FINE}": [
+   "{ROSSO}  → يحتاج إلى إصلاح{FINE}"
+  ],
+  "{VERDE}✓ declaration correct: «{nome}», {parametri} parameters{FINE}": [
+   "{VERDE}✓ الإعلان صحيح: «{nome}»، {parametri} معلمة{FINE}"
+  ],
+  "{VERDE}  ✓ starts with outgoing photo and ends with incoming photo (no cuts){FINE}": [
+   "{VERDE}  ✓ يبدأ بالصورة الصادرة وينتهي بالصورة الواردة (بدون قطع){FINE}"
+  ],
+  "{VERDE}  → transition ready{FINE}": [
+   "{VERDE}  → الانتقال جاهز{FINE}"
+  ],
+  "--modello and --progetto cannot be used together: the template requires photos": [
+   "لا يمكن استخدام --modello و --progetto معاً: القالب يتطلب صوراً"
+  ],
+  "unknown transition «{transizione}» (see: soul-spark elenco)": [
+   "انتقال غير معروف «{transizione}» (انظر: soul-spark elenco)"
+  ],
+  "no photos: provide images (or a folder) or --progetto FILE.json": [
+   "لا توجد صور: توفير الصور (أو مجلد) أو --progetto FILE.json"
+  ],
+  "single photo only: no transitions (use «crea» for an animated image)": [
+   "صورة واحدة فقط: لا توجد انتقالات (استخدم «crea» لصورة متحركة)"
+  ],
+  "--a-tempo requires music (--audio)": [
+   "--a-tempo يتطلب موسيقى (--audio)"
+  ],
+  "♩ {bpm:.0f} beats per minute: each photo {a_tempo} beats ({d:.2f} s), music from second {audio_inizio:.2f}": [
+   "♩ {bpm:.0f} نبضة في الدقيقة: كل صورة {a_tempo} نبضة ({d:.2f} ث)، الموسيقى من الثانية {audio_inizio:.2f}"
+  ],
+  "{VERDE}  ✓ project saved: {salva_progetto}{FINE}": [
+   "{VERDE}  ✓ تم حفظ المشروع: {salva_progetto}{FINE}"
+  ],
+  ", music: {name}": [
+   "، الموسيقى: {name}"
+  ],
+  ", {foto} photos": [
+   "، {foto} صور"
+  ],
+  "unknown layout «{layout}» (see: soul-spark elenco)": [
+   "تخطيط غير معروف «{layout}» (انظر: soul-spark elenco)"
+  ],
+  "the project is not a grid (for slideshows: soul-spark slideshow --progetto)": [
+   "المشروع ليس شبكة (لعروض الشرائح: soul-spark slideshow --progetto)"
+  ],
+  "the model requires photos: provide images (or a folder)": [
+   "يتطلب القالب صوراً: قم بتوفير صور (أو مجلد)"
+  ],
+  "maximum {MAX_CELLE} photos: using the first {MAX_CELLE}": [
+   "الحد الأقصى {MAX_CELLE} صورة: يتم استخدام أول {MAX_CELLE}"
+  ],
+  "the layout has {n} cells and there are fewer photos: empty cells will show the background": [
+   "التخطيط يحتوي على {n} خلايا وهناك عدد أقل من الصور: ستعرض الخلايا الفارغة الخلفية"
+  ],
+  "{VERDE}  ✓ image: {uscita}{FINE}": [
+   "{VERDE}  ✓ الصورة: {uscita}{FINE}"
+  ],
+  ", {n} cells": [
+   "، {n} خلايا"
+  ],
+  "{GRIGIO}  ✦ auto framing: {fatti} photos ({visi} with faces){FINE}": [
+   "{GRIGIO}  ✦ التأطير التلقائي: {fatti} صور ({visi} بوجوه){FINE}"
+  ],
+  "color variants require the «filtro_colore» effect (effetti/filtro_colore.py), which is missing": [
+   "تتطلب البدائل اللونية تأثير «filtro_colore» (effetti/filtro_colore.py)، وهو مفقود"
+  ],
+  "× original": [
+   "× الأصلي"
+  ],
+  "Creating {name}": [
+   "جاري إنشاء {name}"
+  ],
+  ", GPU encoding": [
+   "، ترميز وحدة المعالجة الرسومية"
+  ],
+  ", colors: {lower}": [
+   "، الألوان: {lower}"
+  ],
+  "interrupted: partial file deleted": [
+   "تم المقاطعة: تم حذف الملف الجزئي"
+  ],
+  "{chiave} encountered an error and was skipped: {e}": [
+   "واجه {chiave} خطأ وتم تخطيه: {e}"
+  ],
+  "{VERDE}  ✓ done: {uscita} ({x:.1f} MB){FINE}": [
+   "{VERDE}  ✓ تم: {uscita} ({x:.1f} ميجابايت){FINE}"
+  ],
+  "{GRIGIO}  check for {nome}: {voci}{FINE}": [
+   "{GRIGIO}  التحقق من {nome}: {voci}{FINE}"
+  ],
+  "Invoke address [{url}]:": [
+   "عنوان Invoke [{url}]:"
+  ],
+  "Invoke email [{email}]:": [
+   "بريد Invoke الإلكتروني [{email}]:"
+  ],
+  "Invoke password (stored in system keychain):": [
+   "كلمة مرور Invoke (مخزنة في سلسلة مفاتيح النظام):"
+  ],
+  "Invoke {versione} on {url} · {x}": [
+   "Invoke {versione} على {url} · {x}"
+  ],
+  "single user": [
+   "مستخدم واحد"
+  ],
+  "none (requires SD 1.5 or SDXL)": [
+   "لا شيء (يتطلب SD 1.5 أو SDXL)"
+  ],
+  "{VERDE}  ✓ connected{FINE} · models for infill: {x}": [
+   "{VERDE}  ✓ متصل{FINE} · نماذج التعبئة: {x}"
+  ],
+  "the image is required": [
+   "الصورة مطلوبة"
+  ],
+  "model «{modello}» not found in Invoke": [
+   "النموذج «{modello}» غير موجود في Invoke"
+  ],
+  "--stile is required: {VARIANTI}": [
+   "--stile مطلوب: {VARIANTI}"
+  ],
+  "--maschera is required (PNG: white = area to redo)": [
+   "--maschera مطلوب (PNG: الأبيض = المنطقة المراد إعادة تطبيقها)"
+  ],
+  "{VERDE}  ✓ done: {f}{FINE}": [
+   "{VERDE}  ✓ تم: {f}{FINE}"
+  ],
+  "not a readable JSON: {e}": [
+   "ليس JSON قابلاً للقراءة: {e}"
+  ],
+  "image not found: {m}": [
+   "الصورة غير موجودة: {m}"
+  ],
+  "not recommended {no} · doubtful {dubbio} · good {ok} · to check {x}": [
+   "غير موصى به {no} · مشكوك فيه {dubbio} · جيد {ok} · للتحقق {x}"
+  ],
+  "not understood: {cambi}": [
+   "غير مفهوم: {cambi}"
+  ],
+  "(not set)": [
+   "(غير مُعيّن)"
+  ],
+  "--scheda and --file are required": [
+   "--scheda و --file مطلوبان"
+  ],
+  "--file is required (a .txt with one prompt per line, a .csv, or a .json)": [
+   "--file مطلوب (.txt يحتوي على مطالبات لكل سطر، أو .csv، أو .json)"
+  ],
+  "one from the same file": [
+   "واحدة من نفس الملف"
+  ],
+  "{quanto:.0%} similar to {x}: {x2}": [
+   "{quanto:.0%} مشابه لـ {x}: {x2}"
+  ],
+  "similar: {simili} · with rules not met: {x} · test: nothing imported": [
+   "متشابهة: {simili} · بقواعد غير محققة: {x} · اختبار: لم يتم استيراد شيء"
+  ],
+  "already present: {doppi}": [
+   "موجود بالفعل: {doppi}"
+  ],
+  "{VERDE}  ✓ queued: {aggiunte}{FINE}": [
+   "{VERDE}  ✓ في القائمة: {aggiunte}{FINE}"
+  ],
+  "similar skipped: {tranne}": [
+   "تم تخطي المتشابهات: {tranne}"
+  ],
+  "model to choose": [
+   "النموذج المراد اختياره"
+  ],
+  "off": [
+   "إيقاف"
+  ],
+  "no key: add them from Officina, Settings → «AI Keys…»": [
+   "لا توجد مفتاح: أضفها من Officina، الإعدادات → «AI Keys…»"
+  ],
+  "written {n} of {su}…": [
+   "تمت كتابة {n} من {su}…"
+  ],
+  "{VERDE}  ✓ {voci} prompts in {f}{FINE}\n  to queue them: soul-spark officina importa --file \"{f}\"": [
+   "{VERDE}  ✓ {voci} مطالبة في {f}{FINE}\n  لوضعها في القائمة: soul-spark officina importa --file \"{f}\""
+  ],
+  "{VERDE}  ✓ {righe} copies in {cartella}{FINE}\n  {x} out of site limits: see controllo.txt": [
+   "{VERDE}  ✓ {righe} نسخة في {cartella}{FINE}\n  {x} خارج حدود الموقع: راجع controllo.txt"
+  ],
+  ": the queue is empty": [
+   ": القائمة فارغة"
+  ],
+  "nothing to do": [
+   "لا يوجد شيء للقيام به"
+  ],
+  ": no image chosen to upscale": [
+   ": لم يتم اختيار صورة للتكبير"
+  ],
+  "another process is already generating (remaining {restano}): wait for it to finish": [
+   "هناك عملية أخرى قيد الإنشاء بالفعل (المتبقي {restano}): انتظر حتى تنتهي"
+  ],
+  "\n  interrupted: what was done is saved, the rest is queued": [
+   "\n  تم المقاطعة: تم حفظ ما تم إنجازه، والباقي في القائمة"
+  ],
+  "not a folder: {controlla}": [
+   "ليس مجلداً: {controlla}"
+  ],
+  "\r{n} videos reviewed{x}": [
+   "\rتمت مراجعة {n} فيديو{x}"
+  ],
+  "reviews not read: {ex}": [
+   "التقييمات غير مقروءة: {ex}"
+  ],
+  "{n} reviews marked": [
+   "تم تعليم {n} تقييم"
+  ],
+  "all good": [
+   "الكل على ما يرام"
+  ],
+  "{tutti} videos, {male} to review": [
+   "{tutti} فيديو، {male} للمراجعة"
+  ],
+  "{giorno:%d/%m/%Y}  {nome:<18} in {fra:>3} days  {x}{testo}{FINE}": [
+   "{giorno:%d/%m/%Y}  {nome:<18} في غضون {fra:>3} أيام  {x}{testo}{FINE}"
+  ],
+  "Checking {name}": [
+   "جاري التحقق من {name}"
+  ],
+  "interrupted: the partial video was deleted": [
+   "تم المقاطعة: تم حذف الفيديو الجزئي"
+  ],
+  "{GRIGIO}  the project:{FINE}": [
+   "{GRIGIO}  المشروع:{FINE}"
+  ],
+  "{colore}  → {file} videos in {cartella}  (ratio: {name}){FINE}": [
+   "{colore}  → {file} فيديو في {cartella}  (النسبة: {name}){FINE}"
+  ],
+  "Delivery for {nome}: {piattaforma}": [
+   "التسليم لـ {nome}: {piattaforma}"
+  ],
+  "Catalog for {nome}": [
+   "دليل لـ {nome}"
+  ],
+  "{colore}  ✓ {nome}: {file} videos ({peggiore}){FINE}": [
+   "{colore}  ✓ {nome}: {file} فيديوهات ({peggiore}){FINE}"
+  ],
+  "{VERDE}  → {file} videos in {cartella}{FINE}": [
+   "{VERDE}  → {file} فيديوهات في {cartella}{FINE}"
+  ],
+  "does not come from Officina: with --ia a service views it (the photo leaves the computer)": [
+   "لا يأتي من Officina: مع --ia ستقوم خدمة بمعروضه (ستغادر الصورة الحاسوب)"
+  ],
+  "{GRIGIO}Adobe category: {categoria} · {x}{FINE}": [
+   "{GRIGIO}فئة Adobe: {categoria} · {x}{FINE}"
+  ],
+  "no PNG, JPG, or WebP image": [
+   "ليس صورة PNG أو JPG أو WebP"
+  ],
+  "{GRIGIO}  no photos yet: it fills up by itself at each delivery or export from the queue{FINE}": [
+   "{GRIGIO}  لا توجد صور بعد: تمتلئ تلقائيًا عند كل تسليم أو تصدير من قائمة الانتظار{FINE}"
+  ],
+  "never used": [
+   "لم تُستخدم أبداً"
+  ],
+  "{n} uses, last {x}": [
+   "{n} استخدامات، آخرها {x}"
+  ],
+  "{VERDE}{nome}{FINE}  {GRIGIO}(resembles {x}% of what you have already made){FINE}": [
+   "{VERDE}{nome}{FINE}  {GRIGIO}(يشبه {x}% مما صنعتَه مسبقاً){FINE}"
+  ],
+  "Sale check: {name}": [
+   "فحص المبيعات: {name}"
+  ],
+  "--consegna also requires --piattaforma (zedge or adobe-stock)": [
+   "--consegna يتطلب أيضًا --piattaforma (zedge أو adobe-stock)"
+  ],
+  "(Ctrl+C to stop)": [
+   "(Ctrl+C للإيقاف)"
+  ],
+  "(once only)": [
+   "(مرة واحدة فقط)"
+  ],
+  "Watching {cartella}": [
+   "جاري مراقبة {cartella}"
+  ],
+  "{GRIGIO}  videos go to {cartella}{FINE}": [
+   "{GRIGIO}  تذهب الفيديوهات إلى {cartella}{FINE}"
+  ],
+  "{GRIGIO}  nothing new{FINE}": [
+   "{GRIGIO}  لا يوجد شيء جديد{FINE}"
+  ],
+  "{GRIGIO}  stopping watching ({fatte} photos made){FINE}": [
+   "{GRIGIO}  إيقاف المراقبة ({fatte} صورة مُنشأة){FINE}"
+  ],
+  "next to the video: English title, description, and keywords (-scheda.txt), JPG cover, and a row in adobe-stock.csv": [
+   "بجانب الفيديو: العنوان بالإنجليزية، الوصف، والكلمات المفتاحية (-scheda.txt)، الغلاف بصيغة JPG، وسطر في adobe-stock.csv"
+  ],
+  "TEXT": [
+   "نص"
+  ],
+  "what is in the image, in English with commas (e.g. \"sunset, beach\"); for the Italian sheet add after a slash: \"sunset, beach | tramonto, spiaggia\"": [
+   "ما يوجد في الصورة، بالإنجليزية مع فواصل (مثل \"sunset, beach\"); لورقة البيانات الإيطالية أضف بعد الشرطة المائلة: \"sunset, beach | tramonto, spiaggia\""
+  ],
+  "Adobe Stock category in the CSV (1–21, default 8 = Graphic Resources)": [
+   "فئة Adobe Stock في ملف CSV (1–21، الافتراضي 8 = Graphic Resources)"
+  ],
+  "creates color variants too, e.g., caldo,freddo,bn,t120 or arcobaleno, filtri, tutte (list: soul-spark elenco)": [
+   "يخلق متغيرات الألوان أيضًا، مثل caldo,freddo,bn,t120 أو arcobaleno, filtri, tutte (القائمة: soul-spark elenco)"
+  ],
+  "effect to add, in order (repeatable)": [
+   "تأثير للإضافة، بالترتيب (قابل للتكرار)"
+  ],
+  "preset: name (see list) or JSON file; -e options are added afterwards": [
+   "الإعداد المسبق: الاسم (انظر القائمة) أو ملف JSON؛ تُضاف خيارات -e لاحقًا"
+  ],
+  "puts effects in the recommended order (camera at the top, grain and glitch at the bottom)": [
+   "يضع التأثيرات بالترتيب الموصى به (الكاميرا في الأعلى، الحبيبات والخلل في الأسفل)"
+  ],
+  "size, fps, and duration right for the platform, with limit checking": [
+   "الحجم، معدل الإطارات، والمدة المناسبة للمنصة، مع التحقق من الحدود"
+  ],
+  "music (mp3, wav, m4a…) in the video and for \"music-driven\" effects (light, zoom, and sparks following bass and treble)": [
+   "الموسيقى (mp3، wav، m4a…) في الفيديو وللأثيرات \"المعتمدة على الموسيقى\" (الضوء، التكبير، والشرارات التي تتبع النغمات المنخفضة والعالية)"
+  ],
+  "second of the music to start from": [
+   "ثانية البدء من الموسيقى"
+  ],
+  "width:height aspect ratio (default 9:16): 9:20 is vertical 20:9, 21:9 is horizontal": [
+   "نسبة العرض إلى الارتفاع العرض:الارتفاع (الافتراضي 9:16): 9:20 هو عمودي 20:9، و 21:9 هو أفقي"
+  ],
+  "px (default 1080 in 9:16)": [
+   "بكسل (الافتراضي 1080 في 9:16)"
+  ],
+  "px (default 1920 in 9:16)": [
+   "بكسل (الافتراضي 1920 في 9:16)"
+  ],
+  "frames per second (default 30)": [
+   "إطار في الثانية (الافتراضي 30)"
+  ],
+  "seconds (default 8)": [
+   "ثوانٍ (الافتراضي 8)"
+  ],
+  "long loop: splits the duration into N parts with different seeds (e.g. --durata 40 --segmenti 5: five 8s loops that blend together, without noticeable repetition)": [
+   "حلقة طويلة: تقسم المدة إلى N أجزاء بذور مختلفة (مثل --durata 40 --segmenti 5: خمس حلقات مدة كل منها 8 ثوانٍ تندمج معًا، بدون تكرار ملحوظ)"
+  ],
+  "where to crop, 0–1 (0.5,0.5 = center), or \"auto\": centered on the face or subject of each image": [
+   "مكان الاقتصاص، 0–1 (0.5،0.5 = المركز)، أو \"auto\": في المنتصف على وجه أو موضوع كل صورة"
+  ],
+  "tightens the crop (1 = as wide as possible)": [
+   "يضيق الاقتصاص (1 = واسع قدر الإمكان)"
+  ],
+  "crop (default): the image fills the format; blurred: the image stays whole and empty spaces are filled with a magnified, blurred version of itself": [
+   "اقتصاص (الافتراضي): تملأ الصورة التنسيق؛ مموه: تبقى الصورة كاملة وتُملأ المساحات الفارغة بنسخة مكبرة ومموهة من نفسها"
+  ],
+  "changes random arrangement (particles…)": [
+   "يغير الترتيب العشوائي (الجسيمات…)"
+  ],
+  "encode with NVIDIA graphics card (faster)": [
+   "التشفير ببطاقة رسومات NVIDIA (أسرع)"
+  ],
+  "CRF: lower = better (default 17; 15 maximum, 20 balanced, 24 small files, 28 minimum)": [
+   "CRF: الأقل = الأفضل (الافتراضي 17؛ 15 كحد أقصى، 20 متوازن، 24 ملفات صغيرة، 28 كحد أدنى)"
+  ],
+  "h264 works everywhere (default); h265 makes files about 40%% smaller; gif and webp: animated images without audio (short side reduced to 480 and 720 px)": [
+   "h264 يعمل في كل مكان (افتراضي)؛ h265 يجعل الملفات أصغر بنحو 40%%؛ gif و webp: صور متحركة بدون صوت (الجانب القصير مخفض إلى 480 و 720 بكسل)"
+  ],
+  "also create in other formats, same short side (e.g. 1:1, 16:9)": [
+   "الإنشاء أيضًا بتنسيقات أخرى، بنفس الجانب القصير (مثل 1:1، 16:9)"
+  ],
+  "output folder (default: program's output/)": [
+   "مجلد الإخراج (الافتراضي: output/ الخاص بالبرنامج)"
+  ],
+  "no wallpaper of Soul Spark is running": [
+   "لا توجد خلفية شاشة لـ Soul Spark قيد التشغيل"
+  ],
+  "wallpaper stopped": [
+   "تم إيقاف خلفية الشاشة"
+  ],
+  "--schermo requires a dimension like 2560x1440": [
+   "--schermo يتطلب أبعادًا مثل 2560x1440"
+  ],
+  "{GRIGIO}  cannot read screen size: using 1920×1080 (change with --schermo){FINE}": [
+   "{GRIGIO}  تعذر قراءة حجم الشاشة: استخدام 1920×1080 (تغيير باستخدام --schermo){FINE}"
+  ],
+  "screen {x}×{x2} → video {w}×{h}, {durata:g} s, no audio": [
+   "الشاشة {x}×{x2} → الفيديو {w}×{h}، {durata:g} ثانية، بدون صوت"
+  ],
+  "{VERDE}  ✓ wallpaper started{FINE} (to stop it: soul-spark sfondo --ferma)": [
+   "{VERDE}  ✓ تم بدء تشغيل خلفية الشاشة{FINE} (لإيقافها: soul-spark sfondo --ferma)"
+  ],
+  "error: unknown platform «{k}» ({PAGINE})": [
+   "خطأ: منصة غير معروفة «{k}» ({PAGINE})"
+  ],
+  "required: registro aggiungi FILE PLATFORM": [
+   "مطلوب: registro aggiungi FILE PLATFORM"
+  ],
+  "added {id}  {nome}  ({piattaforma})": [
+   "تمت إضافة {id}  {nome}  ({piattaforma})"
+  ],
+  "required: registro segna ID STATUS [--motivo ...]": [
+   "مطلوب: registro segna ID STATUS [--motivo ...]"
+  ],
+  "{k}: {accettati} accepted, {rifiutati} rejected ({tasso:.0%})": [
+   "{k}: {accettati} مقبولة، {rifiutati} مرفوضة ({tasso:.0%})"
+  ],
+  "effects (accepted / rejected):": [
+   "التأثيرات (المقبولة / المرفوضة):"
+  ],
+  "rejection «{m}» × {n}": [
+   "الرفض «{m}» × {n}"
+  ],
+  "no videos «{stato}»": [
+   "لا توجد فيديوهات «{stato}»"
+  ],
+  "the registry is empty": [
+   "السجل فارغ"
+  ],
+  "Soul Spark: from a still image to a perfect looping video.": [
+   "Soul Spark: من صورة ثابتة إلى فيديو بحلقة مثالية."
+  ],
+  "available effects, transitions, presets, and platforms": [
+   "التأثيرات، الانتقالات، الإعدادات المسبقة، والمنصات المتاحة"
+  ],
+  "also show parameters": [
+   "عرض المعلمات أيضًا"
+  ],
+  "create the video from an image": [
+   "إنشاء الفيديو من صورة"
+  ],
+  "Example: soul-spark crea foto.jpg -e zoom:intensita=0.2 -e particelle:tipo=neve,quantita=300": [
+   "مثال: soul-spark crea foto.jpg -e zoom:intensita=0.2 -e particelle:tipo=neve,quantita=300"
+  ],
+  "PNG, JPG, or WebP (never modified)": [
+   "PNG، JPG، أو WebP (لا يتم تعديلها أبدًا)"
+  ],
+  "also save settings as preset": [
+   "حفظ الإعدادات أيضًا كإعداد مسبق"
+  ],
+  "create N videos with different random layouts (consecutive seeds)": [
+   "إنشاء N فيديوهات بتخطيطات عشوائية مختلفة (بذور متتالية)"
+  ],
+  "create a video for each image in a folder, with the same settings": [
+   "إنشاء فيديو لكل صورة في مجلد، بنفس الإعدادات"
+  ],
+  "Example: soul-spark cartella ~/Pictures/backgrounds -p neve-incantata --piattaforma zedge. Videos go into a new subfolder in output/.": [
+   "مثال: soul-spark cartella ~/Pictures/backgrounds -p neve-incantata --piattaforma zedge. تذهب الفيديوهات إلى مجلد فرعي جديد في output/."
+  ],
+  "folder containing images (never modified)": [
+   "مجلد يحتوي على صور (لا يتم تعديلها أبدًا)"
+  ],
+  "also images in subfolders": [
+   "الصور الموجودة في المجلدات الفرعية أيضًا"
+  ],
+  "N videos per image (different seeds)": [
+   "N فيديوهات لكل صورة (بذور مختلفة)"
+  ],
+  "video with multiple photos in a row, transitions, and effects (stories)": [
+   "فيديو مع عدة صور متتالية، انتقالات، وتأثيرات (القصص)"
+  ],
+  "Examples: soul-spark slideshow a.jpg b.jpg c.jpg -t tendina --audio music.mp3 · soul-spark slideshow ~/Pictures/trip -d 2.5 -m zoom_avanti -e grana · soul-spark slideshow --progetto trip.json (saved from the window or with --salva-progetto)": [
+   "أمثلة: soul-spark slideshow a.jpg b.jpg c.jpg -t tendina --audio music.mp3 · soul-spark slideshow ~/Pictures/trip -d 2.5 -m zoom_avanti -e grana · soul-spark slideshow --progetto trip.json (محفوظة من النافذة أو مع --salva-progetto)"
+  ],
+  "images in order (or folders: all images inside)": [
+   "الصور بالترتيب (أو المجلدات: كل الصور بداخلها)"
+  ],
+  "saved slideshow (photos, effects per photo, transitions)": [
+   "عرض شرائح محفوظ (الصور، التأثيرات لكل صورة، الانتقالات)"
+  ],
+  "NAME": [
+   "الاسم"
+  ],
+  "ready template (timing, movements, transitions, effects): photos take their places in order (list: soul-spark elenco)": [
+   "قالب جاهز (التوقيت، الحركات، الانتقالات، التأثيرات): تأخذ الصور أماكنها بالترتيب (القائمة: soul-spark elenco)"
+  ],
+  "seconds per photo, transition included (default 3)": [
+   "ثوانٍ لكل صورة، متضمنة الانتقال (الافتراضي 3)"
+  ],
+  "transition between photos (see list; default dissolve)": [
+   "الانتقال بين الصور (انظر القائمة؛ الافتراضي ذوبان)"
+  ],
+  "seconds (default 0.7)": [
+   "ثوانٍ (الافتراضي 0.7)"
+  ],
+  "slow movement of each photo (default random)": [
+   "الحركة البطيئة لكل صورة (الافتراضي عشوائي)"
+  ],
+  "how much the photo moves (default 0.15)": [
+   "مقدار تحرك الصورة (الافتراضي 0.15)"
+  ],
+  "effect common to the whole video (repeatable)": [
+   "تأثير مشترك لكل الفيديو (قابل للتكرار)"
+  ],
+  "music (mp3, wav, m4a…): trimmed to duration, with fades": [
+   "الموسيقى (mp3، wav، m4a…): مقصوصة حسب المدة، مع تلاشٍ"
+  ],
+  "to the beat of the music: each photo lasts N beats and the music starts from the first beat (with -e a_ritmo also zoom and light hits on the beats)": [
+   "على إيقاع الموسيقى: تستمر كل صورة N نبضات وتبدأ الموسيقى من النبضة الأولى (مع -e a_ritmo تكون هناك أيضًا ضربات تكبير وضوء على النبضات)"
+  ],
+  "automatic framing of each photo, centered on the face or subject": [
+   "تأطير تلقائي لكل صورة، في المنتصف على الوجه أو الموضوع"
+  ],
+  "each photo in full, with empty spaces filled by itself blurred (no cropping)": [
+   "كل صورة بالكامل، مع ملء المساحات الفارغة بنسختها المموهة (بدون اقتصاص)"
+  ],
+  "the last photo does not loop back to the first (normally the video restarts without jumps)": [
+   "لا تعود الصورة الأخيرة إلى الأولى (عادةً ما يعاد تشغيل الفيديو بدون قفزات)"
+  ],
+  "aspect ratio (default 9:16, like stories)": [
+   "نسبة العرض إلى الارتفاع (الافتراضي 9:16، مثل القصص)"
+  ],
+  "change random choices («random» movements, particles…)": [
+   "تغيير الخيارات العشوائية (حركات «عشوائية»، جسيمات…)"
+  ],
+  "save the slideshow to reopen or edit it": [
+   "حفظ عرض الشرائح لإعادة فتحه أو تعديله"
+  ],
+  "output folder": [
+   "مجلد الإخراج"
+  ],
+  "collage of multiple photos (up to 10) in a layout, animated in a loop or static": [
+   "تصميم لعدة صور (حتى 10) في تخطيط، متحرك في حلقة أو ثابت"
+  ],
+  "Examples: soul-spark griglia a.jpg b.jpg c.jpg -l 3-grande-sopra · soul-spark griglia ~/Immagini/mare -l 6-mosaico --angoli 0.05 --immagine png · soul-spark griglia --progetto collage.json (layout: soul-spark elenco)": [
+   "أمثلة: soul-spark griglia a.jpg b.jpg c.jpg -l 3-grande-sopra · soul-spark griglia ~/Immagini/mare -l 6-mosaico --angoli 0.05 --immagine png · soul-spark griglia --progetto collage.json (التخطيط: soul-spark elenco)"
+  ],
+  "images in cell order (or folders)": [
+   "الصور بترتيب الخلايا (أو المجلدات)"
+  ],
+  "grid saved from the window or with --salva-progetto": [
+   "شبكة محفوظة من النافذة أو مع --salva-progetto"
+  ],
+  "ready model (layout, style, movements, effects): one photo per cell (list: soul-spark elenco)": [
+   "نموذج جاهز (التخطيط، النمط، الحركات، التأثيرات): صورة واحدة لكل خلية (القائمة: soul-spark elenco)"
+  ],
+  "ready layout (default: the first one with enough cells)": [
+   "تخطيط جاهز (الافتراضي: الأول الذي يحتوي على خلايا كافية)"
+  ],
+  "space between cells, fraction of the short side (e.g., 0.012)": [
+   "المسافة بين الخلايا، كجسر من الجانب القصير (مثل 0.012)"
+  ],
+  "no space along the canvas edges": [
+   "بدون مسافة على طول حواف اللوحة"
+  ],
+  "rounded corners, 0–0.5 (e.g., 0.06)": [
+   "زوايا مستديرة، 0–0.5 (مثل 0.06)"
+  ],
+  "frame around each photo, fraction of the short side (e.g., 0.015)": [
+   "إطار حول كل صورة، كجسر من الجانب القصير (مثل 0.015)"
+  ],
+  "frame color, #rrggbb": [
+   "لون الإطار، #rrggbb"
+  ],
+  "background color, #rrggbb": [
+   "لون الخلفية، #rrggbb"
+  ],
+  "background: blurred first photo": [
+   "الخلفية: الصورة الأولى مموهة"
+  ],
+  "soft shadow under the photos": [
+   "ظل ناعم تحت الصور"
+  ],
+  "automatic framing of each cell, centered on the face or subject": [
+   "تأطير تلقائي لكل خلية، في المنتصف على الوجه أو الموضوع"
+  ],
+  "each full photo in its cell, with empty spaces filled by its blurred self": [
+   "كل صورة كاملة في خلاياها، مع المساحات الفارغة مملوءة بنفسها المموهة"
+  ],
+  "slow movement of each photo, back and forth (default random)": [
+   "حركة بطيئة لكل صورة، ذهابًا وإيابًا (الافتراضي عشوائي)"
+  ],
+  "how much it moves (default 0.08)": [
+   "مقدار تحركها (الافتراضي 0.08)"
+  ],
+  "effect on everything (repeatable)": [
+   "تأثير على الكل (قابل للتكرار)"
+  ],
+  "save a still image instead of a video": [
+   "حفظ صورة ثابتة بدلًا من الفيديو"
+  ],
+  "with --immagine: also create the video": [
+   "مع --immagine: إنشاء الفيديو أيضًا"
+  ],
+  "aspect ratio (default 9:16)": [
+   "نسبة العرض إلى الارتفاع (الافتراضي 9:16)"
+  ],
+  "loop seconds (default 8)": [
+   "ثواني الحلقة (الافتراضي 8)"
+  ],
+  "CRF: lower = better (default 17)": [
+   "CRF: الأقل = الأفضل (الافتراضي 17)"
+  ],
+  "h265: smaller files; gif, webp: animated images": [
+   "h265: ملفات أصغر؛ gif، webp: صور متحركة"
+  ],
+  "save the grid to reopen it in the window": [
+   "حفظ الشبكة لإعادة فتحها في النافذة"
+  ],
+  "Invoke AI locally: expand a photo to fit the format or redraw an area": [
+   "Invoke AI محليًا: توسيع صورة لتناسب التنسيق أو إعادة رسم منطقة ما"
+  ],
+  "Examples: soul-spark invoke accedi · soul-spark invoke stato · soul-spark invoke allarga foto.jpg -f 9:16 --testo \"blue sky, sea\" · soul-spark invoke zona foto.jpg --maschera zona.png --testo \"a sailing boat\" · soul-spark invoke variante foto.jpg --stile inverno. The result is a new PNG in output/invoke/ (the original is untouched).": [
+   "أمثلة: soul-spark invoke accedi · soul-spark invoke stato · soul-spark invoke allarga foto.jpg -f 9:16 --testo \"blue sky, sea\" · soul-spark invoke zona foto.jpg --maschera zona.png --testo \"a sailing boat\" · soul-spark invoke variante foto.jpg --stile inverno. النتيجة هي ملف PNG جديد في output/invoke/ (الملف الأصلي يبقى كما هو)."
+  ],
+  "format to expand to (default 9:16)": [
+   "التنسيق المراد التوسيع إليه (الافتراضي 9:16)"
+  ],
+  "area: grayscale PNG, white = to redraw": [
+   "المنطقة: ملف PNG بتدرج الرمادي، الأبيض = يراد إعادة رسمه"
+  ],
+  "variant: inverno, autunno, primavera, estate, notte, tramonto, alba, pioggia, nebbia, natale (winter, autumn, spring, summer, night, sunset, dawn, rain, fog, Christmas)": [
+   "الvariante: شتاء، خريف، ربيع، صيف، ليل، غروب، شروق، مطر، ضباب، عيد الميلاد (winter, autumn, spring, summer, night, sunset, dawn, rain, fog, Christmas)"
+  ],
+  "what should be in it (better in English)": [
+   "ما الذي يجب أن يتضمنه (يفضل باللغة الإنجليزية)"
+  ],
+  "1 = all new, 0.5 = retouch (expand: 0.7, area: 1)": [
+   "1 = جديد كلياً، 0.5 = تنقيح (توسيع: 0.7، منطقة: 1)"
+  ],
+  "part of the Invoke model name (default: the first suitable one)": [
+   "جزء من اسم نموذج Invoke (الافتراضي: النموذج المناسب الأول)"
+  ],
+  "output folder (the PNG goes to <folder>/invoke/)": [
+   "مجلد الإخراج (يتم حفظ ملف PNG في <folder>/invoke/)"
+  ],
+  "your prompts and the images born from each: generate with Invoke, compare with other sites, choose": [
+   "عبارات البحث الخاصة بك والصور الناتجة عن كل منها: أنشئ باستخدام Invoke، قارن مع مواقع أخرى، ثم اختر"
+  ],
+  "Without arguments, opens the window. Examples: soul-spark officina · soul-spark officina nuovo --gruppo natura --testo \"misty forest\" · soul-spark officina importa --file prompt.txt · soul-spark officina coda · soul-spark officina genera (the queue, in order) · soul-spark officina ingrandisci --scheda natura-001 · soul-spark officina aggiungi --scheda natura-001 --file foto.png --fonte gemini · soul-spark officina vendita (which are not recommended, which to check) · soul-spark officina richiesta --quante 30 (the text to give to an AI) · soul-spark officina scrivi --quante 30 --gruppo natura,neon (with your keys) · soul-spark officina rapporto": [
+   "بدون وسائط، يفتح النافذة. أمثلة: soul-spark officina · soul-spark officina nuovo --gruppo natura --testo \"misty forest\" · soul-spark officina importa --file prompt.txt · soul-spark officina coda · soul-spark officina genera (قائمة الانتظار، بالترتيب) · soul-spark officina ingrandisci --scheda natura-001 · soul-spark officina aggiungi --scheda natura-001 --file foto.png --fonte gemini · soul-spark officina vendita (التي لا يُنصح بها، والتي يجب التحقق منها) · soul-spark officina richiesta --quante 30 (النص الذي سيُعطى للذكاء الاصطناعي) · soul-spark officina scrivi --quante 30 --gruppo natura,neon (باستخدام مفاتيحك) · soul-spark officina rapporto"
+  ],
+  "options: the choices to change (used by Eraser Launcher)": [
+   "خيارات: الخيارات المراد تغييرها (تُستخدم بواسطة Eraser Launcher)"
+  ],
+  "options: writes the response to a file": [
+   "خيارات: يكتب الاستجابة في ملف"
+  ],
+  "the window starts hidden in the tray": [
+   "تبدأ النافذة مخفية في علبة النظام"
+  ],
+  "opens settings immediately": [
+   "يفتح الإعدادات فوراً"
+  ],
+  "opens the window and starts the queue immediately": [
+   "يفتح النافذة ويبدأ قائمة الانتظار فوراً"
+  ],
+  "nuovo: the prompt (better in English); richiesta, scrivi: a special request": [
+   "nuovo: نص البحث (يفضل باللغة الإنجليزية)؛ richiesta، scrivi: طلب خاص"
+  ],
+  "nuovo: natura, neon, città… (default: varie); copie: only this group; richiesta, scrivi: more than one too, separated by commas (default: the AI chooses)": [
+   "nuovo: natura، neon، città… (الافتراضي: varie)؛ copie: هذه المجموعة فقط؛ richiesta، scrivi: أكثر من طلب أيضاً، مفصولة بفواصل (الافتراضي: يختار الذكاء الاصطناعي)"
+  ],
+  "nuovo: near-black background → true black (AMOLED screens)": [
+   "nuovo: خلفية شديدة القرب من الأسود ← أسود حقيقي (شاشات AMOLED)"
+  ],
+  "genera, ingrandisci, copie: only this card, for example natura-001": [
+   "genera، ingrandisci، copie: هذه البطاقة فقط، على سبيل المثال natura-001"
+  ],
+  "genera: how many images per --scheda, or how many queue items at most (default: all)": [
+   "genera: عدد الصور لكل --scheda، أو الحد الأقصى لعناصر قائمة الانتظار (الافتراضي: الكل)"
+  ],
+  "genera: to make the same image again": [
+   "genera: لإعادة إنشاء نفس الصورة مجدداً"
+  ],
+  "genera: only this time; imposta: for all the new images (from the window too)": [
+   "genera: هذه المرة فقط؛ imposta: لجميع الصور الجديدة (من النافذة أيضاً)"
+  ],
+  "aggiungi: the downloaded image (it is copied); importa: the file with the prompts; vendita: the judgments, JSON [{file, esito: no|dubbio|ok, motivo}]": [
+   "aggiungi: الصورة المُنزلة (يتم نسخها)؛ importa: ملف العبارات؛ vendita: التقييمات، بصيغة JSON [{file, esito: no|dubbio|ok, motivo}]"
+  ],
+  "importa: leaves out the prompts similar to others": [
+   "importa: يستبعد عبارات البحث المشابهة للعبارات الأخرى"
+  ],
+  "importa: only says which ones have problems or are similar, without importing; chiavi: asks each one a question": [
+   "importa: يخبرك فقط بالتي بها مشاكل أو متشابهة، دون استيرادها؛ chiavi: يطرح سؤالاً على كل منها"
+  ],
+  "ingrandisci: ×2, ×3, ×4, or long side 3840 (default: 4k)": [
+   "ingrandisci: ×2، ×3، ×4، أو الضلع الطويل 3840 (الافتراضي: 4k)"
+  ],
+  "aggiungi: gemini, qwen, canva, copilot, altro": [
+   "aggiungi: gemini, qwen, canva, copilot, altro"
+  ],
+  "where prompts and images are kept (with «imposta» it is saved)": [
+   "المكان الذي تُحفظ فيه العبارات والصور (يتم حفظه باستخدام «imposta»)"
+  ],
+  "imposta: the folder where the browser saves the files": [
+   "imposta: المجلد الذي يحفظ فيه المتصفح الملفات"
+  ],
+  "imposta: the folder of Invoke, to start it from here when needed": [
+   "imposta: مجلد Invoke، لبدء تشغيله من هنا عند الحاجة"
+  ],
+  "the package for a platform: all requested formats, card, controls, and report": [
+   "الحزمة الخاصة بمنصة ما: جميع التنسيقات المطلوبة، والبطاقة، وعناصر التحكم، والتقرير"
+  ],
+  "Examples: soul-spark consegna foto.jpg -p neve-incantata --piattaforma adobe-stock --soggetto \"snowy forest, winter\" · soul-spark consegna foto.jpg -e zoom --piattaforma zedge. Creates a new folder with the videos (correct size and weight), the listing sheet, and rapporto.txt.": [
+   "أمثلة: soul-spark consegna foto.jpg -p neve-incantata --piattaforma adobe-stock --soggetto \"snowy forest, winter\" · soul-spark consegna foto.jpg -e zoom --piattaforma zedge. ينشئ مجلداً جديداً يحتوي على مقاطع الفيديو (بالحجم والوزن الصحيحين)، وباقة العرض للبيع، وملف rapporto.txt."
+  ],
+  "skip sales check (faces, text, noise, bands): faster": [
+   "تخطّي فحص المبيعات (الوجوه، النصوص، التشويش، الأشرطة): أسرع"
+  ],
+  "from a photo, multiple delivery packages with different recipes": [
+   "من صورة واحدة، إنشاء حزم تسليم متعددة بوصفات مختلفة"
+  ],
+  "Examples: soul-spark catalogo foto.jpg --piattaforma adobe-stock --quante 4 · soul-spark catalogo foto.jpg --piattaforma zedge --ricette neve-incantata,matrix-verde. Chooses recipes from different themes (or uses yours), creates a package for each, and a catalogo.txt.": [
+   "أمثلة: soul-spark catalogo foto.jpg --piattaforma adobe-stock --quante 4 · soul-spark catalogo foto.jpg --piattaforma zedge --ricette neve-incantata,matrix-verde. يختار وصفات من مواضيع مختلفة (أو يستخدم وصفاتك)، وينشئ حزمة لكل منها، بالإضافة إلى ملف catalogo.txt."
+  ],
+  "how many different recipes (default 4)": [
+   "عدد الوصفات المختلفة (الافتراضي 4)"
+  ],
+  "names of presets to use, instead of choosing them automatically": [
+   "أسماء الإعدادات المسبقة المراد استخدامها، بدلاً من اختيارها تلقائياً"
+  ],
+  "do not include the version with your chosen effects": [
+   "لا تقم بتضمين الإصدار الذي يحتوي على تأثيراتك المختارة"
+  ],
+  "skip sales check": [
+   "تخطّي فحص المبيعات"
+  ],
+  "subject and category for sale, derived from the photo": [
+   "الموضوع والفئة الخاصة بالبيع، مستمدان من الصورة"
+  ],
+  "If the photo was created in the Officina, the words come from its prompt, locally. With --ia, Gemini or Mistral looks at it (Officina keys): a small copy of the photo leaves the computer. The result can be passed to --soggetto.": [
+   "إذا تم إنشاء الصورة في Officina، فالكلمات تأتي من عبارة البحث الخاصة بها، محلياً. باستخدام --ia، يقوم Gemini أو Mistral بفحصها (باستخدام مفاتيح Officina): نسخة صغيرة من الصورة تغادر الحاسوب. يمكن تمرير النتيجة إلى --soggetto."
+  ],
+  "PNG, JPG or WebP": [
+   "PNG أو JPG أو WebP"
+  ],
+  "have an external service look at the photo": [
+   "السماح لخدمة خارجية بفحص الصورة"
+  ],
+  "effects suited to each photo: chosen by looking at what is in it": [
+   "تأثيرات مناسبة لكل صورة: يتم اختيارها بمعاينة محتواها"
+  ],
+  "Looks at the photo (and its prompt, if it comes from the Officina) and proposes four combinations: delicata, viva, spettacolare, sorpresa. Everything locally. With --crea, creates videos immediately, one per photo. Example: soul-spark consigli ~/Pictures/backgrounds --stile spettacolare --crea": [
+   "يقوم بفحص الصورة (وعبارة البحث الخاصة بها، إذا كانت قادمة من Officina) ويقترح أربعة تركيبات: delicata, viva, spettacolare, sorpresa. كل شيء يتم محلياً. باستخدام --crea، يتم إنشاء الفيديوهات فوراً، فيديو واحد لكل صورة. مثال: soul-spark consigli ~/Pictures/backgrounds --stile spettacolare --crea"
+  ],
+  "photos or folders": [
+   "صور أو مجلدات"
+  ],
+  "a single proposal (with --crea: spettacolare)": [
+   "اقتراح واحد فقط (مع --crea: spettacolare)"
+  ],
+  "1, 2, 3…: other ideas for the same photos": [
+   "1، 2، 3…: أفكار أخرى لنفس الصور"
+  ],
+  "create videos": [
+   "إنشاء مقاطع فيديو"
+  ],
+  "proposals are made by an AI: a small copy of the photo leaves the computer": [
+   "يتم تقديم المقترحات بواسطة ذكاء اصطناعي: نسخة صغيرة من الصورة تغادر الحاسوب"
+  ],
+  "a wish for the AI («darker», «magical»…)": [
+   "أمنية للذكاء الاصطناعي («أكثر عتمة»، «ساحرة»…)"
+  ],
+  "print text to give to an AI manually, along with the photo": [
+   "طباعة نص لإعطائه للذكاء الاصطناعي يدوياً، مع الصورة"
+  ],
+  "use AI response saved in a file": [
+   "استخدام رد الذكاء الاصطناعي المُحفوظ في ملف"
+  ],
+  "already animated photos and new recipes to try on each": [
+   "صور مُحركة مسبقاً ووصفات جديدة لتجربتها على كل منها"
+  ],
+  "Without arguments: recently used photos with recipes you have not tried yet (least similar to those already made). With a photo: for that photo only.": [
+   "بدون وسائط: الصور المُستخدمة مؤخراً مع وصفات لم تجرّبها بعد (الأقل شبهاً بالتي أُنشئت مسبقاً). مع صورة: لتلك الصورة فقط."
+  ],
+  "one specific photo": [
+   "صورة محددة"
+  ],
+  "recipes to propose per photo (default 3)": [
+   "الوصفات المقترحة لكل صورة (الافتراضي 3)"
+  ],
+  "how many photos to list (default 10)": [
+   "عدد الصور المراد إدراجها (الافتراضي 10)"
+  ],
+  "rejection risks before exporting: faces, text, noise, bands, upscaling, text effects": [
+   "مخاطر الرفض قبل التصدير: الوجوه، النصوص، التشويش، الأشرطة، التكبير، تأثيرات النصوص"
+  ],
+  "Example: soul-spark vendita foto.jpg -p neve-incantata --piattaforma adobe-stock": [
+   "مثال: soul-spark vendita foto.jpg -p neve-incantata --piattaforma adobe-stock"
+  ],
+  "images to check (never modified)": [
+   "الصور المراد فحصها (لا يتم تعديلها أبداً)"
+  ],
+  "does not measure noise and bands on frames (faster)": [
+   "لا يقيس التشويش والأشرطة على الإطارات (أسرع)"
+  ],
+  "watch a folder: every new photo automatically becomes a video": [
+   "مراقبة مجلد: كل صورة جديدة تصبح تلقائياً فيديو"
+  ],
+  "Example: soul-spark osserva ~/Pictures/to-animate -p neve-incantata --consegna --piattaforma zedge. Starts only with new photos arriving later (use --esistenti to include existing ones). Ctrl+C to stop.": [
+   "مثال: soul-spark osserva ~/Pictures/to-animate -p neve-incantata --consegna --piattaforma zedge. يبدأ فقط مع الصور الجديدة القادمة لاحقاً (استخدم --esistenti لتضمين الصور الموجودة مسبقاً). اضغط على Ctrl+C للإيقاف."
+  ],
+  "the folder to watch (never modified)": [
+   "المجلد المراد مراقبته (لا يتم تعديله أبداً)"
+  ],
+  "include subfolders": [
+   "تضمين المجلدات الفرعية"
+  ],
+  "for each photo, creates the delivery package for the --piattaforma instead of a single video": [
+   "لكل صورة، ينشئ حزمة تسليم خاصة بـ --piattaforma بدلاً من فيديو واحد فقط"
+  ],
+  "polling interval in seconds (default 3)": [
+   "فترة الاستطلاع بالثواني (الافتراضي 3)"
+  ],
+  "perform the task (including existing photos) and exit": [
+   "تنفيذ المهمة (بما في ذلك الصور الموجودة) ثم الخروج"
+  ],
+  "process photos already in the folder at startup": [
+   "معالجة الصور الموجودة مسبقاً في المجلد عند بدء التشغيل"
+  ],
+  "video for animated desktop background, sized to your screen": [
+   "فيديو لخلفية سطح المكتب المُحركة، بحجم شاشتك"
+  ],
+  "Examples: soul-spark sfondo foto.jpg -p neve-incantata (creates the video) · soul-spark sfondo foto.jpg -p neve-incantata --avvia (and sets it behind icons if mpvpaper or xwinwrap+mpv is available) · soul-spark sfondo --ferma": [
+   "أمثلة: soul-spark sfondo foto.jpg -p neve-incantata (ينشئ الفيديو) · soul-spark sfondo foto.jpg -p neve-incantata --avvia (ويعيّنه خلف الأيقونات إذا توفر mpvpaper أو xwinwrap+mpv) · soul-spark sfondo --ferma"
+  ],
+  "the photo (never modified)": [
+   "الصورة (لا يتم تعديلها أبداً)"
+  ],
+  "screen resolution, e.g. 2560x1440 (default: auto-detected)": [
+   "دقة الشاشة، مثلاً 2560x1440 (الافتراضي: اكتشاف تلقائي)"
+  ],
+  "start it as background (requires mpvpaper or xwinwrap+mpv)": [
+   "تشغيله كخلفية (يتطلب mpvpaper أو xwinwrap+mpv)"
+  ],
+  "stop the background started by Soul Spark": [
+   "إيقاف الخلفية التي بدأها Soul Spark"
+  ],
+  "do not create anything: report what is needed on this desktop": [
+   "لا تقم بتنشئ أي شيء: أبلغ عما يلزم توفيره على سطح المكتب هذا"
+  ],
+  "re-read official platform pages and warn if limits have changed": [
+   "إعادة قراءة صفحات المنصة الرسمية والتحذير في حال تغيرت الحدود"
+  ],
+  "only these (default: all)": [
+   "هذه وحدها (الافتراضي: الكل)"
+  ],
+  "sales log: what you uploaded and how it went": [
+   "سجل المبيعات: ما قمت برفعه وكيف سارت الأمور"
+  ],
+  "Examples: soul-spark registro · soul-spark registro segna neve accettato · soul-spark registro segna neve rifiutato --motivo \"captions\" · soul-spark registro statistiche": [
+   "أمثلة: soul-spark registro · soul-spark registro segna neve accettato · soul-spark registro segna neve rifiutato --motivo \"captions\" · soul-spark registro statistiche"
+  ],
+  "aggiungi: the file; segna/togli: the id or a part of the name": [
+   "aggiungi: الملف؛ segna/togli: المعرّف (id) أو جزء من الاسم"
+  ],
+  "segna: the status (da caricare, caricato, accettato, rifiutato); aggiungi: the platform": [
+   "segna: الحالة (da caricare, caricato, accettato, rifiutato)؛ aggiungi: المنصة"
+  ],
+  "segna rifiutato: what the platform wrote": [
+   "segna rifiutato: ما كتبته المنصة"
+  ],
+  "elenco: only this status": [
+   "elenco: هذه الحالة فقط"
+  ],
+  "add: the subject": [
+   "add: الموضوع"
+  ],
+  "aggiungi: ids of the effects separated by commas": [
+   "aggiungi: معرفات التأثيرات مفصولة بفواصل"
+  ],
+  "finished videos: those to review, or checking an entire folder": [
+   "مقاطع الفيديو المُمنتهية: تلك التي تحتاج للمراجعة، أو فحص مجلد كامل"
+  ],
+  "Examples: soul-spark finiti · soul-spark finiti --controlla ~/Videos/Soul\\ Spark · soul-spark finiti --tutti": [
+   "أمثلة: soul-spark finiti · soul-spark finiti --controlla ~/Videos/Soul\\ Spark · soul-spark finiti --tutti"
+  ],
+  "FOLDER": [
+   "المجلد"
+  ],
+  "re-check videos in this folder and add them to the list": [
+   "إعادة فحص مقاطع الفيديو في هذا المجلد وإضافتها إلى القائمة"
+  ],
+  "open videos using the NVIDIA card (faster)": [
+   "فتح مقاطع الفيديو باستخدام بطاقة NVIDIA (أسرع)"
+  ],
+  "list correct ones as well": [
+   "إدراج المقاطع السليمة أيضاً"
+  ],
+  "the judgments of who watched them, JSON [{file, esito: stona|ok, motivo}]": [
+   "تقييمات من شاهدها، بصيغة JSON [{file, esito: stona|ok, motivo}]"
+  ],
+  "upcoming events and best times to upload": [
+   "المناسبات القادمة وأفضل الأوقات للرفع"
+  ],
+  "check a finished video before uploading it (resolution, duration, codec, size, loop seam, card)": [
+   "فحص الفيديو المُمنتهى قبل رفعه (الدقة، المدة، الترميز، الحجم، تداخل حلقة التكرار، البطاقة)"
+  ],
+  "Example: soul-spark controlla output/photo_9x16.mp4 --piattaforma zedge. Exits with 1 if something would get the file rejected.": [
+   "مثال: soul-spark controlla output/photo_9x16.mp4 --piattaforma zedge. يخرج بالرمز 1 إذا كان هناك شيء قد يتسبب في رفض الملف."
+  ],
+  "MP4/MOV video, GIF, or WebP (even those not made with Soul Spark)": [
+   "فيديو MP4/MOV أو GIF أو WebP (حتى تلك التي لم تُنشأ بواسطة Soul Spark)"
+  ],
+  "also check platform limits": [
+   "فحص حدود المنصة أيضاً"
+  ],
+  "do not check loop seam (faster)": [
+   "عدم فحص تداخل حلقة التكرار (أسرع)"
+  ],
+  "depth model for the 2.5D parallax: state, download, map": [
+   "نموذج العمق لتأثير المنظور 2.5D: الحالة، التنزيل، الخريطة"
+  ],
+  "Examples: soul-spark profondita --scarica · soul-spark profondita photo.jpg (saves the map in output/, white = near)": [
+   "أمثلة: soul-spark profondita --scarica · soul-spark profondita photo.jpg (يحفظ الخريطة في output/، الأبيض = قريب)"
+  ],
+  "calculate and save the depth map for this image": [
+   "حساب وحفظ خريطة العمق لهذه الصورة"
+  ],
+  "download the model (~100 MB, once only)": [
+   "تنزيل النموذج (~100 ميجابايت، لمرة واحدة فقط)"
+  ],
+  "folder for the map (default: output/)": [
+   "مجلد الخريطة (الافتراضي: output/)"
+  ],
+  "open the preview window (even without a command)": [
+   "فتح نافذة المعاينة (حتى بدون أمر)"
+  ],
+  "image to open immediately": [
+   "صورة تفتح فوراً"
+  ],
+  "run hidden in the tray (start with system)": [
+   "العمل بشكل مخفي في علبة النظام (البدء مع النظام)"
+  ],
+  "pause or resume the export queue (used by the Job Ring widget)": [
+   "إيقاف مؤقت أو استئناف قائمة انتظار التصدير (تُستخدم بواسطة عنصر واجهة Job Ring)"
+  ],
+  "pausa: finishes the current video and stops; avvia: starts again": [
+   "pausa: ينهي الفيديو الحالي ويتوقف؛ avvia: يبدأ مرة أخرى"
+  ],
+  "simple settings in JSON; changes them with id=value (used by Eraser Launcher)": [
+   "إعدادات بسيطة بتنسيق JSON؛ يقوم بتغييرها باستخدام id=value (تُستخدم بواسطة Eraser Launcher)"
+  ],
+  "write the response to a file": [
+   "كتابة الرد في ملف"
+  ],
+  "check an effect or a transition (declaration and loop)": [
+   "فحص تأثير أو انتقال (التعريف وتداخل الحلقة)"
+  ],
+  "file of the effect or of the transition, e.g. effetti/onde.py, transizioni/tendina.py": [
+   "ملف التأثير أو الانتقال، مثلاً effetti/onde.py، transizioni/tendina.py"
+  ],
+  "only default and maximum parameters": [
+   "المعلمات الافتراضية والقصوى فقط"
   ],
   "{n} in progress": [
    "صفر قيد التنفيذ",
@@ -1782,9 +2865,6 @@
   ],
   "video {k} of {tot}: {nome}": [
    "فيديو {k} من {tot}: {nome}"
-  ],
-  "{name}: skipped ({err})": [
-   "{name}: تم التخطي ({err})"
   ],
   "folder {nome}": [
    "مجلد {nome}"
@@ -1896,9 +2976,6 @@
   ],
   "Result:": [
    "النتيجة:"
-  ],
-  "all good": [
-   "الكل على ما يرام"
   ],
   "there are warnings: read them before uploading": [
    "توجد تحذيرات: اقرأها قبل التحميل"
@@ -2358,12 +3435,6 @@
   ],
   "install it (sudo pacman -S ffmpeg)": [
    "تثبيته (sudo pacman -S ffmpeg)"
-  ],
-  "already exists, will not overwrite: {uscita}": [
-   "موجود بالفعل، لن يتم استبداله: {uscita}"
-  ],
-  "music not found: {audio}": [
-   "الموسيقى غير موجودة: {audio}"
   ],
   "unknown codec: {codec} (use {CODEC})": [
    "ترميز غير معروف: {codec} (استخدم {CODEC})"
@@ -6545,9 +7616,6 @@
    "مفاتيح الذكاء الاصطناعي، بالترتيب ({n} مفتاحًا جاهزًا)",
    "مفاتيح الذكاء الاصطناعي، بالترتيب ({n} مفتاح جاهز)"
   ],
-  "model to choose": [
-   "النموذج المراد اختياره"
-  ],
   "Invoke on this PC · {name}": [
    "Invoke على هذا الكمبيوتر · {name}"
   ],
@@ -7288,9 +8356,6 @@
   "movimento() must return a 3×3 or 2×3 matrix of numbers, not {shape}": [
    "يجب أن تعيد movimento() مصفوفة أرقام 3×3 أو 2×3، وليس {shape}"
   ],
-  "unreadable image: {percorso}": [
-   "صورة غير قابلة للقراءة: {percorso}"
-  ],
   "not a folder: {cartella}": [
    "ليست مجلدًا: {cartella}"
   ],
@@ -7303,8 +8368,8 @@
   "this is not a Soul Spark template": [
    "هذا ليس قالب Soul Spark"
   ],
-  "model «{nome}» not found (see: soul-spark list)": [
-   "النموذج «{nome}» غير موجود (انظر: soul-spark list)"
+  "model «{nome}» not found (see: soul-spark elenco)": [
+   "النموذج «{nome}» غير موجود (انظر: soul-spark elenco)"
   ],
   "«{nome}» is a {tipo} model, not a {tipo2} one": [
    "«{nome}» هو نموذج {tipo} وليس نموذج {tipo2}"
@@ -7345,8 +8410,8 @@
   "depth not calculated ({e}): using a simple estimate": [
    "لم يتم حساب العمق ({e}): استخدام تقدير بسيط"
   ],
-  "depth model not downloaded: using a simple estimate (download it from the window or via: soul-spark depth --download)": [
-   "لم يتم تنزيل نموذج العمق: استخدام تقدير بسيط (قم بتنزيله من النافذة أو عبر: soul-spark depth --download)"
+  "depth model not downloaded: using a simple estimate (download it from the window or via: soul-spark profondita --scarica)": [
+   "لم يتم تنزيل نموذج العمق: استخدام تقدير بسيط (قم بتنزيله من النافذة أو عبر: soul-spark profondita --scarica)"
   ],
   "render returned shape {shape}, expected {shape2}": [
    "أعاد العرض الشكل {shape}، بينما كان المتوقع {shape2}"
@@ -8101,8 +9166,8 @@
   "Pick a music track (③ → Music): light, zoom, and sparks follow it.": [
    "اختر مقطعاً موسيقياً (③ ← موسيقى): يتبع الضوء والتكبير والشرر الإيقاع."
   ],
-  "preset «{nome}» not found (see: soul-spark list)": [
-   "الإعداد المسبق «{nome}» غير موجود (انظر: soul-spark list)"
+  "preset «{nome}» not found (see: soul-spark elenco)": [
+   "الإعداد المسبق «{nome}» غير موجود (انظر: soul-spark elenco)"
   ],
   "Automatic": [
    "تلقائي"
@@ -8756,6 +9821,60 @@
   ],
   "bitrate {mbps:.1f} Mbit/s: good quality": [
    "معدل البت {mbps:.1f} Mbit/s: جودة جدة"
+  ],
+  "{k}=test png": [
+   "{k}=png تجريبي"
+  ],
+  "seam {x:.2f}, typical step {x2:.2f}, maximum {x3:.2f} (out of 255)": [
+   "التداخل {x:.2f}، الخطوة النموذجية {x2:.2f}، الحد الأقصى {x3:.2f} (من أصل 255)"
+  ],
+  "at t=1 the frame is not equal to t=0 (diff {x:.2f}/255)": [
+   "عند t=1 الإطار لا يساوي t=0 (الفرق {x:.2f}/255)"
+  ],
+  "visible jump between the last and the first frame": [
+   "قفزة مرئية بين الإطار الأخير والإطار الأول"
+  ],
+  "movement at t=1 different from t=0: the loop does not close": [
+   "الحركة عند t=1 مختلفة عن t=0: حلقة التكرار لا تكتمل بسلاسة"
+  ],
+  "[{nome}] movement: {name}: {e}": [
+   "[{nome}] حركة: {name}: {e}"
+  ],
+  "valid movement(): combines with other Camera effects (a single zoom)": [
+   "حركة valid(): تدمج مع تأثيرات الكاميرا الأخرى (تكبير واحد)"
+  ],
+  "valid declaration: «{nome}» ({categoria}), id «{id}», {parametri} parameters": [
+   "إعلان صحيح: «{nome}» ({categoria}), المعرف «{id}», {parametri} معاملات"
+  ],
+  "«{k}» without 'etichetta': the technical name will be shown in the window": [
+   "«{k}» بدون 'etichetta': سيتم عرض الاسم التقني في النافذة"
+  ],
+  "shape {shape} instead of {shape2}": [
+   "الشكل {shape} بدلاً من {shape2}"
+  ],
+  "invalid values (NaN or infinite)": [
+   "قيم غير صالحة (NaN أو ما لا نهاية)"
+  ],
+  "[{nome}] values out of 0–1 ({x:.2f}…{x2:.2f}): the engine clips them, but it is better to avoid them": [
+   "[{nome}] قيم خارج النطاق 0–1 ({x:.2f}…{x2:.2f}): المحرك يقصها، لكن من الأفضل تفاديها"
+  ],
+  "two renderings of the same instant are different: use loop.generatore(parametri['_seme'], …) instead of random": [
+   "عرضان لنفس اللحظة مختلفان: استخدم loop.generatore(parametri['_seme'], …) بدلاً من random"
+  ],
+  "[{nome}] render failed: {name}: {e}": [
+   "[{nome}] فشل العرض: {name}: {e}"
+  ],
+  "[{nome}] perfect loop — {dettagli}": [
+   "[{nome}] حلقة مثالية — {dettagli}"
+  ],
+  "(slow for preview)": [
+   "(بطيء للمعاينة)"
+  ],
+  "speed: {ms:.0f} ms per frame at 1080×1920 → about {x:.0f} s for 8 s of video": [
+   "السرعة: {ms:.0f} مللي ثانية لكل إطار بدقة 1080×1920 ← حوالي {x:.0f} ثانية لـ 8 ثوانٍ من الفيديو"
+  ],
+  "render at 1080×1920 failed: {name}: {e}": [
+   "فشل العرض بدقة 1080×1920: {name}: {e}"
   ],
   "Example: fade": [
    "مثال: تلاشي"
