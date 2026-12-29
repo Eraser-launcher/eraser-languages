@@ -1,9 +1,54 @@
 {
  "language": "de",
- "revision": 4,
+ "revision": 6,
  "texts": {
-  "Link Checker does not start: the Qt libraries for Python are missing ({e}). Install python-pyqt6.": [
-   "Link Checker startet nicht: Die Qt-Bibliotheken für Python fehlen ({e}). Installiere python-pyqt6."
+  "GitHub is not reachable: {e}": [
+   "GitHub ist nicht erreichbar: {e}"
+  ],
+  "GitHub is not reachable or access denied:": [
+   "GitHub ist nicht erreichbar oder der Zugriff wurde verweigert:"
+  ],
+  "the versions on GitHub cannot be read (you need the invitation and “gh auth login”)": [
+   "Die Versionen auf GitHub können nicht gelesen werden (Einladung und „gh auth login“ erforderlich)"
+  ],
+  "this is the development folder: it does not update itself": [
+   "Dies ist der Entwicklungsordner: Er aktualisiert sich nicht selbst"
+  ],
+  "the update failed:": [
+   "Das Update ist fehlgeschlagen:"
+  ],
+  "Color theme": [
+   "Farbdesign"
+  ],
+  "Dark theme": [
+   "Dunkles Design"
+  ],
+  "Light theme": [
+   "Helles Design"
+  ],
+  "Language": [
+   "Sprache"
+  ],
+  "Language of the system": [
+   "Systemsprache"
+  ],
+  "Start at system login (hidden in tray)": [
+   "Bei der Systemanmeldung starten (im Systembereich ausgeblendet)"
+  ],
+  "✕ hides it in the tray instead of closing it": [
+   "✕ versteckt es im Systemabschnitt der Kontrollleiste (Tray), anstatt es zu schließen"
+  ],
+  "Look for a new version every time the app opens": [
+   "Bei jedem Öffnen der App nach einer neuen Version suchen"
+  ],
+  "Change of theme": [
+   "Themenwechsel"
+  ],
+  "Title bar": [
+   "Titelleiste"
+  ],
+  "{nome} is protected: your authorization is needed to open it.": [
+   "{nome} ist geschützt: Zum Öffnen ist deine Autorisierung erforderlich."
   ],
   "the password must have at least {MIN_PASSWORD} characters": [
    "Das Passwort muss mindestens {MIN_PASSWORD} Zeichen lang sein."
@@ -44,8 +89,464 @@
   "the signature of the key is not valid": [
    "Die Signatur des Schlüssels ist ungültig."
   ],
-  "the settings cannot be read ({e}).\nFix or delete the file:\n{f}": [
-   "Die Einstellungen können nicht gelesen werden ({e}).\nKorrigiere oder lösche die Datei:\n{f}"
+  "authorization": [
+   "Autorisierung"
+  ],
+  "Authorization": [
+   "Autorisierung"
+  ],
+  "Both are needed: the password and the security key.": [
+   "Beides ist erforderlich: das Passwort und der Sicherheitsschlüssel."
+  ],
+  "Password": [
+   "Passwort"
+  ],
+  "Unlock": [
+   "Entsperren"
+  ],
+  "Security key": [
+   "Sicherheitsschlüssel"
+  ],
+  "PIN of the key": [
+   "PIN des Schlüssels"
+  ],
+  "Press the name of your key, then touch it when it blinks.": [
+   "Klicke auf den Namen deines Schlüssels und berühre ihn, wenn er blinkt."
+  ],
+  "↻ Look for the keys": [
+   "↻ Nach Schlüsseln suchen"
+  ],
+  "I lost the password or the key": [
+   "Ich habe das Passwort oder den Schlüssel verloren"
+  ],
+  "Cancel": [
+   "Abbrechen"
+  ],
+  "Good. Now the password.": [
+   "Gut. Nun das Passwort."
+  ],
+  "Good. Now the security key.": [
+   "Gut. Nun der Sicherheitsschlüssel."
+  ],
+  "No key plugged in.": [
+   "Kein Schlüssel angeschlossen."
+  ],
+  "Wrong password.": [
+   "Falsches Passwort."
+  ],
+  "Recovery code": [
+   "Wiederherstellungscode"
+  ],
+  "Write the recovery code you saved when you turned the protection on:": [
+   "Gib den Wiederherstellungscode ein, den du beim Aktivieren des Schutzes gespeichert hast:"
+  ],
+  "Wrong recovery code.": [
+   "Falscher Wiederherstellungscode."
+  ],
+  "Touch the security key (it is blinking)…": [
+   "Sicherheitsschlüssel berühren (er blinkt)…"
+  ],
+  "Set password": [
+   "Passwort festlegen"
+  ],
+  "Remove password": [
+   "Passwort entfernen"
+  ],
+  "Security keys (YubiKey, Token2…)": [
+   "Sicherheitsschlüssel (YubiKey, Token2…)"
+  ],
+  "+ Register a key": [
+   "+ Schlüssel registrieren"
+  ],
+  "With the security key ask for the PIN too, not only the touch": [
+   "Bei Verwendung des Sicherheitsschlüssels auch nach der PIN fragen, nicht nur nach der Berührung"
+  ],
+  "When and how": [
+   "Wann und wie"
+  ],
+  "Ask to open {nome}": [
+   "Beim Öffnen von {nome} nachfragen"
+  ],
+  "One is enough: password or key": [
+   "Eines reicht: Passwort oder Schlüssel"
+  ],
+  "Both are needed: password and key": [
+   "Beides ist erforderlich: Passwort und Schlüssel"
+  ],
+  "New recovery code": [
+   "Neuer Wiederherstellungscode"
+  ],
+  "It keeps out whoever uses your computer for a moment. It does not encrypt the files: whoever can reach them can still read them, and can remove the protection by deleting {file}.": [
+   "Hält diejenigen fern, die deinen PC kurzzeitig nutzen. Verschlüsselt die Dateien nicht: Wer darauf zugreifen kann, kann sie weiterhin lesen und den Schutz durch Löschen von {file} aufheben."
+  ],
+  "To change the protection your authorization is needed.": [
+   "Um den Schutz zu ändern, ist deine Autorisierung erforderlich."
+  ],
+  "Write down this code and keep it in a safe place: it opens {nome} if you lose the password or the key. It is shown only now.": [
+   "Notiere dir diesen Code und bewahre ihn an einem sicheren Ort auf: Er öffnet {nome}, falls du das Passwort oder den Schlüssel verlierst. Er wird nur jetzt angezeigt."
+  ],
+  "Copy and close": [
+   "Kopieren und schließen"
+  ],
+  "I wrote it down": [
+   "Ich habe ihn notiert"
+  ],
+  "No password": [
+   "Kein Passwort"
+  ],
+  "Password set": [
+   "Passwort festgelegt"
+  ],
+  "Change password": [
+   "Passwort ändern"
+  ],
+  "Remove": [
+   "Entfernen"
+  ],
+  "Protection off: set a password or register a key.": [
+   "Schutz aus: Lege ein Passwort fest oder registriere einen Schlüssel."
+  ],
+  "The box below is not ticked: the authorization is never asked for.": [
+   "Das Kontrollkästchen unten ist nicht aktiviert: Es wird nie nach der Autorisierung gefragt."
+  ],
+  "New password (at least {MIN_PASSWORD} characters):": [
+   "Neues Passwort (mindestens {MIN_PASSWORD} Zeichen):"
+  ],
+  "Write it again:": [
+   "Erneut eingeben:"
+  ],
+  "The two passwords are different.": [
+   "Die beiden Passwörter stimmen nicht überein."
+  ],
+  "Key": [
+   "Schlüssel"
+  ],
+  "The tools of libfido2 are missing (package “libfido2” or “fido2-tools”).": [
+   "Die Werkzeuge von libfido2 fehlen (Paket „libfido2“ oder „fido2-tools“)."
+  ],
+  "No key plugged in: plug it in and try again.": [
+   "Kein Schlüssel angeschlossen: Bitte anschließen und erneut versuchen."
+  ],
+  "Register a key": [
+   "Schlüssel registrieren"
+  ],
+  "Write the PIN if the key has one, then press its name and touch it when it blinks.": [
+   "Gib die PIN ein, falls der Schlüssel eine hat, klicke dann auf seinen Namen und berühre ihn, wenn er blinkt."
+  ],
+  "PIN of the key (empty if it has none)": [
+   "PIN des Schlüssels (leer lassen, wenn keine vorhanden ist)"
+  ],
+  "Name to give it, for example “YubiKey of the key ring”": [
+   "Name für den Schlüssel, zum Beispiel „YubiKey vom Schlüsselbund“"
+  ],
+  "Close": [
+   "Schließen"
+  ],
+  "Maximize / restore": [
+   "Maximieren / Wiederherstellen"
+  ],
+  "Minimize": [
+   "Minimieren"
+  ],
+  "{nome}: unexpected error": [
+   "{nome}: Unerwarteter Fehler"
+  ],
+  "Something went wrong, but {nome} remains open.\n\n{breve}\n\nDetails in {registro}": [
+   "Etwas ist schiefgelaufen, aber {nome} bleibt geöffnet.\n\n{breve}\n\nDetails in {registro}"
+  ],
+  "⚙ Settings": [
+   "⚙ Einstellungen"
+  ],
+  "Show / hide": [
+   "Ein-/Ausblenden"
+  ],
+  "Settings…": [
+   "Einstellungen…"
+  ],
+  "Exit": [
+   "Beenden"
+  ],
+  "Updates": [
+   "Aktualisierungen"
+  ],
+  "{nome} {versione} is up to date.": [
+   "{nome} {versione} ist aktuell."
+  ],
+  "New version": [
+   "Neue Version"
+  ],
+  "{nome} {ultima} is available (here: {versione}).": [
+   "{nome} {ultima} ist verfügbar (aktuell: {versione})."
+  ],
+  "Update": [
+   "Aktualisieren"
+  ],
+  "updating…": [
+   "Aktualisierung läuft…"
+  ],
+  "Done. Open {nome} again now, to use the new version?": [
+   "Fertig. {nome} jetzt neu öffnen, um die neue Version zu verwenden?"
+  ],
+  "Running in the tray: click the icon to reopen, right-click → Exit to close.": [
+   "Läuft im Infobereich: Klicke auf das Symbol zum Öffnen, Rechtsklick → Beenden zum Schließen."
+  ],
+  "Opening and closing": [
+   "Öffnen und Schließen"
+  ],
+  "To close it for good: right-click on the icon in the tray → Exit.": [
+   "Zum endgültigen Beenden: Rechtsklick auf das Symbol im Systemabschnitt → Beenden."
+  ],
+  "Change": [
+   "Ändern"
+  ],
+  "Theme": [
+   "Design"
+  ],
+  "Dark from": [
+   "Dunkel von"
+  ],
+  "until": [
+   "bis"
+  ],
+  "+ New theme from this one": [
+   "+ Neues Design aus diesem erstellen"
+  ],
+  "Folder of the themes": [
+   "Ordner der Designs"
+  ],
+  "Window": [
+   "Fenster"
+  ],
+  "Size of the text (not with the theme of the system)": [
+   "Textgröße (gilt nicht beim Systemthema)"
+  ],
+  "More languages…": [
+   "Weitere Sprachen…"
+  ],
+  "Add a language with your own AI key, and look for corrected translations": [
+   "Füge eine Sprache mit deinem eigenen KI-Schlüssel hinzu und suche nach korrigierten Übersetzungen"
+  ],
+  "Valid from the next time you open the app.": [
+   "Gültig ab dem nächsten Öffnen der App."
+  ],
+  "Press a small square to change that color.": [
+   "Klicke auf ein kleines Quadrat, um diese Farbe zu ändern."
+  ],
+  "To change the colors create a theme of yours from this one.": [
+   "Um die Farben zu ändern, erstelle basierend auf diesem Thema dein eigenes."
+  ],
+  "Name of the theme:": [
+   "Name des Designs:"
+  ],
+  "New theme": [
+   "Neues Design"
+  ],
+  "Languages": [
+   "Sprachen"
+  ],
+  "Look for updates now": [
+   "Jetzt nach Updates suchen"
+  ],
+  "This copy ({cartella}) does not update itself.": [
+   "Diese Kopie ({cartella}) aktualisiert sich nicht selbst."
+  ],
+  "Settings": [
+   "Einstellungen"
+  ],
+  "General": [
+   "Allgemein"
+  ],
+  "Keys": [
+   "Tasten"
+  ],
+  "Appearance": [
+   "Erscheinungsbild"
+  ],
+  "Protection": [
+   "Schutz"
+  ],
+  "Version": [
+   "Version"
+  ],
+  "Get new and corrected translations from GitHub": [
+   "Neue und korrigierte Übersetzungen von GitHub abrufen"
+  ],
+  "Look for them now": [
+   "Jetzt suchen"
+  ],
+  "Add a language": [
+   "Sprache hinzufügen"
+  ],
+  "New language:": [
+   "Neue Sprache:"
+  ],
+  "Translated by:": [
+   "Übersetzt von:"
+  ],
+  "Forget the key": [
+   "Schlüssel vergessen"
+  ],
+  "Get one": [
+   "Schlüssel besorgen"
+  ],
+  "Your key:": [
+   "Dein Schlüssel:"
+  ],
+  "Translate and add": [
+   "Übersetzen und hinzufügen"
+  ],
+  "The texts of the app go to the service you choose, with your key: any cost is yours. The language stays on this computer.": [
+   "Die Texte der App gehen mit deinem Schlüssel an den von dir gewählten Dienst; etwaige Kosten trägst du. Die Sprache bleibt auf diesem Computer."
+  ],
+  "Change the key…": [
+   "Schlüssel ändern…"
+  ],
+  "Enter the key…": [
+   "Schlüssel eingeben…"
+  ],
+  "%1 (texts in English: %2)": [
+   "%1 (Englische Texte: %2)"
+  ],
+  "Complete": [
+   "Vervollständigen"
+  ],
+  "Save to a file…": [
+   "In Datei speichern…"
+  ],
+  "The key is not valid.": [
+   "Der Schlüssel ist ungültig."
+  ],
+  "The service is overloaded: try again in a while.": [
+   "Der Dienst ist überlastet: Versuche es später noch einmal."
+  ],
+  "The credit is over.": [
+   "Das Guthaben ist aufgebraucht."
+  ],
+  "The key is missing.": [
+   "Der Schlüssel fehlt."
+  ],
+  "The limit of this key is reached: try again later.": [
+   "Das Limit dieses Schlüssels ist erreicht: Versuche es später noch einmal."
+  ],
+  "It did not work: try again, or with another service.": [
+   "Es hat nicht funktioniert: Versuche es noch einmal oder mit einem anderen Dienst."
+  ],
+  "No answer: check the connection.": [
+   "Keine Antwort: Überprüfe die Verbindung."
+  ],
+  "Working…": [
+   "Wird ausgeführt…"
+  ],
+  "Updated: %1": [
+   "Aktualisiert: %1"
+  ],
+  "The translations are up to date.": [
+   "Die Übersetzungen sind auf dem neuesten Stand."
+  ],
+  "%1 added. Texts still in English: %2.": [
+   "%1 hinzugefügt. Texte noch auf Englisch: %2."
+  ],
+  "%1 is ready: choose it above.": [
+   "%1 ist bereit: Wähle es oben aus."
+  ],
+  "API key of %1:": [
+   "API-Schlüssel von %1:"
+  ],
+  "Key saved in the keyring.": [
+   "Schlüssel im Schlüsselbund gespeichert."
+  ],
+  "There is no keyring: the key is in a file only you can read.": [
+   "Es gibt keinen Schlüsselbund: Der Schlüssel befindet sich in einer Datei, die nur du lesen kannst."
+  ],
+  "Where should the language be saved?": [
+   "Wo soll die Sprache gespeichert werden?"
+  ],
+  "Language saved.": [
+   "Sprache gespeichert."
+  ],
+  "invalid value for {id}: {testo}": [
+   "Ungültiger Wert für {id}: {testo}"
+  ],
+  "unknown option: {a}": [
+   "Unbekannte Option: {a}"
+  ],
+  "Click a box and press the keys you want. Two for each command; Delete empties the box.": [
+   "Klicke in ein Feld und drücke die gewünschten Tasten. Zwei pro Befehl; Entf leert das Feld."
+  ],
+  "Command": [
+   "Befehl"
+  ],
+  "Or": [
+   "Oder"
+  ],
+  "Back to the original keys": [
+   "Zurück zu den Originaltasten"
+  ],
+  "Those keys were of “{nome}”: now it does not have them any more.": [
+   "Diese Tasten gehörten zu „{nome}“: Jetzt sind sie dort nicht mehr belegt."
+  ],
+  "Background": [
+   "Hintergrund"
+  ],
+  "Borders": [
+   "Ränder"
+  ],
+  "Fields": [
+   "Felder"
+  ],
+  "Panels": [
+   "Paneele"
+  ],
+  "Primary": [
+   "Primär"
+  ],
+  "Accent": [
+   "Akzent"
+  ],
+  "Buttons": [
+   "Schaltflächen"
+  ],
+  "Danger": [
+   "Gefahr"
+  ],
+  "Good": [
+   "Gut"
+  ],
+  "Warning": [
+   "Warnung"
+  ],
+  "Faint text": [
+   "Blasser Text"
+  ],
+  "Text": [
+   "Text"
+  ],
+  "Text on the primary color": [
+   "Text auf Primärfarbe"
+  ],
+  "Always the same": [
+   "Immer gleich"
+  ],
+  "Light or dark by the clock": [
+   "Hell oder dunkel nach Uhrzeit"
+  ],
+  "Light or dark like the system": [
+   "Hell oder dunkel wie das System"
+  ],
+  "Like the theme": [
+   "Wie das Thema"
+  ],
+  "Of the app": [
+   "Der App"
+  ],
+  "Of the system": [
+   "Des Systems"
+  ],
+  "The one of the system": [
+   "Das des Systems"
+  ],
+  "Ask to open a link already reported as dangerous": [
+   "Nachfragen, bevor ein bereits als gefährlich gemeldeter Link geöffnet wird"
   ],
   "Gemini (AI)": [
    "Gemini (KI)"
@@ -178,74 +679,11 @@
    "Die Domain ist seit {n} Tag registriert.",
    "Die Domain ist seit {n} Tagen registriert."
   ],
-  "the command {x} is missing": [
-   "Der Befehl {x} fehlt."
-  ],
-  "GitHub did not reply in time": [
-   "GitHub hat nicht rechtzeitig geantwortet."
-  ],
-  "GitHub is not reachable or access denied:": [
-   "GitHub ist nicht erreichbar oder der Zugriff wurde verweigert:"
-  ],
-  "the releases of {REPO_ORG} cannot be read (you need the invitation and “gh auth login”)": [
-   "Die Releases von {REPO_ORG} können nicht gelesen werden (du brauchst die Einladung und „gh auth login“)."
-  ],
-  "the update failed:": [
-   "Das Update ist fehlgeschlagen:"
-  ],
-  "Close": [
-   "Schließen"
-  ],
-  "Maximize / restore": [
-   "Maximieren / Wiederherstellen"
-  ],
-  "Minimize": [
-   "Minimieren"
-  ],
   "Paste a link to begin": [
    "Füge einen Link ein, um zu beginnen"
   ],
   "WAITING": [
    "WARTET"
-  ],
-  "Link Checker · authorization": [
-   "Link Checker · Autorisierung"
-  ],
-  "Authorization": [
-   "Autorisierung"
-  ],
-  "Password": [
-   "Passwort"
-  ],
-  "Unlock": [
-   "Entsperren"
-  ],
-  "Security key": [
-   "Sicherheitsschlüssel"
-  ],
-  "PIN of the key": [
-   "PIN des Schlüssels"
-  ],
-  "Press the name of your key, then touch it when it blinks.": [
-   "Klicke auf den Namen deines Schlüssels und berühre ihn, wenn er blinkt."
-  ],
-  "↻ Look for the keys": [
-   "↻ Nach Schlüsseln suchen"
-  ],
-  "Cancel": [
-   "Abbrechen"
-  ],
-  "No key plugged in.": [
-   "Kein Schlüssel angeschlossen."
-  ],
-  "Wrong password.": [
-   "Falsches Passwort."
-  ],
-  "Touch the security key (it is blinking)…": [
-   "Sicherheitsschlüssel berühren (er blinkt)…"
-  ],
-  "⚙ Settings": [
-   "⚙ Einstellungen"
   ],
   "Paste here the link, or the whole message you received": [
    "Füge hier den Link oder die ganze erhaltene Nachricht ein."
@@ -551,6 +989,15 @@
   "Sandbox destroyed: page, cookies and downloaded files are gone.": [
    "Sandbox zerstört: Seite, Cookies und heruntergeladene Dateien sind weg."
   ],
+  "AI and keys": [
+   "KI und Schlüssel"
+  ],
+  "Sandbox": [
+   "Sandbox"
+  ],
+  "Size of the screen of the sandbox": [
+   "Größe des Sandbox-Fensters"
+  ],
   "Here you will see the page opened in the isolated browser.\nMouse and keyboard work; F11 for full screen.": [
    "Hier siehst du die im isolierten Browser geöffnete Seite.\nMaus und Tastatur funktionieren; F11 für den Vollbildmodus."
   ],
@@ -566,29 +1013,8 @@
   "The sandbox was not built.": [
    "Die Sandbox wurde nicht erstellt."
   ],
-  "Link Checker {VERSIONE} is up to date.": [
-   "Link Checker {VERSIONE} ist auf dem neuesten Stand."
-  ],
-  "Updates": [
-   "Aktualisierungen"
-  ],
-  "Link Checker {ultima} is available (here: {VERSIONE}).": [
-   "Link Checker {ultima} ist verfügbar (hier: {VERSIONE})."
-  ],
-  "New version": [
-   "Neue Version"
-  ],
-  "Update": [
-   "Aktualisieren"
-  ],
-  "Updating…": [
-   "Wird aktualisiert…"
-  ],
-  "Done. Close and reopen Link Checker to use the new version.": [
-   "Fertig. Schließe Link Checker und öffne ihn erneut, um die neue Version zu verwenden."
-  ],
-  "Link Checker is protected: your authorization is needed to open it.": [
-   "Link Checker ist geschützt: Deine Autorisierung ist erforderlich, um ihn zu öffnen."
+  "Rebuild the sandbox by itself every {GIORNI_VECCHIA} days, to have an up-to-date browser": [
+   "Sandbox alle {GIORNI_VECCHIA} Tage automatisch neu erstellen, um einen aktuellen Browser zu haben"
   ],
   "no Gemini key": [
    "kein Gemini-Schlüssel"
@@ -608,44 +1034,17 @@
   "Gemini did not reply. {ultimo}": [
    "Gemini hat nicht geantwortet. {ultimo}"
   ],
-  "Accent": [
-   "Akzent"
+  "podman is missing (package “podman”): it is needed for the sandbox": [
+   "podman fehlt (Paket „podman“): wird für die Sandbox benötigt"
   ],
-  "Background": [
-   "Hintergrund"
+  "the sandbox was not built:": [
+   "Die Sandbox wurde nicht erstellt:"
   ],
-  "Borders": [
-   "Ränder"
+  "the safety filter of podman is missing (seccomp.json, package “containers-common”)": [
+   "Der Sicherheitsfilter von podman fehlt (seccomp.json, Paket „containers-common“)"
   ],
-  "Fields": [
-   "Felder"
-  ],
-  "Panels": [
-   "Paneele"
-  ],
-  "Primary": [
-   "Primär"
-  ],
-  "Buttons": [
-   "Schaltflächen"
-  ],
-  "Danger": [
-   "Gefahr"
-  ],
-  "Doubtful": [
-   "Zweifelhaft"
-  ],
-  "Faint text": [
-   "Blasser Text"
-  ],
-  "Safe": [
-   "Sicher"
-  ],
-  "Text": [
-   "Text"
-  ],
-  "Text on the primary color": [
-   "Text auf Primärfarbe"
+  "the sandbox did not start": [
+   "Die Sandbox wurde nicht gestartet"
   ],
   "Add a key": [
    "Schlüssel hinzufügen"
@@ -665,74 +1064,11 @@
   "Add": [
    "Hinzufügen"
   ],
-  "Link Checker · settings": [
-   "Link Checker · Einstellungen"
-  ],
-  "AI and keys": [
-   "KI und Schlüssel"
-  ],
-  "Appearance": [
-   "Erscheinungsbild"
-  ],
-  "Protection": [
-   "Schutz"
-  ],
-  "Sandbox and version": [
-   "Sandbox und Version"
-  ],
-  "Color theme": [
-   "Farbdesign"
-  ],
-  "+ New theme from this one": [
-   "+ Neues Design aus diesem erstellen"
-  ],
-  "Folder of the themes": [
-   "Ordner der Designs"
-  ],
-  "The colors of a theme of yours are changed by pressing the small squares. Those of the app cannot be changed: create a new one.": [
-   "Die Farben eines eigenen Designs werden durch Drücken der kleinen Quadrate geändert. Die der App können nicht geändert werden: Erstelle ein neues."
-  ],
-  "Window": [
-   "Fenster"
-  ],
-  "Size of the text": [
-   "Textgröße"
-  ],
-  "Use the title bar of the system (from the next start)": [
-   "Systemtitelbalken verwenden (ab dem nächsten Start)"
-  ],
-  "Language": [
-   "Sprache"
-  ],
-  "More languages…": [
-   "Weitere Sprachen…"
-  ],
-  "Add a language with your own AI key, and look for corrected translations": [
-   "Füge eine Sprache mit deinem eigenen KI-Schlüssel hinzu und suche nach korrigierten Übersetzungen"
-  ],
-  "Valid from the next time you open the app.": [
-   "Gültig ab dem nächsten Öffnen der App."
-  ],
-  "Language of the system": [
-   "Systemsprache"
-  ],
-  "Languages": [
-   "Sprachen"
-  ],
-  "Name of the theme:": [
-   "Name des Designs:"
-  ],
-  "New theme": [
-   "Neues Design"
-  ],
   "Keys of the services": [
    "Diensteschlüssel"
   ],
   "You can add more than one per service: they are used from top to bottom, and when one is used up the next one takes over. At least one Gemini key is needed; the others add checks and are optional.": [
    "Du kannst mehr als einen pro Dienst hinzufügen: Sie werden von oben nach unten verwendet, und wenn einer aufgebraucht ist, übernimmt der nächste. Es ist mindestens ein Gemini-Schlüssel erforderlich; die anderen fügen Prüfungen hinzu und sind optional."
-  ],
-  "Key": [
-   "Schlüssel"
   ],
   "Name": [
    "Name"
@@ -742,9 +1078,6 @@
   ],
   "Use it earlier": [
    "Früher verwenden"
-  ],
-  "Remove": [
-   "Entfernen"
   ],
   "Try": [
    "Testen"
@@ -791,78 +1124,6 @@
   ],
   "“{x}” works.": [
    "„{x}“ funktioniert."
-  ],
-  "When to ask for the authorization": [
-   "Wann nach der Autorisierung fragen"
-  ],
-  "To open Link Checker": [
-   "Um Link Checker zu öffnen"
-  ],
-  "To open a link already reported as dangerous": [
-   "Um einen bereits als gefährlich gemeldeten Link zu öffnen"
-  ],
-  "With the security key ask for the PIN too, not only the touch": [
-   "Bei Verwendung des Sicherheitsschlüssels auch nach der PIN fragen, nicht nur nach der Berührung"
-  ],
-  "Set password": [
-   "Passwort festlegen"
-  ],
-  "Remove password": [
-   "Passwort entfernen"
-  ],
-  "Security keys (YubiKey, Token2…)": [
-   "Sicherheitsschlüssel (YubiKey, Token2…)"
-  ],
-  "+ Register a key": [
-   "+ Schlüssel registrieren"
-  ],
-  "One of the two is enough, password or registered key. It is there against starts by mistake: it does not encrypt the data, and whoever has access to your files can remove it. If you lose password and keys, delete ~/.config/link-checker/impostazioni.json.": [
-   "Eines von beiden reicht aus, Passwort oder registrierter Schlüssel. Dies schützt vor versehentlichem Starten: Es verschlüsselt die Daten nicht, und wer Zugriff auf deine Dateien hat, kann es entfernen. Wenn du Passwort und Schlüssel verlierst, lösche ~/.config/link-checker/impostazioni.json."
-  ],
-  "To change the protection your authorization is needed.": [
-   "Um den Schutz zu ändern, ist deine Autorisierung erforderlich."
-  ],
-  "No password": [
-   "Kein Passwort"
-  ],
-  "Password set": [
-   "Passwort festgelegt"
-  ],
-  "Change password": [
-   "Passwort ändern"
-  ],
-  "Protection off: set a password or register a key.": [
-   "Schutz aus: Lege ein Passwort fest oder registriere einen Schlüssel."
-  ],
-  "Neither of the two boxes is ticked: the authorization is never asked for.": [
-   "Keines der beiden Kästchen ist aktiviert: Es wird nie nach der Autorisierung gefragt."
-  ],
-  "New password (at least {MIN_PASSWORD} characters):": [
-   "Neues Passwort (mindestens {MIN_PASSWORD} Zeichen):"
-  ],
-  "Write it again:": [
-   "Erneut eingeben:"
-  ],
-  "The two passwords are different.": [
-   "Die beiden Passwörter stimmen nicht überein."
-  ],
-  "The tools of libfido2 are missing (package “libfido2” or “fido2-tools”).": [
-   "Die Werkzeuge von libfido2 fehlen (Paket „libfido2“ oder „fido2-tools“)."
-  ],
-  "No key plugged in: plug it in and try again.": [
-   "Kein Schlüssel angeschlossen: Bitte anschließen und erneut versuchen."
-  ],
-  "Register a key": [
-   "Schlüssel registrieren"
-  ],
-  "Write the PIN if the key has one, then press its name and touch it when it blinks.": [
-   "Gib die PIN ein, falls der Schlüssel eine hat, klicke dann auf seinen Namen und berühre ihn, wenn er blinkt."
-  ],
-  "PIN of the key (empty if it has none)": [
-   "PIN des Schlüssels (leer lassen, wenn keine vorhanden ist)"
-  ],
-  "Name to give it, for example “YubiKey of the key ring”": [
-   "Name für den Schlüssel, zum Beispiel „YubiKey vom Schlüsselbund“"
   ],
   "Lists downloaded to the PC": [
    "Auf den PC heruntergeladene Listen"
@@ -915,26 +1176,11 @@
    "{n} fehlgeschlagen: Die vorherige Kopie bleibt erhalten.",
    "{n} fehlgeschlagen: Die vorherigen Kopien bleiben erhalten."
   ],
-  "Sandbox": [
-   "Sandbox"
-  ],
   "Size of the screen (from the next opening)": [
    "Bildschirmgröße (ab dem nächsten Start)"
   ],
-  "Rebuild the sandbox by itself every {GIORNI_VECCHIA} days, to have an up-to-date browser": [
-   "Sandbox alle {GIORNI_VECCHIA} Tage automatisch neu erstellen, um einen aktuellen Browser zu haben"
-  ],
   "↻ Rebuild now": [
    "↻ Jetzt neu erstellen"
-  ],
-  "Version": [
-   "Version"
-  ],
-  "Look for updates at every start (GitHub)": [
-   "Bei jedem Start nach Updates suchen (GitHub)"
-  ],
-  "↻ Look for updates now": [
-   "↻ Jetzt nach Updates suchen"
   ],
   "Built today.": [
    "Heute erstellt."
@@ -955,114 +1201,6 @@
   "Rebuilding the sandbox": [
    "Sandbox wird neu erstellt"
   ],
-  "Get new and corrected translations from GitHub": [
-   "Neue und korrigierte Übersetzungen von GitHub abrufen"
-  ],
-  "Look for them now": [
-   "Jetzt suchen"
-  ],
-  "Add a language": [
-   "Sprache hinzufügen"
-  ],
-  "New language:": [
-   "Neue Sprache:"
-  ],
-  "Translated by:": [
-   "Übersetzt von:"
-  ],
-  "Forget the key": [
-   "Schlüssel vergessen"
-  ],
-  "Get one": [
-   "Schlüssel besorgen"
-  ],
-  "Your key:": [
-   "Dein Schlüssel:"
-  ],
-  "Translate and add": [
-   "Übersetzen und hinzufügen"
-  ],
-  "The texts of the app go to the service you choose, with your key: any cost is yours. The language stays on this computer.": [
-   "Die Texte der App gehen mit deinem Schlüssel an den von dir gewählten Dienst; etwaige Kosten trägst du. Die Sprache bleibt auf diesem Computer."
-  ],
-  "Change the key…": [
-   "Schlüssel ändern…"
-  ],
-  "Enter the key…": [
-   "Schlüssel eingeben…"
-  ],
-  "%1 (texts in English: %2)": [
-   "%1 (Englische Texte: %2)"
-  ],
-  "Complete": [
-   "Vervollständigen"
-  ],
-  "Save to a file…": [
-   "In Datei speichern…"
-  ],
-  "The key is not valid.": [
-   "Der Schlüssel ist ungültig."
-  ],
-  "The service is overloaded: try again in a while.": [
-   "Der Dienst ist überlastet: Versuche es später noch einmal."
-  ],
-  "The credit is over.": [
-   "Das Guthaben ist aufgebraucht."
-  ],
-  "The key is missing.": [
-   "Der Schlüssel fehlt."
-  ],
-  "The limit of this key is reached: try again later.": [
-   "Das Limit dieses Schlüssels ist erreicht: Versuche es später noch einmal."
-  ],
-  "It did not work: try again, or with another service.": [
-   "Es hat nicht funktioniert: Versuche es noch einmal oder mit einem anderen Dienst."
-  ],
-  "No answer: check the connection.": [
-   "Keine Antwort: Überprüfe die Verbindung."
-  ],
-  "Working…": [
-   "Wird ausgeführt…"
-  ],
-  "Updated: %1": [
-   "Aktualisiert: %1"
-  ],
-  "The translations are up to date.": [
-   "Die Übersetzungen sind auf dem neuesten Stand."
-  ],
-  "%1 added. Texts still in English: %2.": [
-   "%1 hinzugefügt. Texte noch auf Englisch: %2."
-  ],
-  "%1 is ready: choose it above.": [
-   "%1 ist bereit: Wähle es oben aus."
-  ],
-  "API key of %1:": [
-   "API-Schlüssel von %1:"
-  ],
-  "Key saved in the keyring.": [
-   "Schlüssel im Schlüsselbund gespeichert."
-  ],
-  "There is no keyring: the key is in a file only you can read.": [
-   "Es gibt keinen Schlüsselbund: Der Schlüssel befindet sich in einer Datei, die nur du lesen kannst."
-  ],
-  "Where should the language be saved?": [
-   "Wo soll die Sprache gespeichert werden?"
-  ],
-  "Language saved.": [
-   "Sprache gespeichert."
-  ],
-  "podman is missing (package “podman”): it is needed for the sandbox": [
-   "podman fehlt (Paket „podman“): wird für die Sandbox benötigt"
-  ],
-  "the sandbox was not built:": [
-   "Die Sandbox wurde nicht erstellt:"
-  ],
-  "the safety filter of podman is missing (seccomp.json, package “containers-common”)": [
-   "Der Sicherheitsfilter von podman fehlt (seccomp.json, Paket „containers-common“)"
-  ],
-  "the sandbox did not start": [
-   "Die Sandbox wurde nicht gestartet"
-  ],
   "✕ leave full screen (F11)": [
    "✕ Vollbildmodus verlassen (F11)"
   ],
@@ -1075,8 +1213,14 @@
   "Purple magma": [
    "Lila Magma"
   ],
-  "Classic neon": [
-   "Klassisches Neon"
+  "Cyberpunk light": [
+   "Cyberpunk hell"
+  ],
+  "Cyberpunk": [
+   "Cyberpunk"
+  ],
+  "Opens suspicious links in an isolated browser and says whether to trust them (scams, phishing, viruses)": [
+   "Öffnet verdächtige Links in einem isolierten Browser und gibt an, ob diesen vertraut werden kann (Betrug, Phishing, Viren)"
   ]
  }
 }

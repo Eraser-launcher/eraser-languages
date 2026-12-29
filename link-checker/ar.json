@@ -1,9 +1,54 @@
 {
  "language": "ar",
- "revision": 2,
+ "revision": 5,
  "texts": {
-  "Link Checker does not start: the Qt libraries for Python are missing ({e}). Install python-pyqt6.": [
-   "لا يبدأ Link Checker: مكتبات Qt الخاصة بـ Python مفقودة ({e}). تثبيت python-pyqt6."
+  "GitHub is not reachable: {e}": [
+   "GitHub لا يستجيب: {e}"
+  ],
+  "GitHub is not reachable or access denied:": [
+   "GitHub غير قابلة للوصول أو تم رفض الوصول:"
+  ],
+  "the versions on GitHub cannot be read (you need the invitation and “gh auth login”)": [
+   "تعذر قراءة الإصدارات على GitHub (تحتاج إلى الدعوة و «gh auth login»)"
+  ],
+  "this is the development folder: it does not update itself": [
+   "هذا مجلد التطوير: لا يتم تحديثه تلقائيًا"
+  ],
+  "the update failed:": [
+   "فشل التحديث:"
+  ],
+  "Color theme": [
+   "سمة الألوان"
+  ],
+  "Dark theme": [
+   "داكن"
+  ],
+  "Light theme": [
+   "فاتح"
+  ],
+  "Language": [
+   "اللغة"
+  ],
+  "Language of the system": [
+   "لغة النظام"
+  ],
+  "Start at system login (hidden in tray)": [
+   "الفتح عند تسجيل الدخول (مخفي في صينية النظام)"
+  ],
+  "✕ hides it in the tray instead of closing it": [
+   "✕ يخفيه في علبة النظام بدلاً من إغلاقه"
+  ],
+  "Look for a new version every time the app opens": [
+   "التحقق من وجود إصدار جديد عند فتح التطبيق"
+  ],
+  "Change of theme": [
+   "تغيير المظهر"
+  ],
+  "Title bar": [
+   "شريط العنوان"
+  ],
+  "{nome} is protected: your authorization is needed to open it.": [
+   "{nome} محمي: يلزم إذنك لفتحه."
   ],
   "the password must have at least {MIN_PASSWORD} characters": [
    "يجب أن تتكون كلمة المرور من {MIN_PASSWORD} أحرف على الأقل"
@@ -44,8 +89,464 @@
   "the signature of the key is not valid": [
    "توقيع المفتاح غير صالح"
   ],
-  "the settings cannot be read ({e}).\nFix or delete the file:\n{f}": [
-   "تعذر قراءة الإعدادات ({e}).\nأصلح الملف أو احذفه:\n{f}"
+  "authorization": [
+   "التفويض"
+  ],
+  "Authorization": [
+   "التفويض"
+  ],
+  "Both are needed: the password and the security key.": [
+   "كلاهما مطلوب: كلمة المرور ومفتاح الأمان."
+  ],
+  "Password": [
+   "كلمة المرور"
+  ],
+  "Unlock": [
+   "فتح القفل"
+  ],
+  "Security key": [
+   "مفتاح الأمان"
+  ],
+  "PIN of the key": [
+   "رقم PIN الخاص بالمفتاح"
+  ],
+  "Press the name of your key, then touch it when it blinks.": [
+   "اضغط على اسم مفتاحك، ثم العبث به عندما ييوميض."
+  ],
+  "↻ Look for the keys": [
+   "↻ البحث عن المفاتيح"
+  ],
+  "I lost the password or the key": [
+   "لقد فقدت كلمة المرور أو المفتاح"
+  ],
+  "Cancel": [
+   "إلغاء"
+  ],
+  "Good. Now the password.": [
+   "رائع. الآن كلمة المرور."
+  ],
+  "Good. Now the security key.": [
+   "رائع. الآن مفتاح الأمان."
+  ],
+  "No key plugged in.": [
+   "لا توجد مفاتيح متصلة."
+  ],
+  "Wrong password.": [
+   "كلمة المرور خاطئة."
+  ],
+  "Recovery code": [
+   "رمز الاسترداد"
+  ],
+  "Write the recovery code you saved when you turned the protection on:": [
+   "اكتب رمز الاسترداد الذي حفظته عند تفعيل الحماية:"
+  ],
+  "Wrong recovery code.": [
+   "رمز الاسترداد غير صحيح."
+  ],
+  "Touch the security key (it is blinking)…": [
+   "المس مفتاح الأمان (يومض)..."
+  ],
+  "Set password": [
+   "تعيين كلمة المرور"
+  ],
+  "Remove password": [
+   "إزالة كلمة المرور"
+  ],
+  "Security keys (YubiKey, Token2…)": [
+   "مفاتيح الأمان (YubiKey، Token2…)"
+  ],
+  "+ Register a key": [
+   "+ تسجيل مفتاح"
+  ],
+  "With the security key ask for the PIN too, not only the touch": [
+   "باستخدام مفتاح الأمان، اطلب رقم PIN أيضاً وليس اللمس فقط"
+  ],
+  "When and how": [
+   "متى وكيف"
+  ],
+  "Ask to open {nome}": [
+   "طلب الإذن عند فتح {nome}"
+  ],
+  "One is enough: password or key": [
+   "يكفي واحد فقط: كلمة المرور أو المفتاح"
+  ],
+  "Both are needed: password and key": [
+   "كلاهما مطلوب: كلمة المرور والمفتاح"
+  ],
+  "New recovery code": [
+   "رمز استرداد جديد"
+  ],
+  "It keeps out whoever uses your computer for a moment. It does not encrypt the files: whoever can reach them can still read them, and can remove the protection by deleting {file}.": [
+   "تمنع من يستخدم حاسوبك للحظات. لا تشفّر الملفات: من يمكنه الوصول إليها يستطيع قراءتها، ويمكنه إزالة الحماية بحذف {file}."
+  ],
+  "To change the protection your authorization is needed.": [
+   "لتغيير الحماية، يلزم الحصول على إذنك."
+  ],
+  "Write down this code and keep it in a safe place: it opens {nome} if you lose the password or the key. It is shown only now.": [
+   "اكتب هذا الرمز واحتفظ به في مكان آمن: فهو يفتح {nome} إذا فقدت كلمة المرور أو المفتاح. يظهر هذا الرمز الآن فقط."
+  ],
+  "Copy and close": [
+   "نسخ وإغلاق"
+  ],
+  "I wrote it down": [
+   "لقد قمت بكتابته"
+  ],
+  "No password": [
+   "بلا كلمة مرور"
+  ],
+  "Password set": [
+   "تم تعيين كلمة المرور"
+  ],
+  "Change password": [
+   "تغيير كلمة المرور"
+  ],
+  "Remove": [
+   "إزالة"
+  ],
+  "Protection off: set a password or register a key.": [
+   "الحماية معطلة: قم بتعيين كلمة مرور أو تسجيل مفتاح."
+  ],
+  "The box below is not ticked: the authorization is never asked for.": [
+   "المربع أدناه غير محدد: لن يُطلب الإذن أبدًا."
+  ],
+  "New password (at least {MIN_PASSWORD} characters):": [
+   "كلمة المرور الجديدة ({MIN_PASSWORD} أحرف على الأقل):"
+  ],
+  "Write it again:": [
+   "اكتبها مرة أخرى:"
+  ],
+  "The two passwords are different.": [
+   "كلمتا المرور غير متطابقتين."
+  ],
+  "Key": [
+   "مفتاح"
+  ],
+  "The tools of libfido2 are missing (package “libfido2” or “fido2-tools”).": [
+   "أدوات libfido2 غير موجودة (الحزمة “libfido2” أو “fido2-tools”)."
+  ],
+  "No key plugged in: plug it in and try again.": [
+   "لا يوجد مفتاح متصل: قم بتوصيله وحاول مرة أخرى."
+  ],
+  "Register a key": [
+   "تسجيل مفتاح"
+  ],
+  "Write the PIN if the key has one, then press its name and touch it when it blinks.": [
+   "اكتب رقم PIN إذا كان المفتاح يمتلك واحداً، ثم اضغط على اسمه ولمسه عندما يومض."
+  ],
+  "PIN of the key (empty if it has none)": [
+   "رقم PIN الخاص بالمفتاح (اتركه فارغاً إذا لم يكن له رقم)"
+  ],
+  "Name to give it, for example “YubiKey of the key ring”": [
+   "الاسم المراد تعيينه، مثل “YubiKey الخاص بسلسلة المفاتيح”"
+  ],
+  "Close": [
+   "إغلاق"
+  ],
+  "Maximize / restore": [
+   "تكبير / استعادة"
+  ],
+  "Minimize": [
+   "تصغير"
+  ],
+  "{nome}: unexpected error": [
+   "{nome}: خطأ غير متوقع"
+  ],
+  "Something went wrong, but {nome} remains open.\n\n{breve}\n\nDetails in {registro}": [
+   "حدث خطأ ما، لكن {nome} يظل مفتوحاً.\n\n{breve}\n\nالتفاصيل في {registro}"
+  ],
+  "⚙ Settings": [
+   "⚙ الإعدادات"
+  ],
+  "Show / hide": [
+   "إظهار / إخفاء"
+  ],
+  "Settings…": [
+   "الإعدادات…"
+  ],
+  "Exit": [
+   "خروج"
+  ],
+  "Updates": [
+   "التحديثات"
+  ],
+  "{nome} {versione} is up to date.": [
+   "{nome} {versione} محدث."
+  ],
+  "New version": [
+   "إصدار جديد"
+  ],
+  "{nome} {ultima} is available (here: {versione}).": [
+   "{nome} {ultima} متاح (هنا: {versione})."
+  ],
+  "Update": [
+   "تحديث"
+  ],
+  "updating…": [
+   "جاري التحديث…"
+  ],
+  "Done. Open {nome} again now, to use the new version?": [
+   "تم. هل تريد إعادة فتح {nome} الآن لاستخدام الإصدار الجديد؟"
+  ],
+  "Running in the tray: click the icon to reopen, right-click → Exit to close.": [
+   "يعمل في علبة النظام: انقر على الأيقونة لإعادة الفتح، وانقر بالزر الأيمن → خروج للإغلاق."
+  ],
+  "Opening and closing": [
+   "الفتح والإغلاق"
+  ],
+  "To close it for good: right-click on the icon in the tray → Exit.": [
+   "لإغلاق التطبيق نهائيًا: انقر بالزر الأيمن على الأيقونة في علبة النظام → خروج."
+  ],
+  "Change": [
+   "تغيير"
+  ],
+  "Theme": [
+   "السمة"
+  ],
+  "Dark from": [
+   "داكن من الساعة"
+  ],
+  "until": [
+   "حتى"
+  ],
+  "+ New theme from this one": [
+   "+ سمة جديدة من هذه السمة"
+  ],
+  "Folder of the themes": [
+   "مجلد السمات"
+  ],
+  "Window": [
+   "النافذة"
+  ],
+  "Size of the text (not with the theme of the system)": [
+   "حجم النص (لا ينطبق مع سمة النظام)"
+  ],
+  "More languages…": [
+   "المزيد من اللغات…"
+  ],
+  "Add a language with your own AI key, and look for corrected translations": [
+   "إضافة لغة باستخدام مفتاح الذكاء الاصطناعي الخاص بك، والبحث عن ترجمات صحيحة"
+  ],
+  "Valid from the next time you open the app.": [
+   "يسري اعتباراً من المرة القادمة التي تفتح فيها التطبيق."
+  ],
+  "Press a small square to change that color.": [
+   "اضغط على مربع صغير لتغيير هذا اللون."
+  ],
+  "To change the colors create a theme of yours from this one.": [
+   "لتغيير الألوان، أنشئ سمة خاصة بك بناءً على هذه السمة."
+  ],
+  "Name of the theme:": [
+   "اسم السمة:"
+  ],
+  "New theme": [
+   "سمة جديدة"
+  ],
+  "Languages": [
+   "اللغات"
+  ],
+  "Look for updates now": [
+   "التحقق من وجود تحديثات الآن"
+  ],
+  "This copy ({cartella}) does not update itself.": [
+   "هذه النسخة ({cartella}) لا يتم تحديثها تلقائيًا."
+  ],
+  "Settings": [
+   "الإعدادات"
+  ],
+  "General": [
+   "عام"
+  ],
+  "Keys": [
+   "المفاتيح"
+  ],
+  "Appearance": [
+   "المظهر"
+  ],
+  "Protection": [
+   "الحماية"
+  ],
+  "Version": [
+   "الإصدار"
+  ],
+  "Get new and corrected translations from GitHub": [
+   "احصل على ترجمات جديدة ومصححة من GitHub"
+  ],
+  "Look for them now": [
+   "البحث عنها الآن"
+  ],
+  "Add a language": [
+   "إضافة لغة"
+  ],
+  "New language:": [
+   "لغة جديدة:"
+  ],
+  "Translated by:": [
+   "ترجمة:"
+  ],
+  "Forget the key": [
+   "نسيان المفتاح"
+  ],
+  "Get one": [
+   "احصل على واحد"
+  ],
+  "Your key:": [
+   "مفتاحك:"
+  ],
+  "Translate and add": [
+   "ترجمة وإضافة"
+  ],
+  "The texts of the app go to the service you choose, with your key: any cost is yours. The language stays on this computer.": [
+   "نصوص التطبيق تذهب إلى الخدمة التي تختارها، باستخدام مفتاحك: أي تكلفة تقع على عاتقك. لغة التطبيق تبقى على هذا الحاسوب."
+  ],
+  "Change the key…": [
+   "تغيير المفتاح…"
+  ],
+  "Enter the key…": [
+   "أدخل المفتاح…"
+  ],
+  "%1 (texts in English: %2)": [
+   "%1 (النصوص بالإنجليزية: %2)"
+  ],
+  "Complete": [
+   "إكمال"
+  ],
+  "Save to a file…": [
+   "الحفظ إلى ملف…"
+  ],
+  "The key is not valid.": [
+   "المفتاح غير صالح."
+  ],
+  "The service is overloaded: try again in a while.": [
+   "الخدمة مشغولة جداً: حاول مرة أخرى لاحقاً."
+  ],
+  "The credit is over.": [
+   "انتهى الرصيد."
+  ],
+  "The key is missing.": [
+   "المفتاح مفقود."
+  ],
+  "The limit of this key is reached: try again later.": [
+   "تم بلوغ الحد الأقصى لهذا المفتاح: حاول مرة أخرى لاحقاً."
+  ],
+  "It did not work: try again, or with another service.": [
+   "لم ينجح الأمر: حاول مرة أخرى، أو استخدم خدمة أخرى."
+  ],
+  "No answer: check the connection.": [
+   "لا توجد استجابة: تحقق من الاتصال."
+  ],
+  "Working…": [
+   "جاري العمل…"
+  ],
+  "Updated: %1": [
+   "المحدث: %1"
+  ],
+  "The translations are up to date.": [
+   "الترجمات محدثة."
+  ],
+  "%1 added. Texts still in English: %2.": [
+   "تمت إضافة %1. النصوص التي لا تزال بالإنجليزية: %2."
+  ],
+  "%1 is ready: choose it above.": [
+   "%1 جاهز: اختره أعلاه."
+  ],
+  "API key of %1:": [
+   "مفتاح API الخاص بـ %1:"
+  ],
+  "Key saved in the keyring.": [
+   "تم حفظ المفتاح في سلسلة المفاتيح."
+  ],
+  "There is no keyring: the key is in a file only you can read.": [
+   "لا توجد سلسلة مفاتيح: تم حفظ المفتاح في ملف لا يمكن لأحد سواك قراءته."
+  ],
+  "Where should the language be saved?": [
+   "أين تريد حفظ اللغة؟"
+  ],
+  "Language saved.": [
+   "تم حفظ اللغة."
+  ],
+  "invalid value for {id}: {testo}": [
+   "قيمة غير صالحة لـ {id}: {testo}"
+  ],
+  "unknown option: {a}": [
+   "خيار غير معروف: {a}"
+  ],
+  "Click a box and press the keys you want. Two for each command; Delete empties the box.": [
+   "انقر فوق مربع واضغط على المفاتيح التي تريدها. مفتاحان لكل أمر؛ زر Delete يفرغ المربع."
+  ],
+  "Command": [
+   "الأمر"
+  ],
+  "Or": [
+   "أو"
+  ],
+  "Back to the original keys": [
+   "العودة إلى المفاتيح الأصلية"
+  ],
+  "Those keys were of “{nome}”: now it does not have them any more.": [
+   "تلك المفاتيح تخص «{nome}»: لم تعد مخصصة له بعد الآن."
+  ],
+  "Background": [
+   "الخلفية"
+  ],
+  "Borders": [
+   "الحدود"
+  ],
+  "Fields": [
+   "الحقول"
+  ],
+  "Panels": [
+   "لوحات"
+  ],
+  "Primary": [
+   "أساسي"
+  ],
+  "Accent": [
+   "اللون الرئيسي"
+  ],
+  "Buttons": [
+   "الأزرار"
+  ],
+  "Danger": [
+   "خطر"
+  ],
+  "Good": [
+   "جيد"
+  ],
+  "Warning": [
+   "تحذير"
+  ],
+  "Faint text": [
+   "نص باهت"
+  ],
+  "Text": [
+   "النص"
+  ],
+  "Text on the primary color": [
+   "النص على اللون الرئيسي"
+  ],
+  "Always the same": [
+   "دائمًا نفسه"
+  ],
+  "Light or dark by the clock": [
+   "فاتح أو داكن حسب الوقت"
+  ],
+  "Light or dark like the system": [
+   "فاتح أو داكن مثل النظام"
+  ],
+  "Like the theme": [
+   "مثل السمة"
+  ],
+  "Of the app": [
+   "للتطبيق"
+  ],
+  "Of the system": [
+   "للنظام"
+  ],
+  "The one of the system": [
+   "سمة النظام"
+  ],
+  "Ask to open a link already reported as dangerous": [
+   "السؤال قبل فتح رابط تم الإبلاغ عن خطورته مسبقاً"
   ],
   "Gemini (AI)": [
    "Gemini (الذكاء الاصطناعي)"
@@ -186,74 +687,11 @@
    "وُلِد النطاق قبل {n} يوماً",
    "وُلِد النطاق قبل {n} يوم"
   ],
-  "the command {x} is missing": [
-   "الأمر {x} مفقود"
-  ],
-  "GitHub did not reply in time": [
-   "لم تستجب GitHub في الوقت المناسب"
-  ],
-  "GitHub is not reachable or access denied:": [
-   "GitHub غير قابلة للوصول أو تم رفض الوصول:"
-  ],
-  "the releases of {REPO_ORG} cannot be read (you need the invitation and “gh auth login”)": [
-   "تعذر قراءة إصدارات {REPO_ORG} (تحتاج إلى الدعوة و \"gh auth login\")"
-  ],
-  "the update failed:": [
-   "فشل التحديث:"
-  ],
-  "Close": [
-   "إغلاق"
-  ],
-  "Maximize / restore": [
-   "تكبير / استعادة"
-  ],
-  "Minimize": [
-   "تصغير"
-  ],
   "Paste a link to begin": [
    "الصق رابطاً للبدء"
   ],
   "WAITING": [
    "قيد الانتظار"
-  ],
-  "Link Checker · authorization": [
-   "Link Checker · الترخيص"
-  ],
-  "Authorization": [
-   "التفويض"
-  ],
-  "Password": [
-   "كلمة المرور"
-  ],
-  "Unlock": [
-   "فتح القفل"
-  ],
-  "Security key": [
-   "مفتاح الأمان"
-  ],
-  "PIN of the key": [
-   "رقم PIN الخاص بالمفتاح"
-  ],
-  "Press the name of your key, then touch it when it blinks.": [
-   "اضغط على اسم مفتاحك، ثم العبث به عندما ييوميض."
-  ],
-  "↻ Look for the keys": [
-   "↻ البحث عن المفاتيح"
-  ],
-  "Cancel": [
-   "إلغاء"
-  ],
-  "No key plugged in.": [
-   "لا توجد مفاتيح متصلة."
-  ],
-  "Wrong password.": [
-   "كلمة المرور خاطئة."
-  ],
-  "Touch the security key (it is blinking)…": [
-   "المس مفتاح الأمان (يومض)..."
-  ],
-  "⚙ Settings": [
-   "⚙ الإعدادات"
   ],
   "Paste here the link, or the whole message you received": [
    "الصق هنا الرابط، أو الرسالة بأكملها التي تلقيتها"
@@ -575,6 +1013,15 @@
   "Sandbox destroyed: page, cookies and downloaded files are gone.": [
    "تم تدمير البيئة المعزولة: اختفت الصفحة وملفات تعريف الارتباط والملفات المُنزَّلة."
   ],
+  "AI and keys": [
+   "الذكاء الاصطناعي والمفاتيح"
+  ],
+  "Sandbox": [
+   "البيئة المعزولة (Sandbox)"
+  ],
+  "Size of the screen of the sandbox": [
+   "حجم شاشة البيئة المعزولة (الساندوق)"
+  ],
   "Here you will see the page opened in the isolated browser.\nMouse and keyboard work; F11 for full screen.": [
    "سترى هنا الصفحة المفتوحة في المتصفح المعزول.\nيعمل الماوس لوحة المفاتيح؛ F11 لملء الشاشة."
   ],
@@ -590,29 +1037,8 @@
   "The sandbox was not built.": [
    "لم يتم بناء البيئة المعزولة."
   ],
-  "Link Checker {VERSIONE} is up to date.": [
-   "رابط Link Checker {VERSIONE} مُحدَّث."
-  ],
-  "Updates": [
-   "التحديثات"
-  ],
-  "Link Checker {ultima} is available (here: {VERSIONE}).": [
-   "يتوفر Link Checker {ultima} (هنا: {VERSIONE})."
-  ],
-  "New version": [
-   "إصدار جديد"
-  ],
-  "Update": [
-   "تحديث"
-  ],
-  "Updating…": [
-   "جارٍ التحديث…"
-  ],
-  "Done. Close and reopen Link Checker to use the new version.": [
-   "تم. أغلق Link Checker وأعد فتحه لاستخدام الإصدار الجديد."
-  ],
-  "Link Checker is protected: your authorization is needed to open it.": [
-   "Link Checker محمي: يلزم إذنك لفتحه."
+  "Rebuild the sandbox by itself every {GIORNI_VECCHIA} days, to have an up-to-date browser": [
+   "إعادة بناء البيئة المعزولة تلقائياً كل {GIORNI_VECCHIA} أيام، للحصول على متصفح محدث"
   ],
   "no Gemini key": [
    "لا يوجد مفتاح Gemini"
@@ -632,44 +1058,17 @@
   "Gemini did not reply. {ultimo}": [
    "لم يرد Gemini. {ultimo}"
   ],
-  "Accent": [
-   "اللون الرئيسي"
+  "podman is missing (package “podman”): it is needed for the sandbox": [
+   "podman مفقود (الحزمة “podman”): مطلوب للبيئة المعزولة"
   ],
-  "Background": [
-   "الخلفية"
+  "the sandbox was not built:": [
+   "لم يتم بناء البيئة المعزولة:"
   ],
-  "Borders": [
-   "الحدود"
+  "the safety filter of podman is missing (seccomp.json, package “containers-common”)": [
+   "مرشح الأمان الخاص بـ podman مفقود (seccomp.json، الحزمة “containers-common”)"
   ],
-  "Fields": [
-   "الحقول"
-  ],
-  "Panels": [
-   "لوحات"
-  ],
-  "Primary": [
-   "أساسي"
-  ],
-  "Buttons": [
-   "الأزرار"
-  ],
-  "Danger": [
-   "خطر"
-  ],
-  "Doubtful": [
-   "مُشكوك فيه"
-  ],
-  "Faint text": [
-   "نص باهت"
-  ],
-  "Safe": [
-   "آمن"
-  ],
-  "Text": [
-   "النص"
-  ],
-  "Text on the primary color": [
-   "النص على اللون الرئيسي"
+  "the sandbox did not start": [
+   "لم تبدأ البيئة المعزولة"
   ],
   "Add a key": [
    "إضافة مفتاح"
@@ -689,74 +1088,11 @@
   "Add": [
    "إضافة"
   ],
-  "Link Checker · settings": [
-   "Link Checker · الإعدادات"
-  ],
-  "AI and keys": [
-   "الذكاء الاصطناعي والمفاتيح"
-  ],
-  "Appearance": [
-   "المظهر"
-  ],
-  "Protection": [
-   "الحماية"
-  ],
-  "Sandbox and version": [
-   "البيئة المعزولة والإصدار"
-  ],
-  "Color theme": [
-   "سمة الألوان"
-  ],
-  "+ New theme from this one": [
-   "+ سمة جديدة من هذه السمة"
-  ],
-  "Folder of the themes": [
-   "مجلد السمات"
-  ],
-  "The colors of a theme of yours are changed by pressing the small squares. Those of the app cannot be changed: create a new one.": [
-   "يتم تغيير ألوان سمتك الخاصة بالضغط على المربعات الصغيرة. لا يمكن تغيير ألوان التطبيق: أنشئ سمة جديدة."
-  ],
-  "Window": [
-   "النافذة"
-  ],
-  "Size of the text": [
-   "حجم النص"
-  ],
-  "Use the title bar of the system (from the next start)": [
-   "استخدام شريط عنوان النظام (من التشغيل القادم)"
-  ],
-  "Language": [
-   "اللغة"
-  ],
-  "More languages…": [
-   "المزيد من اللغات…"
-  ],
-  "Add a language with your own AI key, and look for corrected translations": [
-   "إضافة لغة باستخدام مفتاح الذكاء الاصطناعي الخاص بك، والبحث عن ترجمات صحيحة"
-  ],
-  "Valid from the next time you open the app.": [
-   "يسري اعتباراً من المرة القادمة التي تفتح فيها التطبيق."
-  ],
-  "Language of the system": [
-   "لغة النظام"
-  ],
-  "Languages": [
-   "اللغات"
-  ],
-  "Name of the theme:": [
-   "اسم السمة:"
-  ],
-  "New theme": [
-   "سمة جديدة"
-  ],
   "Keys of the services": [
    "مفاتيح الخدمات"
   ],
   "You can add more than one per service: they are used from top to bottom, and when one is used up the next one takes over. At least one Gemini key is needed; the others add checks and are optional.": [
    "يمكنك إضافة أكثر من مفتاح لكل خدمة: تُستخدم من الأعلى إلى الأسفل، وعند نفاد أحدها ينتقل إلى التالي. يلزم مفتاح Gemini واحد على الأقل؛ وتضيف المفاتيح الأخرى عمليات تحقق وهي اختيارية."
-  ],
-  "Key": [
-   "مفتاح"
   ],
   "Name": [
    "الاسم"
@@ -766,9 +1102,6 @@
   ],
   "Use it earlier": [
    "استخدمه مبكراً"
-  ],
-  "Remove": [
-   "إزالة"
   ],
   "Try": [
    "تجربة"
@@ -819,78 +1152,6 @@
   ],
   "“{x}” works.": [
    "“{x}” يعمل."
-  ],
-  "When to ask for the authorization": [
-   "متى يتم طلب المصادقة"
-  ],
-  "To open Link Checker": [
-   "فتح Link Checker"
-  ],
-  "To open a link already reported as dangerous": [
-   "فتح رابط تم الإبلاغ عنه مسبقاً بأنه خطير"
-  ],
-  "With the security key ask for the PIN too, not only the touch": [
-   "باستخدام مفتاح الأمان، اطلب رقم PIN أيضاً وليس اللمس فقط"
-  ],
-  "Set password": [
-   "تعيين كلمة المرور"
-  ],
-  "Remove password": [
-   "إزالة كلمة المرور"
-  ],
-  "Security keys (YubiKey, Token2…)": [
-   "مفاتيح الأمان (YubiKey، Token2…)"
-  ],
-  "+ Register a key": [
-   "+ تسجيل مفتاح"
-  ],
-  "One of the two is enough, password or registered key. It is there against starts by mistake: it does not encrypt the data, and whoever has access to your files can remove it. If you lose password and keys, delete ~/.config/link-checker/impostazioni.json.": [
-   "يكفي أحد الأمرين، كلمة المرور أو المفتاح المسجل. وُضع هذا لمنع التشغيل عن طريق الخطأ: فهو لا يقوم بتشفير البيانات، ويمكن لمن يمكنه الوصول إلى ملفاتك إزالته. إذا فقدت كلمة المرور والمفاتيح، احذف ~/.config/link-checker/impostazioni.json."
-  ],
-  "To change the protection your authorization is needed.": [
-   "لتغيير الحماية، يلزم الحصول على إذنك."
-  ],
-  "No password": [
-   "بلا كلمة مرور"
-  ],
-  "Password set": [
-   "تم تعيين كلمة المرور"
-  ],
-  "Change password": [
-   "تغيير كلمة المرور"
-  ],
-  "Protection off: set a password or register a key.": [
-   "الحماية معطلة: قم بتعيين كلمة مرور أو تسجيل مفتاح."
-  ],
-  "Neither of the two boxes is ticked: the authorization is never asked for.": [
-   "لم يتم تحديد أي من المربعين: لا يُطلب الإذن أبداً."
-  ],
-  "New password (at least {MIN_PASSWORD} characters):": [
-   "كلمة المرور الجديدة ({MIN_PASSWORD} أحرف على الأقل):"
-  ],
-  "Write it again:": [
-   "اكتبها مرة أخرى:"
-  ],
-  "The two passwords are different.": [
-   "كلمتا المرور غير متطابقتين."
-  ],
-  "The tools of libfido2 are missing (package “libfido2” or “fido2-tools”).": [
-   "أدوات libfido2 غير موجودة (الحزمة “libfido2” أو “fido2-tools”)."
-  ],
-  "No key plugged in: plug it in and try again.": [
-   "لا يوجد مفتاح متصل: قم بتوصيله وحاول مرة أخرى."
-  ],
-  "Register a key": [
-   "تسجيل مفتاح"
-  ],
-  "Write the PIN if the key has one, then press its name and touch it when it blinks.": [
-   "اكتب رقم PIN إذا كان المفتاح يمتلك واحداً، ثم اضغط على اسمه ولمسه عندما يومض."
-  ],
-  "PIN of the key (empty if it has none)": [
-   "رقم PIN الخاص بالمفتاح (اتركه فارغاً إذا لم يكن له رقم)"
-  ],
-  "Name to give it, for example “YubiKey of the key ring”": [
-   "الاسم المراد تعيينه، مثل “YubiKey الخاص بسلسلة المفاتيح”"
   ],
   "Lists downloaded to the PC": [
    "القوائم التي تم تنزيلها على الحاسوب"
@@ -955,26 +1216,11 @@
    "فشل {n}: تبقى النسخ السابقة.",
    "فشل {n}: تبقى النسخ السابقة."
   ],
-  "Sandbox": [
-   "البيئة المعزولة (Sandbox)"
-  ],
   "Size of the screen (from the next opening)": [
    "حجم الشاشة (بدءاً من الفتحة التالية)"
   ],
-  "Rebuild the sandbox by itself every {GIORNI_VECCHIA} days, to have an up-to-date browser": [
-   "إعادة بناء البيئة المعزولة تلقائياً كل {GIORNI_VECCHIA} أيام، للحصول على متصفح محدث"
-  ],
   "↻ Rebuild now": [
    "↻ إعادة البناء الآن"
-  ],
-  "Version": [
-   "الإصدار"
-  ],
-  "Look for updates at every start (GitHub)": [
-   "البحث عن التحديثات عند كل بدء تشغيل (GitHub)"
-  ],
-  "↻ Look for updates now": [
-   "↻ البحث عن التحديثات الآن"
   ],
   "Built today.": [
    "تم الإنشاء اليوم."
@@ -999,114 +1245,6 @@
   "Rebuilding the sandbox": [
    "إعادة بناء البيئة المعزولة"
   ],
-  "Get new and corrected translations from GitHub": [
-   "احصل على ترجمات جديدة ومصححة من GitHub"
-  ],
-  "Look for them now": [
-   "البحث عنها الآن"
-  ],
-  "Add a language": [
-   "إضافة لغة"
-  ],
-  "New language:": [
-   "لغة جديدة:"
-  ],
-  "Translated by:": [
-   "ترجمة:"
-  ],
-  "Forget the key": [
-   "نسيان المفتاح"
-  ],
-  "Get one": [
-   "احصل على واحد"
-  ],
-  "Your key:": [
-   "مفتاحك:"
-  ],
-  "Translate and add": [
-   "ترجمة وإضافة"
-  ],
-  "The texts of the app go to the service you choose, with your key: any cost is yours. The language stays on this computer.": [
-   "نصوص التطبيق تذهب إلى الخدمة التي تختارها، باستخدام مفتاحك: أي تكلفة تقع على عاتقك. لغة التطبيق تبقى على هذا الحاسوب."
-  ],
-  "Change the key…": [
-   "تغيير المفتاح…"
-  ],
-  "Enter the key…": [
-   "أدخل المفتاح…"
-  ],
-  "%1 (texts in English: %2)": [
-   "%1 (النصوص بالإنجليزية: %2)"
-  ],
-  "Complete": [
-   "إكمال"
-  ],
-  "Save to a file…": [
-   "الحفظ إلى ملف…"
-  ],
-  "The key is not valid.": [
-   "المفتاح غير صالح."
-  ],
-  "The service is overloaded: try again in a while.": [
-   "الخدمة مشغولة جداً: حاول مرة أخرى لاحقاً."
-  ],
-  "The credit is over.": [
-   "انتهى الرصيد."
-  ],
-  "The key is missing.": [
-   "المفتاح مفقود."
-  ],
-  "The limit of this key is reached: try again later.": [
-   "تم بلوغ الحد الأقصى لهذا المفتاح: حاول مرة أخرى لاحقاً."
-  ],
-  "It did not work: try again, or with another service.": [
-   "لم ينجح الأمر: حاول مرة أخرى، أو استخدم خدمة أخرى."
-  ],
-  "No answer: check the connection.": [
-   "لا توجد استجابة: تحقق من الاتصال."
-  ],
-  "Working…": [
-   "جاري العمل…"
-  ],
-  "Updated: %1": [
-   "المحدث: %1"
-  ],
-  "The translations are up to date.": [
-   "الترجمات محدثة."
-  ],
-  "%1 added. Texts still in English: %2.": [
-   "تمت إضافة %1. النصوص التي لا تزال بالإنجليزية: %2."
-  ],
-  "%1 is ready: choose it above.": [
-   "%1 جاهز: اختره أعلاه."
-  ],
-  "API key of %1:": [
-   "مفتاح API الخاص بـ %1:"
-  ],
-  "Key saved in the keyring.": [
-   "تم حفظ المفتاح في سلسلة المفاتيح."
-  ],
-  "There is no keyring: the key is in a file only you can read.": [
-   "لا توجد سلسلة مفاتيح: تم حفظ المفتاح في ملف لا يمكن لأحد سواك قراءته."
-  ],
-  "Where should the language be saved?": [
-   "أين تريد حفظ اللغة؟"
-  ],
-  "Language saved.": [
-   "تم حفظ اللغة."
-  ],
-  "podman is missing (package “podman”): it is needed for the sandbox": [
-   "podman مفقود (الحزمة “podman”): مطلوب للبيئة المعزولة"
-  ],
-  "the sandbox was not built:": [
-   "لم يتم بناء البيئة المعزولة:"
-  ],
-  "the safety filter of podman is missing (seccomp.json, package “containers-common”)": [
-   "مرشح الأمان الخاص بـ podman مفقود (seccomp.json، الحزمة “containers-common”)"
-  ],
-  "the sandbox did not start": [
-   "لم تبدأ البيئة المعزولة"
-  ],
   "✕ leave full screen (F11)": [
    "✕ الخروج من ملء الشاشة (F11)"
   ],
@@ -1119,8 +1257,14 @@
   "Purple magma": [
    "صهارة بنفسجية"
   ],
-  "Classic neon": [
-   "نيون كلاسيكي"
+  "Cyberpunk light": [
+   "Cyberpunk الفاتح"
+  ],
+  "Cyberpunk": [
+   "Cyberpunk"
+  ],
+  "Opens suspicious links in an isolated browser and says whether to trust them (scams, phishing, viruses)": [
+   "يفتح الروابط المشبوهة في متصفح معزول ويوضح ما إذا كان يجب الوثوق بها (عمليات الاحتيال، التصيد الاحتيالي، الفيروسات)"
   ]
  }
 }
