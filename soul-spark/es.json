@@ -1,6 +1,6 @@
 {
  "language": "es",
- "revision": 11,
+ "revision": 16,
  "texts": {
   "Example: colored veil": [
    "Ejemplo: velo de color"
@@ -1679,6 +1679,552 @@
   "Double beat (thump-thump)": [
    "Doble latido (tum-tum)"
   ],
+  "GitHub is not reachable: {e}": [
+   "GitHub no responde: {e}"
+  ],
+  "GitHub is not reachable or access denied:": [
+   "GitHub no está accesible o se denegó el acceso:"
+  ],
+  "the versions on GitHub cannot be read (you need the invitation and “gh auth login”)": [
+   "no se pueden leer las versiones en GitHub (necesitas la invitación y «gh auth login»)"
+  ],
+  "this is the development folder: it does not update itself": [
+   "esta es la carpeta de desarrollo: no se actualiza sola"
+  ],
+  "the update failed:": [
+   "la actualización falló:"
+  ],
+  "Color theme": [
+   "Tema de color"
+  ],
+  "Dark theme": [
+   "Tema oscuro"
+  ],
+  "Light theme": [
+   "Tema claro"
+  ],
+  "Language": [
+   "Idioma"
+  ],
+  "Language of the system": [
+   "Idioma del sistema"
+  ],
+  "Start at system login (hidden in tray)": [
+   "Iniciar al iniciar sesión en el sistema (oculto en la bandeja del sistema)"
+  ],
+  "✕ hides it in the tray instead of closing it": [
+   "✕ lo oculta en la bandeja en lugar de cerrarlo"
+  ],
+  "Look for a new version every time the app opens": [
+   "Buscar una versión nueva cada vez que se abra la aplicación"
+  ],
+  "Change of theme": [
+   "Cambio de tema"
+  ],
+  "Title bar": [
+   "Barra de título"
+  ],
+  "{nome} is protected: your authorization is needed to open it.": [
+   "{nome} está protegida: se necesita tu autorización para abrirla."
+  ],
+  "the password must have at least {MIN_PASSWORD} characters": [
+   "la contraseña debe tener al menos {MIN_PASSWORD} caracteres"
+  ],
+  "time's up: the key was not touched": [
+   "tiempo agotado: no se tocó la llave"
+  ],
+  "this key wants its PIN: write it and try again": [
+   "esta llave requiere su PIN: escríbalo e inténtelo de nuevo"
+  ],
+  "wrong PIN (after too many attempts the key locks itself)": [
+   "PIN incorrecto (tras demasiados intentos la llave se bloquea)"
+  ],
+  "PIN locked: unplug the key and plug it in again, or it has to be reset": [
+   "PIN bloqueado: desconecte y vuelva a conectar la llave, o deberá restablecerse"
+  ],
+  "this key is not among the registered ones": [
+   "esta llave no está entre las registradas"
+  ],
+  "the key was not touched in time": [
+   "la llave no se tocó a tiempo"
+  ],
+  "no message": [
+   "ningún mensaje"
+  ],
+  "the key did not reply: {x}": [
+   "la llave no respondió: {x}"
+  ],
+  "the reply of the key is not valid: {x}": [
+   "la respuesta de la llave no es válida: {x}"
+  ],
+  "this key is not among the registered ones (no PIN was sent)": [
+   "esta llave no está entre las registradas (no se envió ningún PIN)"
+  ],
+  "the PIN of the key is needed too": [
+   "también se necesita el PIN de la llave"
+  ],
+  "the signature of the key is not valid": [
+   "la firma de la llave no es válida"
+  ],
+  "authorization": [
+   "autorización"
+  ],
+  "Authorization": [
+   "Autorización"
+  ],
+  "Both are needed: the password and the security key.": [
+   "Se necesitan ambas: la contraseña y la llave de seguridad."
+  ],
+  "Password": [
+   "Contraseña"
+  ],
+  "Unlock": [
+   "Desbloquear"
+  ],
+  "Security key": [
+   "Llave de seguridad"
+  ],
+  "PIN of the key": [
+   "PIN de la llave"
+  ],
+  "Press the name of your key, then touch it when it blinks.": [
+   "Presione el nombre de su llave y luego tóquela cuando parpadee."
+  ],
+  "↻ Look for the keys": [
+   "↻ Buscar las llaves"
+  ],
+  "I lost the password or the key": [
+   "He perdido la contraseña o la llave"
+  ],
+  "Cancel": [
+   "Cancelar"
+  ],
+  "Good. Now the password.": [
+   "Bien. Ahora la contraseña."
+  ],
+  "Good. Now the security key.": [
+   "Bien. Ahora la llave de seguridad."
+  ],
+  "No key plugged in.": [
+   "Ninguna llave conectada."
+  ],
+  "Wrong password.": [
+   "Contraseña incorrecta."
+  ],
+  "Recovery code": [
+   "Código de recuperación"
+  ],
+  "Write the recovery code you saved when you turned the protection on:": [
+   "Escribe el código de recuperación que guardaste cuando activaste la protección:"
+  ],
+  "Wrong recovery code.": [
+   "Código de recuperación incorrecto."
+  ],
+  "Touch the security key (it is blinking)…": [
+   "Toque la llave de seguridad (está parpadeando)…"
+  ],
+  "Set password": [
+   "Establecer contraseña"
+  ],
+  "Remove password": [
+   "Eliminar contraseña"
+  ],
+  "Security keys (YubiKey, Token2…)": [
+   "Claves de seguridad (YubiKey, Token2…)"
+  ],
+  "+ Register a key": [
+   "+ Registrar una llave"
+  ],
+  "With the security key ask for the PIN too, not only the touch": [
+   "Con la llave de seguridad pedir también el PIN, no solo el toque"
+  ],
+  "When and how": [
+   "Cuándo y cómo"
+  ],
+  "Ask to open {nome}": [
+   "Pedir autorización para abrir {nome}"
+  ],
+  "One is enough: password or key": [
+   "Basta una: contraseña o llave"
+  ],
+  "Both are needed: password and key": [
+   "Se necesitan ambas: contraseña y llave"
+  ],
+  "New recovery code": [
+   "Nuevo código de recuperación"
+  ],
+  "It keeps out whoever uses your computer for a moment. It does not encrypt the files: whoever can reach them can still read them, and can remove the protection by deleting {file}.": [
+   "Mantiene fuera a quien use tu ordenador por un momento. No cifra los archivos: quien pueda acceder a ellos aún puede leerlos, y puede eliminar la protección borrando {file}."
+  ],
+  "To change the protection your authorization is needed.": [
+   "Para cambiar la protección se necesita tu autorización."
+  ],
+  "Write down this code and keep it in a safe place: it opens {nome} if you lose the password or the key. It is shown only now.": [
+   "Anota este código y guárdalo en un lugar seguro: abre {nome} si pierdes la contraseña o la llave. Solo se muestra ahora."
+  ],
+  "Copy and close": [
+   "Copiar y cerrar"
+  ],
+  "I wrote it down": [
+   "Lo he anotado"
+  ],
+  "No password": [
+   "Sin contraseña"
+  ],
+  "Password set": [
+   "Contraseña establecida"
+  ],
+  "Change password": [
+   "Cambiar contraseña"
+  ],
+  "Remove": [
+   "Eliminar"
+  ],
+  "Protection off: set a password or register a key.": [
+   "Protección desactivada: establece una contraseña o registra una llave."
+  ],
+  "The box below is not ticked: the authorization is never asked for.": [
+   "La casilla de abajo no está marcada: nunca se solicita la autorización."
+  ],
+  "New password (at least {MIN_PASSWORD} characters):": [
+   "Nueva contraseña (al menos {MIN_PASSWORD} caracteres):"
+  ],
+  "Write it again:": [
+   "Escríbela de nuevo:"
+  ],
+  "The two passwords are different.": [
+   "Las dos contraseñas son diferentes."
+  ],
+  "Key": [
+   "Clave"
+  ],
+  "On Windows only the password works, for now.": [
+   "En Windows solo funciona la contraseña, por ahora."
+  ],
+  "The tools of libfido2 are missing (package “libfido2” or “fido2-tools”).": [
+   "Faltan las herramientas de libfido2 (paquete «libfido2» o «fido2-tools»)."
+  ],
+  "No key plugged in: plug it in and try again.": [
+   "Ninguna clave conectada: conéctala e inténtalo de nuevo."
+  ],
+  "Register a key": [
+   "Registrar una llave"
+  ],
+  "Write the PIN if the key has one, then press its name and touch it when it blinks.": [
+   "Escribe el PIN si la llave tiene uno, luego pulsa su nombre y tócala cuando parpadee."
+  ],
+  "PIN of the key (empty if it has none)": [
+   "PIN de la llave (en blanco si no tiene)"
+  ],
+  "Name to give it, for example “YubiKey of the key ring”": [
+   "Nombre para darle, por ejemplo «YubiKey del llavero»"
+  ],
+  "Close": [
+   "Cerrar"
+  ],
+  "Maximize / restore": [
+   "Maximizar / Restaurar"
+  ],
+  "Minimize": [
+   "Minimizar"
+  ],
+  "{nome}: unexpected error": [
+   "{nome}: error inesperado"
+  ],
+  "Something went wrong, but {nome} remains open.\n\n{breve}\n\nDetails in {registro}": [
+   "Algo salió mal, pero {nome} permanece abierto.\n\n{breve}\n\nDetalles en {registro}"
+  ],
+  "⚙ Settings": [
+   "⚙ Ajustes"
+  ],
+  "Show / hide": [
+   "Mostrar / ocultar"
+  ],
+  "Settings…": [
+   "Ajustes…"
+  ],
+  "Exit": [
+   "Salir"
+  ],
+  "Updates": [
+   "Actualizaciones"
+  ],
+  "{nome} {versione} is up to date.": [
+   "{nome} {versione} está actualizada."
+  ],
+  "New version": [
+   "Nueva versión"
+  ],
+  "{nome} {ultima} is available (here: {versione}).": [
+   "{nome} {ultima} está disponible (aquí: {versione})."
+  ],
+  "Update": [
+   "Actualizar"
+  ],
+  "updating…": [
+   "actualizando…"
+  ],
+  "Done. Open {nome} again now, to use the new version?": [
+   "Hecho. ¿Volver a abrir {nome} ahora para usar la nueva versión?"
+  ],
+  "Running in the tray: click the icon to reopen, right-click → Exit to close.": [
+   "Ejecutándose en la bandeja: haz clic en el icono para reabrir, clic derecho → Salir para cerrar."
+  ],
+  "Opening and closing": [
+   "Apertura y cierre"
+  ],
+  "To close it for good: right-click on the icon in the tray → Exit.": [
+   "Para cerrarla por completo: clic derecho en el icono de la bandeja → Salir."
+  ],
+  "Change": [
+   "Cambiar"
+  ],
+  "Theme": [
+   "Theme"
+  ],
+  "Dark from": [
+   "Oscuro desde las"
+  ],
+  "until": [
+   "until"
+  ],
+  "+ New theme from this one": [
+   "+ Nuevo tema a partir de este"
+  ],
+  "Folder of the themes": [
+   "Carpeta de los temas"
+  ],
+  "Window": [
+   "Ventana"
+  ],
+  "Size of the text (not with the theme of the system)": [
+   "Tamaño del texto (no disponible con el tema del sistema)"
+  ],
+  "More languages…": [
+   "Más idiomas…"
+  ],
+  "Add a language with your own AI key, and look for corrected translations": [
+   "Añadir un idioma con tu propia clave de IA y buscar traducciones corregidas"
+  ],
+  "Valid from the next time you open the app.": [
+   "Válido a partir de la próxima vez que abras la aplicación."
+  ],
+  "Press a small square to change that color.": [
+   "Pulsa un cuadrado pequeño para cambiar ese color."
+  ],
+  "To change the colors create a theme of yours from this one.": [
+   "Para cambiar los colores, crea un tema propio a partir de este."
+  ],
+  "Name of the theme:": [
+   "Nombre del tema:"
+  ],
+  "New theme": [
+   "Nuevo tema"
+  ],
+  "Languages": [
+   "Idiomas"
+  ],
+  "Look for updates now": [
+   "Buscar actualizaciones ahora"
+  ],
+  "This copy ({cartella}) does not update itself.": [
+   "Esta copia ({cartella}) no se actualiza sola."
+  ],
+  "Settings": [
+   "Configuración"
+  ],
+  "General": [
+   "General"
+  ],
+  "Keys": [
+   "Teclas"
+  ],
+  "Appearance": [
+   "Apariencia"
+  ],
+  "Protection": [
+   "Protección"
+  ],
+  "Version": [
+   "Versión"
+  ],
+  "Get new and corrected translations from GitHub": [
+   "Obtener traducciones nuevas y corregidas de GitHub"
+  ],
+  "Look for them now": [
+   "Buscar ahora"
+  ],
+  "Add a language": [
+   "Añadir un idioma"
+  ],
+  "New language:": [
+   "Nuevo idioma:"
+  ],
+  "Translated by:": [
+   "Traducido por:"
+  ],
+  "Forget the key": [
+   "Olvidar la clave"
+  ],
+  "Get one": [
+   "Obtener una"
+  ],
+  "Your key:": [
+   "Tu clave:"
+  ],
+  "Translate and add": [
+   "Traducir y añadir"
+  ],
+  "The texts of the app go to the service you choose, with your key: any cost is yours. The language stays on this computer.": [
+   "Los textos de la aplicación se enviarán al servicio que elijas con tu clave; cualquier coste correrá a tu cuenta. El idioma se quedará en este equipo."
+  ],
+  "Change the key…": [
+   "Cambiar la clave…"
+  ],
+  "Enter the key…": [
+   "Introduce la clave…"
+  ],
+  "%1 (texts in English: %2)": [
+   "%1 (textos en inglés: %2)"
+  ],
+  "Complete": [
+   "Completar"
+  ],
+  "Save to a file…": [
+   "Guardar en un archivo…"
+  ],
+  "The key is not valid.": [
+   "La clave no es válida."
+  ],
+  "The service is overloaded: try again in a while.": [
+   "El servicio está sobrecargado: inténtalo de nuevo en un momento."
+  ],
+  "The credit is over.": [
+   "El crédito se ha agotado."
+  ],
+  "The key is missing.": [
+   "Falta la clave."
+  ],
+  "The limit of this key is reached: try again later.": [
+   "Se ha alcanzado el límite de esta clave: inténtalo más tarde."
+  ],
+  "It did not work: try again, or with another service.": [
+   "No ha funcionado: inténtalo de nuevo o prueba con otro servicio."
+  ],
+  "No answer: check the connection.": [
+   "Sin respuesta: comprueba la conexión."
+  ],
+  "Working…": [
+   "Trabajando…"
+  ],
+  "Updated: %1": [
+   "Actualizado: %1"
+  ],
+  "The translations are up to date.": [
+   "Las traducciones están actualizadas."
+  ],
+  "%1 added. Texts still in English: %2.": [
+   "%1 añadido. Textos aún en inglés: %2."
+  ],
+  "%1 is ready: choose it above.": [
+   "%1 está listo: elígelo arriba."
+  ],
+  "API key of %1:": [
+   "Clave de API de %1:"
+  ],
+  "Key saved in the keyring.": [
+   "Clave guardada en el depósito de claves."
+  ],
+  "There is no keyring: the key is in a file only you can read.": [
+   "No hay ningún depósito de claves: la clave está en un archivo que solo tú puedes leer."
+  ],
+  "Where should the language be saved?": [
+   "¿Dónde se debe guardar el idioma?"
+  ],
+  "Language saved.": [
+   "Idioma guardado."
+  ],
+  "invalid value for {id}: {testo}": [
+   "valor no válido para {id}: {testo}"
+  ],
+  "unknown option: {a}": [
+   "opción desconocida: {a}"
+  ],
+  "Click a box and press the keys you want. Two for each command; Delete empties the box.": [
+   "Haz clic en una casilla y pulsa las teclas que quieras. Dos para cada comando; Supr vacía la casilla."
+  ],
+  "Command": [
+   "Comando"
+  ],
+  "Or": [
+   "O"
+  ],
+  "Back to the original keys": [
+   "Volver a las teclas originales"
+  ],
+  "Those keys were of “{nome}”: now it does not have them any more.": [
+   "Esas teclas pertenecían a «{nome}»: ahora ya no las tiene."
+  ],
+  "Background": [
+   "Fondo"
+  ],
+  "Borders": [
+   "Bordes"
+  ],
+  "Fields": [
+   "Campos"
+  ],
+  "Panels": [
+   "Paneles"
+  ],
+  "Primary": [
+   "Principal"
+  ],
+  "Accent": [
+   "Acento"
+  ],
+  "Buttons": [
+   "Botones"
+  ],
+  "Danger": [
+   "Peligro"
+  ],
+  "Good": [
+   "Bien"
+  ],
+  "Warning": [
+   "Advertencia"
+  ],
+  "Faint text": [
+   "Texto tenue"
+  ],
+  "Text": [
+   "Texto"
+  ],
+  "Text on the primary color": [
+   "Texto sobre el color principal"
+  ],
+  "Always the same": [
+   "Siempre el mismo"
+  ],
+  "Light or dark by the clock": [
+   "Claro u oscuro según la hora"
+  ],
+  "Light or dark like the system": [
+   "Claro u oscuro como el sistema"
+  ],
+  "Like the theme": [
+   "Como el tema"
+  ],
+  "Of the app": [
+   "De la aplicación"
+  ],
+  "Of the system": [
+   "Del sistema"
+  ],
+  "The one of the system": [
+   "El del sistema"
+  ],
   "Other": [
    "Otro"
   ],
@@ -3277,15 +3823,6 @@
   "Copies for sale of {now:%d/%m/%Y %H:%M}": [
    "Copias a la venta de {now:%d/%m/%Y %H:%M}"
   ],
-  "Close": [
-   "Cerrar"
-  ],
-  "Maximize / restore": [
-   "Maximizar / Restaurar"
-  ],
-  "Minimize": [
-   "Minimizar"
-  ],
   "{id}: invalid value for «{k}» ({v!r}), using {default!r}": [
    "{id}: valor no válido para «{k}» ({v!r}), usando {default!r}"
   ],
@@ -3342,12 +3879,6 @@
   ],
   "id «{id}» already used by {file}": [
    "id «{id}» ya utilizado por {file}"
-  ],
-  "{nome}: unexpected error": [
-   "{nome}: error inesperado"
-  ],
-  "Something went wrong, but {nome} remains open.\n\n{breve}\n\nDetails in {registro}": [
-   "Algo salió mal, pero {nome} permanece abierto.\n\n{breve}\n\nDetalles en {registro}"
   ],
   "MP4 H.264 (universal)": [
    "MP4 H.264 (universal)"
@@ -3688,35 +4219,11 @@
   "Use this variant": [
    "Usar esta variante"
   ],
-  "Cancel": [
-   "Cancelar"
-  ],
   "variant {n}": [
    "variante {n}"
   ],
   "download canceled": [
    "descarga cancelada"
-  ],
-  "Settings · Soul Spark": [
-   "Configuración · Soul Spark"
-  ],
-  "PROGRAM": [
-   "PROGRAMA"
-  ],
-  "Use ✕ to minimize to tray instead of quitting (exporting continues)": [
-   "Usar ✕ para minimizar a la bandeja en lugar de salir (la exportación continúa)"
-  ],
-  "The window hides and the current export continues": [
-   "La ventana se oculta y la exportación actual continúa"
-  ],
-  "To truly exit: tray icon → Quit, or Ctrl+Q.": [
-   "Para salir de verdad: icono de la bandeja → Salir, o Ctrl+Q."
-  ],
-  "System tray is not available on this desktop.": [
-   "La bandeja del sistema no está disponible en este escritorio."
-  ],
-  "APPEARANCE": [
-   "APARIENCIA"
   ],
   "WORKFLOW": [
    "FLUJO DE TRABAJO"
@@ -3726,39 +4233,6 @@
   ],
   "Auto-save your work as you go («Recent» menu)": [
    "Guardar el trabajo automáticamente sobre la marcha (menú «Recientes»)"
-  ],
-  "UPDATES": [
-   "ACTUALIZACIONES"
-  ],
-  "Check for updates on startup (GitHub)": [
-   "Comprobar actualizaciones al iniciar (GitHub)"
-  ],
-  "↻ Update": [
-   "↻ Actualizar"
-  ],
-  "Checks GitHub and, if a new version is available, installs it and restarts": [
-   "Comprueba GitHub y, si hay una nueva versión disponible, la instala y se reinicia"
-  ],
-  "Installed version: {VERSIONE}": [
-   "Versión instalada: {VERSIONE}"
-  ],
-  "Windows version": [
-   "Versión de Windows"
-  ],
-  "Installed by Eraser Launcher": [
-   "Instalada por Eraser Launcher"
-  ],
-  "{fonte}: updates come from the releases of {repo}.": [
-   "{fonte}: las actualizaciones provienen de las versiones de {repo}."
-  ],
-  "This is the development folder ({CARTELLA}): checking works, installing by itself does not (update with git).": [
-   "Esta es la carpeta de desarrollo ({CARTELLA}): la comprobación funciona, la instalación automática no (actualiza con git)."
-  ],
-  "Start with system off, tray off, theme and language of the system, framing and auto-save on, and update check on": [
-   "Iniciar con sistema apagado, bandeja apagada, tema y idioma del sistema, encuadre y guardado automático encendidos, y comprobación de actualizaciones encendida"
-  ],
-  "Cannot change automatic startup:\n{e}": [
-   "No se puede cambiar el inicio automático:\n{e}"
   ],
   "{errori_caricamento} effects with errors, skipped: {nomi}": [
    "{errori_caricamento} efectos con errores, omitidos: {nomi}"
@@ -4027,9 +4501,6 @@
   "Add": [
    "Añadir"
   ],
-  "Remove": [
-   "Eliminar"
-  ],
   "Brush": [
    "Pincel"
   ],
@@ -4185,9 +4656,6 @@
   ],
   "Adobe Stock category written in the CSV": [
    "Categoría de Adobe Stock escrita en el CSV"
-  ],
-  "Change": [
-   "Cambiar"
   ],
   "◢ CREATE VIDEO": [
    "◢ CREAR VÍDEO"
@@ -4981,14 +5449,8 @@
   "Preset loaded: {nome}": [
    "Preset cargado: {nome}"
   ],
-  "Show / hide": [
-   "Mostrar / ocultar"
-  ],
-  "Settings…": [
-   "Ajustes…"
-  ],
-  "Exit": [
-   "Salir"
+  "Work": [
+   "Trabajo"
   ],
   "Checking GitHub…": [
    "Comprobando GitHub…"
@@ -5792,9 +6254,6 @@
   "Soft shadow under the photos": [
    "Sombra suave bajo las fotos"
   ],
-  "Background": [
-   "Fondo"
-  ],
   "Corners": [
    "Esquinas"
   ],
@@ -6024,9 +6483,6 @@
   "Email": [
    "Correo electrónico"
   ],
-  "Password": [
-   "Contraseña"
-  ],
   "Save and test": [
    "Guardar y probar"
   ],
@@ -6107,30 +6563,6 @@
   ],
   "Done (seed {seme}). Click «Generate» again for another version, «Use this one» to keep it.": [
    "Hecho (semilla {seme}). Haz clic en «Generar» de nuevo para otra versión, o en «Usar esta» para conservarla."
-  ],
-  "Languages · Soul Spark and Officina": [
-   "Idiomas · Soul Spark y Officina"
-  ],
-  "LANGUAGES": [
-   "IDIOMAS"
-  ],
-  "Language": [
-   "Idioma"
-  ],
-  "More languages…": [
-   "Más idiomas…"
-  ],
-  "Add a language with your own AI key, and look for corrected translations": [
-   "Añadir un idioma con tu propia clave de IA y buscar traducciones corregidas"
-  ],
-  "Valid for Soul Spark and Officina, from the next time you open them.": [
-   "Válido para Soul Spark y Officina, a partir de la próxima vez que los abras."
-  ],
-  "Language of the system": [
-   "Idioma del sistema"
-  ],
-  "The language was not saved:\n{e}": [
-   "El idioma no se pudo guardar:\n{e}"
   ],
   "Animate the images · Soul Spark": [
    "Animar imágenes · Soul Spark"
@@ -6471,12 +6903,6 @@
   "\n• {tranne} left out by you": [
    "\n• {tranne} omitidos por ti"
   ],
-  "Settings · Officina": [
-   "Configuración · Officina"
-  ],
-  "Clicking ✕ minimizes to tray instead of closing (generation continues)": [
-   "Hacer clic en ✕ minimiza a la bandeja en lugar de cerrar (la generación continúa)"
-  ],
   "Notify when generation is complete": [
    "Notificar cuando finalice la generación"
   ],
@@ -6515,9 +6941,6 @@
   ],
   "AI keys…": [
    "Claves de IA…"
-  ],
-  "Officina {VERSIONE}: updates along with Soul Spark, via Eraser Launcher or Soul Spark.": [
-   "Officina {VERSIONE}: se actualiza junto con Soul Spark, mediante Eraser Launcher o Soul Spark."
   ],
   "Choose folder": [
    "Elegir carpeta"
@@ -6695,6 +7118,9 @@
   ],
   "Comparison": [
    "Comparación"
+  ],
+  "Officina {VERSIONE}: updates along with Soul Spark, via Eraser Launcher or Soul Spark.": [
+   "Officina {VERSIONE}: se actualiza junto con Soul Spark, mediante Eraser Launcher o Soul Spark."
   ],
   "Interrupted: completed items are saved, the rest remains in the queue": [
    "Interrumpido: los elementos completados se guardan, el resto permanece en la cola"
@@ -7010,9 +7436,6 @@
   ],
   "For sale": [
    "A la venta"
-  ],
-  "Good": [
-   "Bien"
   ],
   "In doubt…": [
    "Dudoso…"
@@ -7838,21 +8261,6 @@
   "Delete the template «{nome}»?": [
    "¿Eliminar la plantilla «{nome}»?"
   ],
-  "Theme": [
-   "Theme"
-  ],
-  "Automatic: light or dark like the rest of your desktop\nScheduled: dark only during hours you choose\nApplies to Soul Spark and Officina, and changes instantly": [
-   "Automático: claro u oscuro como el resto de tu escritorio\nProgramado: oscuro solo durante las horas que elijas\nSe aplica a Soul Spark y Officina, y cambia al instante"
-  ],
-  "dark from": [
-   "oscuro desde las"
-  ],
-  "until": [
-   "until"
-  ],
-  "Couldn't save theme:\n{e}": [
-   "No se pudo guardar el tema:\n{e}"
-  ],
   "4K, slow and heavy": [
    "4K, lento y pesado"
   ],
@@ -8043,102 +8451,6 @@
   "unknown variant: {chiave} (available: {VARIANTI})": [
    "variante desconocida: {chiave} (disponibles: {VARIANTI})"
   ],
-  "Get new and corrected translations from GitHub": [
-   "Obtener traducciones nuevas y corregidas de GitHub"
-  ],
-  "Look for them now": [
-   "Buscar ahora"
-  ],
-  "Add a language": [
-   "Añadir un idioma"
-  ],
-  "New language:": [
-   "Nuevo idioma:"
-  ],
-  "Translated by:": [
-   "Traducido por:"
-  ],
-  "Forget the key": [
-   "Olvidar la clave"
-  ],
-  "Get one": [
-   "Obtener una"
-  ],
-  "Your key:": [
-   "Tu clave:"
-  ],
-  "Translate and add": [
-   "Traducir y añadir"
-  ],
-  "The texts of the app go to the service you choose, with your key: any cost is yours. The language stays on this computer.": [
-   "Los textos de la aplicación se enviarán al servicio que elijas con tu clave; cualquier coste correrá a tu cuenta. El idioma se quedará en este equipo."
-  ],
-  "Change the key…": [
-   "Cambiar la clave…"
-  ],
-  "Enter the key…": [
-   "Introduce la clave…"
-  ],
-  "%1 (texts in English: %2)": [
-   "%1 (textos en inglés: %2)"
-  ],
-  "Complete": [
-   "Completar"
-  ],
-  "Save to a file…": [
-   "Guardar en un archivo…"
-  ],
-  "The key is not valid.": [
-   "La clave no es válida."
-  ],
-  "The service is overloaded: try again in a while.": [
-   "El servicio está sobrecargado: inténtalo de nuevo en un momento."
-  ],
-  "The credit is over.": [
-   "El crédito se ha agotado."
-  ],
-  "The key is missing.": [
-   "Falta la clave."
-  ],
-  "The limit of this key is reached: try again later.": [
-   "Se ha alcanzado el límite de esta clave: inténtalo más tarde."
-  ],
-  "It did not work: try again, or with another service.": [
-   "No ha funcionado: inténtalo de nuevo o prueba con otro servicio."
-  ],
-  "No answer: check the connection.": [
-   "Sin respuesta: comprueba la conexión."
-  ],
-  "Working…": [
-   "Trabajando…"
-  ],
-  "Updated: %1": [
-   "Actualizado: %1"
-  ],
-  "The translations are up to date.": [
-   "Las traducciones están actualizadas."
-  ],
-  "%1 added. Texts still in English: %2.": [
-   "%1 añadido. Textos aún en inglés: %2."
-  ],
-  "%1 is ready: choose it above.": [
-   "%1 está listo: elígelo arriba."
-  ],
-  "API key of %1:": [
-   "Clave de API de %1:"
-  ],
-  "Key saved in the keyring.": [
-   "Clave guardada en el depósito de claves."
-  ],
-  "There is no keyring: the key is in a file only you can read.": [
-   "No hay ningún depósito de claves: la clave está en un archivo que solo tú puedes leer."
-  ],
-  "Where should the language be saved?": [
-   "¿Dónde se debe guardar el idioma?"
-  ],
-  "Language saved.": [
-   "Idioma guardado."
-  ],
   "not a Soul Spark project": [
    "no es un proyecto de Soul Spark"
   ],
@@ -8153,9 +8465,6 @@
   ],
   "yesterday {ora}": [
    "ayer {ora}"
-  ],
-  "Language (Soul Spark and Officina)": [
-   "Idioma (Soul Spark y Officina)"
   ],
   "movimento() must return a 3×3 or 2×3 matrix of numbers, not {shape}": [
    "movimento() debe devolver una matriz 3×3 o 2×3 de números, no {shape}"
@@ -8390,12 +8699,6 @@
   ],
   "the downloads folder does not exist: {cartella}": [
    "la carpeta de descargas no existe: {cartella}"
-  ],
-  "invalid value for {id}: {testo}": [
-   "valor no válido para {id}: {testo}"
-  ],
-  "unknown option: {a}": [
-   "opción desconocida: {a}"
   ],
   "camera → distortions → color → light → atmosphere → particles → text → lens (vignette, flare…) → retro & glitch": [
    "cámara → distorsiones → color → luz → atmósfera → partículas → texto → objetivo (viñeta, destello…) → retró y glitch"
@@ -9423,27 +9726,6 @@
   "SESSION {x} OF {x2}": [
    "SESIÓN {x} DE {x2}"
   ],
-  "Automatic (same as system)": [
-   "Automático (igual que el sistema)"
-  ],
-  "By the clock": [
-   "Programado"
-  ],
-  "Dark theme": [
-   "Tema oscuro"
-  ],
-  "Light theme": [
-   "Tema claro"
-  ],
-  "Theme (Soul Spark and Officina)": [
-   "Tema (Soul Spark y Officina)"
-  ],
-  "Theme by the clock: dark from": [
-   "Tema por reloj: oscuro desde"
-  ],
-  "Theme by the clock: dark until": [
-   "Tema por reloj: oscuro hasta"
-  ],
   "missing NAME (text)": [
    "falta el NOMBRE (texto)"
   ],
@@ -9690,9 +9972,6 @@
   ],
   "Two panels open from the center (or close) revealing the new photo.": [
    "Dos paneles se abren desde el centro (o se cierran) revelando la nueva foto."
-  ],
-  "Panels": [
-   "Paneles"
   ],
   "Panels slide away with the photo": [
    "Los paneles se deslizan junto con la foto"
@@ -9960,6 +10239,27 @@
   ],
   "Zoom amount": [
    "Cantidad de zoom"
+  ],
+  "Red alert": [
+   "Alerta roja"
+  ],
+  "Amber watch": [
+   "Vigía ámbar"
+  ],
+  "Green phosphor": [
+   "Fósforo verde"
+  ],
+  "Purple magma": [
+   "Magma púrpura"
+  ],
+  "Cyberpunk light": [
+   "Cyberpunk claro"
+  ],
+  "Cyberpunk": [
+   "Cyberpunk"
+  ],
+  "From a still image to a perfectly looping video, with effects": [
+   "De una imagen fija a un vídeo en bucle perfecto, con efectos"
   ],
   "Watercolor dream": [
    "Sueño de acuarela"

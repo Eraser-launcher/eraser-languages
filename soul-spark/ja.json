@@ -1,6 +1,6 @@
 {
  "language": "ja",
- "revision": 13,
+ "revision": 18,
  "texts": {
   "Example: colored veil": [
    "例：カラーヴェール"
@@ -1679,6 +1679,552 @@
   "Double beat (thump-thump)": [
    "ダブルビート（ドクドク）"
   ],
+  "GitHub is not reachable: {e}": [
+   "GitHubに接続できません：{e}"
+  ],
+  "GitHub is not reachable or access denied:": [
+   "GitHub に接続できないか、アクセスが拒否されました:"
+  ],
+  "the versions on GitHub cannot be read (you need the invitation and “gh auth login”)": [
+   "GitHub上のバージョンを読み込めません（招待と「gh auth login」が必要です）"
+  ],
+  "this is the development folder: it does not update itself": [
+   "ここは開発用フォルダーです：自動的には更新されません"
+  ],
+  "the update failed:": [
+   "アップデートに失敗しました:"
+  ],
+  "Color theme": [
+   "カラーテーマ"
+  ],
+  "Dark theme": [
+   "ダークテーマ"
+  ],
+  "Light theme": [
+   "ライトテーマ"
+  ],
+  "Language": [
+   "言語"
+  ],
+  "Language of the system": [
+   "システムの言語"
+  ],
+  "Start at system login (hidden in tray)": [
+   "システムログイン時に起動 (トレイに非表示)"
+  ],
+  "✕ hides it in the tray instead of closing it": [
+   "✕ で閉じずにトレイに隠す"
+  ],
+  "Look for a new version every time the app opens": [
+   "アプリ起動時に毎回新しいバージョンを確認する"
+  ],
+  "Change of theme": [
+   "テーマの変更"
+  ],
+  "Title bar": [
+   "タイトルバー"
+  ],
+  "{nome} is protected: your authorization is needed to open it.": [
+   "{nome} は保護されています：開くには認証が必要です。"
+  ],
+  "the password must have at least {MIN_PASSWORD} characters": [
+   "パスワードは {MIN_PASSWORD} 文字以上である必要があります"
+  ],
+  "time's up: the key was not touched": [
+   "時間切れです: セキュリティキーがタッチされませんでした"
+  ],
+  "this key wants its PIN: write it and try again": [
+   "このキーには PIN が必要です: 入力してもう一度やり直してください"
+  ],
+  "wrong PIN (after too many attempts the key locks itself)": [
+   "間違った PIN です (試行回数が多すぎるとキーがロックされます)"
+  ],
+  "PIN locked: unplug the key and plug it in again, or it has to be reset": [
+   "PIN がロックされました: キーを一度抜いてからもう一度挿すか、リセットする必要があります"
+  ],
+  "this key is not among the registered ones": [
+   "このキーは登録されていません"
+  ],
+  "the key was not touched in time": [
+   "制限時間内にキーがタッチされませんでした"
+  ],
+  "no message": [
+   "メッセージはありません"
+  ],
+  "the key did not reply: {x}": [
+   "キーが応答しませんでした: {x}"
+  ],
+  "the reply of the key is not valid: {x}": [
+   "キーからの応答が無効です: {x}"
+  ],
+  "this key is not among the registered ones (no PIN was sent)": [
+   "このキーは登録されていません (PIN が送信されませんでした)"
+  ],
+  "the PIN of the key is needed too": [
+   "キーの PIN も必要です"
+  ],
+  "the signature of the key is not valid": [
+   "キーの署名が無効です"
+  ],
+  "authorization": [
+   "認証"
+  ],
+  "Authorization": [
+   "認証"
+  ],
+  "Both are needed: the password and the security key.": [
+   "パスワードとセキュリティキーの両方が必要です。"
+  ],
+  "Password": [
+   "パスワード"
+  ],
+  "Unlock": [
+   "ロック解除"
+  ],
+  "Security key": [
+   "セキュリティキー"
+  ],
+  "PIN of the key": [
+   "キーの PIN"
+  ],
+  "Press the name of your key, then touch it when it blinks.": [
+   "お使いのキーの名前を押して、点滅したらタッチしてください。"
+  ],
+  "↻ Look for the keys": [
+   "↻ キーを検索"
+  ],
+  "I lost the password or the key": [
+   "パスワードまたはキーを紛失しました"
+  ],
+  "Cancel": [
+   "キャンセル"
+  ],
+  "Good. Now the password.": [
+   "完了しました。次はパスワードを入力してください。"
+  ],
+  "Good. Now the security key.": [
+   "完了しました。次はセキュリティキーを使用してください。"
+  ],
+  "No key plugged in.": [
+   "キーが接続されていません。"
+  ],
+  "Wrong password.": [
+   "パスワードが間違っています。"
+  ],
+  "Recovery code": [
+   "回復コード"
+  ],
+  "Write the recovery code you saved when you turned the protection on:": [
+   "保護を有効にしたときに保存した回復コードを入力してください："
+  ],
+  "Wrong recovery code.": [
+   "回復コードが間違っています。"
+  ],
+  "Touch the security key (it is blinking)…": [
+   "セキュリティキーをタッチしてください (点滅しています)…"
+  ],
+  "Set password": [
+   "パスワードを設定"
+  ],
+  "Remove password": [
+   "パスワードを削除"
+  ],
+  "Security keys (YubiKey, Token2…)": [
+   "セキュリティキー (YubiKey、Token2 など)"
+  ],
+  "+ Register a key": [
+   "+ キーを登録"
+  ],
+  "With the security key ask for the PIN too, not only the touch": [
+   "セキュリティキーを使用する際、タッチだけでなく PIN も要求する"
+  ],
+  "When and how": [
+   "タイミングと方法"
+  ],
+  "Ask to open {nome}": [
+   "{nome} を開くときに認証を求める"
+  ],
+  "One is enough: password or key": [
+   "パスワードまたはキーのいずれか1つで十分です"
+  ],
+  "Both are needed: password and key": [
+   "パスワードとキーの両方が必要です"
+  ],
+  "New recovery code": [
+   "新しい回復コード"
+  ],
+  "It keeps out whoever uses your computer for a moment. It does not encrypt the files: whoever can reach them can still read them, and can remove the protection by deleting {file}.": [
+   "ちょっとの間PCから離れるときに第三者を締め出します。ファイルは暗号化されません：アクセスできる人はファイルを読むことができ、{file} を削除して保護を解除することも可能です。"
+  ],
+  "To change the protection your authorization is needed.": [
+   "保護設定を変更するには、ご本人の認証が必要です。"
+  ],
+  "Write down this code and keep it in a safe place: it opens {nome} if you lose the password or the key. It is shown only now.": [
+   "このコードを書き留めて安全な場所に保管してください：パスワードやキーを紛失した場合に {nome} を開くことができます。これは今しか表示されません。"
+  ],
+  "Copy and close": [
+   "コピーして閉じる"
+  ],
+  "I wrote it down": [
+   "書き留めました"
+  ],
+  "No password": [
+   "パスワードなし"
+  ],
+  "Password set": [
+   "パスワード設定済み"
+  ],
+  "Change password": [
+   "パスワードを変更"
+  ],
+  "Remove": [
+   "削除"
+  ],
+  "Protection off: set a password or register a key.": [
+   "保護が無効です: パスワードを設定するか、キーを登録してください。"
+  ],
+  "The box below is not ticked: the authorization is never asked for.": [
+   "下のチェックボックスがオフになっています：認証は要求されません。"
+  ],
+  "New password (at least {MIN_PASSWORD} characters):": [
+   "新しいパスワード ({MIN_PASSWORD} 文字以上):"
+  ],
+  "Write it again:": [
+   "もう一度入力してください:"
+  ],
+  "The two passwords are different.": [
+   "入力された 2 つのパスワードが一致しません。"
+  ],
+  "Key": [
+   "キー"
+  ],
+  "On Windows only the password works, for now.": [
+   "Windowsでは今のところパスワードのみ使用できます。"
+  ],
+  "The tools of libfido2 are missing (package “libfido2” or “fido2-tools”).": [
+   "libfido2 のツールが見つかりません（「libfido2」または「fido2-tools」パッケージが必要です）。"
+  ],
+  "No key plugged in: plug it in and try again.": [
+   "キーが接続されていません: 接続してもう一度やり直してください。"
+  ],
+  "Register a key": [
+   "キーを登録"
+  ],
+  "Write the PIN if the key has one, then press its name and touch it when it blinks.": [
+   "キーに PIN がある場合は入力し、名前を押してから、点滅したらキーに触れてください。"
+  ],
+  "PIN of the key (empty if it has none)": [
+   "キーの PIN (設定していない場合は空欄)"
+  ],
+  "Name to give it, for example “YubiKey of the key ring”": [
+   "キーに付ける名前（例：「キーホルダーの YubiKey」）"
+  ],
+  "Close": [
+   "閉じる"
+  ],
+  "Maximize / restore": [
+   "最大化 / 元に戻す"
+  ],
+  "Minimize": [
+   "最小化"
+  ],
+  "{nome}: unexpected error": [
+   "{nome}: 予期せぬエラー"
+  ],
+  "Something went wrong, but {nome} remains open.\n\n{breve}\n\nDetails in {registro}": [
+   "問題が発生しましたが、{nome} は開いたままになります。\n\n{breve}\n\n詳細は {registro} を確認してください"
+  ],
+  "⚙ Settings": [
+   "⚙ 設定"
+  ],
+  "Show / hide": [
+   "表示 / 非表示"
+  ],
+  "Settings…": [
+   "設定…"
+  ],
+  "Exit": [
+   "終了"
+  ],
+  "Updates": [
+   "アップデート"
+  ],
+  "{nome} {versione} is up to date.": [
+   "{nome} {versione} は最新です。"
+  ],
+  "New version": [
+   "新しいバージョン"
+  ],
+  "{nome} {ultima} is available (here: {versione}).": [
+   "{nome} {ultima} が利用可能です（現在のバージョン：{versione}）。"
+  ],
+  "Update": [
+   "アップデート"
+  ],
+  "updating…": [
+   "アップデート中…"
+  ],
+  "Done. Open {nome} again now, to use the new version?": [
+   "完了しました。新しいバージョンを使用するために、今すぐ {nome} を再起動しますか？"
+  ],
+  "Running in the tray: click the icon to reopen, right-click → Exit to close.": [
+   "トレイで実行中: アイコンをクリックして再開、右クリック → 終了 で閉じます。"
+  ],
+  "Opening and closing": [
+   "開くときと閉じるとき"
+  ],
+  "To close it for good: right-click on the icon in the tray → Exit.": [
+   "完全に終了するには：トレイアイコンを右クリック → 終了"
+  ],
+  "Change": [
+   "変更"
+  ],
+  "Theme": [
+   "テーマ"
+  ],
+  "Dark from": [
+   "ダークモード開始時刻："
+  ],
+  "until": [
+   "終了時刻"
+  ],
+  "+ New theme from this one": [
+   "+ このテーマを元に新しいテーマを作成"
+  ],
+  "Folder of the themes": [
+   "テーマのフォルダ"
+  ],
+  "Window": [
+   "ウィンドウ"
+  ],
+  "Size of the text (not with the theme of the system)": [
+   "テキストサイズ（システムのテーマを使用しない場合）"
+  ],
+  "More languages…": [
+   "その他の言語…"
+  ],
+  "Add a language with your own AI key, and look for corrected translations": [
+   "自分のAIキーを使用して言語を追加し、修正された翻訳を探す"
+  ],
+  "Valid from the next time you open the app.": [
+   "アプリを次に開いたときから有効になります。"
+  ],
+  "Press a small square to change that color.": [
+   "色を変更するには、小さな四角形をクリックしてください。"
+  ],
+  "To change the colors create a theme of yours from this one.": [
+   "色を変更するには、現在のテーマを元にして独自のテーマを作成してください。"
+  ],
+  "Name of the theme:": [
+   "テーマの名前:"
+  ],
+  "New theme": [
+   "新しいテーマ"
+  ],
+  "Languages": [
+   "言語"
+  ],
+  "Look for updates now": [
+   "今すぐアップデートを確認"
+  ],
+  "This copy ({cartella}) does not update itself.": [
+   "このコピー（{cartella}）は自動更新されません。"
+  ],
+  "Settings": [
+   "設定"
+  ],
+  "General": [
+   "一般"
+  ],
+  "Keys": [
+   "ショートカットキー"
+  ],
+  "Appearance": [
+   "外観"
+  ],
+  "Protection": [
+   "保護"
+  ],
+  "Version": [
+   "バージョン"
+  ],
+  "Get new and corrected translations from GitHub": [
+   "GitHubから新しい修正された翻訳を取得する"
+  ],
+  "Look for them now": [
+   "今すぐ確認する"
+  ],
+  "Add a language": [
+   "言語を追加"
+  ],
+  "New language:": [
+   "新しい言語:"
+  ],
+  "Translated by:": [
+   "翻訳者:"
+  ],
+  "Forget the key": [
+   "キーを忘れる"
+  ],
+  "Get one": [
+   "取得する"
+  ],
+  "Your key:": [
+   "あなたのキー:"
+  ],
+  "Translate and add": [
+   "翻訳して追加"
+  ],
+  "The texts of the app go to the service you choose, with your key: any cost is yours. The language stays on this computer.": [
+   "アプリのテキストは、お使いのキーを使用して選択したサービスに送信されます。費用は自己負担となります。言語はこのコンピューター上に保持されます。"
+  ],
+  "Change the key…": [
+   "キーを変更…"
+  ],
+  "Enter the key…": [
+   "キーを入力…"
+  ],
+  "%1 (texts in English: %2)": [
+   "%1 (英語テキスト: %2)"
+  ],
+  "Complete": [
+   "残りを翻訳"
+  ],
+  "Save to a file…": [
+   "ファイルに保存…"
+  ],
+  "The key is not valid.": [
+   "キーが無効です。"
+  ],
+  "The service is overloaded: try again in a while.": [
+   "サービスが混雑しています。しばらくしてからもう一度お試しください。"
+  ],
+  "The credit is over.": [
+   "クレジットが終了しました。"
+  ],
+  "The key is missing.": [
+   "キーがありません。"
+  ],
+  "The limit of this key is reached: try again later.": [
+   "このキーの制限に達しました。後で再度お試しください。"
+  ],
+  "It did not work: try again, or with another service.": [
+   "機能しませんでした。もう一度試すか、別のサービスを使用してください。"
+  ],
+  "No answer: check the connection.": [
+   "応答がありません。接続を確認してください。"
+  ],
+  "Working…": [
+   "処理中…"
+  ],
+  "Updated: %1": [
+   "更新日: %1"
+  ],
+  "The translations are up to date.": [
+   "翻訳は最新の状態です。"
+  ],
+  "%1 added. Texts still in English: %2.": [
+   "%1 が追加されました。まだ英語のテキスト: %2。"
+  ],
+  "%1 is ready: choose it above.": [
+   "%1 の準備ができました: 上から選択してください。"
+  ],
+  "API key of %1:": [
+   "%1 のAPIキー:"
+  ],
+  "Key saved in the keyring.": [
+   "キーがキーリングに保存されました。"
+  ],
+  "There is no keyring: the key is in a file only you can read.": [
+   "キーリングがありません。キーはあなただけが読み取れるファイルに保存されます。"
+  ],
+  "Where should the language be saved?": [
+   "言語をどこに保存しますか？"
+  ],
+  "Language saved.": [
+   "言語が保存されました。"
+  ],
+  "invalid value for {id}: {testo}": [
+   "{id} の値が無効です: {testo}"
+  ],
+  "unknown option: {a}": [
+   "不明なオプション: {a}"
+  ],
+  "Click a box and press the keys you want. Two for each command; Delete empties the box.": [
+   "ボックスをクリックして、希望のキーを押してください。各コマンドに2つまで設定できます。「Delete」キーでボックスを空にします。"
+  ],
+  "Command": [
+   "コマンド"
+  ],
+  "Or": [
+   "または"
+  ],
+  "Back to the original keys": [
+   "元のキーに戻す"
+  ],
+  "Those keys were of “{nome}”: now it does not have them any more.": [
+   "これらのキーは「{nome}」に割り当てられていましたが、現在は割り当てが解除されています。"
+  ],
+  "Background": [
+   "背景"
+  ],
+  "Borders": [
+   "境界線"
+  ],
+  "Fields": [
+   "入力欄"
+  ],
+  "Panels": [
+   "パネル"
+  ],
+  "Primary": [
+   "プライマリ"
+  ],
+  "Accent": [
+   "アクセント"
+  ],
+  "Buttons": [
+   "ボタン"
+  ],
+  "Danger": [
+   "危険"
+  ],
+  "Good": [
+   "良好"
+  ],
+  "Warning": [
+   "警告"
+  ],
+  "Faint text": [
+   "薄いテキスト"
+  ],
+  "Text": [
+   "テキスト"
+  ],
+  "Text on the primary color": [
+   "プライマリカラー上のテキスト"
+  ],
+  "Always the same": [
+   "常に同じ"
+  ],
+  "Light or dark by the clock": [
+   "時刻に応じてライト/ダークを切り替え"
+  ],
+  "Light or dark like the system": [
+   "システムに合わせてライト/ダークを切り替え"
+  ],
+  "Like the theme": [
+   "テーマに従う"
+  ],
+  "Of the app": [
+   "アプリのもの"
+  ],
+  "Of the system": [
+   "システムのもの"
+  ],
+  "The one of the system": [
+   "システムのもの"
+  ],
   "Other": [
    "その他"
   ],
@@ -3269,15 +3815,6 @@
   "Copies for sale of {now:%d/%m/%Y %H:%M}": [
    "販売用コピー {now:%d/%m/%Y %H:%M}"
   ],
-  "Close": [
-   "閉じる"
-  ],
-  "Maximize / restore": [
-   "最大化 / 元に戻す"
-  ],
-  "Minimize": [
-   "最小化"
-  ],
   "{id}: invalid value for «{k}» ({v!r}), using {default!r}": [
    "{id}: 「{k}」({v!r}) の値が無効です。{default!r} を使用します"
   ],
@@ -3334,12 +3871,6 @@
   ],
   "id «{id}» already used by {file}": [
    "id「{id}」はすでに {file} によって使用されています"
-  ],
-  "{nome}: unexpected error": [
-   "{nome}: 予期せぬエラー"
-  ],
-  "Something went wrong, but {nome} remains open.\n\n{breve}\n\nDetails in {registro}": [
-   "問題が発生しましたが、{nome} は開いたままになります。\n\n{breve}\n\n詳細は {registro} を確認してください"
   ],
   "MP4 H.264 (universal)": [
    "MP4 H.264 (互換性重視)"
@@ -3680,35 +4211,11 @@
   "Use this variant": [
    "このバリエーションを使用"
   ],
-  "Cancel": [
-   "キャンセル"
-  ],
   "variant {n}": [
    "案 {n}"
   ],
   "download canceled": [
    "ダウンロードがキャンセルされました"
-  ],
-  "Settings · Soul Spark": [
-   "設定 · Soul Spark"
-  ],
-  "PROGRAM": [
-   "プログラム"
-  ],
-  "Use ✕ to minimize to tray instead of quitting (exporting continues)": [
-   "終了する代わりに ✕ でトレイに最小化する（エクスポートは継続されます）"
-  ],
-  "The window hides and the current export continues": [
-   "ウィンドウが非表示になり、現在のエクスポートが継続されます"
-  ],
-  "To truly exit: tray icon → Quit, or Ctrl+Q.": [
-   "完全に終了するには: トレイアイコン → [終了]、または Ctrl+Q。"
-  ],
-  "System tray is not available on this desktop.": [
-   "システムトレイはこのデスクトップで使用できません。"
-  ],
-  "APPEARANCE": [
-   "外観"
   ],
   "WORKFLOW": [
    "ワークフロー"
@@ -3718,39 +4225,6 @@
   ],
   "Auto-save your work as you go («Recent» menu)": [
    "作業内容を自動保存（[最近使ったファイル] メニュー）"
-  ],
-  "UPDATES": [
-   "アップデート"
-  ],
-  "Check for updates on startup (GitHub)": [
-   "起動時にアップデートを確認（GitHub）"
-  ],
-  "↻ Update": [
-   "↻ アップデート"
-  ],
-  "Checks GitHub and, if a new version is available, installs it and restarts": [
-   "GitHub を確認し、新しいバージョンが利用可能な場合はインストールして再起動します"
-  ],
-  "Installed version: {VERSIONE}": [
-   "インストール済みバージョン: {VERSIONE}"
-  ],
-  "Windows version": [
-   "Windows バージョン"
-  ],
-  "Installed by Eraser Launcher": [
-   "Eraser Launcher によってインストールされました"
-  ],
-  "{fonte}: updates come from the releases of {repo}.": [
-   "{fonte}: アップデートは {repo} のリリースから取得されます。"
-  ],
-  "This is the development folder ({CARTELLA}): checking works, installing by itself does not (update with git).": [
-   "ここは開発フォルダ ({CARTELLA}) です: チェックは機能しますが、自動インストールは機能しません（git でアップデートしてください）。"
-  ],
-  "Start with system off, tray off, theme and language of the system, framing and auto-save on, and update check on": [
-   "システムオフ、トレイオフ、システムのテーマと言語、フレーミングと自動保存オン、アップデート確認オンで起動"
-  ],
-  "Cannot change automatic startup:\n{e}": [
-   "自動起動を変更できません:\n{e}"
   ],
   "{errori_caricamento} effects with errors, skipped: {nomi}": [
    "エラーのある {errori_caricamento} 個のエフェクトがスキップされました: {nomi}"
@@ -4019,9 +4493,6 @@
   "Add": [
    "追加"
   ],
-  "Remove": [
-   "削除"
-  ],
   "Brush": [
    "ブラシ"
   ],
@@ -4177,9 +4648,6 @@
   ],
   "Adobe Stock category written in the CSV": [
    "CSVに記述されたAdobe Stockのカテゴリ"
-  ],
-  "Change": [
-   "変更"
   ],
   "◢ CREATE VIDEO": [
    "◢ 動画を作成"
@@ -4964,14 +5432,8 @@
   "Preset loaded: {nome}": [
    "プリセットを読み込みました: {nome}"
   ],
-  "Show / hide": [
-   "表示 / 非表示"
-  ],
-  "Settings…": [
-   "設定…"
-  ],
-  "Exit": [
-   "終了"
+  "Work": [
+   "作業"
   ],
   "Checking GitHub…": [
    "GitHub を確認中…"
@@ -5768,9 +6230,6 @@
   "Soft shadow under the photos": [
    "写真の下のソフトな影"
   ],
-  "Background": [
-   "背景"
-  ],
   "Corners": [
    "角"
   ],
@@ -5996,9 +6455,6 @@
   "Email": [
    "メール"
   ],
-  "Password": [
-   "パスワード"
-  ],
   "Save and test": [
    "保存してテスト"
   ],
@@ -6079,30 +6535,6 @@
   ],
   "Done (seed {seme}). Click «Generate» again for another version, «Use this one» to keep it.": [
    "完了（シード {seme}）。別のバージョンを作成するにはもう一度「生成」をクリックし、保持するには「これを使用」をクリックしてください。"
-  ],
-  "Languages · Soul Spark and Officina": [
-   "言語 · Soul Spark および Officina"
-  ],
-  "LANGUAGES": [
-   "言語"
-  ],
-  "Language": [
-   "言語"
-  ],
-  "More languages…": [
-   "その他の言語…"
-  ],
-  "Add a language with your own AI key, and look for corrected translations": [
-   "自分のAIキーを使用して言語を追加し、修正された翻訳を探す"
-  ],
-  "Valid for Soul Spark and Officina, from the next time you open them.": [
-   "Soul Spark と Officina に適用されます。次回起動時から有効になります。"
-  ],
-  "Language of the system": [
-   "システムの言語"
-  ],
-  "The language was not saved:\n{e}": [
-   "言語が保存されませんでした:\n{e}"
   ],
   "Animate the images · Soul Spark": [
    "画像のアニメーション化 · Soul Spark"
@@ -6440,12 +6872,6 @@
   "\n• {tranne} left out by you": [
    "\n• {tranne} 件を手動で除外しました"
   ],
-  "Settings · Officina": [
-   "設定 · Officina"
-  ],
-  "Clicking ✕ minimizes to tray instead of closing (generation continues)": [
-   "✕をクリックすると閉じる代わりにトレイに最小化します (生成は継続されます)"
-  ],
   "Notify when generation is complete": [
    "生成完了時に通知する"
   ],
@@ -6484,9 +6910,6 @@
   ],
   "AI keys…": [
    "AIキー…"
-  ],
-  "Officina {VERSIONE}: updates along with Soul Spark, via Eraser Launcher or Soul Spark.": [
-   "Officina {VERSIONE}: Soul Spark とともに、Eraser Launcher または Soul Spark 経由でアップデートされます。"
   ],
   "Choose folder": [
    "フォルダを選択"
@@ -6664,6 +7087,9 @@
   ],
   "Comparison": [
    "比較"
+  ],
+  "Officina {VERSIONE}: updates along with Soul Spark, via Eraser Launcher or Soul Spark.": [
+   "Officina {VERSIONE}: Soul Spark とともに、Eraser Launcher または Soul Spark 経由でアップデートされます。"
   ],
   "Interrupted: completed items are saved, the rest remains in the queue": [
    "中断されました：完了したアイテムは保存され、残りはキューに残ります"
@@ -6973,9 +7399,6 @@
   ],
   "For sale": [
    "販売用"
-  ],
-  "Good": [
-   "良好"
   ],
   "In doubt…": [
    "要確認…"
@@ -7790,21 +8213,6 @@
   "Delete the template «{nome}»?": [
    "テンプレート「{nome}」を削除しますか？"
   ],
-  "Theme": [
-   "テーマ"
-  ],
-  "Automatic: light or dark like the rest of your desktop\nScheduled: dark only during hours you choose\nApplies to Soul Spark and Officina, and changes instantly": [
-   "自動: デスクトップの外観に合わせてライトまたはダークを切り替え\nスケジュール: 指定した時間帯のみダークモード\nSoul Spark と Officina の両方に即時適用されます"
-  ],
-  "dark from": [
-   "ダークモードの開始時刻"
-  ],
-  "until": [
-   "終了時刻"
-  ],
-  "Couldn't save theme:\n{e}": [
-   "テーマを保存できませんでした:\n{e}"
-  ],
   "4K, slow and heavy": [
    "4K、低速・高画質"
   ],
@@ -7994,102 +8402,6 @@
   "unknown variant: {chiave} (available: {VARIANTI})": [
    "未知のバリエーション: {chiave} (利用可能: {VARIANTI})"
   ],
-  "Get new and corrected translations from GitHub": [
-   "GitHubから新しい修正された翻訳を取得する"
-  ],
-  "Look for them now": [
-   "今すぐ確認する"
-  ],
-  "Add a language": [
-   "言語を追加"
-  ],
-  "New language:": [
-   "新しい言語:"
-  ],
-  "Translated by:": [
-   "翻訳者:"
-  ],
-  "Forget the key": [
-   "キーを忘れる"
-  ],
-  "Get one": [
-   "取得する"
-  ],
-  "Your key:": [
-   "あなたのキー:"
-  ],
-  "Translate and add": [
-   "翻訳して追加"
-  ],
-  "The texts of the app go to the service you choose, with your key: any cost is yours. The language stays on this computer.": [
-   "アプリのテキストは、お使いのキーを使用して選択したサービスに送信されます。費用は自己負担となります。言語はこのコンピューター上に保持されます。"
-  ],
-  "Change the key…": [
-   "キーを変更…"
-  ],
-  "Enter the key…": [
-   "キーを入力…"
-  ],
-  "%1 (texts in English: %2)": [
-   "%1 (英語テキスト: %2)"
-  ],
-  "Complete": [
-   "残りを翻訳"
-  ],
-  "Save to a file…": [
-   "ファイルに保存…"
-  ],
-  "The key is not valid.": [
-   "キーが無効です。"
-  ],
-  "The service is overloaded: try again in a while.": [
-   "サービスが混雑しています。しばらくしてからもう一度お試しください。"
-  ],
-  "The credit is over.": [
-   "クレジットが終了しました。"
-  ],
-  "The key is missing.": [
-   "キーがありません。"
-  ],
-  "The limit of this key is reached: try again later.": [
-   "このキーの制限に達しました。後で再度お試しください。"
-  ],
-  "It did not work: try again, or with another service.": [
-   "機能しませんでした。もう一度試すか、別のサービスを使用してください。"
-  ],
-  "No answer: check the connection.": [
-   "応答がありません。接続を確認してください。"
-  ],
-  "Working…": [
-   "処理中…"
-  ],
-  "Updated: %1": [
-   "更新日: %1"
-  ],
-  "The translations are up to date.": [
-   "翻訳は最新の状態です。"
-  ],
-  "%1 added. Texts still in English: %2.": [
-   "%1 が追加されました。まだ英語のテキスト: %2。"
-  ],
-  "%1 is ready: choose it above.": [
-   "%1 の準備ができました: 上から選択してください。"
-  ],
-  "API key of %1:": [
-   "%1 のAPIキー:"
-  ],
-  "Key saved in the keyring.": [
-   "キーがキーリングに保存されました。"
-  ],
-  "There is no keyring: the key is in a file only you can read.": [
-   "キーリングがありません。キーはあなただけが読み取れるファイルに保存されます。"
-  ],
-  "Where should the language be saved?": [
-   "言語をどこに保存しますか？"
-  ],
-  "Language saved.": [
-   "言語が保存されました。"
-  ],
   "not a Soul Spark project": [
    "Soul Sparkのプロジェクトではありません"
   ],
@@ -8104,9 +8416,6 @@
   ],
   "yesterday {ora}": [
    "昨日 {ora}"
-  ],
-  "Language (Soul Spark and Officina)": [
-   "言語 (Soul SparkとOfficina)"
   ],
   "movimento() must return a 3×3 or 2×3 matrix of numbers, not {shape}": [
    "movimento() は {shape} ではなく、3×3または2×3の数値行列を返す必要があります"
@@ -8341,12 +8650,6 @@
   ],
   "the downloads folder does not exist: {cartella}": [
    "ダウンロードフォルダが存在しません: {cartella}"
-  ],
-  "invalid value for {id}: {testo}": [
-   "{id} の値が無効です: {testo}"
-  ],
-  "unknown option: {a}": [
-   "不明なオプション: {a}"
   ],
   "camera → distortions → color → light → atmosphere → particles → text → lens (vignette, flare…) → retro & glitch": [
    "カメラ → 歪み → 色 → 光 → 雰囲気 → パーティクル → テキスト → レンズ（ビネット、フレア…） → レトロ＆グリッチ"
@@ -9374,27 +9677,6 @@
   "SESSION {x} OF {x2}": [
    "セッション {x} / {x2}"
   ],
-  "Automatic (same as system)": [
-   "システムと同じ"
-  ],
-  "By the clock": [
-   "時間で指定"
-  ],
-  "Dark theme": [
-   "ダークテーマ"
-  ],
-  "Light theme": [
-   "ライトテーマ"
-  ],
-  "Theme (Soul Spark and Officina)": [
-   "テーマ (Soul SparkおよびOfficina)"
-  ],
-  "Theme by the clock: dark from": [
-   "時計によるテーマ: 次の時間からダークモード:"
-  ],
-  "Theme by the clock: dark until": [
-   "時計によるテーマ: 次の時間までダークモード:"
-  ],
   "missing NAME (text)": [
    "名前（テキスト）がありません"
   ],
@@ -9640,9 +9922,6 @@
   ],
   "Two panels open from the center (or close) revealing the new photo.": [
    "中央から2つのパネルが開いて (または閉じて) 新しい写真が現れます。"
-  ],
-  "Panels": [
-   "パネル"
   ],
   "Panels slide away with the photo": [
    "パネルが写真と一緒にスライドして消えます"
@@ -9910,6 +10189,27 @@
   ],
   "Zoom amount": [
    "ズーム量"
+  ],
+  "Red alert": [
+   "レッドアラート"
+  ],
+  "Amber watch": [
+   "アンバーウォッチ"
+  ],
+  "Green phosphor": [
+   "グリーン蛍光"
+  ],
+  "Purple magma": [
+   "パープルマグマ"
+  ],
+  "Cyberpunk light": [
+   "Cyberpunk light"
+  ],
+  "Cyberpunk": [
+   "Cyberpunk"
+  ],
+  "From a still image to a perfectly looping video, with effects": [
+   "静止画から完璧なループ動画へ、エフェクト付きで"
   ],
   "Watercolor dream": [
    "水彩画の夢"

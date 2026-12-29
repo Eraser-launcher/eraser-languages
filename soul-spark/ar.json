@@ -1,6 +1,6 @@
 {
  "language": "ar",
- "revision": 10,
+ "revision": 15,
  "texts": {
   "Example: colored veil": [
    "مثال: حجاب ملون"
@@ -1679,6 +1679,552 @@
   "Double beat (thump-thump)": [
    "نبضة مزدوجة (نبضة-نبضة)"
   ],
+  "GitHub is not reachable: {e}": [
+   "GitHub لا يستجيب: {e}"
+  ],
+  "GitHub is not reachable or access denied:": [
+   "GitHub غير قابلة للوصول أو تم رفض الوصول:"
+  ],
+  "the versions on GitHub cannot be read (you need the invitation and “gh auth login”)": [
+   "تعذر قراءة الإصدارات على GitHub (تحتاج إلى الدعوة و «gh auth login»)"
+  ],
+  "this is the development folder: it does not update itself": [
+   "هذا مجلد التطوير: لا يتم تحديثه تلقائيًا"
+  ],
+  "the update failed:": [
+   "فشل التحديث:"
+  ],
+  "Color theme": [
+   "سمة الألوان"
+  ],
+  "Dark theme": [
+   "داكن"
+  ],
+  "Light theme": [
+   "فاتح"
+  ],
+  "Language": [
+   "اللغة"
+  ],
+  "Language of the system": [
+   "لغة النظام"
+  ],
+  "Start at system login (hidden in tray)": [
+   "الفتح عند تسجيل الدخول (مخفي في صينية النظام)"
+  ],
+  "✕ hides it in the tray instead of closing it": [
+   "✕ يخفيه في علبة النظام بدلاً من إغلاقه"
+  ],
+  "Look for a new version every time the app opens": [
+   "التحقق من وجود إصدار جديد عند فتح التطبيق"
+  ],
+  "Change of theme": [
+   "تغيير المظهر"
+  ],
+  "Title bar": [
+   "شريط العنوان"
+  ],
+  "{nome} is protected: your authorization is needed to open it.": [
+   "{nome} محمي: يلزم إذنك لفتحه."
+  ],
+  "the password must have at least {MIN_PASSWORD} characters": [
+   "يجب أن تتكون كلمة المرور من {MIN_PASSWORD} أحرف على الأقل"
+  ],
+  "time's up: the key was not touched": [
+   "انتهى الوقت: لم يتم لمس المفتاح"
+  ],
+  "this key wants its PIN: write it and try again": [
+   "هذا المفتاح يحتاج إلى رقم PIN الخاص به: اكتبه وحاول مرة أخرى"
+  ],
+  "wrong PIN (after too many attempts the key locks itself)": [
+   "رقم PIN خاطئ (بعد محاولات كثيرة يتم قفل المفتاح تلقائيًا)"
+  ],
+  "PIN locked: unplug the key and plug it in again, or it has to be reset": [
+   "تم قفل رقم PIN: افصل المفتاح وأوصله مرة أخرى، أو يجب إعادة تعيينه"
+  ],
+  "this key is not among the registered ones": [
+   "هذا المفتاح ليس من بين المفاتيح المسجلة"
+  ],
+  "the key was not touched in time": [
+   "لم يتم لمس المفتاح في الوقت المناسب"
+  ],
+  "no message": [
+   "لا توجد رسالة"
+  ],
+  "the key did not reply: {x}": [
+   "لم يستجب المفتاح: {x}"
+  ],
+  "the reply of the key is not valid: {x}": [
+   "رد المفتاح غير صالح: {x}"
+  ],
+  "this key is not among the registered ones (no PIN was sent)": [
+   "هذا المفتاح ليس من بين المفاتيح المسجلة (لم يتم إرسال رقم PIN)"
+  ],
+  "the PIN of the key is needed too": [
+   "مطلوب أيضًا رقم PIN الخاص بالمفتاح"
+  ],
+  "the signature of the key is not valid": [
+   "توقيع المفتاح غير صالح"
+  ],
+  "authorization": [
+   "التفويض"
+  ],
+  "Authorization": [
+   "التفويض"
+  ],
+  "Both are needed: the password and the security key.": [
+   "كلاهما مطلوب: كلمة المرور ومفتاح الأمان."
+  ],
+  "Password": [
+   "كلمة المرور"
+  ],
+  "Unlock": [
+   "فتح القفل"
+  ],
+  "Security key": [
+   "مفتاح الأمان"
+  ],
+  "PIN of the key": [
+   "رقم PIN الخاص بالمفتاح"
+  ],
+  "Press the name of your key, then touch it when it blinks.": [
+   "اضغط على اسم مفتاحك، ثم العبث به عندما ييوميض."
+  ],
+  "↻ Look for the keys": [
+   "↻ البحث عن المفاتيح"
+  ],
+  "I lost the password or the key": [
+   "لقد فقدت كلمة المرور أو المفتاح"
+  ],
+  "Cancel": [
+   "إلغاء"
+  ],
+  "Good. Now the password.": [
+   "رائع. الآن كلمة المرور."
+  ],
+  "Good. Now the security key.": [
+   "رائع. الآن مفتاح الأمان."
+  ],
+  "No key plugged in.": [
+   "لا توجد مفاتيح متصلة."
+  ],
+  "Wrong password.": [
+   "كلمة المرور خاطئة."
+  ],
+  "Recovery code": [
+   "رمز الاسترداد"
+  ],
+  "Write the recovery code you saved when you turned the protection on:": [
+   "اكتب رمز الاسترداد الذي حفظته عند تفعيل الحماية:"
+  ],
+  "Wrong recovery code.": [
+   "رمز الاسترداد غير صحيح."
+  ],
+  "Touch the security key (it is blinking)…": [
+   "المس مفتاح الأمان (يومض)..."
+  ],
+  "Set password": [
+   "تعيين كلمة المرور"
+  ],
+  "Remove password": [
+   "إزالة كلمة المرور"
+  ],
+  "Security keys (YubiKey, Token2…)": [
+   "مفاتيح الأمان (YubiKey، Token2…)"
+  ],
+  "+ Register a key": [
+   "+ تسجيل مفتاح"
+  ],
+  "With the security key ask for the PIN too, not only the touch": [
+   "باستخدام مفتاح الأمان، اطلب رقم PIN أيضاً وليس اللمس فقط"
+  ],
+  "When and how": [
+   "متى وكيف"
+  ],
+  "Ask to open {nome}": [
+   "طلب الإذن عند فتح {nome}"
+  ],
+  "One is enough: password or key": [
+   "يكفي واحد فقط: كلمة المرور أو المفتاح"
+  ],
+  "Both are needed: password and key": [
+   "كلاهما مطلوب: كلمة المرور والمفتاح"
+  ],
+  "New recovery code": [
+   "رمز استرداد جديد"
+  ],
+  "It keeps out whoever uses your computer for a moment. It does not encrypt the files: whoever can reach them can still read them, and can remove the protection by deleting {file}.": [
+   "تمنع من يستخدم حاسوبك للحظات. لا تشفّر الملفات: من يمكنه الوصول إليها يستطيع قراءتها، ويمكنه إزالة الحماية بحذف {file}."
+  ],
+  "To change the protection your authorization is needed.": [
+   "لتغيير الحماية، يلزم الحصول على إذنك."
+  ],
+  "Write down this code and keep it in a safe place: it opens {nome} if you lose the password or the key. It is shown only now.": [
+   "اكتب هذا الرمز واحتفظ به في مكان آمن: فهو يفتح {nome} إذا فقدت كلمة المرور أو المفتاح. يظهر هذا الرمز الآن فقط."
+  ],
+  "Copy and close": [
+   "نسخ وإغلاق"
+  ],
+  "I wrote it down": [
+   "لقد قمت بكتابته"
+  ],
+  "No password": [
+   "بلا كلمة مرور"
+  ],
+  "Password set": [
+   "تم تعيين كلمة المرور"
+  ],
+  "Change password": [
+   "تغيير كلمة المرور"
+  ],
+  "Remove": [
+   "إزالة"
+  ],
+  "Protection off: set a password or register a key.": [
+   "الحماية معطلة: قم بتعيين كلمة مرور أو تسجيل مفتاح."
+  ],
+  "The box below is not ticked: the authorization is never asked for.": [
+   "المربع أدناه غير محدد: لن يُطلب الإذن أبدًا."
+  ],
+  "New password (at least {MIN_PASSWORD} characters):": [
+   "كلمة المرور الجديدة ({MIN_PASSWORD} أحرف على الأقل):"
+  ],
+  "Write it again:": [
+   "اكتبها مرة أخرى:"
+  ],
+  "The two passwords are different.": [
+   "كلمتا المرور غير متطابقتين."
+  ],
+  "Key": [
+   "مفتاح"
+  ],
+  "On Windows only the password works, for now.": [
+   "على نظام Windows، تعمل كلمة المرور فقط في الوقت الحالي."
+  ],
+  "The tools of libfido2 are missing (package “libfido2” or “fido2-tools”).": [
+   "أدوات libfido2 غير موجودة (الحزمة “libfido2” أو “fido2-tools”)."
+  ],
+  "No key plugged in: plug it in and try again.": [
+   "لا يوجد مفتاح متصل: قم بتوصيله وحاول مرة أخرى."
+  ],
+  "Register a key": [
+   "تسجيل مفتاح"
+  ],
+  "Write the PIN if the key has one, then press its name and touch it when it blinks.": [
+   "اكتب رقم PIN إذا كان المفتاح يمتلك واحداً، ثم اضغط على اسمه ولمسه عندما يومض."
+  ],
+  "PIN of the key (empty if it has none)": [
+   "رقم PIN الخاص بالمفتاح (اتركه فارغاً إذا لم يكن له رقم)"
+  ],
+  "Name to give it, for example “YubiKey of the key ring”": [
+   "الاسم المراد تعيينه، مثل “YubiKey الخاص بسلسلة المفاتيح”"
+  ],
+  "Close": [
+   "إغلاق"
+  ],
+  "Maximize / restore": [
+   "تكبير / استعادة"
+  ],
+  "Minimize": [
+   "تصغير"
+  ],
+  "{nome}: unexpected error": [
+   "{nome}: خطأ غير متوقع"
+  ],
+  "Something went wrong, but {nome} remains open.\n\n{breve}\n\nDetails in {registro}": [
+   "حدث خطأ ما، لكن {nome} يظل مفتوحاً.\n\n{breve}\n\nالتفاصيل في {registro}"
+  ],
+  "⚙ Settings": [
+   "⚙ الإعدادات"
+  ],
+  "Show / hide": [
+   "إظهار / إخفاء"
+  ],
+  "Settings…": [
+   "الإعدادات…"
+  ],
+  "Exit": [
+   "خروج"
+  ],
+  "Updates": [
+   "التحديثات"
+  ],
+  "{nome} {versione} is up to date.": [
+   "{nome} {versione} محدث."
+  ],
+  "New version": [
+   "إصدار جديد"
+  ],
+  "{nome} {ultima} is available (here: {versione}).": [
+   "{nome} {ultima} متاح (هنا: {versione})."
+  ],
+  "Update": [
+   "تحديث"
+  ],
+  "updating…": [
+   "جاري التحديث…"
+  ],
+  "Done. Open {nome} again now, to use the new version?": [
+   "تم. هل تريد إعادة فتح {nome} الآن لاستخدام الإصدار الجديد؟"
+  ],
+  "Running in the tray: click the icon to reopen, right-click → Exit to close.": [
+   "يعمل في علبة النظام: انقر على الأيقونة لإعادة الفتح، وانقر بالزر الأيمن → خروج للإغلاق."
+  ],
+  "Opening and closing": [
+   "الفتح والإغلاق"
+  ],
+  "To close it for good: right-click on the icon in the tray → Exit.": [
+   "لإغلاق التطبيق نهائيًا: انقر بالزر الأيمن على الأيقونة في علبة النظام → خروج."
+  ],
+  "Change": [
+   "تغيير"
+  ],
+  "Theme": [
+   "السمة"
+  ],
+  "Dark from": [
+   "داكن من الساعة"
+  ],
+  "until": [
+   "حتى"
+  ],
+  "+ New theme from this one": [
+   "+ سمة جديدة من هذه السمة"
+  ],
+  "Folder of the themes": [
+   "مجلد السمات"
+  ],
+  "Window": [
+   "النافذة"
+  ],
+  "Size of the text (not with the theme of the system)": [
+   "حجم النص (لا ينطبق مع سمة النظام)"
+  ],
+  "More languages…": [
+   "المزيد من اللغات…"
+  ],
+  "Add a language with your own AI key, and look for corrected translations": [
+   "إضافة لغة باستخدام مفتاح الذكاء الاصطناعي الخاص بك، والبحث عن ترجمات صحيحة"
+  ],
+  "Valid from the next time you open the app.": [
+   "يسري اعتباراً من المرة القادمة التي تفتح فيها التطبيق."
+  ],
+  "Press a small square to change that color.": [
+   "اضغط على مربع صغير لتغيير هذا اللون."
+  ],
+  "To change the colors create a theme of yours from this one.": [
+   "لتغيير الألوان، أنشئ سمة خاصة بك بناءً على هذه السمة."
+  ],
+  "Name of the theme:": [
+   "اسم السمة:"
+  ],
+  "New theme": [
+   "سمة جديدة"
+  ],
+  "Languages": [
+   "اللغات"
+  ],
+  "Look for updates now": [
+   "التحقق من وجود تحديثات الآن"
+  ],
+  "This copy ({cartella}) does not update itself.": [
+   "هذه النسخة ({cartella}) لا يتم تحديثها تلقائيًا."
+  ],
+  "Settings": [
+   "الإعدادات"
+  ],
+  "General": [
+   "عام"
+  ],
+  "Keys": [
+   "المفاتيح"
+  ],
+  "Appearance": [
+   "المظهر"
+  ],
+  "Protection": [
+   "الحماية"
+  ],
+  "Version": [
+   "الإصدار"
+  ],
+  "Get new and corrected translations from GitHub": [
+   "احصل على ترجمات جديدة ومصححة من GitHub"
+  ],
+  "Look for them now": [
+   "البحث عنها الآن"
+  ],
+  "Add a language": [
+   "إضافة لغة"
+  ],
+  "New language:": [
+   "لغة جديدة:"
+  ],
+  "Translated by:": [
+   "ترجمة:"
+  ],
+  "Forget the key": [
+   "نسيان المفتاح"
+  ],
+  "Get one": [
+   "احصل على واحد"
+  ],
+  "Your key:": [
+   "مفتاحك:"
+  ],
+  "Translate and add": [
+   "ترجمة وإضافة"
+  ],
+  "The texts of the app go to the service you choose, with your key: any cost is yours. The language stays on this computer.": [
+   "نصوص التطبيق تذهب إلى الخدمة التي تختارها، باستخدام مفتاحك: أي تكلفة تقع على عاتقك. لغة التطبيق تبقى على هذا الحاسوب."
+  ],
+  "Change the key…": [
+   "تغيير المفتاح…"
+  ],
+  "Enter the key…": [
+   "أدخل المفتاح…"
+  ],
+  "%1 (texts in English: %2)": [
+   "%1 (النصوص بالإنجليزية: %2)"
+  ],
+  "Complete": [
+   "إكمال"
+  ],
+  "Save to a file…": [
+   "الحفظ إلى ملف…"
+  ],
+  "The key is not valid.": [
+   "المفتاح غير صالح."
+  ],
+  "The service is overloaded: try again in a while.": [
+   "الخدمة مشغولة جداً: حاول مرة أخرى لاحقاً."
+  ],
+  "The credit is over.": [
+   "انتهى الرصيد."
+  ],
+  "The key is missing.": [
+   "المفتاح مفقود."
+  ],
+  "The limit of this key is reached: try again later.": [
+   "تم بلوغ الحد الأقصى لهذا المفتاح: حاول مرة أخرى لاحقاً."
+  ],
+  "It did not work: try again, or with another service.": [
+   "لم ينجح الأمر: حاول مرة أخرى، أو استخدم خدمة أخرى."
+  ],
+  "No answer: check the connection.": [
+   "لا توجد استجابة: تحقق من الاتصال."
+  ],
+  "Working…": [
+   "جاري العمل…"
+  ],
+  "Updated: %1": [
+   "المحدث: %1"
+  ],
+  "The translations are up to date.": [
+   "الترجمات محدثة."
+  ],
+  "%1 added. Texts still in English: %2.": [
+   "تمت إضافة %1. النصوص التي لا تزال بالإنجليزية: %2."
+  ],
+  "%1 is ready: choose it above.": [
+   "%1 جاهز: اختره أعلاه."
+  ],
+  "API key of %1:": [
+   "مفتاح API الخاص بـ %1:"
+  ],
+  "Key saved in the keyring.": [
+   "تم حفظ المفتاح في سلسلة المفاتيح."
+  ],
+  "There is no keyring: the key is in a file only you can read.": [
+   "لا توجد سلسلة مفاتيح: تم حفظ المفتاح في ملف لا يمكن لأحد سواك قراءته."
+  ],
+  "Where should the language be saved?": [
+   "أين تريد حفظ اللغة؟"
+  ],
+  "Language saved.": [
+   "تم حفظ اللغة."
+  ],
+  "invalid value for {id}: {testo}": [
+   "قيمة غير صالحة لـ {id}: {testo}"
+  ],
+  "unknown option: {a}": [
+   "خيار غير معروف: {a}"
+  ],
+  "Click a box and press the keys you want. Two for each command; Delete empties the box.": [
+   "انقر فوق مربع واضغط على المفاتيح التي تريدها. مفتاحان لكل أمر؛ زر Delete يفرغ المربع."
+  ],
+  "Command": [
+   "الأمر"
+  ],
+  "Or": [
+   "أو"
+  ],
+  "Back to the original keys": [
+   "العودة إلى المفاتيح الأصلية"
+  ],
+  "Those keys were of “{nome}”: now it does not have them any more.": [
+   "تلك المفاتيح تخص «{nome}»: لم تعد مخصصة له بعد الآن."
+  ],
+  "Background": [
+   "الخلفية"
+  ],
+  "Borders": [
+   "الحدود"
+  ],
+  "Fields": [
+   "الحقول"
+  ],
+  "Panels": [
+   "لوحات"
+  ],
+  "Primary": [
+   "أساسي"
+  ],
+  "Accent": [
+   "اللون الرئيسي"
+  ],
+  "Buttons": [
+   "الأزرار"
+  ],
+  "Danger": [
+   "خطر"
+  ],
+  "Good": [
+   "جيد"
+  ],
+  "Warning": [
+   "تحذير"
+  ],
+  "Faint text": [
+   "نص باهت"
+  ],
+  "Text": [
+   "النص"
+  ],
+  "Text on the primary color": [
+   "النص على اللون الرئيسي"
+  ],
+  "Always the same": [
+   "دائمًا نفسه"
+  ],
+  "Light or dark by the clock": [
+   "فاتح أو داكن حسب الوقت"
+  ],
+  "Light or dark like the system": [
+   "فاتح أو داكن مثل النظام"
+  ],
+  "Like the theme": [
+   "مثل السمة"
+  ],
+  "Of the app": [
+   "للتطبيق"
+  ],
+  "Of the system": [
+   "للنظام"
+  ],
+  "The one of the system": [
+   "سمة النظام"
+  ],
   "Other": [
    "أخرى"
   ],
@@ -3309,15 +3855,6 @@
   "Copies for sale of {now:%d/%m/%Y %H:%M}": [
    "نسخ للبيع لـ {now:%d/%m/%Y %H:%M}"
   ],
-  "Close": [
-   "إغلاق"
-  ],
-  "Maximize / restore": [
-   "تكبير / استعادة"
-  ],
-  "Minimize": [
-   "تصغير"
-  ],
   "{id}: invalid value for «{k}» ({v!r}), using {default!r}": [
    "{id}: قيمة غير صالحة لـ «{k}» ({v!r})، يتم استخدام {default!r}"
   ],
@@ -3374,12 +3911,6 @@
   ],
   "id «{id}» already used by {file}": [
    "المعرف «{id}» مستخدم بالفعل بواسطة {file}"
-  ],
-  "{nome}: unexpected error": [
-   "{nome}: خطأ غير متوقع"
-  ],
-  "Something went wrong, but {nome} remains open.\n\n{breve}\n\nDetails in {registro}": [
-   "حدث خطأ ما، لكن {nome} يظل مفتوحاً.\n\n{breve}\n\nالتفاصيل في {registro}"
   ],
   "MP4 H.264 (universal)": [
    "MP4 H.264 (عام)"
@@ -3720,35 +4251,11 @@
   "Use this variant": [
    "استخدم هذا النوع"
   ],
-  "Cancel": [
-   "إلغاء"
-  ],
   "variant {n}": [
    "النوع {n}"
   ],
   "download canceled": [
    "تم إلغاء التنزيل"
-  ],
-  "Settings · Soul Spark": [
-   "الإعدادات · Soul Spark"
-  ],
-  "PROGRAM": [
-   "البرنامج"
-  ],
-  "Use ✕ to minimize to tray instead of quitting (exporting continues)": [
-   "استخدم ✕ للتصغير إلى الشارة بدلاً من الإنهاء (يستمر التصدير)"
-  ],
-  "The window hides and the current export continues": [
-   "تختفي النافذة ويستمر التصدير الحالي"
-  ],
-  "To truly exit: tray icon → Quit, or Ctrl+Q.": [
-   "للخروج حقاً: أيقونة الشارة ← إنهاء، أو Ctrl+Q."
-  ],
-  "System tray is not available on this desktop.": [
-   "شارة النظام غير متوفرة على هذا سطح المكتب."
-  ],
-  "APPEARANCE": [
-   "المظهر"
   ],
   "WORKFLOW": [
    "سير العمل"
@@ -3758,39 +4265,6 @@
   ],
   "Auto-save your work as you go («Recent» menu)": [
    "حفظ عملك تلقائياً أثناء التقدم (قائمة «الأخيرة»)"
-  ],
-  "UPDATES": [
-   "التحديثات"
-  ],
-  "Check for updates on startup (GitHub)": [
-   "التحقق من وجود تحديثات عند البدء (GitHub)"
-  ],
-  "↻ Update": [
-   "↻ تحديث"
-  ],
-  "Checks GitHub and, if a new version is available, installs it and restarts": [
-   "التحقق من GitHub، وإذا توفرت نسخة جديدة، يتم تثبيتها وإعادة التشغيل"
-  ],
-  "Installed version: {VERSIONE}": [
-   "النسخة المثبتة: {VERSIONE}"
-  ],
-  "Windows version": [
-   "نسخة Windows"
-  ],
-  "Installed by Eraser Launcher": [
-   "مثبت بواسطة Eraser Launcher"
-  ],
-  "{fonte}: updates come from the releases of {repo}.": [
-   "{fonte}: التحديثات تأتي من إصدارات {repo}."
-  ],
-  "This is the development folder ({CARTELLA}): checking works, installing by itself does not (update with git).": [
-   "هذا هو مجلد التطوير ({CARTELLA}): التحقق يعمل، أما التثبيت الذاتي فلا (حَدِّث عبر git)."
-  ],
-  "Start with system off, tray off, theme and language of the system, framing and auto-save on, and update check on": [
-   "البدء والنظام مطفأ، الشارة مطفأة، سمة ولغة النظام، التأطير والحفظ التلقائي مفعلان، والتحقق من التحديث مفعل"
-  ],
-  "Cannot change automatic startup:\n{e}": [
-   "تعذر تغيير بدء التشغيل التلقائي:\n{e}"
   ],
   "{errori_caricamento} effects with errors, skipped: {nomi}": [
    "{errori_caricamento} تأثيرات بها أخطاء، تم تخطيها: {nomi}"
@@ -4059,9 +4533,6 @@
   "Add": [
    "إضافة"
   ],
-  "Remove": [
-   "إزالة"
-  ],
   "Brush": [
    "فرشاة"
   ],
@@ -4217,9 +4688,6 @@
   ],
   "Adobe Stock category written in the CSV": [
    "فئة Adobe Stock المكتوبة في ملف CSV"
-  ],
-  "Change": [
-   "تغيير"
   ],
   "◢ CREATE VIDEO": [
    "◢ إنشاء فيديو"
@@ -5049,14 +5517,8 @@
   "Preset loaded: {nome}": [
    "تم تحميل الإعداد المسبق: {nome}"
   ],
-  "Show / hide": [
-   "إظهار / إخفاء"
-  ],
-  "Settings…": [
-   "الإعدادات…"
-  ],
-  "Exit": [
-   "خروج"
+  "Work": [
+   "عمل"
   ],
   "Checking GitHub…": [
    "جاري التحقق من GitHub…"
@@ -5888,9 +6350,6 @@
   "Soft shadow under the photos": [
    "ظل خفيف تحت الصور"
   ],
-  "Background": [
-   "الخلفية"
-  ],
   "Corners": [
    "الزوايا"
   ],
@@ -6136,9 +6595,6 @@
   "Email": [
    "البريد الإلكتروني"
   ],
-  "Password": [
-   "كلمة المرور"
-  ],
   "Save and test": [
    "حفظ واختبار"
   ],
@@ -6219,30 +6675,6 @@
   ],
   "Done (seed {seme}). Click «Generate» again for another version, «Use this one» to keep it.": [
    "تم (البذرة {seme}). انقر فوق «إنشاء» مرة أخرى للحصول على إصدار آخر، أو «استخدم هذه» للاحتفاظ به."
-  ],
-  "Languages · Soul Spark and Officina": [
-   "اللغات · Soul Spark و Officina"
-  ],
-  "LANGUAGES": [
-   "اللغات"
-  ],
-  "Language": [
-   "اللغة"
-  ],
-  "More languages…": [
-   "المزيد من اللغات…"
-  ],
-  "Add a language with your own AI key, and look for corrected translations": [
-   "إضافة لغة باستخدام مفتاح الذكاء الاصطناعي الخاص بك، والبحث عن ترجمات صحيحة"
-  ],
-  "Valid for Soul Spark and Officina, from the next time you open them.": [
-   "ساري المفعول لـ Soul Spark و Officina، بدءاً من المرة القادمة لفتحها."
-  ],
-  "Language of the system": [
-   "لغة النظام"
-  ],
-  "The language was not saved:\n{e}": [
-   "لم يتم حفظ اللغة:\n{e}"
   ],
   "Animate the images · Soul Spark": [
    "تحريك الصور · Soul Spark"
@@ -6595,12 +7027,6 @@
   "\n• {tranne} left out by you": [
    "\n• {tranne} استبعدتها بنفسك"
   ],
-  "Settings · Officina": [
-   "الإعدادات · Officina"
-  ],
-  "Clicking ✕ minimizes to tray instead of closing (generation continues)": [
-   "النقر على ✕ يُصغّر التطبيق إلى شريط النظام بدلاً من إغلاقه (تستمر عملية الإنشاء)"
-  ],
   "Notify when generation is complete": [
    "إرسال إشعار عند اكتمال الإنشاء"
   ],
@@ -6639,9 +7065,6 @@
   ],
   "AI keys…": [
    "مفاتيح الذكاء الاصطناعي…"
-  ],
-  "Officina {VERSIONE}: updates along with Soul Spark, via Eraser Launcher or Soul Spark.": [
-   "Officina {VERSIONE}: يتم تحديثه مع Soul Spark، عبر Eraser Launcher أو Soul Spark."
   ],
   "Choose folder": [
    "اختيار المجلد"
@@ -6819,6 +7242,9 @@
   ],
   "Comparison": [
    "مقارنة"
+  ],
+  "Officina {VERSIONE}: updates along with Soul Spark, via Eraser Launcher or Soul Spark.": [
+   "Officina {VERSIONE}: يتم تحديثه مع Soul Spark، عبر Eraser Launcher أو Soul Spark."
   ],
   "Interrupted: completed items are saved, the rest remains in the queue": [
    "تم المقاطعة: العناصر المكتملة محفوظة، والباقي يبقى في القائمة"
@@ -7158,9 +7584,6 @@
   ],
   "For sale": [
    "للبيع"
-  ],
-  "Good": [
-   "جيد"
   ],
   "In doubt…": [
    "قيد الشك…"
@@ -8030,21 +8453,6 @@
   "Delete the template «{nome}»?": [
    "هل تريد حذف القالب «{nome}»؟"
   ],
-  "Theme": [
-   "السمة"
-  ],
-  "Automatic: light or dark like the rest of your desktop\nScheduled: dark only during hours you choose\nApplies to Soul Spark and Officina, and changes instantly": [
-   "تلقائي: فاتح أو داكن مثل باقي سطح المكتب لديك\nمجدول: داكن فقط خلال ساعات تحددها\nينطبق على Soul Spark و Officina، ويتغير على الفور"
-  ],
-  "dark from": [
-   "داكن من"
-  ],
-  "until": [
-   "حتى"
-  ],
-  "Couldn't save theme:\n{e}": [
-   "تعذر حفظ السمة:\n{e}"
-  ],
   "4K, slow and heavy": [
    "4K، بطيء وثقيل"
   ],
@@ -8239,102 +8647,6 @@
   "unknown variant: {chiave} (available: {VARIANTI})": [
    "متغير غير معروف: {chiave} (المتوفرة: {VARIANTI})"
   ],
-  "Get new and corrected translations from GitHub": [
-   "احصل على ترجمات جديدة ومصححة من GitHub"
-  ],
-  "Look for them now": [
-   "البحث عنها الآن"
-  ],
-  "Add a language": [
-   "إضافة لغة"
-  ],
-  "New language:": [
-   "لغة جديدة:"
-  ],
-  "Translated by:": [
-   "ترجمة:"
-  ],
-  "Forget the key": [
-   "نسيان المفتاح"
-  ],
-  "Get one": [
-   "احصل على واحد"
-  ],
-  "Your key:": [
-   "مفتاحك:"
-  ],
-  "Translate and add": [
-   "ترجمة وإضافة"
-  ],
-  "The texts of the app go to the service you choose, with your key: any cost is yours. The language stays on this computer.": [
-   "نصوص التطبيق تذهب إلى الخدمة التي تختارها، باستخدام مفتاحك: أي تكلفة تقع على عاتقك. لغة التطبيق تبقى على هذا الحاسوب."
-  ],
-  "Change the key…": [
-   "تغيير المفتاح…"
-  ],
-  "Enter the key…": [
-   "أدخل المفتاح…"
-  ],
-  "%1 (texts in English: %2)": [
-   "%1 (النصوص بالإنجليزية: %2)"
-  ],
-  "Complete": [
-   "إكمال"
-  ],
-  "Save to a file…": [
-   "الحفظ إلى ملف…"
-  ],
-  "The key is not valid.": [
-   "المفتاح غير صالح."
-  ],
-  "The service is overloaded: try again in a while.": [
-   "الخدمة مشغولة جداً: حاول مرة أخرى لاحقاً."
-  ],
-  "The credit is over.": [
-   "انتهى الرصيد."
-  ],
-  "The key is missing.": [
-   "المفتاح مفقود."
-  ],
-  "The limit of this key is reached: try again later.": [
-   "تم بلوغ الحد الأقصى لهذا المفتاح: حاول مرة أخرى لاحقاً."
-  ],
-  "It did not work: try again, or with another service.": [
-   "لم ينجح الأمر: حاول مرة أخرى، أو استخدم خدمة أخرى."
-  ],
-  "No answer: check the connection.": [
-   "لا توجد استجابة: تحقق من الاتصال."
-  ],
-  "Working…": [
-   "جاري العمل…"
-  ],
-  "Updated: %1": [
-   "المحدث: %1"
-  ],
-  "The translations are up to date.": [
-   "الترجمات محدثة."
-  ],
-  "%1 added. Texts still in English: %2.": [
-   "تمت إضافة %1. النصوص التي لا تزال بالإنجليزية: %2."
-  ],
-  "%1 is ready: choose it above.": [
-   "%1 جاهز: اختره أعلاه."
-  ],
-  "API key of %1:": [
-   "مفتاح API الخاص بـ %1:"
-  ],
-  "Key saved in the keyring.": [
-   "تم حفظ المفتاح في سلسلة المفاتيح."
-  ],
-  "There is no keyring: the key is in a file only you can read.": [
-   "لا توجد سلسلة مفاتيح: تم حفظ المفتاح في ملف لا يمكن لأحد سواك قراءته."
-  ],
-  "Where should the language be saved?": [
-   "أين تريد حفظ اللغة؟"
-  ],
-  "Language saved.": [
-   "تم حفظ اللغة."
-  ],
   "not a Soul Spark project": [
    "ليس مشروع Soul Spark"
   ],
@@ -8349,9 +8661,6 @@
   ],
   "yesterday {ora}": [
    "أمس {ora}"
-  ],
-  "Language (Soul Spark and Officina)": [
-   "اللغة (Soul Spark و Officina)"
   ],
   "movimento() must return a 3×3 or 2×3 matrix of numbers, not {shape}": [
    "يجب أن تعيد movimento() مصفوفة أرقام 3×3 أو 2×3، وليس {shape}"
@@ -8586,12 +8895,6 @@
   ],
   "the downloads folder does not exist: {cartella}": [
    "مجلد التنزيلات غير موجود: {cartella}"
-  ],
-  "invalid value for {id}: {testo}": [
-   "قيمة غير صالحة لـ {id}: {testo}"
-  ],
-  "unknown option: {a}": [
-   "خيار غير معروف: {a}"
   ],
   "camera → distortions → color → light → atmosphere → particles → text → lens (vignette, flare…) → retro & glitch": [
    "الكاميرا → التشوهات → اللون → الضوء → الغلاف الجوي → الجسيمات → النص → العدسة (تظليل Vignette، التوهج Flare…) → الرترو والجليتش"
@@ -9619,27 +9922,6 @@
   "SESSION {x} OF {x2}": [
    "الجلسة {x} من {x2}"
   ],
-  "Automatic (same as system)": [
-   "تلقائي (مثل النظام)"
-  ],
-  "By the clock": [
-   "حسب الوقت"
-  ],
-  "Dark theme": [
-   "داكن"
-  ],
-  "Light theme": [
-   "فاتح"
-  ],
-  "Theme (Soul Spark and Officina)": [
-   "المظهر (Soul Spark و Officina)"
-  ],
-  "Theme by the clock: dark from": [
-   "المظهر حسب الوقت: داكن من"
-  ],
-  "Theme by the clock: dark until": [
-   "المظهر حسب الوقت: داكن حتى"
-  ],
   "missing NAME (text)": [
    "NAME مفقود (نص)"
   ],
@@ -9890,9 +10172,6 @@
   ],
   "Two panels open from the center (or close) revealing the new photo.": [
    "لوحان يفتحان من المركز (أو يغلقان) كاشفين عن الصورة الجديدة."
-  ],
-  "Panels": [
-   "لوحات"
   ],
   "Panels slide away with the photo": [
    "تنزلِق اللوحات مع الصورة"
@@ -10160,6 +10439,27 @@
   ],
   "Zoom amount": [
    "مقدار التقريب"
+  ],
+  "Red alert": [
+   "تنبيه أحمر"
+  ],
+  "Amber watch": [
+   "مراقبة كهرمانية"
+  ],
+  "Green phosphor": [
+   "فوسفور أخضر"
+  ],
+  "Purple magma": [
+   "صهارة بنفسجية"
+  ],
+  "Cyberpunk light": [
+   "Cyberpunk الفاتح"
+  ],
+  "Cyberpunk": [
+   "Cyberpunk"
+  ],
+  "From a still image to a perfectly looping video, with effects": [
+   "من صورة ثابتة إلى فيديو بتكرار مثالي، مع تأثيرات"
   ],
   "Watercolor dream": [
    "حلم الألوان المائية"
