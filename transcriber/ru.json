@@ -1,7 +1,271 @@
 {
  "language": "ru",
- "revision": 12,
+ "revision": 16,
  "texts": {
+  "GitHub is not reachable: {e}": [
+   "GitHub не отвечает: {e}"
+  ],
+  "GitHub is not reachable or access denied:": [
+   "GitHub недоступен или в доступе отказано:"
+  ],
+  "the versions on GitHub cannot be read (you need the invitation and “gh auth login”)": [
+   "не удается прочитать версии на GitHub (требуются приглашение и «gh auth login»)"
+  ],
+  "this is the development folder: it does not update itself": [
+   "это папка разработчика: она не обновляется автоматически"
+  ],
+  "the update failed:": [
+   "не удалось обновить:"
+  ],
+  "Color theme": [
+   "Цветовая тема"
+  ],
+  "Dark theme": [
+   "Темная тема"
+  ],
+  "Light theme": [
+   "Светлая тема"
+  ],
+  "Language": [
+   "Язык"
+  ],
+  "Language of the system": [
+   "Язык системы"
+  ],
+  "Start at system login (hidden in tray)": [
+   "Запускать при входе в систему (скрывать в трей)"
+  ],
+  "✕ hides it in the tray instead of closing it": [
+   "✕ сворачивает в трей вместо закрытия"
+  ],
+  "Look for a new version every time the app opens": [
+   "Проверять наличие новой версии при каждом открытии"
+  ],
+  "Change of theme": [
+   "Смена темы"
+  ],
+  "Title bar": [
+   "Заголовок окна"
+  ],
+  "{nome} is protected: your authorization is needed to open it.": [
+   "{nome} защищена: для ее открытия требуется ваше разрешение."
+  ],
+  "the password must have at least {MIN_PASSWORD} characters": [
+   "пароль должен содержать не менее {MIN_PASSWORD} символов"
+  ],
+  "time's up: the key was not touched": [
+   "время вышло: ключ не был нажат"
+  ],
+  "this key wants its PIN: write it and try again": [
+   "этому ключу требуется PIN-код: введите его и попробуйте снова"
+  ],
+  "wrong PIN (after too many attempts the key locks itself)": [
+   "неверный PIN-код (после слишком многих попыток ключ заблокируется)"
+  ],
+  "PIN locked: unplug the key and plug it in again, or it has to be reset": [
+   "PIN-код заблокирован: отсоедините и снова подключите ключ либо сбросьте его настройки"
+  ],
+  "this key is not among the registered ones": [
+   "этого ключа нет среди зарегистрированных"
+  ],
+  "the key was not touched in time": [
+   "ключ не был нажат вовремя"
+  ],
+  "no message": [
+   "нет сообщений"
+  ],
+  "the key did not reply: {x}": [
+   "ключ не ответил: {x}"
+  ],
+  "the reply of the key is not valid: {x}": [
+   "ответ ключа недействителен: {x}"
+  ],
+  "this key is not among the registered ones (no PIN was sent)": [
+   "этого ключа нет среди зарегистрированных (PIN-код не отправлялся)"
+  ],
+  "the PIN of the key is needed too": [
+   "также требуется PIN-код ключа"
+  ],
+  "the signature of the key is not valid": [
+   "подпись ключа недействительна"
+  ],
+  "authorization": [
+   "разрешение"
+  ],
+  "Authorization": [
+   "Авторизация"
+  ],
+  "Both are needed: the password and the security key.": [
+   "Требуется и то, и другое: пароль и аппаратный ключ безопасности."
+  ],
+  "Password": [
+   "Пароль"
+  ],
+  "Unlock": [
+   "Разблокировать"
+  ],
+  "Security key": [
+   "Ключ безопасности"
+  ],
+  "PIN of the key": [
+   "PIN-код ключа"
+  ],
+  "Press the name of your key, then touch it when it blinks.": [
+   "Нажмите на имя вашего ключа, а затем коснитесь его, когда он замигает."
+  ],
+  "↻ Look for the keys": [
+   "↻ Найти ключи"
+  ],
+  "I lost the password or the key": [
+   "Пароль или ключ утерян"
+  ],
+  "Cancel": [
+   "Отмена"
+  ],
+  "Good. Now the password.": [
+   "Отлично. Теперь введите пароль."
+  ],
+  "Good. Now the security key.": [
+   "Отлично. Теперь используйте ключ безопасности."
+  ],
+  "No key plugged in.": [
+   "Ключ не подключен."
+  ],
+  "Wrong password.": [
+   "Неверный пароль."
+  ],
+  "Recovery code": [
+   "Код восстановления"
+  ],
+  "Write the recovery code you saved when you turned the protection on:": [
+   "Введите код восстановления, который вы сохранили при включении защиты:"
+  ],
+  "Wrong recovery code.": [
+   "Неверный код восстановления."
+  ],
+  "Touch the security key (it is blinking)…": [
+   "Коснитесь ключа безопасности (он мигает)…"
+  ],
+  "Set password": [
+   "Установить пароль"
+  ],
+  "Remove password": [
+   "Удалить пароль"
+  ],
+  "Security keys (YubiKey, Token2…)": [
+   "Ключи безопасности (YubiKey, Token2…)"
+  ],
+  "+ Register a key": [
+   "+ Зарегистрировать ключ"
+  ],
+  "With the security key ask for the PIN too, not only the touch": [
+   "Для ключа безопасности запрашивать также PIN-код, а не только касание"
+  ],
+  "When and how": [
+   "Когда и как"
+  ],
+  "Ask to open {nome}": [
+   "Запрашивать при открытии {nome}"
+  ],
+  "One is enough: password or key": [
+   "Достаточно чего-то одного: пароля или ключа"
+  ],
+  "Both are needed: password and key": [
+   "Требуется и то, и другое: пароль и ключ"
+  ],
+  "New recovery code": [
+   "Новый код восстановления"
+  ],
+  "It keeps out whoever uses your computer for a moment. It does not encrypt the files: whoever can reach them can still read them, and can remove the protection by deleting {file}.": [
+   "Это защитит приложение от тех, кто на минуту воспользуется вашим компьютером. Файлы не шифруются: тот, кто сможет получить к ним доступ, все равно сможет их прочитать и удалить защиту, удалив {file}."
+  ],
+  "To change the protection your authorization is needed.": [
+   "Для изменения защиты требуется ваше разрешение."
+  ],
+  "Write down this code and keep it in a safe place: it opens {nome} if you lose the password or the key. It is shown only now.": [
+   "Запишите этот код и храните его в надежном месте: он откроет {nome}, если вы потеряете пароль или ключ. Он показывается только сейчас."
+  ],
+  "Copy and close": [
+   "Скопировать и закрыть"
+  ],
+  "I wrote it down": [
+   "Код записан"
+  ],
+  "No password": [
+   "Нет пароля"
+  ],
+  "Password set": [
+   "Пароль установлен"
+  ],
+  "Change password": [
+   "Изменить пароль"
+  ],
+  "Remove": [
+   "Удалить"
+  ],
+  "Protection off: set a password or register a key.": [
+   "Защита выключена: установите пароль или зарегистрируйте ключ."
+  ],
+  "The box below is not ticked: the authorization is never asked for.": [
+   "Нижний флажок не установлен: разрешение никогда не запрашивается."
+  ],
+  "New password (at least {MIN_PASSWORD} characters):": [
+   "Новый пароль (не менее {MIN_PASSWORD} символов):"
+  ],
+  "Write it again:": [
+   "Повторите ввод:"
+  ],
+  "The two passwords are different.": [
+   "Введенные пароли не совпадают."
+  ],
+  "Key": [
+   "Ключ"
+  ],
+  "The tools of libfido2 are missing (package “libfido2” or “fido2-tools”).": [
+   "Отсутствуют инструменты libfido2 (пакет «libfido2» или «fido2-tools»)."
+  ],
+  "No key plugged in: plug it in and try again.": [
+   "Ключ не подключен: вставьте его и повторите попытку."
+  ],
+  "Register a key": [
+   "Зарегистрировать ключ"
+  ],
+  "Write the PIN if the key has one, then press its name and touch it when it blinks.": [
+   "Введите PIN-код, если он задан на ключе, затем нажмите на его название и коснитесь ключа, когда он замигает."
+  ],
+  "PIN of the key (empty if it has none)": [
+   "PIN-код ключа (оставьте пустым, если он отсутствует)"
+  ],
+  "Name to give it, for example “YubiKey of the key ring”": [
+   "Название, например «YubiKey с брелока»"
+  ],
+  "Encrypted vault": [
+   "Зашифрованное хранилище"
+  ],
+  "Ready: what you protect becomes unreadable without its password or security key.": [
+   "Готово: то, что вы защищаете, станет нечитаемым без пароля или аппаратного ключа."
+  ],
+  "Vault folder": [
+   "Папка хранилища"
+  ],
+  "Usual folder": [
+   "Обычная папка"
+  ],
+  "Choose…": [
+   "Выберите…"
+  ],
+  "It is used for what you protect from now on: what is already protected stays where it is.": [
+   "Это применяется к тому, что вы защищаете с этого момента: то, что уже защищено, остается на своем месте."
+  ],
+  "🔒 Lock everything now": [
+   "🔒 Заблокировать всё сейчас"
+  ],
+  "Everything is locked.": [
+   "Всё заблокировано."
+  ],
+  "Still open, some program is using them: {nomi}": [
+   "Всё еще открыто, какая-то программа использует их: {nomi}"
+  ],
   "to open «{nome}» you need the password or the security key": [
    "для открытия «{nome}» требуется пароль или ключ безопасности"
   ],
@@ -31,9 +295,6 @@
   ],
   "incorrect password": [
    "неверный пароль"
-  ],
-  "no message": [
-   "нет сообщений"
   ],
   "{cosa} failed (cppcryptfs): {ultima}": [
    "сбой {cosa} (cppcryptfs): {ultima}"
@@ -173,6 +434,567 @@
   "the name «{nuovo}» is not available: choose another one": [
    "имя «{nuovo}» недоступно: выберите другое"
   ],
+  "Stop": [
+   "Остановить"
+  ],
+  "Stops without changing anything": [
+   "Остановка без изменения чего-либо"
+  ],
+  "copying and checking {nome}  ·  {fatti} of {totale}": [
+   "копирование и проверка {nome}  ·  {fatti} из {totale}"
+  ],
+  "stopping…": [
+   "остановка…"
+  ],
+  "choose the key…": [
+   "выберите ключ…"
+  ],
+  "no key connected: connect it and press ↻": [
+   "нет подключенного ключа: подключите его и нажмите ↻"
+  ],
+  "Security key (YubiKey, Token2…: touch + PIN)": [
+   "Защитный ключ (YubiKey, Token2…: касание + PIN)"
+  ],
+  "at least 8 characters": [
+   "не менее 8 символов"
+  ],
+  "repeat password": [
+   "повторите пароль"
+  ],
+  "Repeat": [
+   "Повторить"
+  ],
+  "Search for connected keys again": [
+   "Искать подключенные ключи снова"
+  ],
+  "Key FIDO2 PIN": [
+   "PIN-код FIDO2 ключа"
+  ],
+  "The key FIDO2 PIN is required (set it up with Yubico Authenticator or the Token2 app). After «OK» touch the key when it flashes, even multiple times. Opening it will require the key and its PIN.": [
+   "Требуется PIN-код FIDO2 ключа (настройте его с помощью Yubico Authenticator или приложения Token2). После нажатия «ОК» коснитесь ключа, когда он замигает, возможно, несколько раз. Для открытия потребуется ключ и его PIN-код."
+  ],
+  "Hide from the list (reopen with «Open hidden…» by typing the exact name)": [
+   "Скрыть из списка (открыть снова с помощью «Открыть скрытое…», введя точное имя)"
+  ],
+  "The password must have at least 8 characters.": [
+   "Пароль должен содержать не менее 8 символов."
+  ],
+  "The two passwords do not match.": [
+   "Пароли не совпадают."
+  ],
+  "Choose the key from the list (if it is not there, connect it and press ↻).": [
+   "Выберите ключ из списка (если его нет, подключите его и нажмите ↻)."
+  ],
+  "Type the key FIDO2 PIN (at least 4 characters).": [
+   "Введите PIN-код FIDO2 ключа (не менее 4 символов)."
+  ],
+  "Recovery key": [
+   "Ключ восстановления"
+  ],
+  "Recovery key · {nome}": [
+   "Ключ восстановления · {nome}"
+  ],
+  "gocryptfs did not show the recovery key: without a password or security key it cannot be reopened.": [
+   "gocryptfs не показала ключ восстановления: без пароля или защитного ключа его нельзя будет открыть снова."
+  ],
+  "Write it on paper and keep it in a safe place. It opens even if you forget the password or lose the security key. <b>It will not be shown again.</b> Anyone who has it can read everything: do not save it in a plain text file.": [
+   "Запишите его на бумаге и храните в надежном месте. Он открывает хранилище, даже если вы забудете пароль или потеряете защитный ключ. <b>Он больше не будет показан.</b> Любой, у кого он есть, сможет прочитать все данные: не сохраняйте его в текстовом файле."
+  ],
+  "⧉ Copy": [
+   "⧉ Копировать"
+  ],
+  "Copy to clipboard (to print it or save it in a password manager)": [
+   "Копировать в буфер обмена (чтобы распечатать или сохранить в менеджере паролей)"
+  ],
+  "I wrote down the recovery key in a safe place": [
+   "Я записал ключ восстановления в надежном месте"
+  ],
+  "Close": [
+   "Закрыть"
+  ],
+  "Protected": [
+   "Защищено"
+  ],
+  "It is encrypted.": [
+   "Оно зашифровано."
+  ],
+  "It is protected with a security key, which cannot be used on Windows: it opens with the recovery key.": [
+   "Оно защищено защитным ключом, который нельзя использовать в Windows: оно открывается ключом восстановления."
+  ],
+  "Choose the security key you used to protect it, enter its PIN, and press «Open»: then touch it when it flashes.": [
+   "Выберите защитный ключ, которым вы его защитили, введите его PIN-код и нажмите «Открыть», а затем коснитесь его, когда он замигает."
+  ],
+  "Enter the password to open it.": [
+   "Введите пароль для открытия."
+  ],
+  "Key PIN": [
+   "PIN-код ключа"
+  ],
+  "password": [
+   "пароль"
+  ],
+  "I lost the key or the PIN: use the recovery key": [
+   "Я потерял ключ или PIN-код: использовать ключ восстановления"
+  ],
+  "I lost the password: use the recovery key": [
+   "Я потерял пароль: использовать ключ восстановления"
+  ],
+  "xxxxxxxx-xxxxxxxx-… (64 digits)": [
+   "xxxxxxxx-xxxxxxxx-… (64 цифры)"
+  ],
+  "🔓 Open": [
+   "🔓 Открыть"
+  ],
+  "Enter the PIN of the chosen key (at least 4 characters).": [
+   "Введите PIN-код выбранного ключа (не менее 4 символов)."
+  ],
+  "Opening": [
+   "Открытие"
+  ],
+  "Opened with the recovery key. Set a new password or key immediately from «🔒 Protected»": [
+   "Открыто с помощью ключа восстановления. Сразу задайте новый пароль или ключ в разделе «🔒 Защищено»"
+  ],
+  "(«Change method or key»).": [
+   "(«Сменить метод или ключ»)."
+  ],
+  "(«New recovery key…»).": [
+   "(«Новый ключ восстановления…»)."
+  ],
+  "Exact name:": [
+   "Точное имя:"
+  ],
+  "Open hidden": [
+   "Открыть скрытое"
+  ],
+  "Nothing hidden with this name.": [
+   "Ничего не найдено среди скрытых с таким именем."
+  ],
+  "Protected · {nome}": [
+   "Защищено · {nome}"
+  ],
+  "security key (FIDO2) + PIN": [
+   "защитный ключ (FIDO2) + PIN-код"
+  ],
+  "● protected with {metodo}. It is open now (readable only in memory, by you): it closes again when you close the program, open another one or press «Lock now».": [
+   "● защищено с помощью {metodo}. Сейчас оно открыто (расшифровано только в памяти, для вас): оно закроется снова при закрытии программы, открытии другого хранилища или нажатии кнопки «Заблокировать сейчас»."
+  ],
+  "Closes it and makes it unreadable": [
+   "Закрывает его и делает нечитаемым"
+  ],
+  "🔒 Lock now": [
+   "🔒 Заблокировать сейчас"
+  ],
+  "Change method or key…": [
+   "Сменить метод или ключ…"
+  ],
+  "From password to security key (or vice versa), or another key": [
+   "С пароля на защитный ключ (или наоборот), либо другой ключ"
+  ],
+  "New recovery key…": [
+   "Новый ключ восстановления…"
+  ],
+  "Recreates the vault with a new password and a new recovery key": [
+   "Создает хранилище заново с новым паролем и новым ключом восстановления"
+  ],
+  "● hidden: does not appear in the list; reopen it with «Open hidden…» by typing the exact name.": [
+   "● скрыто: не отображается в списке; откройте его снова с помощью «Открыть скрытое…», введя точное имя."
+  ],
+  "Show in list": [
+   "Показать в списке"
+  ],
+  "🙈 Hide from list and close": [
+   "🙈 Скрыть из списка и закрыть"
+  ],
+  "No longer appears in the list: the exact name is required to reopen it": [
+   "Больше не отображается в списке: для повторного открытия требуется точное имя"
+  ],
+  "By protecting it, everything in its folder goes into an encrypted folder (the vault, AES-256): without a password or security key, it is unreadable.": [
+   "При защите все содержимое его папки помещается в зашифрованную папку (хранилище, AES-256): без пароля или защитного ключа оно нечитаемо."
+  ],
+  "🔒 Protect…": [
+   "🔒 Защитить…"
+  ],
+  "Install Dokany…": [
+   "Установить Dokany…"
+  ],
+  "The driver required to open protected folders (requests administrator permission)": [
+   "Драйвер, необходимый для открытия защищенных папок (требуются права администратора)"
+  ],
+  "Unprotect…": [
+   "Снять защиту…"
+  ],
+  "Installing Dokany": [
+   "Установка Dokany"
+  ],
+  "Dokany installed: you can now protect.": [
+   "Dokany установлена: теперь вы можете защищать данные."
+  ],
+  "Please wait for the current operation to finish.": [
+   "Пожалуйста, дождитесь завершения текущей операции."
+  ],
+  "Choose how to open it from now on.": [
+   "Выберите, как открывать его в дальнейшем."
+  ],
+  "Protect": [
+   "Защитить"
+  ],
+  "Protecting": [
+   "Защита"
+  ],
+  "Not protected, nothing has changed:\n{e}": [
+   "Не защищено, ничего не изменилось:\n{e}"
+  ],
+  "Current password:": [
+   "Текущий пароль:"
+  ],
+  "New password": [
+   "Новый пароль"
+  ],
+  "Password changed. The recovery key remains the same.": [
+   "Пароль изменен. Ключ восстановления остался прежним."
+  ],
+  "Change method or key": [
+   "Изменить метод или ключ"
+  ],
+  "Recreate vault": [
+   "Пересоздать хранилище"
+  ],
+  "The vault will be recreated with the new method (everything is copied, then swapped): you will receive a NEW recovery key, and the old one will no longer work.": [
+   "Хранилище будет пересоздано с использованием нового метода (все данные будут скопированы, а затем заменены): вы получите НОВЫЙ ключ восстановления, а старый перестанет работать."
+  ],
+  "Recreating vault": [
+   "Пересоздание хранилища"
+  ],
+  "Method not changed:\n{e}": [
+   "Метод не изменен:\n{e}"
+  ],
+  "Hide": [
+   "Скрыть"
+  ],
+  "«{nome}» will disappear from the list and close. To reopen it: «Open hidden…» and the EXACT name (including uppercase letters), then password or key.\n\nIf you forget the name, the program will no longer find it. Continue?": [
+   "«{nome}» исчезнет из списка и закроется. Чтобы открыть его снова: выберите «Открыть скрытое…» и введите ТОЧНОЕ имя (включая регистр букв), а затем пароль или ключ.\n\nЕсли вы забудете имя, программа больше не сможет найти его. Продолжить?"
+  ],
+  "Back in the list.": [
+   "Снова в списке."
+  ],
+  "It will return unencrypted to its folder, and the encrypted vault will be deleted. Continue?": [
+   "Элемент вернется в распакованном виде в свою папку, а зашифрованное хранилище будет удалено. Продолжить?"
+  ],
+  "Unprotect": [
+   "Снять защиту"
+  ],
+  "Unprotecting": [
+   "Снятие защиты"
+  ],
+  "Protection not removed, nothing has changed:\n{e}": [
+   "Защита не снята, ничего не изменилось:\n{e}"
+  ],
+  "Back in the clear.": [
+   "Снова в распакованном виде."
+  ],
+  "Maximize / restore": [
+   "Развернуть / восстановить"
+  ],
+  "Minimize": [
+   "Свернуть"
+  ],
+  "{nome}: unexpected error": [
+   "{nome}: непредвиденная ошибка"
+  ],
+  "Something went wrong, but {nome} remains open.\n\n{breve}\n\nDetails in {registro}": [
+   "Что-то пошло не так, но {nome} остается открытым.\n\n{breve}\n\nПодробности в {registro}"
+  ],
+  "⚙ Settings": [
+   "⚙ Настройки"
+  ],
+  "Show / hide": [
+   "Показать / скрыть"
+  ],
+  "Settings…": [
+   "Настройки…"
+  ],
+  "Exit": [
+   "Выход"
+  ],
+  "Updates": [
+   "Обновления"
+  ],
+  "{nome} {versione} is up to date.": [
+   "{nome} {versione} у вас актуальна."
+  ],
+  "New version": [
+   "Новая версия"
+  ],
+  "{nome} {ultima} is available (here: {versione}).": [
+   "Доступна версия {nome} {ultima} (сейчас установлена: {versione})."
+  ],
+  "Update": [
+   "Обновить"
+  ],
+  "updating…": [
+   "обновление…"
+  ],
+  "Done. Open {nome} again now, to use the new version?": [
+   "Готово. Перезапустить {nome} сейчас, чтобы использовать новую версию?"
+  ],
+  "Running in the tray: click the icon to reopen, right-click → Exit to close.": [
+   "Работает в трее: нажмите значок, чтобы открыть, или щелкните правой кнопкой мыши → Выход, чтобы закрыть."
+  ],
+  "Opening and closing": [
+   "Открытие и закрытие"
+  ],
+  "To close it for good: right-click on the icon in the tray → Exit.": [
+   "Чтобы закрыть окончательно: нажмите правой кнопкой мыши по значку в трее → Выход."
+  ],
+  "Change": [
+   "Смена"
+  ],
+  "Theme": [
+   "Тема"
+  ],
+  "Dark from": [
+   "Темная с"
+  ],
+  "until": [
+   "до"
+  ],
+  "+ New theme from this one": [
+   "+ Новая тема на основе этой"
+  ],
+  "Folder of the themes": [
+   "Папка тем"
+  ],
+  "Window": [
+   "Окно"
+  ],
+  "Size of the text (not with the theme of the system)": [
+   "Размер текста (не применяется с системной темой)"
+  ],
+  "More languages…": [
+   "Другие языки…"
+  ],
+  "Add a language with your own AI key, and look for corrected translations": [
+   "Добавьте язык с собственным ключом ИИ и проверьте исправленные переводы"
+  ],
+  "Valid from the next time you open the app.": [
+   "Вступит в силу при следующем открытии приложения."
+  ],
+  "Press a small square to change that color.": [
+   "Нажмите на небольшой квадрат, чтобы изменить этот цвет."
+  ],
+  "To change the colors create a theme of yours from this one.": [
+   "Чтобы изменить цвета, создайте свою тему на основе этой."
+  ],
+  "Name of the theme:": [
+   "Имя темы:"
+  ],
+  "New theme": [
+   "Новая тема"
+  ],
+  "Languages": [
+   "Языки"
+  ],
+  "Look for updates now": [
+   "Проверить обновления"
+  ],
+  "This copy ({cartella}) does not update itself.": [
+   "Эта копия ({cartella}) не обновляется автоматически."
+  ],
+  "Settings": [
+   "Параметры"
+  ],
+  "General": [
+   "Общие"
+  ],
+  "Keys": [
+   "Клавиши"
+  ],
+  "Appearance": [
+   "Внешний вид"
+  ],
+  "Protection": [
+   "Защита"
+  ],
+  "Version": [
+   "Версия"
+  ],
+  "Get new and corrected translations from GitHub": [
+   "Получить новые и исправленные переводы с GitHub"
+  ],
+  "Look for them now": [
+   "Проверить сейчас"
+  ],
+  "Add a language": [
+   "Добавить язык"
+  ],
+  "New language:": [
+   "Новый язык:"
+  ],
+  "Translated by:": [
+   "Переводит:"
+  ],
+  "Forget the key": [
+   "Забыть ключ"
+  ],
+  "Get one": [
+   "Получить"
+  ],
+  "Your key:": [
+   "Ваш ключ:"
+  ],
+  "Translate and add": [
+   "Перевести и добавить"
+  ],
+  "The texts of the app go to the service you choose, with your key: any cost is yours. The language stays on this computer.": [
+   "Тексты приложения отправляются в выбранный вами сервис с вашим ключом: все расходы за ваш счёт. Язык остаётся на этом компьютере."
+  ],
+  "Change the key…": [
+   "Изменить ключ…"
+  ],
+  "Enter the key…": [
+   "Введите ключ…"
+  ],
+  "%1 (texts in English: %2)": [
+   "%1 (тексты на английском: %2)"
+  ],
+  "Complete": [
+   "Дополнить"
+  ],
+  "Save to a file…": [
+   "Сохранить в файл…"
+  ],
+  "The key is not valid.": [
+   "Ключ недействителен."
+  ],
+  "The service is overloaded: try again in a while.": [
+   "Служба перегружена: повторите попытку позже."
+  ],
+  "The credit is over.": [
+   "Кредит исчерпан."
+  ],
+  "The key is missing.": [
+   "Ключ отсутствует."
+  ],
+  "The limit of this key is reached: try again later.": [
+   "Достигнут лимит этого ключа: повторите попытку позже."
+  ],
+  "It did not work: try again, or with another service.": [
+   "Не удалось выполнить: повторите попытку или воспользуйтесь другой службой."
+  ],
+  "No answer: check the connection.": [
+   "Нет ответа: проверьте подключение."
+  ],
+  "Working…": [
+   "Выполняется…"
+  ],
+  "Updated: %1": [
+   "Обновлено: %1"
+  ],
+  "The translations are up to date.": [
+   "Переводы актуальны."
+  ],
+  "%1 added. Texts still in English: %2.": [
+   "Добавлено: %1. Текстов на английском: %2."
+  ],
+  "%1 is ready: choose it above.": [
+   "%1 готов: выберите его выше."
+  ],
+  "API key of %1:": [
+   "API-ключ для %1:"
+  ],
+  "Key saved in the keyring.": [
+   "Ключ сохранен в связке ключей."
+  ],
+  "There is no keyring: the key is in a file only you can read.": [
+   "Связки ключей нет: ключ хранится в файле, который можете прочитать только вы."
+  ],
+  "Where should the language be saved?": [
+   "Где следует сохранить язык?"
+  ],
+  "Language saved.": [
+   "Язык сохранен."
+  ],
+  "invalid value for {id}: {testo}": [
+   "недопустимое значение для {id}: {testo}"
+  ],
+  "unknown option: {a}": [
+   "неизвестная опция: {a}"
+  ],
+  "Click a box and press the keys you want. Two for each command; Delete empties the box.": [
+   "Нажмите на поле и нажмите нужные клавиши. Две для каждой команды; Delete очищает поле."
+  ],
+  "Command": [
+   "Команда"
+  ],
+  "Or": [
+   "Или"
+  ],
+  "Back to the original keys": [
+   "Вернуть исходные клавиши"
+  ],
+  "Those keys were of “{nome}”: now it does not have them any more.": [
+   "Эти клавиши использовались в «{nome}»: теперь они больше не назначены."
+  ],
+  "Background": [
+   "Фон"
+  ],
+  "Borders": [
+   "Границы"
+  ],
+  "Fields": [
+   "Поля"
+  ],
+  "Panels": [
+   "Панели"
+  ],
+  "Primary": [
+   "Основной"
+  ],
+  "Accent": [
+   "Акцент"
+  ],
+  "Buttons": [
+   "Кнопки"
+  ],
+  "Danger": [
+   "Опасно"
+  ],
+  "Good": [
+   "Хорошо"
+  ],
+  "Warning": [
+   "Предупреждение"
+  ],
+  "Faint text": [
+   "Блеклый текст"
+  ],
+  "Text": [
+   "Текст"
+  ],
+  "Text on the primary color": [
+   "Текст на основном цвете"
+  ],
+  "Always the same": [
+   "Всегда одна и та же"
+  ],
+  "Light or dark by the clock": [
+   "Светлая или темная по времени"
+  ],
+  "Light or dark like the system": [
+   "Светлая или темная как в системе"
+  ],
+  "Like the theme": [
+   "Как в теме"
+  ],
+  "Of the app": [
+   "От приложения"
+  ],
+  "Of the system": [
+   "Системный"
+  ],
+  "The one of the system": [
+   "Как в системе"
+  ],
   "The archive «{nome}» is protected.": [
    "Архив «{nome}» защищен."
   ],
@@ -221,8 +1043,8 @@
   "Done: {fatti} transcribed, {errori} errors.": [
    "Готово: транскрибировано: {fatti}, ошибок: {errori}."
   ],
-  "AI not ready ({motivo}): configure it in the window (SETTINGS)": [
-   "ИИ не готов ({motivo}): настройте его в окне (НАСТРОЙКИ)"
+  "AI not ready ({motivo}): configure it in the window (⚙ Settings → AI)": [
+   "ИИ не готов ({motivo}): настройте его в окне (⚙ Настройки → ИИ)"
   ],
   "Summarizing with {motivo}…": [
    "Создание сводки с помощью {motivo}…"
@@ -371,23 +1193,8 @@
   "{x} h {x2:02d} min": [
    "{x} ч {x2:02d} мин"
   ],
-  "Language": [
-   "Язык"
-  ],
-  "Start at system login (hidden in system tray)": [
-   "Запускать при входе в систему (скрывать в системном лотке)"
-  ],
-  "Minimize to system tray on ✕ instead of closing": [
-   "Сворачивать в системный лоток при нажатии ✕ вместо закрытия"
-  ],
-  "Check for updates on startup": [
-   "Проверять обновления при запуске"
-  ],
   "Release GPU memory at the end of the queue": [
    "Освобождать память GPU по окончании очереди"
-  ],
-  "System window frame (starting from next launch)": [
-   "Использовать системную рамку окна (начиная со следующего запуска)"
   ],
   "unreadable archive: {file}": [
    "нечитаемый архив: {file}"
@@ -605,8 +1412,8 @@
   "cleaning up: {metodo}…": [
    "очистка: {metodo}…"
   ],
-  "not downloaded: SETTINGS → Tools for difficult parts": [
-   "не загружено: НАСТРОЙКИ → Инструменты для сложных участков"
+  "not downloaded: ⚙ Settings → VoiceStudio": [
+   "не загружено: ⚙ Настройки → VoiceStudio"
   ],
   "DeepFilterNet failed: {x}": [
    "сбой DeepFilterNet: {x}"
@@ -743,8 +1550,8 @@
   "Gemini HTTP {code}{hint}: {x}": [
    "Gemini HTTP {code}{hint}: {x}"
   ],
-  "missing Gemini API key (SETTINGS)": [
-   "отсутствует API-ключ Gemini (НАСТРОЙКИ)"
+  "missing Gemini API key (⚙ Settings → AI)": [
+   "отсутствует API-ключ Gemini (⚙ Настройки → ИИ)"
   ],
   "Gemini unreachable: {e}": [
    "Gemini недоступна: {e}"
@@ -767,8 +1574,8 @@
   "Gemini key is missing": [
    "отсутствует ключ Gemini"
   ],
-  "click ✔ Test in SETTINGS to test {modello_gemini}": [
-   "нажми ✔ Тест в НАСТРОЙКАХ, чтобы проверить {modello_gemini}"
+  "click ✔ Test in ⚙ Settings → AI to test {modello_gemini}": [
+   "нажми ✔ Тест в ⚙ Настройки → ИИ, чтобы проверить {modello_gemini}"
   ],
   "Gemini · {modello_gemini}": [
    "Gemini · {modello_gemini}"
@@ -884,51 +1691,6 @@
   "Part {k}: {r}": [
    "Часть {k}: {r}"
   ],
-  "updates require the gh command (GitHub CLI) connected: gh auth login": [
-   "для обновлений требуется подключенная команда gh (GitHub CLI): gh auth login"
-  ],
-  "GitHub did not respond in time": [
-   "GitHub не ответил вовремя"
-  ],
-  "cannot read releases for {REPO_ORG} (organization invitation and «gh auth login» are required):\n{x}": [
-   "не удается прочитать релизы для {REPO_ORG} (требуется приглашение в организацию и «gh auth login»):\n{x}"
-  ],
-  "release {ultima} is missing {nome_f}": [
-   "в релизе {ultima} отсутствует {nome_f}"
-  ],
-  "download failed: {x}": [
-   "сбой загрузки: {x}"
-  ],
-  "installer fingerprint does not match: update canceled": [
-   "контрольная сумма установщика не совпадает: обновление отменено"
-  ],
-  "GitHub unreachable or access denied («gh auth login» required):\n": [
-   "GitHub недоступен или в доступе отказано (требуется «gh auth login»):\n"
-  ],
-  "transcriber-update is missing in the installed copy": [
-   "в установленной копии отсутствует transcriber-update"
-  ],
-  "the update did not finish within 10 minutes": [
-   "обновление не завершилось за 10 минут"
-  ],
-  "update failed (code {returncode}):\n{x}": [
-   "обновление не удалось (код {returncode}):\n{x}"
-  ],
-  "Close": [
-   "Закрыть"
-  ],
-  "Maximize / restore": [
-   "Развернуть / восстановить"
-  ],
-  "Minimize": [
-   "Свернуть"
-  ],
-  "{nome}: unexpected error": [
-   "{nome}: непредвиденная ошибка"
-  ],
-  "Something went wrong, but {nome} remains open.\n\n{breve}\n\nDetails in {registro}": [
-   "Что-то пошло не так, но {nome} остается открытым.\n\n{breve}\n\nПодробности в {registro}"
-  ],
   "DONE": [
    "ГОТОВО"
   ],
@@ -974,12 +1736,6 @@
   "no file selected": [
    "файл не выбран"
   ],
-  "Cancel": [
-   "Отмена"
-  ],
-  "//AUDIO → TEXT": [
-   "//АУДИО → ТЕКСТ"
-  ],
   "ARCHIVE": [
    "АРХИВ"
   ],
@@ -1009,9 +1765,6 @@
   ],
   "⏸ Pause": [
    "⏸ Пауза"
-  ],
-  "Stop": [
-   "Остановить"
   ],
   "No audio · click a timestamp ▶ in a transcription to play from there": [
    "Нет аудио · нажмите на метку времени ▶ в транскрипции, чтобы воспроизвести с этого момента"
@@ -1088,9 +1841,6 @@
   "Exact archive name:": [
    "Точное имя архива:"
   ],
-  "Open hidden": [
-   "Открыть скрытое"
-  ],
   "No hidden archive with this name.": [
    "Скрытых архивов с таким именем не найдено."
   ],
@@ -1103,44 +1853,8 @@
   "Delete archive": [
    "Удалить архив"
   ],
-  "Stops without changing anything": [
-   "Остановка без изменения чего-либо"
-  ],
-  "copying and checking {nome}  ·  {fatti} of {totale}": [
-   "копирование и проверка {nome}  ·  {fatti} из {totale}"
-  ],
-  "stopping…": [
-   "остановка…"
-  ],
-  "choose the key…": [
-   "выберите ключ…"
-  ],
-  "no key connected: connect it and press ↻": [
-   "нет подключенного ключа: подключите его и нажмите ↻"
-  ],
-  "Password": [
-   "Пароль"
-  ],
-  "Security key (YubiKey, Token2…: touch + PIN)": [
-   "Защитный ключ (YubiKey, Token2…: касание + PIN)"
-  ],
-  "at least 8 characters": [
-   "не менее 8 символов"
-  ],
-  "repeat password": [
-   "повторите пароль"
-  ],
-  "Repeat": [
-   "Повторить"
-  ],
-  "Key": [
-   "Ключ"
-  ],
   "Search connected keys again": [
    "Снова найти подключенные ключи"
-  ],
-  "Key FIDO2 PIN": [
-   "PIN-код FIDO2 ключа"
   ],
   "The FIDO2 PIN of the key is required (set it up with Yubico Authenticator or the Token2 app). After clicking «OK», touch the key when it flashes, even multiple times. To open the archive, you will need the key and its PIN.": [
    "Требуется PIN-код FIDO2 для ключа (настройте его через Yubico Authenticator или приложение Token2). Нажав «OK», коснитесь ключа, когда он замигает (возможно, несколько раз). Для открытия архива понадобятся ключ и его PIN-код."
@@ -1163,38 +1877,17 @@
   "List of archives": [
    "Список архивов"
   ],
-  "Hide from the list (reopen with «Open hidden…» by typing the exact name)": [
-   "Скрыть из списка (открыть снова с помощью «Открыть скрытое…», введя точное имя)"
-  ],
   "The password must be at least 8 characters long.": [
    "Пароль должен содержать не менее 8 символов."
   ],
-  "The two passwords do not match.": [
-   "Пароли не совпадают."
-  ],
-  "Choose the key from the list (if it is not there, connect it and press ↻).": [
-   "Выберите ключ из списка (если его нет, подключите его и нажмите ↻)."
-  ],
   "Type the FIDO2 PIN of the key (at least 4 characters).": [
    "Введите PIN-код FIDO2 для ключа (не менее 4 символов)."
-  ],
-  "Recovery key": [
-   "Ключ восстановления"
-  ],
-  "Recovery key · {nome}": [
-   "Ключ восстановления · {nome}"
   ],
   "The recovery key was not shown: without a password or security key, the archive cannot be reopened.": [
    "Ключ восстановления не был показан: без пароля или ключа безопасности архив невозможно открыть повторно."
   ],
   "Write it down on paper and keep it in a safe place. It opens the archive even if you forget your password or lose your security key. <b>It will not be shown again.</b> Anyone who has it can read the archive: do not save it in a plain text file.": [
    "Запишите его на бумаге и храните в надежном месте. Он открывает архив, даже если вы забудете пароль или потеряете ключ безопасности. <b>Он больше не будет показан.</b> Любой, у кого он есть, сможет прочитать архив: не сохраняйте его в текстовом файле."
-  ],
-  "⧉ Copy": [
-   "⧉ Копировать"
-  ],
-  "Copy to clipboard (to print it or save it in a password manager)": [
-   "Копировать в буфер обмена (чтобы распечатать или сохранить в менеджере паролей)"
   ],
   "I have written down the recovery key in a safe place": [
    "Я записал ключ восстановления в надежном месте"
@@ -1211,53 +1904,17 @@
   "Type the password to open it.": [
    "Введите пароль для открытия."
   ],
-  "Key PIN": [
-   "PIN-код ключа"
-  ],
-  "password": [
-   "пароль"
-  ],
   "I forgot the password: use the recovery key": [
    "Я забыл пароль: использовать ключ восстановления"
-  ],
-  "I lost the key or the PIN: use the recovery key": [
-   "Я потерял ключ или PIN-код: использовать ключ восстановления"
-  ],
-  "xxxxxxxx-xxxxxxxx-… (64 digits)": [
-   "xxxxxxxx-xxxxxxxx-… (64 цифры)"
-  ],
-  "🔓 Open": [
-   "🔓 Открыть"
   ],
   "Type the PIN of the chosen key (at least 4 characters).": [
    "Введите PIN-код выбранного ключа (не менее 4 символов)."
   ],
-  "Protected": [
-   "Защищено"
-  ],
-  "Protected · {nome}": [
-   "Защищено · {nome}"
-  ],
-  "security key (FIDO2) + PIN": [
-   "защитный ключ (FIDO2) + PIN-код"
-  ],
   "<span style='color:{GRN}'>● protected</span> with {metodo}. It is now open (unencrypted only in memory, for you): it closes when you exit the program, open another archive, or click «Lock now».": [
    "<span style='color:{GRN}'>● защищен</span> с помощью {metodo}. Сейчас он открыт (расшифрован только в памяти для вас): он закроется при выходе из программы, открытии другого архива или нажатии кнопки «Заблокировать сейчас»."
   ],
-  "Encrypted vault": [
-   "Зашифрованное хранилище"
-  ],
   "Closes the archive and makes it unreadable": [
    "Закрывает архив и делает его нечитаемым"
-  ],
-  "🔒 Lock now": [
-   "🔒 Заблокировать сейчас"
-  ],
-  "Change password": [
-   "Изменить пароль"
-  ],
-  "Change method or key…": [
-   "Сменить метод или ключ…"
   ],
   "Switch from password to security key (or vice versa), or use another key": [
    "Переключиться с пароля на ключ безопасности (или наоборот) либо использовать другой ключ"
@@ -1265,23 +1922,14 @@
   "<span style='color:%s'>● hidden</span>: does not appear in the archive list; reopen with \"Open hidden…\" by typing the exact name.": [
    "<span style='color:%s'>● скрыт</span>: не отображается в списке архивов; откройте его снова через «Открыть скрытый…», введя точное имя."
   ],
-  "Show in list": [
-   "Показать в списке"
-  ],
-  "🙈 Hide from list and close": [
-   "🙈 Скрыть из списка и закрыть"
-  ],
   "No longer appears among archives: to reopen it, you need the exact name": [
    "Больше не отображается среди архивов: для повторного открытия требуется точное имя"
   ],
   "By protecting the archive, everything goes into an encrypted folder (the vault, AES-256): archive, transcriptions, summaries, searches, .txt files, and a copy of the audio. Without the password or security key, it is unreadable. Audio added later is also copied into the vault.": [
    "При защите архива все помещается в зашифрованную папку (хранилище, AES-256): архив, транскрипции, сводки, результаты поиска, файлы .txt и копия аудио. Без пароля или ключа безопасности содержимое нечитаемо. Аудио, добавленное позже, также копируется в хранилище."
   ],
-  "Vault folder": [
-   "Папка хранилища"
-  ],
-  "(change folder in SETTINGS)": [
-   "(измените папку в НАСТРОЙКАХ)"
+  "(change folder in ⚙ Settings → Vault)": [
+   "(измените папку в ⚙ Настройки → Хранилище)"
   ],
   "To copy: {x} audio files, {byte}.": [
    "Для копирования: аудиофайлов: {x}, {byte}."
@@ -1291,9 +1939,6 @@
   ],
   "Remove protection…": [
    "Удалить защиту…"
-  ],
-  "Choose how to open it from now on.": [
-   "Выберите, как открывать его в дальнейшем."
   ],
   "Protect archive": [
    "Защитить архив"
@@ -1313,32 +1958,11 @@
   "The archive «{nome}» disappears from the list and closes. To reopen it: Archives → «Open hidden…» and type the EXACT name (including uppercase), then password or key.\n\nIf you forget the name, the archive can no longer be found from the program.": [
    "Архив «{nome}» исчезает из списка и закрывается. Чтобы открыть его снова: Архивы → «Открыть скрытый…» и введите ТОЧНОЕ имя (с учетом регистра), а затем пароль или ключ.\n\nЕсли вы забудете имя, архив больше не удастся найти через программу."
   ],
-  "Hide": [
-   "Скрыть"
-  ],
   "The archive is back in the list.": [
    "Архив снова в списке."
   ],
-  "Current password:": [
-   "Текущий пароль:"
-  ],
-  "New password": [
-   "Новый пароль"
-  ],
-  "Password changed. The recovery key remains the same.": [
-   "Пароль изменен. Ключ восстановления остался прежним."
-  ],
-  "Change method or key": [
-   "Изменить метод или ключ"
-  ],
   "The vault is recreated with the new method (copy everything, then swap): you will receive a NEW recovery key, the old one will no longer work.": [
    "Хранилище создается заново с использованием нового метода (копирование всего, затем замена): вы получите НОВЫЙ ключ восстановления, старый больше работать не будет."
-  ],
-  "Recreating vault": [
-   "Пересоздание хранилища"
-  ],
-  "Method not changed:\n{e}": [
-   "Метод не изменен:\n{e}"
   ],
   "Remove protection": [
    "Удалить защиту"
@@ -1354,9 +1978,6 @@
   ],
   "Removing protection": [
    "Удаление защиты"
-  ],
-  "Protection not removed, nothing has changed:\n{e}": [
-   "Защита не снята, ничего не изменилось:\n{e}"
   ],
   "Archive unencrypted again. Audio in {dest}.": [
    "Архив снова расшифрован. Аудио сохранено в {dest}."
@@ -1430,11 +2051,11 @@
   "Low text in a part: retry with Whisper PyTorch": [
    "Мало текста в части: повтор через Whisper PyTorch"
   ],
-  "The standard VoiceStudio engine has a filter that skips «voice-free» parts: on difficult recordings, it may also skip speech. If a part still has little text even after trying channels, VoiceStudio switches that part to Whisper PyTorch (without filter, slower) and then returns to the standard engine. Requires Whisper PyTorch to be downloaded (SETTINGS → Tools).": [
-   "Стандартный движок VoiceStudio имеет фильтр, пропускающий участки «без голоса»: на сложных записях он может пропустить и речь. Если в фрагменте остается мало текста даже после смены каналов, VoiceStudio переключает этот фрагмент на Whisper PyTorch (без фильтра, работает медленнее), а затем возвращается к стандартному движку. Требуется загрузка Whisper PyTorch (НАСТРОЙКИ → Инструменты)."
+  "The standard VoiceStudio engine has a filter that skips «voice-free» parts: on difficult recordings, it may also skip speech. If a part still has little text even after trying channels, VoiceStudio switches that part to Whisper PyTorch (without filter, slower) and then returns to the standard engine. Requires Whisper PyTorch to be downloaded (⚙ Settings → VoiceStudio).": [
+   "Стандартный движок VoiceStudio имеет фильтр, пропускающий участки «без голоса»: на сложных записях он может пропустить и речь. Если в фрагменте остается мало текста даже после смены каналов, VoiceStudio переключает этот фрагмент на Whisper PyTorch (без фильтра, работает медленнее), а затем возвращается к стандартному движку. Требуется загрузка Whisper PyTorch (⚙ Настройки → VoiceStudio)."
   ],
-  "Engine for all files in the archive.\nFaster-Whisper: fast, with a filter that skips voice-free parts (on distant recordings it may also skip speech).\nWhisper PyTorch: no filter, suitable for distant recordings; about 10 times slower. VoiceStudio uses it for the queue and then returns to the previous engine. Requires downloading (SETTINGS → Tools).": [
-   "Движок для всех файлов в архиве.\nFaster-Whisper: быстрый, с фильтром, пропускающим участки без голоса (на удаленных записях может пропускать и речь).\nWhisper PyTorch: без фильтра, подходит для удаленных записей; примерно в 10 раз медленнее. VoiceStudio использует его для очереди, а затем возвращает предыдущий движок. Требуется загрузка (НАСТРОЙКИ → Инструменты)."
+  "Engine for all files in the archive.\nFaster-Whisper: fast, with a filter that skips voice-free parts (on distant recordings it may also skip speech).\nWhisper PyTorch: no filter, suitable for distant recordings; about 10 times slower. VoiceStudio uses it for the queue and then returns to the previous engine. Requires downloading (⚙ Settings → VoiceStudio).": [
+   "Движок для всех файлов в архиве.\nFaster-Whisper: быстрый, с фильтром, пропускающим участки без голоса (на удаленных записях может пропускать и речь).\nWhisper PyTorch: без фильтра, подходит для удаленных записей; примерно в 10 раз медленнее. VoiceStudio использует его для очереди, а затем возвращает предыдущий движок. Требуется загрузка (⚙ Настройки → VoiceStudio)."
   ],
   "Engine": [
    "Движок"
@@ -1576,9 +2197,6 @@
   ],
   "Remove «{s}» from the archive?\n\nThe files and .txt files on disk will remain; files that came only from there will disappear from the archive.": [
    "Удалить «{s}» из архива?\n\nФайлы и файлы .txt на диске останутся; файлы, которые были только там, исчезнут из архива."
-  ],
-  "Remove": [
-   "Удалить"
   ],
   "Folder for .txt files": [
    "Папка для файлов .txt"
@@ -1883,8 +2501,8 @@
   "{parole} words; without repetitions about {x} (people usually speak at 100–150 words per minute)": [
    "{parole} слов; без повторов примерно {x} (обычно говорят со скоростью 100–150 слов в минуту)"
   ],
-  "{nome_c}  (to be downloaded in SETTINGS)": [
-   "{nome_c}  (нужно скачать в НАСТРОЙКАХ)"
+  "{nome_c}  (to be downloaded in ⚙ Settings)": [
+   "{nome_c}  (нужно скачать в ⚙ Настройки)"
   ],
   "Restores the other version of this part: {i}, {x} useful words (now: {x2}). The current version remains as the other: switch back by pressing it again.": [
    "Восстанавливает другую версию этой части: {i}, {x} полезных слов (сейчас: {x2}). Текущая версия останется как альтернативная: переключитесь обратно, нажав еще раз."
@@ -1967,9 +2585,6 @@
   "Click a topic on the left.": [
    "Нажмите на тему слева."
   ],
-  "Text": [
-   "Текст"
-  ],
   "☰ Open in transcription": [
    "☰ Открыть в транскрипции"
   ],
@@ -1994,8 +2609,8 @@
   "AI: <b style='color:{x}'>{motivo}</b>": [
    "ИИ: <b style='color:{x}'>{motivo}</b>"
   ],
-  "you can use manual copy, or configure the AI in SETTINGS": [
-   "можно использовать ручное копирование или настроить ИИ в НАСТРОЙКАХ"
+  "you can use manual copy, or configure the AI in ⚙ Settings": [
+   "можно использовать ручное копирование или настроить ИИ в ⚙ Настройки"
   ],
   "⧉ Summary with manual copy": [
    "⧉ Сводка с ручным копированием"
@@ -2213,9 +2828,6 @@
   "results saved to {dest}": [
    "результаты сохранены в {dest}"
   ],
-  "SETTINGS": [
-   "НАСТРОЙКИ"
-  ],
   "Artificial intelligence (summary and AI search)": [
    "Искусственный интеллект (сводка и поиск с помощью ИИ)"
   ],
@@ -2255,6 +2867,39 @@
   "Maximum text per request": [
    "Максимальный объем текста за один запрос"
   ],
+  "Key:": [
+   "Ключ:"
+  ],
+  "fast": [
+   "быстро"
+  ],
+  "<span style='color:{RED}'>✖ models list not read: {e}</span>": [
+   "<span style='color:{RED}'>✖ список моделей не прочитан: {e}</span>"
+  ],
+  "key saved": [
+   "ключ сохранен"
+  ],
+  "<span style='color:{ORG}'>Enter the key</span>, then choose the model and press ✔ Test.": [
+   "<span style='color:{ORG}'>Введи ключ</span>, затем выбери модель и нажми ✔ Тест."
+  ],
+  "<span style='color:{GRN}'>✔ Test passed with {mod}</span>": [
+   "<span style='color:{GRN}'>✔ Тест успешно пройден с {mod}</span>"
+  ],
+  "<span style='color:{ORG}'>Press ✔ Test</span> to try {mod} (use is enabled after the test).": [
+   "<span style='color:{ORG}'>Нажми ✔ Тест</span>, чтобы попробовать {mod} (использование станет доступно после теста)."
+  ],
+  "Enter your Gemini API key first.": [
+   "Сначала введи свой API-ключ Gemini."
+  ],
+  "<span style='color:{DIM}'>⟳ trying {mod}…</span>": [
+   "<span style='color:{DIM}'>⟳ пробую {mod}…</span>"
+  ],
+  "Gemini test successful ({mod}: «{t}»)": [
+   "Тест Gemini успешен ({mod}: «{t}»)"
+  ],
+  "<span style='color:{RED}'>✖ Test failed with {mod}: {e}</span>": [
+   "<span style='color:{RED}'>✖ Сбой теста с {mod}: {e}</span>"
+  ],
   "Check": [
    "Проверить"
   ],
@@ -2276,68 +2921,14 @@
   "↻ Recheck": [
    "↻ Перепроверить"
   ],
-  "Vault (protected archives)": [
-   "Хранилище (защищенные архивы)"
-  ],
-  "Protected archives are stored here, encrypted, each in its own subfolder (with audio copies: space is required). The folder applies to archives you protect from now on; already protected ones stay where they are.": [
-   "Здесь хранятся зашифрованные защищенные архивы, каждый в своей подпапке (с копиями аудио: требуется место). Эта папка применяется к архивам, которые ты защищаешь с этого момента; уже защищенные остаются на своих местах."
-  ],
   "Install Dokany": [
    "Установить Dokany"
   ],
   "The driver for protected folders: requests administrator permission": [
    "Драйвер для защищенных папок: запрашивает права администратора"
   ],
-  "Appearance": [
-   "Внешний вид"
-  ],
-  "Text size throughout the window (default {DIM_PREDEFINITA} px)": [
-   "Размер текста во всем окне (по умолчанию {DIM_PREDEFINITA} px)"
-  ],
-  "Text size": [
-   "Размер текста"
-  ],
-  "Default": [
-   "По умолчанию"
-  ],
-  "Language…": [
-   "Язык…"
-  ],
-  "Choose the language of the program, or add one": [
-   "Выберите язык программы или добавьте новый"
-  ],
-  "Program": [
-   "Программа"
-  ],
-  "Check for updates on startup (GitHub)": [
-   "Проверять обновления при запуске (GitHub)"
-  ],
-  "Start at system login (hidden in tray)": [
-   "Запускать при входе в систему (скрывать в трей)"
-  ],
-  "When I press ✕, minimize to tray instead of closing (transcription continues)": [
-   "При нажатии ✕ сворачивать в трей вместо закрытия (транскрипция продолжается)"
-  ],
-  "To truly exit: tray icon menu → Exit, or Ctrl+Q.": [
-   "Для полного выхода: меню значка в трее → Выход или Ctrl+Q."
-  ],
-  "Use system window frame instead of themed buttons (applies from next startup)": [
-   "Использовать рамку окна системы вместо кнопок темы (применяется со следующего запуска)"
-  ],
-  "↻ Check for updates now": [
-   "↻ Проверить обновления"
-  ],
   "📂 Data folder": [
    "📂 Папка данных"
-  ],
-  "Key:": [
-   "Ключ:"
-  ],
-  "Version {VERSIONE} · code in {SORGENTE} · data in {DATI}": [
-   "Версия {VERSIONE} · код в {SORGENTE} · данные в {DATI}"
-  ],
-  "Could not change automatic startup: {e}": [
-   "Не удалось изменить автозапуск: {e}"
   ],
   "Dokany installed: archives can now be protected.": [
    "Dokany установлен: теперь архивы можно защищать."
@@ -2372,36 +2963,6 @@
   "Failed to download:\n\n": [
    "Не удалось скачать:\n\n"
   ],
-  "fast": [
-   "быстро"
-  ],
-  "<span style='color:{RED}'>✖ models list not read: {e}</span>": [
-   "<span style='color:{RED}'>✖ список моделей не прочитан: {e}</span>"
-  ],
-  "key saved": [
-   "ключ сохранен"
-  ],
-  "<span style='color:{ORG}'>Enter the key</span>, then choose the model and press ✔ Test.": [
-   "<span style='color:{ORG}'>Введи ключ</span>, затем выбери модель и нажми ✔ Тест."
-  ],
-  "<span style='color:{GRN}'>✔ Test passed with {mod}</span>": [
-   "<span style='color:{GRN}'>✔ Тест успешно пройден с {mod}</span>"
-  ],
-  "<span style='color:{ORG}'>Press ✔ Test</span> to try {mod} (use is enabled after the test).": [
-   "<span style='color:{ORG}'>Нажми ✔ Тест</span>, чтобы попробовать {mod} (использование станет доступно после теста)."
-  ],
-  "Enter your Gemini API key first.": [
-   "Сначала введи свой API-ключ Gemini."
-  ],
-  "<span style='color:{DIM}'>⟳ trying {mod}…</span>": [
-   "<span style='color:{DIM}'>⟳ пробую {mod}…</span>"
-  ],
-  "Gemini test successful ({mod}: «{t}»)": [
-   "Тест Gemini успешен ({mod}: «{t}»)"
-  ],
-  "<span style='color:{RED}'>✖ Test failed with {mod}: {e}</span>": [
-   "<span style='color:{RED}'>✖ Сбой теста с {mod}: {e}</span>"
-  ],
   "Create, open, or delete an archive": [
    "Создать, открыть или удалить архив"
   ],
@@ -2414,14 +2975,11 @@
   "Encrypt the archive with a password or security key (YubiKey, Token2)": [
    "Зашифровать архив паролем или ключом безопасности (YubiKey, Token2)"
   ],
-  "Show / hide": [
-   "Показать / скрыть"
+  "AI": [
+   "ИИ"
   ],
-  "Settings…": [
-   "Настройки…"
-  ],
-  "Exit": [
-   "Выход"
+  "Vault": [
+   "Хранилище"
   ],
   "Welcome to Transcriber": [
    "Добро пожаловать в Transcriber"
@@ -2480,12 +3038,6 @@
   "{n} AI": [
    "{n} ИИ"
   ],
-  "AI ✔": [
-   "ИИ ✔"
-  ],
-  "TEST": [
-   "TEST"
-  ],
   "transcription finished · in SUMMARY you can generate topics and percentages": [
    "транскрипция завершена · в СВОДКЕ можно создать темы и проценты"
   ],
@@ -2501,161 +3053,32 @@
   "<span style='color:{CYA}'>▸</span> {t}": [
    "<span style='color:{CYA}'>▸</span> {t}"
   ],
-  "Version {installata} · on GitHub: {ultima}": [
-   "Версия {installata} · на GitHub: {ultima}"
-  ],
-  "up to date": [
-   "актуальна"
-  ],
-  "update available": [
-   "доступно обновление"
-  ],
-  "Transcriber is up to date ({installata}).": [
-   "Transcriber обновлен ({installata})."
-  ],
-  "A new version is available ({ultima}): update with transcriber-update.": [
-   "Доступна новая версия ({ultima}): обновись с помощью transcriber-update."
-  ],
-  "Update available": [
-   "Доступно обновление"
-  ],
-  "Transcriber {ultima} is available (installed: {installata}).": [
-   "Доступен Transcriber {ultima} (установлен: {installata})."
-  ],
-  "\n\nUpdate now? The application will restart on the same data folder.": [
-   "\n\nОбновить сейчас? Приложение перезапустится в той же папке данных."
-  ],
-  "\n\nWhat's new:\n{novita}": [
-   "\n\nЧто нового:\n{novita}"
-  ],
-  "Update": [
-   "Обновить"
-  ],
-  "Please wait for the transcription to finish.": [
-   "Подожди окончания транскрипции."
-  ],
-  "updating…": [
-   "обновление…"
-  ],
-  "Running in the tray: click the icon to reopen, right-click → Quit to close.": [
-   "Работает в трее: щелкни значок, чтобы открыть, или нажмите правой кнопкой мыши → Выход для закрытия."
-  ],
   "A transcription is in progress. Do you want to close? The current file will need to be redone; completed ones are saved.": [
    "Выполняется транскрипция. Хочешь закрыть? Текущий файл придется переделать; завершенные сохранены."
   ],
   "Transcription in progress": [
    "Идет транскрипция"
   ],
-  "Get new and corrected translations from GitHub": [
-   "Получить новые и исправленные переводы с GitHub"
+  "Red alert": [
+   "Красная тревога"
   ],
-  "Look for them now": [
-   "Проверить сейчас"
+  "Amber watch": [
+   "Желтый дозор"
   ],
-  "Add a language": [
-   "Добавить язык"
+  "Green phosphor": [
+   "Зелёный люминофор"
   ],
-  "New language:": [
-   "Новый язык:"
+  "Purple magma": [
+   "Фиолетовая магма"
   ],
-  "Translated by:": [
-   "Переводит:"
+  "Cyberpunk light": [
+   "Cyberpunk светлая"
   ],
-  "Forget the key": [
-   "Забыть ключ"
+  "Cyberpunk": [
+   "Cyberpunk"
   ],
-  "Get one": [
-   "Получить"
-  ],
-  "Your key:": [
-   "Ваш ключ:"
-  ],
-  "Translate and add": [
-   "Перевести и добавить"
-  ],
-  "The texts of the app go to the service you choose, with your key: any cost is yours. The language stays on this computer.": [
-   "Тексты приложения отправляются в выбранный вами сервис с вашим ключом: все расходы за ваш счёт. Язык остаётся на этом компьютере."
-  ],
-  "Change the key…": [
-   "Изменить ключ…"
-  ],
-  "Enter the key…": [
-   "Введите ключ…"
-  ],
-  "%1 (texts in English: %2)": [
-   "%1 (тексты на английском: %2)"
-  ],
-  "Complete": [
-   "Дополнить"
-  ],
-  "Save to a file…": [
-   "Сохранить в файл…"
-  ],
-  "The key is not valid.": [
-   "Ключ недействителен."
-  ],
-  "The service is overloaded: try again in a while.": [
-   "Служба перегружена: повторите попытку позже."
-  ],
-  "The credit is over.": [
-   "Кредит исчерпан."
-  ],
-  "The key is missing.": [
-   "Ключ отсутствует."
-  ],
-  "The limit of this key is reached: try again later.": [
-   "Достигнут лимит этого ключа: повторите попытку позже."
-  ],
-  "It did not work: try again, or with another service.": [
-   "Не удалось выполнить: повторите попытку или воспользуйтесь другой службой."
-  ],
-  "No answer: check the connection.": [
-   "Нет ответа: проверьте подключение."
-  ],
-  "Working…": [
-   "Выполняется…"
-  ],
-  "Updated: %1": [
-   "Обновлено: %1"
-  ],
-  "The translations are up to date.": [
-   "Переводы актуальны."
-  ],
-  "%1 added. Texts still in English: %2.": [
-   "Добавлено: %1. Текстов на английском: %2."
-  ],
-  "%1 is ready: choose it above.": [
-   "%1 готов: выберите его выше."
-  ],
-  "API key of %1:": [
-   "API-ключ для %1:"
-  ],
-  "Key saved in the keyring.": [
-   "Ключ сохранен в связке ключей."
-  ],
-  "There is no keyring: the key is in a file only you can read.": [
-   "Связки ключей нет: ключ хранится в файле, который можете прочитать только вы."
-  ],
-  "Where should the language be saved?": [
-   "Где следует сохранить язык?"
-  ],
-  "Language saved.": [
-   "Язык сохранен."
-  ],
-  "Language of the system": [
-   "Язык системы"
-  ],
-  "Valid from the next time you open the program.": [
-   "Вступит в силу при следующем открытии программы."
-  ],
-  "The language was not saved:\n{e}": [
-   "Не удалось сохранить язык:\n{e}"
-  ],
-  "invalid value for {id}: {testo}": [
-   "недопустимое значение для {id}: {testo}"
-  ],
-  "unknown option: {a}": [
-   "неизвестная опция: {a}"
+  "Transcription of folders of audio, with summary and search": [
+   "Расшифровка папок с аудио: краткое содержание и поиск"
   ]
  }
 }

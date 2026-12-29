@@ -1,7 +1,271 @@
 {
  "language": "zh_CN",
- "revision": 10,
+ "revision": 14,
  "texts": {
+  "GitHub is not reachable: {e}": [
+   "GitHub 无法访问：{e}"
+  ],
+  "GitHub is not reachable or access denied:": [
+   "GitHub 无法访问或访问被拒绝："
+  ],
+  "the versions on GitHub cannot be read (you need the invitation and “gh auth login”)": [
+   "无法读取 GitHub 上的版本（需要邀请和 “gh auth login”）"
+  ],
+  "this is the development folder: it does not update itself": [
+   "这是开发文件夹：不会自动更新"
+  ],
+  "the update failed:": [
+   "更新失败："
+  ],
+  "Color theme": [
+   "颜色主题"
+  ],
+  "Dark theme": [
+   "深色主题"
+  ],
+  "Light theme": [
+   "浅色主题"
+  ],
+  "Language": [
+   "语言"
+  ],
+  "Language of the system": [
+   "系统语言"
+  ],
+  "Start at system login (hidden in tray)": [
+   "在系统登录时启动（在托盘中隐藏）"
+  ],
+  "✕ hides it in the tray instead of closing it": [
+   "点击 ✕ 时最小化到系统托盘而不是关闭"
+  ],
+  "Look for a new version every time the app opens": [
+   "每次打开应用时检查新版本"
+  ],
+  "Change of theme": [
+   "更改主题"
+  ],
+  "Title bar": [
+   "标题栏"
+  ],
+  "{nome} is protected: your authorization is needed to open it.": [
+   "{nome} 已受保护：需要您的授权才能打开。"
+  ],
+  "the password must have at least {MIN_PASSWORD} characters": [
+   "密码必须包含至少 {MIN_PASSWORD} 个字符"
+  ],
+  "time's up: the key was not touched": [
+   "超时：安全密钥未被触摸"
+  ],
+  "this key wants its PIN: write it and try again": [
+   "此密钥需要输入 PIN：请输入后重试"
+  ],
+  "wrong PIN (after too many attempts the key locks itself)": [
+   "PIN 错误（尝试次数过多后密钥将被锁定）"
+  ],
+  "PIN locked: unplug the key and plug it in again, or it has to be reset": [
+   "PIN 已锁定：请拔下密钥并重新插入，或者需要重置"
+  ],
+  "this key is not among the registered ones": [
+   "此密钥不在已注册的密钥列表中"
+  ],
+  "the key was not touched in time": [
+   "未能在规定时间内触摸密钥"
+  ],
+  "no message": [
+   "无消息"
+  ],
+  "the key did not reply: {x}": [
+   "密钥未响应：{x}"
+  ],
+  "the reply of the key is not valid: {x}": [
+   "密钥的回复无效：{x}"
+  ],
+  "this key is not among the registered ones (no PIN was sent)": [
+   "此密钥不在已注册的密钥列表中（未发送 PIN）"
+  ],
+  "the PIN of the key is needed too": [
+   "同时需要该密钥的 PIN"
+  ],
+  "the signature of the key is not valid": [
+   "密钥签名无效"
+  ],
+  "authorization": [
+   "授权"
+  ],
+  "Authorization": [
+   "授权"
+  ],
+  "Both are needed: the password and the security key.": [
+   "两者均必需：密码和安全密钥。"
+  ],
+  "Password": [
+   "密码"
+  ],
+  "Unlock": [
+   "解锁"
+  ],
+  "Security key": [
+   "安全密钥"
+  ],
+  "PIN of the key": [
+   "密钥的 PIN"
+  ],
+  "Press the name of your key, then touch it when it blinks.": [
+   "点击你的密钥名称，然后在它闪烁时触摸它。"
+  ],
+  "↻ Look for the keys": [
+   "↻ 查找密钥"
+  ],
+  "I lost the password or the key": [
+   "我丢失了密码或密钥"
+  ],
+  "Cancel": [
+   "取消"
+  ],
+  "Good. Now the password.": [
+   "很好。现在请输入密码。"
+  ],
+  "Good. Now the security key.": [
+   "很好。现在请使用安全密钥。"
+  ],
+  "No key plugged in.": [
+   "未插入密钥。"
+  ],
+  "Wrong password.": [
+   "密码错误。"
+  ],
+  "Recovery code": [
+   "恢复代码"
+  ],
+  "Write the recovery code you saved when you turned the protection on:": [
+   "请填写您在启用保护时保存的恢复代码："
+  ],
+  "Wrong recovery code.": [
+   "恢复代码错误。"
+  ],
+  "Touch the security key (it is blinking)…": [
+   "请触摸安全密钥（它正在闪烁）…"
+  ],
+  "Set password": [
+   "设置密码"
+  ],
+  "Remove password": [
+   "移除密码"
+  ],
+  "Security keys (YubiKey, Token2…)": [
+   "安全密钥（YubiKey、Token2…）"
+  ],
+  "+ Register a key": [
+   "+ 注册密钥"
+  ],
+  "With the security key ask for the PIN too, not only the touch": [
+   "使用安全密钥时同时要求输入 PIN，而不只是触摸"
+  ],
+  "When and how": [
+   "何时及如何"
+  ],
+  "Ask to open {nome}": [
+   "打开 {nome} 时要求授权"
+  ],
+  "One is enough: password or key": [
+   "满足一个即可：密码或密钥"
+  ],
+  "Both are needed: password and key": [
+   "两者均必需：密码和密钥"
+  ],
+  "New recovery code": [
+   "新恢复代码"
+  ],
+  "It keeps out whoever uses your computer for a moment. It does not encrypt the files: whoever can reach them can still read them, and can remove the protection by deleting {file}.": [
+   "这可以防止他人趁您离开电脑时临时访问。它不会加密文件：能够访问文件的人仍然可以读取它们，并且可以通过删除 {file} 来解除保护。"
+  ],
+  "To change the protection your authorization is needed.": [
+   "更改此保护需要您的授权。"
+  ],
+  "Write down this code and keep it in a safe place: it opens {nome} if you lose the password or the key. It is shown only now.": [
+   "请记下此代码并妥善保管：如果您丢失了密码或密钥，可以用它来打开 {nome}。此代码仅显示这一次。"
+  ],
+  "Copy and close": [
+   "复制并关闭"
+  ],
+  "I wrote it down": [
+   "我已记录"
+  ],
+  "No password": [
+   "无密码"
+  ],
+  "Password set": [
+   "已设置密码"
+  ],
+  "Change password": [
+   "更改密码"
+  ],
+  "Remove": [
+   "移除"
+  ],
+  "Protection off: set a password or register a key.": [
+   "保护已关闭：请设置密码或注册密钥。"
+  ],
+  "The box below is not ticked: the authorization is never asked for.": [
+   "未勾选下方的复选框：将从不询问授权。"
+  ],
+  "New password (at least {MIN_PASSWORD} characters):": [
+   "新密码（至少 {MIN_PASSWORD} 个字符）："
+  ],
+  "Write it again:": [
+   "请再次输入："
+  ],
+  "The two passwords are different.": [
+   "两次输入的密码不一致。"
+  ],
+  "Key": [
+   "密钥"
+  ],
+  "The tools of libfido2 are missing (package “libfido2” or “fido2-tools”).": [
+   "缺少 libfido2 工具（软件包“libfido2”或“fido2-tools”）。"
+  ],
+  "No key plugged in: plug it in and try again.": [
+   "未插入密钥：请插入密钥后重试。"
+  ],
+  "Register a key": [
+   "注册密钥"
+  ],
+  "Write the PIN if the key has one, then press its name and touch it when it blinks.": [
+   "如果密钥有 PIN 码请输入，然后点击其名称并在闪烁时触摸它。"
+  ],
+  "PIN of the key (empty if it has none)": [
+   "密钥的 PIN 码（如果没有则留空）"
+  ],
+  "Name to give it, for example “YubiKey of the key ring”": [
+   "为此密钥起个名字，例如“钥匙串上的 YubiKey”"
+  ],
+  "Encrypted vault": [
+   "加密保险库"
+  ],
+  "Ready: what you protect becomes unreadable without its password or security key.": [
+   "就绪：如果没有密码或安全密钥，你保护的内容将无法读取。"
+  ],
+  "Vault folder": [
+   "保险库文件夹"
+  ],
+  "Usual folder": [
+   "常用文件夹"
+  ],
+  "Choose…": [
+   "请选择…"
+  ],
+  "It is used for what you protect from now on: what is already protected stays where it is.": [
+   "它将用于你从今以后保护的内容：已经保护的内容保持原样。"
+  ],
+  "🔒 Lock everything now": [
+   "🔒 立即锁定所有内容"
+  ],
+  "Everything is locked.": [
+   "所有内容已锁定。"
+  ],
+  "Still open, some program is using them: {nomi}": [
+   "仍处于打开状态，某些程序正在使用它们：{nomi}"
+  ],
   "to open «{nome}» you need the password or the security key": [
    "打开 «{nome}» 需要密码或安全密钥"
   ],
@@ -31,9 +295,6 @@
   ],
   "incorrect password": [
    "密码错误"
-  ],
-  "no message": [
-   "无消息"
   ],
   "{cosa} failed (cppcryptfs): {ultima}": [
    "{cosa} 失败 (cppcryptfs): {ultima}"
@@ -173,6 +434,567 @@
   "the name «{nuovo}» is not available: choose another one": [
    "名称“{nuovo}”不可用：请选择其他名称"
   ],
+  "Stop": [
+   "停止"
+  ],
+  "Stops without changing anything": [
+   "停止且不作任何更改"
+  ],
+  "copying and checking {nome}  ·  {fatti} of {totale}": [
+   "正在复制并检查 {nome}  ·  {fatti} / {totale}"
+  ],
+  "stopping…": [
+   "正在停止…"
+  ],
+  "choose the key…": [
+   "选择密钥…"
+  ],
+  "no key connected: connect it and press ↻": [
+   "未连接密钥：请连接并按 ↻"
+  ],
+  "Security key (YubiKey, Token2…: touch + PIN)": [
+   "安全密钥 (YubiKey, Token2…：触摸 + PIN)"
+  ],
+  "at least 8 characters": [
+   "至少 8 个字符"
+  ],
+  "repeat password": [
+   "重复密码"
+  ],
+  "Repeat": [
+   "重复"
+  ],
+  "Search for connected keys again": [
+   "重新搜索已连接的密钥"
+  ],
+  "Key FIDO2 PIN": [
+   "密钥 FIDO2 PIN"
+  ],
+  "The key FIDO2 PIN is required (set it up with Yubico Authenticator or the Token2 app). After «OK» touch the key when it flashes, even multiple times. Opening it will require the key and its PIN.": [
+   "需要密钥 FIDO2 PIN（使用 Yubico Authenticator 或 Token2 应用设置）。点击“OK”后，请在密钥闪烁时触摸它，甚至可以多次触摸。打开它需要密钥及其 PIN。"
+  ],
+  "Hide from the list (reopen with «Open hidden…» by typing the exact name)": [
+   "从列表中隐藏（通过输入准确名称使用“打开隐藏…”重新打开）"
+  ],
+  "The password must have at least 8 characters.": [
+   "密码必须至少包含 8 个字符。"
+  ],
+  "The two passwords do not match.": [
+   "两次输入的密码不一致。"
+  ],
+  "Choose the key from the list (if it is not there, connect it and press ↻).": [
+   "从列表中选择密钥（如果不在列表中，请连接它并按 ↻）。"
+  ],
+  "Type the key FIDO2 PIN (at least 4 characters).": [
+   "输入密钥 FIDO2 PIN（至少 4 个字符）。"
+  ],
+  "Recovery key": [
+   "恢复密钥"
+  ],
+  "Recovery key · {nome}": [
+   "恢复密钥 · {nome}"
+  ],
+  "gocryptfs did not show the recovery key: without a password or security key it cannot be reopened.": [
+   "gocryptfs 未显示恢复密钥：如果没有密码或安全密钥，将无法重新打开。"
+  ],
+  "Write it on paper and keep it in a safe place. It opens even if you forget the password or lose the security key. <b>It will not be shown again.</b> Anyone who has it can read everything: do not save it in a plain text file.": [
+   "请将其写在纸上并妥善保管。即使您忘记密码或丢失安全密钥，它也能打开。<b>它将不再显示。</b>拥有它的人可以读取所有内容：请勿将其保存在纯文本文件中。"
+  ],
+  "⧉ Copy": [
+   "⧉ 复制"
+  ],
+  "Copy to clipboard (to print it or save it in a password manager)": [
+   "复制到剪贴板（用于打印或保存在密码管理器中）"
+  ],
+  "I wrote down the recovery key in a safe place": [
+   "我已将恢复密钥写在安全的地方"
+  ],
+  "Close": [
+   "关闭"
+  ],
+  "Protected": [
+   "受保护"
+  ],
+  "It is encrypted.": [
+   "已加密。"
+  ],
+  "It is protected with a security key, which cannot be used on Windows: it opens with the recovery key.": [
+   "它受安全密钥保护，该密钥无法在 Windows 上使用：请使用恢复密钥打开。"
+  ],
+  "Choose the security key you used to protect it, enter its PIN, and press «Open»: then touch it when it flashes.": [
+   "选择用于保护它的安全密钥，输入其 PIN，然后按“OPEN”：接着在其闪烁时触摸它。"
+  ],
+  "Enter the password to open it.": [
+   "输入密码以打开。"
+  ],
+  "Key PIN": [
+   "密钥 PIN"
+  ],
+  "password": [
+   "密码"
+  ],
+  "I lost the key or the PIN: use the recovery key": [
+   "我丢失了密钥或 PIN：使用恢复密钥"
+  ],
+  "I lost the password: use the recovery key": [
+   "我忘记了密码：使用恢复密钥"
+  ],
+  "xxxxxxxx-xxxxxxxx-… (64 digits)": [
+   "xxxxxxxx-xxxxxxxx-…（64 位数字）"
+  ],
+  "🔓 Open": [
+   "🔓 打开"
+  ],
+  "Enter the PIN of the chosen key (at least 4 characters).": [
+   "输入所选密钥的 PIN（至少 4 个字符）。"
+  ],
+  "Opening": [
+   "打开"
+  ],
+  "Opened with the recovery key. Set a new password or key immediately from «🔒 Protected»": [
+   "已使用恢复密钥打开。请立即从“🔒 Protected”设置新密码或密钥"
+  ],
+  "(«Change method or key»).": [
+   "(“更改方法或密钥”)。"
+  ],
+  "(«New recovery key…»).": [
+   "(“新恢复密钥…”)。"
+  ],
+  "Exact name:": [
+   "准确名称："
+  ],
+  "Open hidden": [
+   "打开隐藏项"
+  ],
+  "Nothing hidden with this name.": [
+   "没有以此名称隐藏的内容。"
+  ],
+  "Protected · {nome}": [
+   "受保护 · {nome}"
+  ],
+  "security key (FIDO2) + PIN": [
+   "安全密钥 (FIDO2) + PIN"
+  ],
+  "● protected with {metodo}. It is open now (readable only in memory, by you): it closes again when you close the program, open another one or press «Lock now».": [
+   "● 使用 {metodo} 保护。现已打开（仅在内存中明文存在，仅对您可见）：关闭程序、打开另一个程序或按“立即锁定”时将再次关闭。"
+  ],
+  "Closes it and makes it unreadable": [
+   "将其关闭并使其无法读取"
+  ],
+  "🔒 Lock now": [
+   "🔒 立即锁定"
+  ],
+  "Change method or key…": [
+   "更改方法或密钥…"
+  ],
+  "From password to security key (or vice versa), or another key": [
+   "从密码更改为安全密钥（反之亦然），或更换其他密钥"
+  ],
+  "New recovery key…": [
+   "新恢复密钥…"
+  ],
+  "Recreates the vault with a new password and a new recovery key": [
+   "使用新密码和新恢复密钥重建保险库"
+  ],
+  "● hidden: does not appear in the list; reopen it with «Open hidden…» by typing the exact name.": [
+   "● 已隐藏：不会显示在列表中；通过输入准确名称使用“打开隐藏…”重新打开它。"
+  ],
+  "Show in list": [
+   "在列表中显示"
+  ],
+  "🙈 Hide from list and close": [
+   "🙈 从列表中隐藏并关闭"
+  ],
+  "No longer appears in the list: the exact name is required to reopen it": [
+   "不再显示在列表中：需要准确名称才能重新打开"
+  ],
+  "By protecting it, everything in its folder goes into an encrypted folder (the vault, AES-256): without a password or security key, it is unreadable.": [
+   "通过保护它，其文件夹中的所有内容都会进入加密文件夹（保险库，AES-256）：如果没有密码或安全密钥，它将无法读取。"
+  ],
+  "🔒 Protect…": [
+   "🔒 保护…"
+  ],
+  "Install Dokany…": [
+   "安装 Dokany…"
+  ],
+  "The driver required to open protected folders (requests administrator permission)": [
+   "打开受保护文件夹所需的驱动程序（需要管理员权限）"
+  ],
+  "Unprotect…": [
+   "取消保护…"
+  ],
+  "Installing Dokany": [
+   "正在安装 Dokany"
+  ],
+  "Dokany installed: you can now protect.": [
+   "Dokany 已安装：现在可以进行保护。"
+  ],
+  "Please wait for the current operation to finish.": [
+   "请等待当前操作完成。"
+  ],
+  "Choose how to open it from now on.": [
+   "选择从今以后如何打开它。"
+  ],
+  "Protect": [
+   "保护"
+  ],
+  "Protecting": [
+   "正在保护"
+  ],
+  "Not protected, nothing has changed:\n{e}": [
+   "未受保护，未作任何更改：\n{e}"
+  ],
+  "Current password:": [
+   "当前密码："
+  ],
+  "New password": [
+   "新密码"
+  ],
+  "Password changed. The recovery key remains the same.": [
+   "密码已更改。恢复密钥保持不变。"
+  ],
+  "Change method or key": [
+   "更改方法或密钥"
+  ],
+  "Recreate vault": [
+   "重新创建保险库"
+  ],
+  "The vault will be recreated with the new method (everything is copied, then swapped): you will receive a NEW recovery key, and the old one will no longer work.": [
+   "将使用新方法重新创建保险库（复制所有内容然后进行交换）：您将收到一个新恢复密钥，旧密钥将失效。"
+  ],
+  "Recreating vault": [
+   "正在重新创建保险库"
+  ],
+  "Method not changed:\n{e}": [
+   "方法未更改：\n{e}"
+  ],
+  "Hide": [
+   "隐藏"
+  ],
+  "«{nome}» will disappear from the list and close. To reopen it: «Open hidden…» and the EXACT name (including uppercase letters), then password or key.\n\nIf you forget the name, the program will no longer find it. Continue?": [
+   "«{nome}» 将从列表中消失并关闭。若要重新打开：选择「打开隐藏…」并输入准确的名称（包括大小写），然后输入密码或密钥。\n\n如果您忘记了名称，程序将无法再找到它。是否继续？"
+  ],
+  "Back in the list.": [
+   "已返回列表。"
+  ],
+  "It will return unencrypted to its folder, and the encrypted vault will be deleted. Continue?": [
+   "它将以未加密状态返回其文件夹，并且加密的保险库将被删除。是否继续？"
+  ],
+  "Unprotect": [
+   "取消保护"
+  ],
+  "Unprotecting": [
+   "正在取消保护"
+  ],
+  "Protection not removed, nothing has changed:\n{e}": [
+   "保护未移除，没有任何更改：\n{e}"
+  ],
+  "Back in the clear.": [
+   "已恢复明文状态。"
+  ],
+  "Maximize / restore": [
+   "最大化 / 还原"
+  ],
+  "Minimize": [
+   "最小化"
+  ],
+  "{nome}: unexpected error": [
+   "{nome}：发生意外错误"
+  ],
+  "Something went wrong, but {nome} remains open.\n\n{breve}\n\nDetails in {registro}": [
+   "出错了，但 {nome} 保持打开状态。\n\n{breve}\n\n详细信息请参见 {registro}"
+  ],
+  "⚙ Settings": [
+   "⚙ 设置"
+  ],
+  "Show / hide": [
+   "显示 / 隐藏"
+  ],
+  "Settings…": [
+   "设置…"
+  ],
+  "Exit": [
+   "退出"
+  ],
+  "Updates": [
+   "更新"
+  ],
+  "{nome} {versione} is up to date.": [
+   "{nome} {versione} 已是最新版本。"
+  ],
+  "New version": [
+   "新版本"
+  ],
+  "{nome} {ultima} is available (here: {versione}).": [
+   "{nome} {ultima} 可用（当前版本：{versione}）。"
+  ],
+  "Update": [
+   "更新"
+  ],
+  "updating…": [
+   "正在更新…"
+  ],
+  "Done. Open {nome} again now, to use the new version?": [
+   "完成。现在重新打开 {nome} 以使用新版本吗？"
+  ],
+  "Running in the tray: click the icon to reopen, right-click → Exit to close.": [
+   "正在系统托盘运行：点击图标重新打开，右键点击 → 退出以关闭。"
+  ],
+  "Opening and closing": [
+   "打开和关闭"
+  ],
+  "To close it for good: right-click on the icon in the tray → Exit.": [
+   "彻底关闭：右键点击托盘图标 → 退出。"
+  ],
+  "Change": [
+   "更改"
+  ],
+  "Theme": [
+   "主题"
+  ],
+  "Dark from": [
+   "深色模式开始时间"
+  ],
+  "until": [
+   "到"
+  ],
+  "+ New theme from this one": [
+   "+ 基于此主题创建新主题"
+  ],
+  "Folder of the themes": [
+   "主题文件夹"
+  ],
+  "Window": [
+   "窗口"
+  ],
+  "Size of the text (not with the theme of the system)": [
+   "文字大小（对系统主题无效）"
+  ],
+  "More languages…": [
+   "更多语言…"
+  ],
+  "Add a language with your own AI key, and look for corrected translations": [
+   "使用您自己的 AI 密钥添加语言，并查找更正后的翻译"
+  ],
+  "Valid from the next time you open the app.": [
+   "自下次打开应用时生效。"
+  ],
+  "Press a small square to change that color.": [
+   "点击一个小方块以更改该颜色。"
+  ],
+  "To change the colors create a theme of yours from this one.": [
+   "若要更改颜色，请基于当前主题创建您自己的主题。"
+  ],
+  "Name of the theme:": [
+   "主题名称："
+  ],
+  "New theme": [
+   "新主题"
+  ],
+  "Languages": [
+   "语言"
+  ],
+  "Look for updates now": [
+   "立即检查更新"
+  ],
+  "This copy ({cartella}) does not update itself.": [
+   "此副本 ({cartella}) 不会自动更新。"
+  ],
+  "Settings": [
+   "设置"
+  ],
+  "General": [
+   "常规"
+  ],
+  "Keys": [
+   "快捷键"
+  ],
+  "Appearance": [
+   "外观"
+  ],
+  "Protection": [
+   "保护"
+  ],
+  "Version": [
+   "版本"
+  ],
+  "Get new and corrected translations from GitHub": [
+   "从 GitHub 获取最新及更正的翻译"
+  ],
+  "Look for them now": [
+   "立即检查"
+  ],
+  "Add a language": [
+   "添加语言"
+  ],
+  "New language:": [
+   "新语言："
+  ],
+  "Translated by:": [
+   "翻译者："
+  ],
+  "Forget the key": [
+   "清除密钥"
+  ],
+  "Get one": [
+   "获取密钥"
+  ],
+  "Your key:": [
+   "您的密钥："
+  ],
+  "Translate and add": [
+   "翻译并添加"
+  ],
+  "The texts of the app go to the service you choose, with your key: any cost is yours. The language stays on this computer.": [
+   "应用文本将发送至您选择的服务并使用您的密钥：相关费用由您承担。语言将保留在此计算机上。"
+  ],
+  "Change the key…": [
+   "更改密钥…"
+  ],
+  "Enter the key…": [
+   "输入密钥…"
+  ],
+  "%1 (texts in English: %2)": [
+   "%1（英文文本：%2）"
+  ],
+  "Complete": [
+   "补全"
+  ],
+  "Save to a file…": [
+   "保存到文件…"
+  ],
+  "The key is not valid.": [
+   "密钥无效。"
+  ],
+  "The service is overloaded: try again in a while.": [
+   "服务负载过高：请稍后重试。"
+  ],
+  "The credit is over.": [
+   "额度已用完。"
+  ],
+  "The key is missing.": [
+   "缺少密钥。"
+  ],
+  "The limit of this key is reached: try again later.": [
+   "此密钥已达到使用限制：请稍后重试。"
+  ],
+  "It did not work: try again, or with another service.": [
+   "操作失败：请重试，或更换其他服务。"
+  ],
+  "No answer: check the connection.": [
+   "无响应：请检查网络连接。"
+  ],
+  "Working…": [
+   "处理中…"
+  ],
+  "Updated: %1": [
+   "已更新：%1"
+  ],
+  "The translations are up to date.": [
+   "翻译已是最新。"
+  ],
+  "%1 added. Texts still in English: %2.": [
+   "已添加 %1。仍为英文的文本：%2。"
+  ],
+  "%1 is ready: choose it above.": [
+   "%1 已就绪：请在上方选择。"
+  ],
+  "API key of %1:": [
+   "%1 的 API 密钥："
+  ],
+  "Key saved in the keyring.": [
+   "密钥已保存在密钥环中。"
+  ],
+  "There is no keyring: the key is in a file only you can read.": [
+   "未找到密钥环：密钥已保存在仅您可读的文件中。"
+  ],
+  "Where should the language be saved?": [
+   "语言文件应保存到哪里？"
+  ],
+  "Language saved.": [
+   "语言已保存。"
+  ],
+  "invalid value for {id}: {testo}": [
+   "{id} 的值无效：{testo}"
+  ],
+  "unknown option: {a}": [
+   "未知选项：{a}"
+  ],
+  "Click a box and press the keys you want. Two for each command; Delete empties the box.": [
+   "点击一个框并按下您想要的按键。每个命令两个按键；按 Delete 键可清空。"
+  ],
+  "Command": [
+   "命令"
+  ],
+  "Or": [
+   "或"
+  ],
+  "Back to the original keys": [
+   "恢复默认快捷键"
+  ],
+  "Those keys were of “{nome}”: now it does not have them any more.": [
+   "这些按键原属于 “{nome}”：现在它不再拥有这些按键了。"
+  ],
+  "Background": [
+   "背景"
+  ],
+  "Borders": [
+   "边框"
+  ],
+  "Fields": [
+   "字段"
+  ],
+  "Panels": [
+   "面板"
+  ],
+  "Primary": [
+   "主要"
+  ],
+  "Accent": [
+   "强调色"
+  ],
+  "Buttons": [
+   "按钮"
+  ],
+  "Danger": [
+   "危险"
+  ],
+  "Good": [
+   "好"
+  ],
+  "Warning": [
+   "警告"
+  ],
+  "Faint text": [
+   "淡色文本"
+  ],
+  "Text": [
+   "文本"
+  ],
+  "Text on the primary color": [
+   "主要颜色上的文本"
+  ],
+  "Always the same": [
+   "始终保持一致"
+  ],
+  "Light or dark by the clock": [
+   "根据时间自动切换浅色或深色"
+  ],
+  "Light or dark like the system": [
+   "跟随系统自动切换浅色或深色"
+  ],
+  "Like the theme": [
+   "跟随主题"
+  ],
+  "Of the app": [
+   "应用自带"
+  ],
+  "Of the system": [
+   "系统自带"
+  ],
+  "The one of the system": [
+   "系统默认"
+  ],
   "The archive «{nome}» is protected.": [
    "归档 «{nome}» 已受保护。"
   ],
@@ -221,8 +1043,8 @@
   "Done: {fatti} transcribed, {errori} errors.": [
    "完成：已转写 {fatti} 个，{errori} 个错误。"
   ],
-  "AI not ready ({motivo}): configure it in the window (SETTINGS)": [
-   "AI 尚未就绪（{motivo}）：请在窗口中配置它（设置）"
+  "AI not ready ({motivo}): configure it in the window (⚙ Settings → AI)": [
+   "AI 尚未就绪（{motivo}）：请在窗口中配置它（⚙ 设置 → AI）"
   ],
   "Summarizing with {motivo}…": [
    "正在使用 {motivo} 总结…"
@@ -371,23 +1193,8 @@
   "{x} h {x2:02d} min": [
    "{x} 小时 {x2:02d} 分"
   ],
-  "Language": [
-   "语言"
-  ],
-  "Start at system login (hidden in system tray)": [
-   "系统登录时启动（隐藏在系统托盘中）"
-  ],
-  "Minimize to system tray on ✕ instead of closing": [
-   "点击 ✕ 时最小化到系统托盘而不是关闭"
-  ],
-  "Check for updates on startup": [
-   "启动时检查更新"
-  ],
   "Release GPU memory at the end of the queue": [
    "队列结束时释放 GPU 内存"
-  ],
-  "System window frame (starting from next launch)": [
-   "系统窗口边框（从下次启动开始生效）"
   ],
   "unreadable archive: {file}": [
    "不可读的归档：{file}"
@@ -605,8 +1412,8 @@
   "cleaning up: {metodo}…": [
    "正在清理：{metodo}…"
   ],
-  "not downloaded: SETTINGS → Tools for difficult parts": [
-   "未下载：设置 → 困难部分工具"
+  "not downloaded: ⚙ Settings → VoiceStudio": [
+   "未下载：⚙ 设置 → VoiceStudio"
   ],
   "DeepFilterNet failed: {x}": [
    "DeepFilterNet 失败：{x}"
@@ -743,8 +1550,8 @@
   "Gemini HTTP {code}{hint}: {x}": [
    "Gemini HTTP {code}{hint}：{x}"
   ],
-  "missing Gemini API key (SETTINGS)": [
-   "缺少 Gemini API 密钥（设置）"
+  "missing Gemini API key (⚙ Settings → AI)": [
+   "缺少 Gemini API 密钥（⚙ 设置 → AI）"
   ],
   "Gemini unreachable: {e}": [
    "无法连接到 Gemini：{e}"
@@ -767,8 +1574,8 @@
   "Gemini key is missing": [
    "缺少 Gemini 密钥"
   ],
-  "click ✔ Test in SETTINGS to test {modello_gemini}": [
-   "点击设置中的 ✔ 测试以测试 {modello_gemini}"
+  "click ✔ Test in ⚙ Settings → AI to test {modello_gemini}": [
+   "点击⚙ 设置 → AI中的 ✔ 测试以测试 {modello_gemini}"
   ],
   "Gemini · {modello_gemini}": [
    "Gemini · {modello_gemini}"
@@ -884,51 +1691,6 @@
   "Part {k}: {r}": [
    "第 {k} 部分：{r}"
   ],
-  "updates require the gh command (GitHub CLI) connected: gh auth login": [
-   "更新需要连接 gh 命令（GitHub CLI）：gh auth login"
-  ],
-  "GitHub did not respond in time": [
-   "GitHub 未在规定时间内响应"
-  ],
-  "cannot read releases for {REPO_ORG} (organization invitation and «gh auth login» are required):\n{x}": [
-   "无法读取 {REPO_ORG} 的发布版本（需要组织邀请和“gh auth login”）：\n{x}"
-  ],
-  "release {ultima} is missing {nome_f}": [
-   "发布版本 {ultima} 缺少 {nome_f}"
-  ],
-  "download failed: {x}": [
-   "下载失败：{x}"
-  ],
-  "installer fingerprint does not match: update canceled": [
-   "安装程序指纹不匹配：已取消更新"
-  ],
-  "GitHub unreachable or access denied («gh auth login» required):\n": [
-   "GitHub 无法访问或拒绝访问（需要运行 «gh auth login»）：\n"
-  ],
-  "transcriber-update is missing in the installed copy": [
-   "安装副本中缺少 transcriber-update"
-  ],
-  "the update did not finish within 10 minutes": [
-   "更新未在 10 分钟内完成"
-  ],
-  "update failed (code {returncode}):\n{x}": [
-   "更新失败（代码 {returncode}）：\n{x}"
-  ],
-  "Close": [
-   "关闭"
-  ],
-  "Maximize / restore": [
-   "最大化 / 还原"
-  ],
-  "Minimize": [
-   "最小化"
-  ],
-  "{nome}: unexpected error": [
-   "{nome}：发生意外错误"
-  ],
-  "Something went wrong, but {nome} remains open.\n\n{breve}\n\nDetails in {registro}": [
-   "出错了，但 {nome} 保持打开状态。\n\n{breve}\n\n详细信息请参见 {registro}"
-  ],
   "DONE": [
    "完成"
   ],
@@ -974,12 +1736,6 @@
   "no file selected": [
    "未选择文件"
   ],
-  "Cancel": [
-   "取消"
-  ],
-  "//AUDIO → TEXT": [
-   "//音频 → 文本"
-  ],
   "ARCHIVE": [
    "存档"
   ],
@@ -1009,9 +1765,6 @@
   ],
   "⏸ Pause": [
    "⏸ 暂停"
-  ],
-  "Stop": [
-   "停止"
   ],
   "No audio · click a timestamp ▶ in a transcription to play from there": [
    "无音频 · 点击转录文本中的时间戳 ▶ 可从该处开始播放"
@@ -1088,9 +1841,6 @@
   "Exact archive name:": [
    "准确的存档名称："
   ],
-  "Open hidden": [
-   "打开隐藏项"
-  ],
   "No hidden archive with this name.": [
    "没有找到以此名称命名的隐藏存档。"
   ],
@@ -1103,44 +1853,8 @@
   "Delete archive": [
    "删除存档"
   ],
-  "Stops without changing anything": [
-   "停止且不作任何更改"
-  ],
-  "copying and checking {nome}  ·  {fatti} of {totale}": [
-   "正在复制并检查 {nome}  ·  {fatti} / {totale}"
-  ],
-  "stopping…": [
-   "正在停止…"
-  ],
-  "choose the key…": [
-   "选择密钥…"
-  ],
-  "no key connected: connect it and press ↻": [
-   "未连接密钥：请连接并按 ↻"
-  ],
-  "Password": [
-   "密码"
-  ],
-  "Security key (YubiKey, Token2…: touch + PIN)": [
-   "安全密钥 (YubiKey, Token2…：触摸 + PIN)"
-  ],
-  "at least 8 characters": [
-   "至少 8 个字符"
-  ],
-  "repeat password": [
-   "重复密码"
-  ],
-  "Repeat": [
-   "重复"
-  ],
-  "Key": [
-   "密钥"
-  ],
   "Search connected keys again": [
    "重新查找已连接的密钥"
-  ],
-  "Key FIDO2 PIN": [
-   "密钥 FIDO2 PIN"
   ],
   "The FIDO2 PIN of the key is required (set it up with Yubico Authenticator or the Token2 app). After clicking «OK», touch the key when it flashes, even multiple times. To open the archive, you will need the key and its PIN.": [
    "需要该密钥的 FIDO2 PIN码（可通过 Yubico Authenticator 或 Token2 应用进行设置）。点击“确定”后，请在密钥闪烁时触摸它，可能需要触摸多次。要打开存档，你需要该密钥及其 PIN 码。"
@@ -1163,38 +1877,17 @@
   "List of archives": [
    "存档列表"
   ],
-  "Hide from the list (reopen with «Open hidden…» by typing the exact name)": [
-   "从列表中隐藏（通过输入准确名称使用“打开隐藏…”重新打开）"
-  ],
   "The password must be at least 8 characters long.": [
    "密码长度必须至少为 8 个字符。"
   ],
-  "The two passwords do not match.": [
-   "两次输入的密码不一致。"
-  ],
-  "Choose the key from the list (if it is not there, connect it and press ↻).": [
-   "从列表中选择密钥（如果不在列表中，请连接它并按 ↻）。"
-  ],
   "Type the FIDO2 PIN of the key (at least 4 characters).": [
    "请输入密钥的 FIDO2 PIN 码（至少 4 个字符）。"
-  ],
-  "Recovery key": [
-   "恢复密钥"
-  ],
-  "Recovery key · {nome}": [
-   "恢复密钥 · {nome}"
   ],
   "The recovery key was not shown: without a password or security key, the archive cannot be reopened.": [
    "未显示恢复密钥：如果没有密码或安全密钥，将无法重新打开该存档。"
   ],
   "Write it down on paper and keep it in a safe place. It opens the archive even if you forget your password or lose your security key. <b>It will not be shown again.</b> Anyone who has it can read the archive: do not save it in a plain text file.": [
    "请将其写在纸上并妥善保管。即使你忘记密码或丢失安全密钥，它也能用来打开存档。<b>它不会再次显示。</b>任何拥有它的人都可以读取该存档：请勿将其保存在纯文本文件中。"
-  ],
-  "⧉ Copy": [
-   "⧉ 复制"
-  ],
-  "Copy to clipboard (to print it or save it in a password manager)": [
-   "复制到剪贴板（用于打印或保存在密码管理器中）"
   ],
   "I have written down the recovery key in a safe place": [
    "我已将恢复密钥抄写在安全的地方"
@@ -1211,53 +1904,17 @@
   "Type the password to open it.": [
    "输入密码以将其打开。"
   ],
-  "Key PIN": [
-   "密钥 PIN"
-  ],
-  "password": [
-   "密码"
-  ],
   "I forgot the password: use the recovery key": [
    "我忘记了密码：使用恢复密钥"
-  ],
-  "I lost the key or the PIN: use the recovery key": [
-   "我丢失了密钥或 PIN：使用恢复密钥"
-  ],
-  "xxxxxxxx-xxxxxxxx-… (64 digits)": [
-   "xxxxxxxx-xxxxxxxx-…（64 位数字）"
-  ],
-  "🔓 Open": [
-   "🔓 打开"
   ],
   "Type the PIN of the chosen key (at least 4 characters).": [
    "输入所选密钥的 PIN 码（至少 4 个字符）。"
   ],
-  "Protected": [
-   "受保护"
-  ],
-  "Protected · {nome}": [
-   "受保护 · {nome}"
-  ],
-  "security key (FIDO2) + PIN": [
-   "安全密钥 (FIDO2) + PIN"
-  ],
   "<span style='color:{GRN}'>● protected</span> with {metodo}. It is now open (unencrypted only in memory, for you): it closes when you exit the program, open another archive, or click «Lock now».": [
    "<span style='color:{GRN}'>● 已保护</span>（使用 {metodo}）。它现在已打开（仅在内存中为明文，专属于你）：当你退出程序、打开其他存档或点击“立即锁定”时，它会关闭。"
   ],
-  "Encrypted vault": [
-   "加密保险库"
-  ],
   "Closes the archive and makes it unreadable": [
    "关闭存档并使其无法读取"
-  ],
-  "🔒 Lock now": [
-   "🔒 立即锁定"
-  ],
-  "Change password": [
-   "更改密码"
-  ],
-  "Change method or key…": [
-   "更改方法或密钥…"
   ],
   "Switch from password to security key (or vice versa), or use another key": [
    "从密码切换到安全密钥（反之亦然），或使用其他密钥"
@@ -1265,23 +1922,14 @@
   "<span style='color:%s'>● hidden</span>: does not appear in the archive list; reopen with \"Open hidden…\" by typing the exact name.": [
    "<span style='color:%s'>● 已隐藏</span>：不会显示在存档列表中；可通过“打开隐藏…”并输入准确名称来重新打开。"
   ],
-  "Show in list": [
-   "在列表中显示"
-  ],
-  "🙈 Hide from list and close": [
-   "🙈 从列表中隐藏并关闭"
-  ],
   "No longer appears among archives: to reopen it, you need the exact name": [
    "不再显示在存档中：要重新打开它，你需要准确的名称"
   ],
   "By protecting the archive, everything goes into an encrypted folder (the vault, AES-256): archive, transcriptions, summaries, searches, .txt files, and a copy of the audio. Without the password or security key, it is unreadable. Audio added later is also copied into the vault.": [
    "通过保护存档，所有内容都将进入加密文件夹（保险库，AES-256）：存档、转录、摘要、搜索、.txt 文件以及音频副本。如果没有密码或安全密钥，它将无法读取。之后添加的音频也会被复制到保险库中。"
   ],
-  "Vault folder": [
-   "保险库文件夹"
-  ],
-  "(change folder in SETTINGS)": [
-   "（在“设置”中更改文件夹）"
+  "(change folder in ⚙ Settings → Vault)": [
+   "（在⚙ 设置 → 保险库中更改文件夹）"
   ],
   "To copy: {x} audio files, {byte}.": [
    "待复制：{x} 个音频文件，{byte}。"
@@ -1291,9 +1939,6 @@
   ],
   "Remove protection…": [
    "移除保护…"
-  ],
-  "Choose how to open it from now on.": [
-   "选择从今以后如何打开它。"
   ],
   "Protect archive": [
    "保护存档"
@@ -1313,32 +1958,11 @@
   "The archive «{nome}» disappears from the list and closes. To reopen it: Archives → «Open hidden…» and type the EXACT name (including uppercase), then password or key.\n\nIf you forget the name, the archive can no longer be found from the program.": [
    "存档“{nome}”将从列表中消失并关闭。要重新打开它：存档 → “打开隐藏…”并输入准确名称（区分大小写），然后输入密码或密钥。\n\n如果你忘记了名称，将无法再从程序中找到该存档。"
   ],
-  "Hide": [
-   "隐藏"
-  ],
   "The archive is back in the list.": [
    "存档已重新回到列表中。"
   ],
-  "Current password:": [
-   "当前密码："
-  ],
-  "New password": [
-   "新密码"
-  ],
-  "Password changed. The recovery key remains the same.": [
-   "密码已更改。恢复密钥保持不变。"
-  ],
-  "Change method or key": [
-   "更改方法或密钥"
-  ],
   "The vault is recreated with the new method (copy everything, then swap): you will receive a NEW recovery key, the old one will no longer work.": [
    "保险库将使用新方法重建（复制所有内容，然后替换）：你将收到一个新的恢复密钥，旧密钥将失效。"
-  ],
-  "Recreating vault": [
-   "正在重新创建保险库"
-  ],
-  "Method not changed:\n{e}": [
-   "方法未更改：\n{e}"
   ],
   "Remove protection": [
    "移除保护"
@@ -1354,9 +1978,6 @@
   ],
   "Removing protection": [
    "正在移除保护"
-  ],
-  "Protection not removed, nothing has changed:\n{e}": [
-   "保护未移除，没有任何更改：\n{e}"
   ],
   "Archive unencrypted again. Audio in {dest}.": [
    "存档已恢复为明文。音频保存在 {dest}。"
@@ -1430,11 +2051,11 @@
   "Low text in a part: retry with Whisper PyTorch": [
    "片段中文本过少：使用 Whisper PyTorch 重试"
   ],
-  "The standard VoiceStudio engine has a filter that skips «voice-free» parts: on difficult recordings, it may also skip speech. If a part still has little text even after trying channels, VoiceStudio switches that part to Whisper PyTorch (without filter, slower) and then returns to the standard engine. Requires Whisper PyTorch to be downloaded (SETTINGS → Tools).": [
-   "标准 VoiceStudio 引擎带有一个跳过“无语音”部分的过滤器：在困难的录音中，它也可能会跳过语音。如果某个片段在尝试了各个声道后仍然文本很少，VoiceStudio 会将该片段切换到 Whisper PyTorch（无过滤器，较慢），然后再切回标准引擎。需要下载 Whisper PyTorch（设置 → 工具）。"
+  "The standard VoiceStudio engine has a filter that skips «voice-free» parts: on difficult recordings, it may also skip speech. If a part still has little text even after trying channels, VoiceStudio switches that part to Whisper PyTorch (without filter, slower) and then returns to the standard engine. Requires Whisper PyTorch to be downloaded (⚙ Settings → VoiceStudio).": [
+   "标准 VoiceStudio 引擎带有一个跳过“无语音”部分的过滤器：在困难的录音中，它也可能会跳过语音。如果某个片段在尝试了各个声道后仍然文本很少，VoiceStudio 会将该片段切换到 Whisper PyTorch（无过滤器，较慢），然后再切回标准引擎。需要下载 Whisper PyTorch（⚙ 设置 → VoiceStudio）。"
   ],
-  "Engine for all files in the archive.\nFaster-Whisper: fast, with a filter that skips voice-free parts (on distant recordings it may also skip speech).\nWhisper PyTorch: no filter, suitable for distant recordings; about 10 times slower. VoiceStudio uses it for the queue and then returns to the previous engine. Requires downloading (SETTINGS → Tools).": [
-   "存档中所有文件的引擎。\nFaster-Whisper：速度快，带有跳过无语音部分的过滤器（在远距离录音中可能会跳过语音）。\nWhisper PyTorch：无过滤器，适合远距离录音；速度约慢 10 倍。VoiceStudio 会在队列中使用它，然后切回之前的引擎。需要下载（设置 → 工具）。"
+  "Engine for all files in the archive.\nFaster-Whisper: fast, with a filter that skips voice-free parts (on distant recordings it may also skip speech).\nWhisper PyTorch: no filter, suitable for distant recordings; about 10 times slower. VoiceStudio uses it for the queue and then returns to the previous engine. Requires downloading (⚙ Settings → VoiceStudio).": [
+   "存档中所有文件的引擎。\nFaster-Whisper：速度快，带有跳过无语音部分的过滤器（在远距离录音中可能会跳过语音）。\nWhisper PyTorch：无过滤器，适合远距离录音；速度约慢 10 倍。VoiceStudio 会在队列中使用它，然后切回之前的引擎。需要下载（⚙ 设置 → VoiceStudio）。"
   ],
   "Engine": [
    "引擎"
@@ -1576,9 +2197,6 @@
   ],
   "Remove «{s}» from the archive?\n\nThe files and .txt files on disk will remain; files that came only from there will disappear from the archive.": [
    "从归档中移除“{s}”？\n\n磁盘上的文件和 .txt 文件将保留；仅来自该处的文件将从归档中消失。"
-  ],
-  "Remove": [
-   "移除"
   ],
   "Folder for .txt files": [
    ".txt 文件文件夹"
@@ -1883,8 +2501,8 @@
   "{parole} words; without repetitions about {x} (people usually speak at 100–150 words per minute)": [
    "{parole} 词；关于 {x} 的无重复词数（人们通常说话速度为每分钟 100–150 词）"
   ],
-  "{nome_c}  (to be downloaded in SETTINGS)": [
-   "{nome_c}  （请在“设置”中下载）"
+  "{nome_c}  (to be downloaded in ⚙ Settings)": [
+   "{nome_c}  （请在⚙ 设置中下载）"
   ],
   "Restores the other version of this part: {i}, {x} useful words (now: {x2}). The current version remains as the other: switch back by pressing it again.": [
    "恢复此片段的另一个版本：{i}，{x} 个有效词（当前：{x2}）。当前版本将保留为另一版本：再次点击即可切回。"
@@ -1967,9 +2585,6 @@
   "Click a topic on the left.": [
    "点击左侧的一个话题。"
   ],
-  "Text": [
-   "文本"
-  ],
   "☰ Open in transcription": [
    "☰ 在转写中打开"
   ],
@@ -1994,8 +2609,8 @@
   "AI: <b style='color:{x}'>{motivo}</b>": [
    "AI：<b style='color:{x}'>{motivo}</b>"
   ],
-  "you can use manual copy, or configure the AI in SETTINGS": [
-   "你可以使用手动复制，或者在“设置”中配置 AI"
+  "you can use manual copy, or configure the AI in ⚙ Settings": [
+   "你可以使用手动复制，或者在⚙ 设置中配置 AI"
   ],
   "⧉ Summary with manual copy": [
    "⧉ 通过手动复制生成摘要"
@@ -2213,9 +2828,6 @@
   "results saved to {dest}": [
    "结果已保存至 {dest}"
   ],
-  "SETTINGS": [
-   "设置"
-  ],
   "Artificial intelligence (summary and AI search)": [
    "人工智能（摘要与 AI 搜索）"
   ],
@@ -2255,6 +2867,39 @@
   "Maximum text per request": [
    "每个请求的最大文本量"
   ],
+  "Key:": [
+   "密钥："
+  ],
+  "fast": [
+   "快速"
+  ],
+  "<span style='color:{RED}'>✖ models list not read: {e}</span>": [
+   "<span style='color:{RED}'>✖ 未读取到模型列表：{e}</span>"
+  ],
+  "key saved": [
+   "密钥已保存"
+  ],
+  "<span style='color:{ORG}'>Enter the key</span>, then choose the model and press ✔ Test.": [
+   "<span style='color:{ORG}'>输入密钥</span>，然后选择模型并按 ✔ 测试。"
+  ],
+  "<span style='color:{GRN}'>✔ Test passed with {mod}</span>": [
+   "<span style='color:{GRN}'>✔ 使用 {mod} 测试通过</span>"
+  ],
+  "<span style='color:{ORG}'>Press ✔ Test</span> to try {mod} (use is enabled after the test).": [
+   "<span style='color:{ORG}'>按 ✔ 测试</span>以尝试 {mod}（测试后方可使用）。"
+  ],
+  "Enter your Gemini API key first.": [
+   "请先输入你的 Gemini API 密钥。"
+  ],
+  "<span style='color:{DIM}'>⟳ trying {mod}…</span>": [
+   "<span style='color:{DIM}'>⟳ 正在尝试 {mod}…</span>"
+  ],
+  "Gemini test successful ({mod}: «{t}»)": [
+   "Gemini 测试成功（{mod}：«{t}»）"
+  ],
+  "<span style='color:{RED}'>✖ Test failed with {mod}: {e}</span>": [
+   "<span style='color:{RED}'>✖ 使用 {mod} 测试失败：{e}</span>"
+  ],
   "Check": [
    "检查"
   ],
@@ -2276,68 +2921,14 @@
   "↻ Recheck": [
    "↻ 重新检查"
   ],
-  "Vault (protected archives)": [
-   "保险库（受保护的档案）"
-  ],
-  "Protected archives are stored here, encrypted, each in its own subfolder (with audio copies: space is required). The folder applies to archives you protect from now on; already protected ones stay where they are.": [
-   "受保护的档案存储在此处并经过加密，每个档案拥有自己的子文件夹（包含音频副本：需要占用空间）。此文件夹适用于从现在开始保护的档案；已经受保护的档案会保留在原处。"
-  ],
   "Install Dokany": [
    "安装 Dokany"
   ],
   "The driver for protected folders: requests administrator permission": [
    "受保护文件夹的驱动程序：需要管理员权限"
   ],
-  "Appearance": [
-   "外观"
-  ],
-  "Text size throughout the window (default {DIM_PREDEFINITA} px)": [
-   "整个窗口中的文字大小（默认 {DIM_PREDEFINITA} 像素）"
-  ],
-  "Text size": [
-   "文字大小"
-  ],
-  "Default": [
-   "默认"
-  ],
-  "Language…": [
-   "语言…"
-  ],
-  "Choose the language of the program, or add one": [
-   "选择程序语言或添加新语言"
-  ],
-  "Program": [
-   "程序"
-  ],
-  "Check for updates on startup (GitHub)": [
-   "启动时检查更新 (GitHub)"
-  ],
-  "Start at system login (hidden in tray)": [
-   "在系统登录时启动（在托盘中隐藏）"
-  ],
-  "When I press ✕, minimize to tray instead of closing (transcription continues)": [
-   "当我按下 ✕ 时，最小化到托盘而不是关闭（转写将继续进行）"
-  ],
-  "To truly exit: tray icon menu → Exit, or Ctrl+Q.": [
-   "要真正退出：托盘图标菜单 → 退出，或按 Ctrl+Q。"
-  ],
-  "Use system window frame instead of themed buttons (applies from next startup)": [
-   "使用系统窗口边框代替主题按钮（从下次启动时生效）"
-  ],
-  "↻ Check for updates now": [
-   "↻ 立即检查更新"
-  ],
   "📂 Data folder": [
    "📂 数据文件夹"
-  ],
-  "Key:": [
-   "密钥："
-  ],
-  "Version {VERSIONE} · code in {SORGENTE} · data in {DATI}": [
-   "版本 {VERSIONE} · 代码位于 {SORGENTE} · 数据位于 {DATI}"
-  ],
-  "Could not change automatic startup: {e}": [
-   "无法更改自动启动：{e}"
   ],
   "Dokany installed: archives can now be protected.": [
    "Dokany 已安装：现在可以保护档案了。"
@@ -2372,36 +2963,6 @@
   "Failed to download:\n\n": [
    "下载失败：\n\n"
   ],
-  "fast": [
-   "快速"
-  ],
-  "<span style='color:{RED}'>✖ models list not read: {e}</span>": [
-   "<span style='color:{RED}'>✖ 未读取到模型列表：{e}</span>"
-  ],
-  "key saved": [
-   "密钥已保存"
-  ],
-  "<span style='color:{ORG}'>Enter the key</span>, then choose the model and press ✔ Test.": [
-   "<span style='color:{ORG}'>输入密钥</span>，然后选择模型并按 ✔ 测试。"
-  ],
-  "<span style='color:{GRN}'>✔ Test passed with {mod}</span>": [
-   "<span style='color:{GRN}'>✔ 使用 {mod} 测试通过</span>"
-  ],
-  "<span style='color:{ORG}'>Press ✔ Test</span> to try {mod} (use is enabled after the test).": [
-   "<span style='color:{ORG}'>按 ✔ 测试</span>以尝试 {mod}（测试后方可使用）。"
-  ],
-  "Enter your Gemini API key first.": [
-   "请先输入你的 Gemini API 密钥。"
-  ],
-  "<span style='color:{DIM}'>⟳ trying {mod}…</span>": [
-   "<span style='color:{DIM}'>⟳ 正在尝试 {mod}…</span>"
-  ],
-  "Gemini test successful ({mod}: «{t}»)": [
-   "Gemini 测试成功（{mod}：«{t}»）"
-  ],
-  "<span style='color:{RED}'>✖ Test failed with {mod}: {e}</span>": [
-   "<span style='color:{RED}'>✖ 使用 {mod} 测试失败：{e}</span>"
-  ],
   "Create, open, or delete an archive": [
    "创建、打开或删除档案"
   ],
@@ -2414,14 +2975,11 @@
   "Encrypt the archive with a password or security key (YubiKey, Token2)": [
    "使用密码或安全密钥（YubiKey、Token2）加密档案"
   ],
-  "Show / hide": [
-   "显示 / 隐藏"
+  "AI": [
+   "AI"
   ],
-  "Settings…": [
-   "设置…"
-  ],
-  "Exit": [
-   "退出"
+  "Vault": [
+   "保险库"
   ],
   "Welcome to Transcriber": [
    "欢迎使用 Transcriber"
@@ -2480,12 +3038,6 @@
   "{n} AI": [
    "{n} 个 AI"
   ],
-  "AI ✔": [
-   "AI ✔"
-  ],
-  "TEST": [
-   "TEST"
-  ],
   "transcription finished · in SUMMARY you can generate topics and percentages": [
    "转写已完成 · 在“摘要”中你可以生成主题和百分比"
   ],
@@ -2501,161 +3053,32 @@
   "<span style='color:{CYA}'>▸</span> {t}": [
    "<span style='color:{CYA}'>▸</span> {t}"
   ],
-  "Version {installata} · on GitHub: {ultima}": [
-   "版本 {installata} · GitHub 上的版本：{ultima}"
-  ],
-  "up to date": [
-   "已是最新"
-  ],
-  "update available": [
-   "有可用更新"
-  ],
-  "Transcriber is up to date ({installata}).": [
-   "Transcriber 已是最新版本（{installata}）。"
-  ],
-  "A new version is available ({ultima}): update with transcriber-update.": [
-   "有新版本可用（{ultima}）：请使用 transcriber-update 更新。"
-  ],
-  "Update available": [
-   "有可用更新"
-  ],
-  "Transcriber {ultima} is available (installed: {installata}).": [
-   "Transcriber {ultima} 可用（已安装：{installata}）。"
-  ],
-  "\n\nUpdate now? The application will restart on the same data folder.": [
-   "\n\n要立即更新吗？应用程序将在相同的数据文件夹上重新启动。"
-  ],
-  "\n\nWhat's new:\n{novita}": [
-   "\n\n更新内容：\n{novita}"
-  ],
-  "Update": [
-   "更新"
-  ],
-  "Please wait for the transcription to finish.": [
-   "请等待转写完成。"
-  ],
-  "updating…": [
-   "正在更新…"
-  ],
-  "Running in the tray: click the icon to reopen, right-click → Quit to close.": [
-   "正在托盘中运行：单击图标可重新打开，右键单击 → 退出可关闭。"
-  ],
   "A transcription is in progress. Do you want to close? The current file will need to be redone; completed ones are saved.": [
    "转写正在进行中。要关闭吗？当前文件需要重新处理；已完成的文件已保存。"
   ],
   "Transcription in progress": [
    "正在转写"
   ],
-  "Get new and corrected translations from GitHub": [
-   "从 GitHub 获取最新及更正的翻译"
+  "Red alert": [
+   "红色警报"
   ],
-  "Look for them now": [
-   "立即检查"
+  "Amber watch": [
+   "琥珀色警示"
   ],
-  "Add a language": [
-   "添加语言"
+  "Green phosphor": [
+   "绿色荧光"
   ],
-  "New language:": [
-   "新语言："
+  "Purple magma": [
+   "紫色岩浆"
   ],
-  "Translated by:": [
-   "翻译者："
+  "Cyberpunk light": [
+   "Cyberpunk 浅色"
   ],
-  "Forget the key": [
-   "清除密钥"
+  "Cyberpunk": [
+   "Cyberpunk"
   ],
-  "Get one": [
-   "获取密钥"
-  ],
-  "Your key:": [
-   "您的密钥："
-  ],
-  "Translate and add": [
-   "翻译并添加"
-  ],
-  "The texts of the app go to the service you choose, with your key: any cost is yours. The language stays on this computer.": [
-   "应用文本将发送至您选择的服务并使用您的密钥：相关费用由您承担。语言将保留在此计算机上。"
-  ],
-  "Change the key…": [
-   "更改密钥…"
-  ],
-  "Enter the key…": [
-   "输入密钥…"
-  ],
-  "%1 (texts in English: %2)": [
-   "%1（英文文本：%2）"
-  ],
-  "Complete": [
-   "补全"
-  ],
-  "Save to a file…": [
-   "保存到文件…"
-  ],
-  "The key is not valid.": [
-   "密钥无效。"
-  ],
-  "The service is overloaded: try again in a while.": [
-   "服务负载过高：请稍后重试。"
-  ],
-  "The credit is over.": [
-   "额度已用完。"
-  ],
-  "The key is missing.": [
-   "缺少密钥。"
-  ],
-  "The limit of this key is reached: try again later.": [
-   "此密钥已达到使用限制：请稍后重试。"
-  ],
-  "It did not work: try again, or with another service.": [
-   "操作失败：请重试，或更换其他服务。"
-  ],
-  "No answer: check the connection.": [
-   "无响应：请检查网络连接。"
-  ],
-  "Working…": [
-   "处理中…"
-  ],
-  "Updated: %1": [
-   "已更新：%1"
-  ],
-  "The translations are up to date.": [
-   "翻译已是最新。"
-  ],
-  "%1 added. Texts still in English: %2.": [
-   "已添加 %1。仍为英文的文本：%2。"
-  ],
-  "%1 is ready: choose it above.": [
-   "%1 已就绪：请在上方选择。"
-  ],
-  "API key of %1:": [
-   "%1 的 API 密钥："
-  ],
-  "Key saved in the keyring.": [
-   "密钥已保存在密钥环中。"
-  ],
-  "There is no keyring: the key is in a file only you can read.": [
-   "未找到密钥环：密钥已保存在仅您可读的文件中。"
-  ],
-  "Where should the language be saved?": [
-   "语言文件应保存到哪里？"
-  ],
-  "Language saved.": [
-   "语言已保存。"
-  ],
-  "Language of the system": [
-   "系统语言"
-  ],
-  "Valid from the next time you open the program.": [
-   "将在下次打开程序时生效。"
-  ],
-  "The language was not saved:\n{e}": [
-   "语言设置保存失败：\n{e}"
-  ],
-  "invalid value for {id}: {testo}": [
-   "{id} 的值无效：{testo}"
-  ],
-  "unknown option: {a}": [
-   "未知选项：{a}"
+  "Transcription of folders of audio, with summary and search": [
+   "转写音频文件夹，并提供摘要和搜索"
   ]
  }
 }

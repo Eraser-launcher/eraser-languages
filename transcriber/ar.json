@@ -1,7 +1,271 @@
 {
  "language": "ar",
- "revision": 11,
+ "revision": 15,
  "texts": {
+  "GitHub is not reachable: {e}": [
+   "GitHub لا يستجيب: {e}"
+  ],
+  "GitHub is not reachable or access denied:": [
+   "GitHub غير قابلة للوصول أو تم رفض الوصول:"
+  ],
+  "the versions on GitHub cannot be read (you need the invitation and “gh auth login”)": [
+   "تعذر قراءة الإصدارات على GitHub (تحتاج إلى الدعوة و «gh auth login»)"
+  ],
+  "this is the development folder: it does not update itself": [
+   "هذا مجلد التطوير: لا يتم تحديثه تلقائيًا"
+  ],
+  "the update failed:": [
+   "فشل التحديث:"
+  ],
+  "Color theme": [
+   "سمة الألوان"
+  ],
+  "Dark theme": [
+   "داكن"
+  ],
+  "Light theme": [
+   "فاتح"
+  ],
+  "Language": [
+   "اللغة"
+  ],
+  "Language of the system": [
+   "لغة النظام"
+  ],
+  "Start at system login (hidden in tray)": [
+   "الفتح عند تسجيل الدخول (مخفي في صينية النظام)"
+  ],
+  "✕ hides it in the tray instead of closing it": [
+   "✕ يخفيه في علبة النظام بدلاً من إغلاقه"
+  ],
+  "Look for a new version every time the app opens": [
+   "التحقق من وجود إصدار جديد عند فتح التطبيق"
+  ],
+  "Change of theme": [
+   "تغيير المظهر"
+  ],
+  "Title bar": [
+   "شريط العنوان"
+  ],
+  "{nome} is protected: your authorization is needed to open it.": [
+   "{nome} محمي: يلزم إذنك لفتحه."
+  ],
+  "the password must have at least {MIN_PASSWORD} characters": [
+   "يجب أن تتكون كلمة المرور من {MIN_PASSWORD} أحرف على الأقل"
+  ],
+  "time's up: the key was not touched": [
+   "انتهى الوقت: لم يتم لمس المفتاح"
+  ],
+  "this key wants its PIN: write it and try again": [
+   "هذا المفتاح يحتاج إلى رقم PIN الخاص به: اكتبه وحاول مرة أخرى"
+  ],
+  "wrong PIN (after too many attempts the key locks itself)": [
+   "رقم PIN خاطئ (بعد محاولات كثيرة يتم قفل المفتاح تلقائيًا)"
+  ],
+  "PIN locked: unplug the key and plug it in again, or it has to be reset": [
+   "تم قفل رقم PIN: افصل المفتاح وأوصله مرة أخرى، أو يجب إعادة تعيينه"
+  ],
+  "this key is not among the registered ones": [
+   "هذا المفتاح ليس من بين المفاتيح المسجلة"
+  ],
+  "the key was not touched in time": [
+   "لم يتم لمس المفتاح في الوقت المناسب"
+  ],
+  "no message": [
+   "لا توجد رسالة"
+  ],
+  "the key did not reply: {x}": [
+   "لم يستجب المفتاح: {x}"
+  ],
+  "the reply of the key is not valid: {x}": [
+   "رد المفتاح غير صالح: {x}"
+  ],
+  "this key is not among the registered ones (no PIN was sent)": [
+   "هذا المفتاح ليس من بين المفاتيح المسجلة (لم يتم إرسال رقم PIN)"
+  ],
+  "the PIN of the key is needed too": [
+   "مطلوب أيضًا رقم PIN الخاص بالمفتاح"
+  ],
+  "the signature of the key is not valid": [
+   "توقيع المفتاح غير صالح"
+  ],
+  "authorization": [
+   "التفويض"
+  ],
+  "Authorization": [
+   "التفويض"
+  ],
+  "Both are needed: the password and the security key.": [
+   "كلاهما مطلوب: كلمة المرور ومفتاح الأمان."
+  ],
+  "Password": [
+   "كلمة المرور"
+  ],
+  "Unlock": [
+   "فتح القفل"
+  ],
+  "Security key": [
+   "مفتاح الأمان"
+  ],
+  "PIN of the key": [
+   "رقم PIN الخاص بالمفتاح"
+  ],
+  "Press the name of your key, then touch it when it blinks.": [
+   "اضغط على اسم مفتاحك، ثم العبث به عندما ييوميض."
+  ],
+  "↻ Look for the keys": [
+   "↻ البحث عن المفاتيح"
+  ],
+  "I lost the password or the key": [
+   "لقد فقدت كلمة المرور أو المفتاح"
+  ],
+  "Cancel": [
+   "إلغاء"
+  ],
+  "Good. Now the password.": [
+   "رائع. الآن كلمة المرور."
+  ],
+  "Good. Now the security key.": [
+   "رائع. الآن مفتاح الأمان."
+  ],
+  "No key plugged in.": [
+   "لا توجد مفاتيح متصلة."
+  ],
+  "Wrong password.": [
+   "كلمة المرور خاطئة."
+  ],
+  "Recovery code": [
+   "رمز الاسترداد"
+  ],
+  "Write the recovery code you saved when you turned the protection on:": [
+   "اكتب رمز الاسترداد الذي حفظته عند تفعيل الحماية:"
+  ],
+  "Wrong recovery code.": [
+   "رمز الاسترداد غير صحيح."
+  ],
+  "Touch the security key (it is blinking)…": [
+   "المس مفتاح الأمان (يومض)..."
+  ],
+  "Set password": [
+   "تعيين كلمة المرور"
+  ],
+  "Remove password": [
+   "إزالة كلمة المرور"
+  ],
+  "Security keys (YubiKey, Token2…)": [
+   "مفاتيح الأمان (YubiKey، Token2…)"
+  ],
+  "+ Register a key": [
+   "+ تسجيل مفتاح"
+  ],
+  "With the security key ask for the PIN too, not only the touch": [
+   "باستخدام مفتاح الأمان، اطلب رقم PIN أيضاً وليس اللمس فقط"
+  ],
+  "When and how": [
+   "متى وكيف"
+  ],
+  "Ask to open {nome}": [
+   "طلب الإذن عند فتح {nome}"
+  ],
+  "One is enough: password or key": [
+   "يكفي واحد فقط: كلمة المرور أو المفتاح"
+  ],
+  "Both are needed: password and key": [
+   "كلاهما مطلوب: كلمة المرور والمفتاح"
+  ],
+  "New recovery code": [
+   "رمز استرداد جديد"
+  ],
+  "It keeps out whoever uses your computer for a moment. It does not encrypt the files: whoever can reach them can still read them, and can remove the protection by deleting {file}.": [
+   "تمنع من يستخدم حاسوبك للحظات. لا تشفّر الملفات: من يمكنه الوصول إليها يستطيع قراءتها، ويمكنه إزالة الحماية بحذف {file}."
+  ],
+  "To change the protection your authorization is needed.": [
+   "لتغيير الحماية، يلزم الحصول على إذنك."
+  ],
+  "Write down this code and keep it in a safe place: it opens {nome} if you lose the password or the key. It is shown only now.": [
+   "اكتب هذا الرمز واحتفظ به في مكان آمن: فهو يفتح {nome} إذا فقدت كلمة المرور أو المفتاح. يظهر هذا الرمز الآن فقط."
+  ],
+  "Copy and close": [
+   "نسخ وإغلاق"
+  ],
+  "I wrote it down": [
+   "لقد قمت بكتابته"
+  ],
+  "No password": [
+   "بلا كلمة مرور"
+  ],
+  "Password set": [
+   "تم تعيين كلمة المرور"
+  ],
+  "Change password": [
+   "تغيير كلمة المرور"
+  ],
+  "Remove": [
+   "إزالة"
+  ],
+  "Protection off: set a password or register a key.": [
+   "الحماية معطلة: قم بتعيين كلمة مرور أو تسجيل مفتاح."
+  ],
+  "The box below is not ticked: the authorization is never asked for.": [
+   "المربع أدناه غير محدد: لن يُطلب الإذن أبدًا."
+  ],
+  "New password (at least {MIN_PASSWORD} characters):": [
+   "كلمة المرور الجديدة ({MIN_PASSWORD} أحرف على الأقل):"
+  ],
+  "Write it again:": [
+   "اكتبها مرة أخرى:"
+  ],
+  "The two passwords are different.": [
+   "كلمتا المرور غير متطابقتين."
+  ],
+  "Key": [
+   "مفتاح"
+  ],
+  "The tools of libfido2 are missing (package “libfido2” or “fido2-tools”).": [
+   "أدوات libfido2 غير موجودة (الحزمة “libfido2” أو “fido2-tools”)."
+  ],
+  "No key plugged in: plug it in and try again.": [
+   "لا يوجد مفتاح متصل: قم بتوصيله وحاول مرة أخرى."
+  ],
+  "Register a key": [
+   "تسجيل مفتاح"
+  ],
+  "Write the PIN if the key has one, then press its name and touch it when it blinks.": [
+   "اكتب رقم PIN إذا كان المفتاح يمتلك واحداً، ثم اضغط على اسمه ولمسه عندما يومض."
+  ],
+  "PIN of the key (empty if it has none)": [
+   "رقم PIN الخاص بالمفتاح (اتركه فارغاً إذا لم يكن له رقم)"
+  ],
+  "Name to give it, for example “YubiKey of the key ring”": [
+   "الاسم المراد تعيينه، مثل “YubiKey الخاص بسلسلة المفاتيح”"
+  ],
+  "Encrypted vault": [
+   "خزنة مشفرة"
+  ],
+  "Ready: what you protect becomes unreadable without its password or security key.": [
+   "جاهز: يصبح ما تحميه غير قابل للقراءة بدون كلمة المرور أو مفتاح الأمان الخاص به."
+  ],
+  "Vault folder": [
+   "مجلد الخزنة"
+  ],
+  "Usual folder": [
+   "المجلد المعتاد"
+  ],
+  "Choose…": [
+   "اختر…"
+  ],
+  "It is used for what you protect from now on: what is already protected stays where it is.": [
+   "يسري هذا على ما تحميه من الآن فصاعداً: أما ما هو محمي مسبقاً فيبقى في مكانه."
+  ],
+  "🔒 Lock everything now": [
+   "🔒 قفل كل شيء الآن"
+  ],
+  "Everything is locked.": [
+   "تم قفل كل شيء."
+  ],
+  "Still open, some program is using them: {nomi}": [
+   "لا يزال مفتوحاً، هناك برنامج يستخدمه: {nomi}"
+  ],
   "to open «{nome}» you need the password or the security key": [
    "فتح «{nome}» يتطلب كلمة المرور أو مفتاح الأمان"
   ],
@@ -31,9 +295,6 @@
   ],
   "incorrect password": [
    "كلمة المرور غير صحيحة"
-  ],
-  "no message": [
-   "لا توجد رسالة"
   ],
   "{cosa} failed (cppcryptfs): {ultima}": [
    "فشل {cosa} (cppcryptfs): {ultima}"
@@ -173,6 +434,567 @@
   "the name «{nuovo}» is not available: choose another one": [
    "الاسم «{nuovo}» غير متاح: اختر اسمًا آخر"
   ],
+  "Stop": [
+   "إيقاف"
+  ],
+  "Stops without changing anything": [
+   "يتوقف دون تغيير أي شيء"
+  ],
+  "copying and checking {nome}  ·  {fatti} of {totale}": [
+   "جارٍ النسخ والتحقق من {nome}  ·  {fatti} من {totale}"
+  ],
+  "stopping…": [
+   "جارٍ التوقف…"
+  ],
+  "choose the key…": [
+   "اختر المفتاح…"
+  ],
+  "no key connected: connect it and press ↻": [
+   "لا يوجد مفتاح متصل: قم بتوصيله واضغط على ↻"
+  ],
+  "Security key (YubiKey, Token2…: touch + PIN)": [
+   "مفتاح الأمان (YubiKey، Token2…: لمس + رقم PIN)"
+  ],
+  "at least 8 characters": [
+   "8 أحرف على الأقل"
+  ],
+  "repeat password": [
+   "إعادة كلمة المرور"
+  ],
+  "Repeat": [
+   "إعادة"
+  ],
+  "Search for connected keys again": [
+   "البحث عن المفاتيح المتصلة مرة أخرى"
+  ],
+  "Key FIDO2 PIN": [
+   "رقم PIN لمفتاح FIDO2"
+  ],
+  "The key FIDO2 PIN is required (set it up with Yubico Authenticator or the Token2 app). After «OK» touch the key when it flashes, even multiple times. Opening it will require the key and its PIN.": [
+   "رقم PIN لمفتاح FIDO2 مطلوب (قم بإعداده باستخدام Yubico Authenticator أو تطبيق Token2). بعد الضغط على «موافق»، المس المفتاح عندما يومض، حتى لو كان ذلك عدة مرات. سيتطلب فتحه المفتاح ورقم الـ PIN الخاص به."
+  ],
+  "Hide from the list (reopen with «Open hidden…» by typing the exact name)": [
+   "إخفاء من القائمة (أعد فتحه عبر «فتح العناصر المخفية…» بكتابة الاسم بدقة)"
+  ],
+  "The password must have at least 8 characters.": [
+   "يجب أن تتكون كلمة المرور من 8 أحرف على الأقل."
+  ],
+  "The two passwords do not match.": [
+   "كلمتا المرور غير متطابقتين."
+  ],
+  "Choose the key from the list (if it is not there, connect it and press ↻).": [
+   "اختر المفتاح من القائمة (إذا لم يكن موجودًا، قم بتوصيله واضغط على ↻)."
+  ],
+  "Type the key FIDO2 PIN (at least 4 characters).": [
+   "اكتب رقم PIN لمفتاح FIDO2 (4 أحرف على الأقل)."
+  ],
+  "Recovery key": [
+   "مفتاح الاسترداد"
+  ],
+  "Recovery key · {nome}": [
+   "مفتاح الاسترداد · {nome}"
+  ],
+  "gocryptfs did not show the recovery key: without a password or security key it cannot be reopened.": [
+   "لم يعرض gocryptfs مفتاح الاسترداد: لا يمكن إعادة فتحه بدون كلمة مرور أو مفتاح أمان."
+  ],
+  "Write it on paper and keep it in a safe place. It opens even if you forget the password or lose the security key. <b>It will not be shown again.</b> Anyone who has it can read everything: do not save it in a plain text file.": [
+   "اكتبه على ورقة واحتفظ به في مكان آمن. سيفتح حتى إذا نسيت كلمة المرور أو فقدت مفتاح الأمان. <b>لن يتم عرضه مرة أخرى.</b> يمكن لأي شخص يملكه قراءة كل شيء: لا تقم بحفظه في ملف نصي عادي."
+  ],
+  "⧉ Copy": [
+   "⧉ نسخ"
+  ],
+  "Copy to clipboard (to print it or save it in a password manager)": [
+   "نسخ إلى الحافظة (لطباعته أو حفظه في مدير كلمات المرور)"
+  ],
+  "I wrote down the recovery key in a safe place": [
+   "لقد كتبت مفتاح الاسترداد في مكان آمن"
+  ],
+  "Close": [
+   "إغلاق"
+  ],
+  "Protected": [
+   "محمي"
+  ],
+  "It is encrypted.": [
+   "إنه مشفر."
+  ],
+  "It is protected with a security key, which cannot be used on Windows: it opens with the recovery key.": [
+   "إنه محمي بمفتاح أمان، ولا يمكن استخدامه على نظام Windows: يفتح بمفتاح الاسترداد."
+  ],
+  "Choose the security key you used to protect it, enter its PIN, and press «Open»: then touch it when it flashes.": [
+   "اختر مفتاح الأمان الذي استخدمته لحمايته، وأدخل رقم PIN الخاص به، واضغط على «فتح»: ثم المس عندما يومض."
+  ],
+  "Enter the password to open it.": [
+   "أدخل كلمة المرور لفتحه."
+  ],
+  "Key PIN": [
+   "رقم PIN للمفتاح"
+  ],
+  "password": [
+   "كلمة المرور"
+  ],
+  "I lost the key or the PIN: use the recovery key": [
+   "لقد فقدت المفتاح أو رقم PIN: استخدم مفتاح الاسترداد"
+  ],
+  "I lost the password: use the recovery key": [
+   "لقد فقدت كلمة المرور: استخدم مفتاح الاسترداد"
+  ],
+  "xxxxxxxx-xxxxxxxx-… (64 digits)": [
+   "xxxxxxxx-xxxxxxxx-… (64 رقمًا)"
+  ],
+  "🔓 Open": [
+   "🔓 فتح"
+  ],
+  "Enter the PIN of the chosen key (at least 4 characters).": [
+   "أدخل رقم PIN للمفتاح المختار (4 أحرف على الأقل)."
+  ],
+  "Opening": [
+   "الفتح"
+  ],
+  "Opened with the recovery key. Set a new password or key immediately from «🔒 Protected»": [
+   "تم الفتح باستخدام مفتاح الاسترداد. قم بتعيين كلمة مرور أو مفتاح جديد على الفور من خلال «🔒 محمي»"
+  ],
+  "(«Change method or key»).": [
+   "(«تغيير الطريقة أو المفتاح»)."
+  ],
+  "(«New recovery key…»).": [
+   "(«مفتاح استرداد جديد…»)."
+  ],
+  "Exact name:": [
+   "الاسم الدقيق:"
+  ],
+  "Open hidden": [
+   "فتح المخفي"
+  ],
+  "Nothing hidden with this name.": [
+   "لا يوجد شيء مخفي بهذا الاسم."
+  ],
+  "Protected · {nome}": [
+   "محمي · {nome}"
+  ],
+  "security key (FIDO2) + PIN": [
+   "مفتاح الأمان (FIDO2) + رقم PIN"
+  ],
+  "● protected with {metodo}. It is open now (readable only in memory, by you): it closes again when you close the program, open another one or press «Lock now».": [
+   "● محمي بواسطة {metodo}. إنه مفتوح الآن (يمكن قراءته فقط في الذاكرة، من قبلك): سيغلق مرة أخرى عند إغلاق البرنامج، أو فتح برنامج آخر أو الضغط على «قفل الآن»."
+  ],
+  "Closes it and makes it unreadable": [
+   "يغلقه ويجعله غير قابل للقراءة"
+  ],
+  "🔒 Lock now": [
+   "🔒 قفل الآن"
+  ],
+  "Change method or key…": [
+   "تغيير الطريقة أو المفتاح…"
+  ],
+  "From password to security key (or vice versa), or another key": [
+   "من كلمة المرور إلى مفتاح الأمان (أو العكس)، أو مفتاح آخر"
+  ],
+  "New recovery key…": [
+   "مفتاح استرداد جديد…"
+  ],
+  "Recreates the vault with a new password and a new recovery key": [
+   "يعيد إنشاء الخزنة بكلمة مرور جديدة ومفتاح استرداد جديد"
+  ],
+  "● hidden: does not appear in the list; reopen it with «Open hidden…» by typing the exact name.": [
+   "● مخفي: لا يظهر في القائمة؛ أعد فتحه بـ «فتح المخفي…» عن طريق كتابة الاسم بدقة."
+  ],
+  "Show in list": [
+   "إظهار في القائمة"
+  ],
+  "🙈 Hide from list and close": [
+   "🙈 إخفاء من القائمة وإغلاق"
+  ],
+  "No longer appears in the list: the exact name is required to reopen it": [
+   "لم يعد يظهر في القائمة: يلزم الاسم الدقيق لإعادة فتحه"
+  ],
+  "By protecting it, everything in its folder goes into an encrypted folder (the vault, AES-256): without a password or security key, it is unreadable.": [
+   "من خلال حمايته، ينتقل كل ما يوجد في مجلدها إلى مجلد مشفر (الخزنة، AES-256): بدون كلمة مرور أو مفتاح أمان، يصبح غير قابل للقراءة."
+  ],
+  "🔒 Protect…": [
+   "🔒 حماية…"
+  ],
+  "Install Dokany…": [
+   "تثبيت Dokany…"
+  ],
+  "The driver required to open protected folders (requests administrator permission)": [
+   "برنامج التشغيل المطلوب لفتح المجلدات المحمية (يطلب إذن المسؤول)"
+  ],
+  "Unprotect…": [
+   "إلغاء الحماية…"
+  ],
+  "Installing Dokany": [
+   "جارٍ تثبيت Dokany"
+  ],
+  "Dokany installed: you can now protect.": [
+   "تم تثبيت Dokany: يمكنك الحماية الآن."
+  ],
+  "Please wait for the current operation to finish.": [
+   "يرجى الانتظار حتى تنتهي العملية الحالية."
+  ],
+  "Choose how to open it from now on.": [
+   "اختر كيفية فتحه من الآن فصاعدًا."
+  ],
+  "Protect": [
+   "حماية"
+  ],
+  "Protecting": [
+   "جارٍ الحماية"
+  ],
+  "Not protected, nothing has changed:\n{e}": [
+   "غير محمي، لم يتغير شيء:\n{e}"
+  ],
+  "Current password:": [
+   "كلمة المرور الحالية:"
+  ],
+  "New password": [
+   "كلمة مرور جديدة"
+  ],
+  "Password changed. The recovery key remains the same.": [
+   "تم تغيير كلمة المرور. يبقى مفتاح الاسترداد كما هو."
+  ],
+  "Change method or key": [
+   "تغيير الطريقة أو المفتاح"
+  ],
+  "Recreate vault": [
+   "إعادة إنشاء الخزنة"
+  ],
+  "The vault will be recreated with the new method (everything is copied, then swapped): you will receive a NEW recovery key, and the old one will no longer work.": [
+   "سيتم إعادة إنشاء الخزنة بالطريقة الجديدة (يتم نسخ كل شيء ثم استبداله): ستتلقى مفتاح استرداد جديداً، ولن يعمل القديم بعد الآن."
+  ],
+  "Recreating vault": [
+   "جاري إعادة إنشاء الخزنة"
+  ],
+  "Method not changed:\n{e}": [
+   "لم يتم تغيير الطريقة:\n{e}"
+  ],
+  "Hide": [
+   "إخفاء"
+  ],
+  "«{nome}» will disappear from the list and close. To reopen it: «Open hidden…» and the EXACT name (including uppercase letters), then password or key.\n\nIf you forget the name, the program will no longer find it. Continue?": [
+   "سختفي «{nome}» من القائمة وتُغلق. لإعادة فتحها: «فتح المخفي…» والاسم الدقيق (بما في ذلك الأحرف الكبيرة)، ثم كلمة المرور أو المفتاح.\n\nإذا نسيت الاسم، فلن يجدها البرنامج بعد الآن. هل تريد المتابعة؟"
+  ],
+  "Back in the list.": [
+   "العودة إلى القائمة."
+  ],
+  "It will return unencrypted to its folder, and the encrypted vault will be deleted. Continue?": [
+   "ستعود غير مشفرة إلى مجلدها، وسيتم حذف الخزنة المشفرة. هل تريد المتابعة؟"
+  ],
+  "Unprotect": [
+   "إلغاء الحماية"
+  ],
+  "Unprotecting": [
+   "جاري إلغاء الحماية"
+  ],
+  "Protection not removed, nothing has changed:\n{e}": [
+   "لم تتم إزالة الحماية، لم يتغير شيء:\n{e}"
+  ],
+  "Back in the clear.": [
+   "العودة إلى وضع الوضوح."
+  ],
+  "Maximize / restore": [
+   "تكبير / استعادة"
+  ],
+  "Minimize": [
+   "تصغير"
+  ],
+  "{nome}: unexpected error": [
+   "{nome}: خطأ غير متوقع"
+  ],
+  "Something went wrong, but {nome} remains open.\n\n{breve}\n\nDetails in {registro}": [
+   "حدث خطأ ما، لكن {nome} يظل مفتوحاً.\n\n{breve}\n\nالتفاصيل في {registro}"
+  ],
+  "⚙ Settings": [
+   "⚙ الإعدادات"
+  ],
+  "Show / hide": [
+   "إظهار / إخفاء"
+  ],
+  "Settings…": [
+   "الإعدادات…"
+  ],
+  "Exit": [
+   "خروج"
+  ],
+  "Updates": [
+   "التحديثات"
+  ],
+  "{nome} {versione} is up to date.": [
+   "{nome} {versione} محدث."
+  ],
+  "New version": [
+   "إصدار جديد"
+  ],
+  "{nome} {ultima} is available (here: {versione}).": [
+   "{nome} {ultima} متاح (هنا: {versione})."
+  ],
+  "Update": [
+   "تحديث"
+  ],
+  "updating…": [
+   "جاري التحديث…"
+  ],
+  "Done. Open {nome} again now, to use the new version?": [
+   "تم. هل تريد إعادة فتح {nome} الآن لاستخدام الإصدار الجديد؟"
+  ],
+  "Running in the tray: click the icon to reopen, right-click → Exit to close.": [
+   "يعمل في علبة النظام: انقر على الأيقونة لإعادة الفتح، وانقر بالزر الأيمن → خروج للإغلاق."
+  ],
+  "Opening and closing": [
+   "الفتح والإغلاق"
+  ],
+  "To close it for good: right-click on the icon in the tray → Exit.": [
+   "لإغلاق التطبيق نهائيًا: انقر بالزر الأيمن على الأيقونة في علبة النظام → خروج."
+  ],
+  "Change": [
+   "تغيير"
+  ],
+  "Theme": [
+   "السمة"
+  ],
+  "Dark from": [
+   "داكن من الساعة"
+  ],
+  "until": [
+   "حتى"
+  ],
+  "+ New theme from this one": [
+   "+ سمة جديدة من هذه السمة"
+  ],
+  "Folder of the themes": [
+   "مجلد السمات"
+  ],
+  "Window": [
+   "النافذة"
+  ],
+  "Size of the text (not with the theme of the system)": [
+   "حجم النص (لا ينطبق مع سمة النظام)"
+  ],
+  "More languages…": [
+   "المزيد من اللغات…"
+  ],
+  "Add a language with your own AI key, and look for corrected translations": [
+   "إضافة لغة باستخدام مفتاح الذكاء الاصطناعي الخاص بك، والبحث عن ترجمات صحيحة"
+  ],
+  "Valid from the next time you open the app.": [
+   "يسري اعتباراً من المرة القادمة التي تفتح فيها التطبيق."
+  ],
+  "Press a small square to change that color.": [
+   "اضغط على مربع صغير لتغيير هذا اللون."
+  ],
+  "To change the colors create a theme of yours from this one.": [
+   "لتغيير الألوان، أنشئ سمة خاصة بك بناءً على هذه السمة."
+  ],
+  "Name of the theme:": [
+   "اسم السمة:"
+  ],
+  "New theme": [
+   "سمة جديدة"
+  ],
+  "Languages": [
+   "اللغات"
+  ],
+  "Look for updates now": [
+   "التحقق من وجود تحديثات الآن"
+  ],
+  "This copy ({cartella}) does not update itself.": [
+   "هذه النسخة ({cartella}) لا يتم تحديثها تلقائيًا."
+  ],
+  "Settings": [
+   "الإعدادات"
+  ],
+  "General": [
+   "عام"
+  ],
+  "Keys": [
+   "المفاتيح"
+  ],
+  "Appearance": [
+   "المظهر"
+  ],
+  "Protection": [
+   "الحماية"
+  ],
+  "Version": [
+   "الإصدار"
+  ],
+  "Get new and corrected translations from GitHub": [
+   "احصل على ترجمات جديدة ومصححة من GitHub"
+  ],
+  "Look for them now": [
+   "البحث عنها الآن"
+  ],
+  "Add a language": [
+   "إضافة لغة"
+  ],
+  "New language:": [
+   "لغة جديدة:"
+  ],
+  "Translated by:": [
+   "ترجمة:"
+  ],
+  "Forget the key": [
+   "نسيان المفتاح"
+  ],
+  "Get one": [
+   "احصل على واحد"
+  ],
+  "Your key:": [
+   "مفتاحك:"
+  ],
+  "Translate and add": [
+   "ترجمة وإضافة"
+  ],
+  "The texts of the app go to the service you choose, with your key: any cost is yours. The language stays on this computer.": [
+   "نصوص التطبيق تذهب إلى الخدمة التي تختارها، باستخدام مفتاحك: أي تكلفة تقع على عاتقك. لغة التطبيق تبقى على هذا الحاسوب."
+  ],
+  "Change the key…": [
+   "تغيير المفتاح…"
+  ],
+  "Enter the key…": [
+   "أدخل المفتاح…"
+  ],
+  "%1 (texts in English: %2)": [
+   "%1 (النصوص بالإنجليزية: %2)"
+  ],
+  "Complete": [
+   "إكمال"
+  ],
+  "Save to a file…": [
+   "الحفظ إلى ملف…"
+  ],
+  "The key is not valid.": [
+   "المفتاح غير صالح."
+  ],
+  "The service is overloaded: try again in a while.": [
+   "الخدمة مشغولة جداً: حاول مرة أخرى لاحقاً."
+  ],
+  "The credit is over.": [
+   "انتهى الرصيد."
+  ],
+  "The key is missing.": [
+   "المفتاح مفقود."
+  ],
+  "The limit of this key is reached: try again later.": [
+   "تم بلوغ الحد الأقصى لهذا المفتاح: حاول مرة أخرى لاحقاً."
+  ],
+  "It did not work: try again, or with another service.": [
+   "لم ينجح الأمر: حاول مرة أخرى، أو استخدم خدمة أخرى."
+  ],
+  "No answer: check the connection.": [
+   "لا توجد استجابة: تحقق من الاتصال."
+  ],
+  "Working…": [
+   "جاري العمل…"
+  ],
+  "Updated: %1": [
+   "المحدث: %1"
+  ],
+  "The translations are up to date.": [
+   "الترجمات محدثة."
+  ],
+  "%1 added. Texts still in English: %2.": [
+   "تمت إضافة %1. النصوص التي لا تزال بالإنجليزية: %2."
+  ],
+  "%1 is ready: choose it above.": [
+   "%1 جاهز: اختره أعلاه."
+  ],
+  "API key of %1:": [
+   "مفتاح API الخاص بـ %1:"
+  ],
+  "Key saved in the keyring.": [
+   "تم حفظ المفتاح في سلسلة المفاتيح."
+  ],
+  "There is no keyring: the key is in a file only you can read.": [
+   "لا توجد سلسلة مفاتيح: تم حفظ المفتاح في ملف لا يمكن لأحد سواك قراءته."
+  ],
+  "Where should the language be saved?": [
+   "أين تريد حفظ اللغة؟"
+  ],
+  "Language saved.": [
+   "تم حفظ اللغة."
+  ],
+  "invalid value for {id}: {testo}": [
+   "قيمة غير صالحة لـ {id}: {testo}"
+  ],
+  "unknown option: {a}": [
+   "خيار غير معروف: {a}"
+  ],
+  "Click a box and press the keys you want. Two for each command; Delete empties the box.": [
+   "انقر فوق مربع واضغط على المفاتيح التي تريدها. مفتاحان لكل أمر؛ زر Delete يفرغ المربع."
+  ],
+  "Command": [
+   "الأمر"
+  ],
+  "Or": [
+   "أو"
+  ],
+  "Back to the original keys": [
+   "العودة إلى المفاتيح الأصلية"
+  ],
+  "Those keys were of “{nome}”: now it does not have them any more.": [
+   "تلك المفاتيح تخص «{nome}»: لم تعد مخصصة له بعد الآن."
+  ],
+  "Background": [
+   "الخلفية"
+  ],
+  "Borders": [
+   "الحدود"
+  ],
+  "Fields": [
+   "الحقول"
+  ],
+  "Panels": [
+   "لوحات"
+  ],
+  "Primary": [
+   "أساسي"
+  ],
+  "Accent": [
+   "اللون الرئيسي"
+  ],
+  "Buttons": [
+   "الأزرار"
+  ],
+  "Danger": [
+   "خطر"
+  ],
+  "Good": [
+   "جيد"
+  ],
+  "Warning": [
+   "تحذير"
+  ],
+  "Faint text": [
+   "نص باهت"
+  ],
+  "Text": [
+   "النص"
+  ],
+  "Text on the primary color": [
+   "النص على اللون الرئيسي"
+  ],
+  "Always the same": [
+   "دائمًا نفسه"
+  ],
+  "Light or dark by the clock": [
+   "فاتح أو داكن حسب الوقت"
+  ],
+  "Light or dark like the system": [
+   "فاتح أو داكن مثل النظام"
+  ],
+  "Like the theme": [
+   "مثل السمة"
+  ],
+  "Of the app": [
+   "للتطبيق"
+  ],
+  "Of the system": [
+   "للنظام"
+  ],
+  "The one of the system": [
+   "سمة النظام"
+  ],
   "The archive «{nome}» is protected.": [
    "الأرشيف «{nome}» محمي."
   ],
@@ -221,8 +1043,8 @@
   "Done: {fatti} transcribed, {errori} errors.": [
    "تم: {fatti} تم تفريغها، {errori} أخطاء."
   ],
-  "AI not ready ({motivo}): configure it in the window (SETTINGS)": [
-   "الذكاء الاصطناعي ليس جاهزاً ({motivo}): قم بإعداده في النافذة (الإعدادات)"
+  "AI not ready ({motivo}): configure it in the window (⚙ Settings → AI)": [
+   "الذكاء الاصطناعي ليس جاهزاً ({motivo}): قم بإعداده في النافذة (⚙ الإعدادات → الذكاء الاصطناعي)"
   ],
   "Summarizing with {motivo}…": [
    "جارٍ تلخيص باستخدام {motivo}…"
@@ -371,23 +1193,8 @@
   "{x} h {x2:02d} min": [
    "{x} ساعة {x2:02d} دقيقة"
   ],
-  "Language": [
-   "اللغة"
-  ],
-  "Start at system login (hidden in system tray)": [
-   "البدء عند تسجيل الدخول للنظام (مخفي في صينية النظام)"
-  ],
-  "Minimize to system tray on ✕ instead of closing": [
-   "التصغير إلى صينية النظام عند النقر على ✕ بدلاً من الإغلاق"
-  ],
-  "Check for updates on startup": [
-   "التحقق من وجود تحديثات عند بدء التشغيل"
-  ],
   "Release GPU memory at the end of the queue": [
    "تحرير ذاكرة وحدة معالجة الرسوميات (GPU) في نهاية قائمة الانتظار"
-  ],
-  "System window frame (starting from next launch)": [
-   "إطار نافذة النظام (بدءاً من الإطلاق التالي)"
   ],
   "unreadable archive: {file}": [
    "أرشيف غير قابل للقراءة: {file}"
@@ -605,8 +1412,8 @@
   "cleaning up: {metodo}…": [
    "جارٍ التنظيف: {metodo}…"
   ],
-  "not downloaded: SETTINGS → Tools for difficult parts": [
-   "غير مُنزَّل: الإعدادات → أدوات للأجزاء الصعبة"
+  "not downloaded: ⚙ Settings → VoiceStudio": [
+   "غير مُنزَّل: ⚙ الإعدادات → VoiceStudio"
   ],
   "DeepFilterNet failed: {x}": [
    "فشل DeepFilterNet: {x}"
@@ -743,8 +1550,8 @@
   "Gemini HTTP {code}{hint}: {x}": [
    "Gemini HTTP {code}{hint}: {x}"
   ],
-  "missing Gemini API key (SETTINGS)": [
-   "مفتاح API الخاص بـ Gemini مفقود (الإعدادات)"
+  "missing Gemini API key (⚙ Settings → AI)": [
+   "مفتاح API الخاص بـ Gemini مفقود (⚙ الإعدادات → الذكاء الاصطناعي)"
   ],
   "Gemini unreachable: {e}": [
    "تعذر الوصول إلى Gemini: {e}"
@@ -767,8 +1574,8 @@
   "Gemini key is missing": [
    "مفتاح Gemini مفقود"
   ],
-  "click ✔ Test in SETTINGS to test {modello_gemini}": [
-   "انقر فوق ✔ اختبار في الإعدادات لاختبار {modello_gemini}"
+  "click ✔ Test in ⚙ Settings → AI to test {modello_gemini}": [
+   "انقر فوق ✔ اختبار في ⚙ الإعدادات → الذكاء الاصطناعي لاختبار {modello_gemini}"
   ],
   "Gemini · {modello_gemini}": [
    "Gemini · {modello_gemini}"
@@ -884,51 +1691,6 @@
   "Part {k}: {r}": [
    "الجزء {k}: {r}"
   ],
-  "updates require the gh command (GitHub CLI) connected: gh auth login": [
-   "تتطلب التحديثات الاتصال بالأمر gh (GitHub CLI): gh auth login"
-  ],
-  "GitHub did not respond in time": [
-   "لم يستجب GitHub في الوقت المناسب"
-  ],
-  "cannot read releases for {REPO_ORG} (organization invitation and «gh auth login» are required):\n{x}": [
-   "تعذر قراءة الإصدارات الخاصة بـ {REPO_ORG} (دعوة المنظمة والأمر «gh auth login» مطلوبان):\n{x}"
-  ],
-  "release {ultima} is missing {nome_f}": [
-   "الإصدار {ultima} يفتقد {nome_f}"
-  ],
-  "download failed: {x}": [
-   "فشل التنزيل: {x}"
-  ],
-  "installer fingerprint does not match: update canceled": [
-   "بصمة المثبت غير متطابقة: تم إلغاء التحديث"
-  ],
-  "GitHub unreachable or access denied («gh auth login» required):\n": [
-   "GitHub غير قابل للوصول أو تم رفض الوصول (يلزم «gh auth login»):\n"
-  ],
-  "transcriber-update is missing in the installed copy": [
-   "transcriber-update مفقود في النسخة المثبتة"
-  ],
-  "the update did not finish within 10 minutes": [
-   "لم ينتهِ التحديث خلال 10 دقائق"
-  ],
-  "update failed (code {returncode}):\n{x}": [
-   "فشل التحديث (الرمز {returncode}):\n{x}"
-  ],
-  "Close": [
-   "إغلاق"
-  ],
-  "Maximize / restore": [
-   "تكبير / استعادة"
-  ],
-  "Minimize": [
-   "تصغير"
-  ],
-  "{nome}: unexpected error": [
-   "{nome}: خطأ غير متوقع"
-  ],
-  "Something went wrong, but {nome} remains open.\n\n{breve}\n\nDetails in {registro}": [
-   "حدث خطأ ما، لكن {nome} يظل مفتوحاً.\n\n{breve}\n\nالتفاصيل في {registro}"
-  ],
   "DONE": [
    "تم"
   ],
@@ -974,12 +1736,6 @@
   "no file selected": [
    "لم يتم تحديد أي ملف"
   ],
-  "Cancel": [
-   "إلغاء"
-  ],
-  "//AUDIO → TEXT": [
-   "//صوت ← نص"
-  ],
   "ARCHIVE": [
    "أَرْشِيف"
   ],
@@ -1009,9 +1765,6 @@
   ],
   "⏸ Pause": [
    "⏸ إيقاف مؤقت"
-  ],
-  "Stop": [
-   "إيقاف"
   ],
   "No audio · click a timestamp ▶ in a transcription to play from there": [
    "لا يوجد صوت · انقر على الطابع الزمني ▶ في النص للاستماع من هناك"
@@ -1088,9 +1841,6 @@
   "Exact archive name:": [
    "اسم الأرشيف الدقيق:"
   ],
-  "Open hidden": [
-   "فتح المخفي"
-  ],
   "No hidden archive with this name.": [
    "لا يوجد أرشيف مخفٍ بهذا الاسم."
   ],
@@ -1103,44 +1853,8 @@
   "Delete archive": [
    "حذف الأرشيف"
   ],
-  "Stops without changing anything": [
-   "يتوقف دون تغيير أي شيء"
-  ],
-  "copying and checking {nome}  ·  {fatti} of {totale}": [
-   "جارٍ النسخ والتحقق من {nome}  ·  {fatti} من {totale}"
-  ],
-  "stopping…": [
-   "جارٍ التوقف…"
-  ],
-  "choose the key…": [
-   "اختر المفتاح…"
-  ],
-  "no key connected: connect it and press ↻": [
-   "لا يوجد مفتاح متصل: قم بتوصيله واضغط على ↻"
-  ],
-  "Password": [
-   "كلمة المرور"
-  ],
-  "Security key (YubiKey, Token2…: touch + PIN)": [
-   "مفتاح الأمان (YubiKey، Token2…: لمس + رقم PIN)"
-  ],
-  "at least 8 characters": [
-   "8 أحرف على الأقل"
-  ],
-  "repeat password": [
-   "إعادة كلمة المرور"
-  ],
-  "Repeat": [
-   "إعادة"
-  ],
-  "Key": [
-   "مفتاح"
-  ],
   "Search connected keys again": [
    "البحث عن المفاتيح المتصلة مرة أخرى"
-  ],
-  "Key FIDO2 PIN": [
-   "رقم PIN لمفتاح FIDO2"
   ],
   "The FIDO2 PIN of the key is required (set it up with Yubico Authenticator or the Token2 app). After clicking «OK», touch the key when it flashes, even multiple times. To open the archive, you will need the key and its PIN.": [
    "مطلوب رقم تعريف شخصي (PIN) FIDO2 الخاص بالمفتاح (قم بإعداده باستخدام Yubico Authenticator أو تطبيق Token2). بعد النقر على «موافق»، المس المفتاح عندما يومض، حتى لعدة مرات. لفتح الأرشيف، ستحتاج إلى المفتاح ورقم التعريف الشخصي الخاص به."
@@ -1163,38 +1877,17 @@
   "List of archives": [
    "قائمة الأرشيفات"
   ],
-  "Hide from the list (reopen with «Open hidden…» by typing the exact name)": [
-   "إخفاء من القائمة (أعد فتحه عبر «فتح العناصر المخفية…» بكتابة الاسم بدقة)"
-  ],
   "The password must be at least 8 characters long.": [
    "يجب أن تكون كلمة المرور مكونة من 8 أحرف على الأقل."
   ],
-  "The two passwords do not match.": [
-   "كلمتا المرور غير متطابقتين."
-  ],
-  "Choose the key from the list (if it is not there, connect it and press ↻).": [
-   "اختر المفتاح من القائمة (إذا لم يكن موجودًا، قم بتوصيله واضغط على ↻)."
-  ],
   "Type the FIDO2 PIN of the key (at least 4 characters).": [
    "اكتب رقم التعريف الشخصي FIDO2 للمفتاح (4 أحرف على الأقل)."
-  ],
-  "Recovery key": [
-   "مفتاح الاسترداد"
-  ],
-  "Recovery key · {nome}": [
-   "مفتاح الاسترداد · {nome}"
   ],
   "The recovery key was not shown: without a password or security key, the archive cannot be reopened.": [
    "لم يتم إظهار مفتاح الاسترداد: بدون كلمة مرور أو مفتاح أمان، لا يمكن إعادة فتح الأرشيف."
   ],
   "Write it down on paper and keep it in a safe place. It opens the archive even if you forget your password or lose your security key. <b>It will not be shown again.</b> Anyone who has it can read the archive: do not save it in a plain text file.": [
    "اكتبه على ورقة واحفظه في مكان آمن. فهو يفتح الأرشيف حتى إذا نسيت كلمة المرور أو فقدت مفتاح الأمان. <b>لن يظهر مرة أخرى.</b> يمكن لأي شخص يملكه قراءة الأرشيف: لا تحفطه في ملف نصي بسيط."
-  ],
-  "⧉ Copy": [
-   "⧉ نسخ"
-  ],
-  "Copy to clipboard (to print it or save it in a password manager)": [
-   "نسخ إلى الحافظة (لطباعته أو حفظه في مدير كلمات المرور)"
   ],
   "I have written down the recovery key in a safe place": [
    "لقد قمت بتدوين مفتاح الاسترداد في مكان آمن"
@@ -1211,53 +1904,17 @@
   "Type the password to open it.": [
    "اكتب كلمة المرور لفتحه."
   ],
-  "Key PIN": [
-   "رقم PIN للمفتاح"
-  ],
-  "password": [
-   "كلمة المرور"
-  ],
   "I forgot the password: use the recovery key": [
    "نسيت كلمة المرور: استخدم مفتاح الاسترداد"
-  ],
-  "I lost the key or the PIN: use the recovery key": [
-   "لقد فقدت المفتاح أو رقم PIN: استخدم مفتاح الاسترداد"
-  ],
-  "xxxxxxxx-xxxxxxxx-… (64 digits)": [
-   "xxxxxxxx-xxxxxxxx-… (64 رقمًا)"
-  ],
-  "🔓 Open": [
-   "🔓 فتح"
   ],
   "Type the PIN of the chosen key (at least 4 characters).": [
    "اكتب رقم التعريف الشخصي للمفتاح المحدد (4 أحرف على الأقل)."
   ],
-  "Protected": [
-   "محمي"
-  ],
-  "Protected · {nome}": [
-   "محمي · {nome}"
-  ],
-  "security key (FIDO2) + PIN": [
-   "مفتاح الأمان (FIDO2) + رقم PIN"
-  ],
   "<span style='color:{GRN}'>● protected</span> with {metodo}. It is now open (unencrypted only in memory, for you): it closes when you exit the program, open another archive, or click «Lock now».": [
    "<span style='color:{GRN}'>● محمي</span> باستخدام {metodo}. إنه مفتوح الآن (غير مشفر في الذاكرة فقط، لك): يُغلق عند خروجك من البرنامج، أو فتح أرشيف آخر، أو النقر على «قفل الآن»."
   ],
-  "Encrypted vault": [
-   "خزنة مشفرة"
-  ],
   "Closes the archive and makes it unreadable": [
    "يغلق الأرشيف ويجعله غير مقروء"
-  ],
-  "🔒 Lock now": [
-   "🔒 قفل الآن"
-  ],
-  "Change password": [
-   "تغيير كلمة المرور"
-  ],
-  "Change method or key…": [
-   "تغيير الطريقة أو المفتاح…"
   ],
   "Switch from password to security key (or vice versa), or use another key": [
    "التبديل من كلمة المرور إلى مفتاح الأمان (أو العكس)، أو استخدام مفتاح آخر"
@@ -1265,23 +1922,14 @@
   "<span style='color:%s'>● hidden</span>: does not appear in the archive list; reopen with \"Open hidden…\" by typing the exact name.": [
    "<span style='color:%s'>● مخفٍ</span>: لا يظهر في قائمة الأرشيفات؛ أعِد فتحه باستخدام «فتح مخفٍ…» بكتابة الاسم الدقيق."
   ],
-  "Show in list": [
-   "إظهار في القائمة"
-  ],
-  "🙈 Hide from list and close": [
-   "🙈 إخفاء من القائمة وإغلاق"
-  ],
   "No longer appears among archives: to reopen it, you need the exact name": [
    "لم يعد يظهر بين الأرشيفات: لإعادة فتحه، تحتاج إلى الاسم الدقيق"
   ],
   "By protecting the archive, everything goes into an encrypted folder (the vault, AES-256): archive, transcriptions, summaries, searches, .txt files, and a copy of the audio. Without the password or security key, it is unreadable. Audio added later is also copied into the vault.": [
    "من خلال حماية الأرشيف، ينتج كل شيء إلى مجلد مشفر (الخزنة، AES-256): الأرشيف، النصوص، الملخصات، عمليات البحث، ملفات .txt، ونسخة من الصوت. بدون كلمة المرور أو مفتاح الأمان، يصبح غير مقروء. يتم نسخ الصوت المُضاف لاحقاً إلى الخزنة أيضاً."
   ],
-  "Vault folder": [
-   "مجلد الخزنة"
-  ],
-  "(change folder in SETTINGS)": [
-   "(تغيير المجلد في الإعدادات)"
+  "(change folder in ⚙ Settings → Vault)": [
+   "(تغيير المجلد في ⚙ الإعدادات → الخزنة)"
   ],
   "To copy: {x} audio files, {byte}.": [
    "للنسخ: {x} ملف صوتي، {byte}."
@@ -1291,9 +1939,6 @@
   ],
   "Remove protection…": [
    "إزالة الحماية…"
-  ],
-  "Choose how to open it from now on.": [
-   "اختر كيفية فتحه من الآن فصاعدًا."
   ],
   "Protect archive": [
    "حماية الأرشيف"
@@ -1313,32 +1958,11 @@
   "The archive «{nome}» disappears from the list and closes. To reopen it: Archives → «Open hidden…» and type the EXACT name (including uppercase), then password or key.\n\nIf you forget the name, the archive can no longer be found from the program.": [
    "يختفي الأرشيف «{nome}» من القائمة ويُغلق. لإعادة فتحه: الأرشيفات ← «فتح مخفٍ…» واكتب الاسم الدقيق (بما في ذلك الأحرف الكبيرة)، ثم كلمة المرور أو المفتاح.\n\nإذا نسيت الاسم، فلن يتم العثور على الأرشيف من البرنامج بعد الآن."
   ],
-  "Hide": [
-   "إخفاء"
-  ],
   "The archive is back in the list.": [
    "عاد الأرشيف إلى القائمة."
   ],
-  "Current password:": [
-   "كلمة المرور الحالية:"
-  ],
-  "New password": [
-   "كلمة مرور جديدة"
-  ],
-  "Password changed. The recovery key remains the same.": [
-   "تم تغيير كلمة المرور. يبقى مفتاح الاسترداد كما هو."
-  ],
-  "Change method or key": [
-   "تغيير الطريقة أو المفتاح"
-  ],
   "The vault is recreated with the new method (copy everything, then swap): you will receive a NEW recovery key, the old one will no longer work.": [
    "تم إعادة إنشاء الخزنة بالطريقة الجديدة (نسخ كل شيء، ثم التبديل): ستتلقى مفتاح استرداد جديداً، ولن يعمل القديم بعد الآن."
-  ],
-  "Recreating vault": [
-   "جاري إعادة إنشاء الخزنة"
-  ],
-  "Method not changed:\n{e}": [
-   "لم يتم تغيير الطريقة:\n{e}"
   ],
   "Remove protection": [
    "إزالة الحماية"
@@ -1354,9 +1978,6 @@
   ],
   "Removing protection": [
    "جاري إزالة الحماية"
-  ],
-  "Protection not removed, nothing has changed:\n{e}": [
-   "لم تتم إزالة الحماية، لم يتغير شيء:\n{e}"
   ],
   "Archive unencrypted again. Audio in {dest}.": [
    "عاد الأرشيف غير مشفر مرة أخرى. الصوت في {dest}."
@@ -1430,11 +2051,11 @@
   "Low text in a part: retry with Whisper PyTorch": [
    "نص قليل في جزء: إعادة المحاولة بـ Whisper PyTorch"
   ],
-  "The standard VoiceStudio engine has a filter that skips «voice-free» parts: on difficult recordings, it may also skip speech. If a part still has little text even after trying channels, VoiceStudio switches that part to Whisper PyTorch (without filter, slower) and then returns to the standard engine. Requires Whisper PyTorch to be downloaded (SETTINGS → Tools).": [
-   "محرك VoiceStudio القياسي يحتوي على مرشح يتخطى الأجزاء «الخالية من الصوت»: في التسجيلات الصعبة، قد يتخطى الكلام أيضاً. إذا كان جزء ما يزال يحتوي على نص قليل حتى بعد تجربة القنوات، يتحول VoiceStudio إلى Whisper PyTorch (بدون مرشح، أبطأ) ثم يعود إلى المحرك القياسي. يتطلب تنزيل Whisper PyTorch (الإعدادات → الأدوات)."
+  "The standard VoiceStudio engine has a filter that skips «voice-free» parts: on difficult recordings, it may also skip speech. If a part still has little text even after trying channels, VoiceStudio switches that part to Whisper PyTorch (without filter, slower) and then returns to the standard engine. Requires Whisper PyTorch to be downloaded (⚙ Settings → VoiceStudio).": [
+   "محرك VoiceStudio القياسي يحتوي على مرشح يتخطى الأجزاء «الخالية من الصوت»: في التسجيلات الصعبة، قد يتخطى الكلام أيضاً. إذا كان جزء ما يزال يحتوي على نص قليل حتى بعد تجربة القنوات، يتحول VoiceStudio إلى Whisper PyTorch (بدون مرشح، أبطأ) ثم يعود إلى المحرك القياسي. يتطلب تنزيل Whisper PyTorch (⚙ الإعدادات → VoiceStudio)."
   ],
-  "Engine for all files in the archive.\nFaster-Whisper: fast, with a filter that skips voice-free parts (on distant recordings it may also skip speech).\nWhisper PyTorch: no filter, suitable for distant recordings; about 10 times slower. VoiceStudio uses it for the queue and then returns to the previous engine. Requires downloading (SETTINGS → Tools).": [
-   "محرك لجميع الملفات في الأرشيف.\nFaster-Whisper: سريع، مع مرشح يتخطى الأجزاء الخالية من الصوت (في التسجيلات البعيدة، قد يتخطى الكلام أيضاً).\nWhisper PyTorch: بدون مرشح، مناسب للتسجيلات البعيدة؛ أبطأ بنحو 10 مرات. يستخدمه VoiceStudio للطابور ثم يعود إلى المحرك السابق. يتطلب التنزيل (الإعدادات → الأدوات)."
+  "Engine for all files in the archive.\nFaster-Whisper: fast, with a filter that skips voice-free parts (on distant recordings it may also skip speech).\nWhisper PyTorch: no filter, suitable for distant recordings; about 10 times slower. VoiceStudio uses it for the queue and then returns to the previous engine. Requires downloading (⚙ Settings → VoiceStudio).": [
+   "محرك لجميع الملفات في الأرشيف.\nFaster-Whisper: سريع، مع مرشح يتخطى الأجزاء الخالية من الصوت (في التسجيلات البعيدة، قد يتخطى الكلام أيضاً).\nWhisper PyTorch: بدون مرشح، مناسب للتسجيلات البعيدة؛ أبطأ بنحو 10 مرات. يستخدمه VoiceStudio للطابور ثم يعود إلى المحرك السابق. يتطلب التنزيل (⚙ الإعدادات → VoiceStudio)."
   ],
   "Engine": [
    "المحرك"
@@ -1576,9 +2197,6 @@
   ],
   "Remove «{s}» from the archive?\n\nThe files and .txt files on disk will remain; files that came only from there will disappear from the archive.": [
    "هل تريد إزالة «{s}» من الأرشيف؟\n\nستظل الملفات وملفات .txt موجودة على القرص؛ أما الملفات التي جاءت من هنا فقط ستختفي من الأرشيف."
-  ],
-  "Remove": [
-   "إزالة"
   ],
   "Folder for .txt files": [
    "مجلد ملفات .txt"
@@ -1883,8 +2501,8 @@
   "{parole} words; without repetitions about {x} (people usually speak at 100–150 words per minute)": [
    "{parole} كلمة؛ بدون تكرار حوالي {x} (عادة يتحدث الأشخاص بسرعة 100–150 كلمة في الدقيقة)"
   ],
-  "{nome_c}  (to be downloaded in SETTINGS)": [
-   "{nome_c}  (للتحميل في الإعدادات)"
+  "{nome_c}  (to be downloaded in ⚙ Settings)": [
+   "{nome_c}  (للتحميل في ⚙ الإعدادات)"
   ],
   "Restores the other version of this part: {i}, {x} useful words (now: {x2}). The current version remains as the other: switch back by pressing it again.": [
    "استعادة النسخة الأخرى من هذا الجزء: {i}، {x} كلمة مفيدة (الآن: {x2}). تبقى النسخة الحالية كالأخرى: بدّل مجدداً بالضغط عليها مرة أخرى."
@@ -1967,9 +2585,6 @@
   "Click a topic on the left.": [
    "انقر على موضوع في اليسار."
   ],
-  "Text": [
-   "النص"
-  ],
   "☰ Open in transcription": [
    "☰ فتح في التفريغ"
   ],
@@ -1994,8 +2609,8 @@
   "AI: <b style='color:{x}'>{motivo}</b>": [
    "الذكاء الاصطناعي: <b style='color:{x}'>{motivo}</b>"
   ],
-  "you can use manual copy, or configure the AI in SETTINGS": [
-   "يمكنك استخدام النسخ اليدوي، أو تكوين الذكاء الاصطناعي في الإعدادات"
+  "you can use manual copy, or configure the AI in ⚙ Settings": [
+   "يمكنك استخدام النسخ اليدوي، أو تكوين الذكاء الاصطناعي في ⚙ الإعدادات"
   ],
   "⧉ Summary with manual copy": [
    "⧉ ملخص مع النسخ اليدوي"
@@ -2213,9 +2828,6 @@
   "results saved to {dest}": [
    "تم حفظ النتائج في {dest}"
   ],
-  "SETTINGS": [
-   "الإعدادات"
-  ],
   "Artificial intelligence (summary and AI search)": [
    "الذكاء الاصطناعي (الملخص وبحث الذكاء الاصطناعي)"
   ],
@@ -2255,6 +2867,39 @@
   "Maximum text per request": [
    "الحد الأقصى للنص لكل طلب"
   ],
+  "Key:": [
+   "المفتاح:"
+  ],
+  "fast": [
+   "سريع"
+  ],
+  "<span style='color:{RED}'>✖ models list not read: {e}</span>": [
+   "<span style='color:{RED}'>✖ تعذر قراءة قائمة النماذج: {e}</span>"
+  ],
+  "key saved": [
+   "تم حفظ المفتاح"
+  ],
+  "<span style='color:{ORG}'>Enter the key</span>, then choose the model and press ✔ Test.": [
+   "<span style='color:{ORG}'>أدخل المفتاح</span>، ثم اختر النموذج واضغط على ✔ اختبار."
+  ],
+  "<span style='color:{GRN}'>✔ Test passed with {mod}</span>": [
+   "<span style='color:{GRN}'>✔ نجح الاختبار مع {mod}</span>"
+  ],
+  "<span style='color:{ORG}'>Press ✔ Test</span> to try {mod} (use is enabled after the test).": [
+   "<span style='color:{ORG}'>اضغط على ✔ اختبار</span> لتجربة {mod} (يتم تفعيل الاستخدام بعد الاختبار)."
+  ],
+  "Enter your Gemini API key first.": [
+   "أدخل مفتاح Gemini API الخاص بك أولاً."
+  ],
+  "<span style='color:{DIM}'>⟳ trying {mod}…</span>": [
+   "<span style='color:{DIM}'>⟳ جاري تجربة {mod}…</span>"
+  ],
+  "Gemini test successful ({mod}: «{t}»)": [
+   "نجح اختبار Gemini ({mod}: «{t}»)"
+  ],
+  "<span style='color:{RED}'>✖ Test failed with {mod}: {e}</span>": [
+   "<span style='color:{RED}'>✖ فشل الاختبار مع {mod}: {e}</span>"
+  ],
   "Check": [
    "تحقق"
   ],
@@ -2276,68 +2921,14 @@
   "↻ Recheck": [
    "↻ إعادة التحقق"
   ],
-  "Vault (protected archives)": [
-   "الخزنة (المارشيفات المحمية)"
-  ],
-  "Protected archives are stored here, encrypted, each in its own subfolder (with audio copies: space is required). The folder applies to archives you protect from now on; already protected ones stay where they are.": [
-   "تُحفظ الأرشيفات المحمية هنا مشفرة، كل منها في مجلد فرعي خاص به (مع نسخ صوتية: المساحة مطلوبة). ينطبق المجلد على الأرشيفات التي تحميها من الآن فصاعداً؛ أما المحمية مسبقاً فتبقى في مكانها."
-  ],
   "Install Dokany": [
    "تثبيت Dokany"
   ],
   "The driver for protected folders: requests administrator permission": [
    "برنامج تشغيل المجلدات المحمية: يطلب صلاحيات المسؤول"
   ],
-  "Appearance": [
-   "المظهر"
-  ],
-  "Text size throughout the window (default {DIM_PREDEFINITA} px)": [
-   "حجم النص في النافذة بأكملها (الافتراضي {DIM_PREDEFINITA} بكسل)"
-  ],
-  "Text size": [
-   "حجم النص"
-  ],
-  "Default": [
-   "افتراضي"
-  ],
-  "Language…": [
-   "اللغة…"
-  ],
-  "Choose the language of the program, or add one": [
-   "اختر لغة البرنامج، أو أضف لغة جديدة"
-  ],
-  "Program": [
-   "البرنامج"
-  ],
-  "Check for updates on startup (GitHub)": [
-   "التحقق من وجود تحديثات عند البدء (GitHub)"
-  ],
-  "Start at system login (hidden in tray)": [
-   "الفتح عند تسجيل الدخول (مخفي في صينية النظام)"
-  ],
-  "When I press ✕, minimize to tray instead of closing (transcription continues)": [
-   "عند الضغط على ✕، التصغير إلى صينية النظام بدلاً من الإغلاق (يستمر التفريغ)"
-  ],
-  "To truly exit: tray icon menu → Exit, or Ctrl+Q.": [
-   "للخروج الفعلي: قائمة أيقونة صينية النظام ← خروج، أو Ctrl+Q."
-  ],
-  "Use system window frame instead of themed buttons (applies from next startup)": [
-   "استخدام إطار نافذة النظام بدلاً من الأزرار ذات السمات (يسري مفعوله من التشغيل القادم)"
-  ],
-  "↻ Check for updates now": [
-   "↻ التحقق من التحديثات الآن"
-  ],
   "📂 Data folder": [
    "📂 مجلد البيانات"
-  ],
-  "Key:": [
-   "المفتاح:"
-  ],
-  "Version {VERSIONE} · code in {SORGENTE} · data in {DATI}": [
-   "الإصدار {VERSIONE} · الكود في {SORGENTE} · البيانات في {DATI}"
-  ],
-  "Could not change automatic startup: {e}": [
-   "تعذر تغيير التشغيل التلقائي: {e}"
   ],
   "Dokany installed: archives can now be protected.": [
    "تم تثبيت Dokany: يمكن الآن حماية الأرشيفات."
@@ -2372,36 +2963,6 @@
   "Failed to download:\n\n": [
    "فشل التنزيل:\n\n"
   ],
-  "fast": [
-   "سريع"
-  ],
-  "<span style='color:{RED}'>✖ models list not read: {e}</span>": [
-   "<span style='color:{RED}'>✖ تعذر قراءة قائمة النماذج: {e}</span>"
-  ],
-  "key saved": [
-   "تم حفظ المفتاح"
-  ],
-  "<span style='color:{ORG}'>Enter the key</span>, then choose the model and press ✔ Test.": [
-   "<span style='color:{ORG}'>أدخل المفتاح</span>، ثم اختر النموذج واضغط على ✔ اختبار."
-  ],
-  "<span style='color:{GRN}'>✔ Test passed with {mod}</span>": [
-   "<span style='color:{GRN}'>✔ نجح الاختبار مع {mod}</span>"
-  ],
-  "<span style='color:{ORG}'>Press ✔ Test</span> to try {mod} (use is enabled after the test).": [
-   "<span style='color:{ORG}'>اضغط على ✔ اختبار</span> لتجربة {mod} (يتم تفعيل الاستخدام بعد الاختبار)."
-  ],
-  "Enter your Gemini API key first.": [
-   "أدخل مفتاح Gemini API الخاص بك أولاً."
-  ],
-  "<span style='color:{DIM}'>⟳ trying {mod}…</span>": [
-   "<span style='color:{DIM}'>⟳ جاري تجربة {mod}…</span>"
-  ],
-  "Gemini test successful ({mod}: «{t}»)": [
-   "نجح اختبار Gemini ({mod}: «{t}»)"
-  ],
-  "<span style='color:{RED}'>✖ Test failed with {mod}: {e}</span>": [
-   "<span style='color:{RED}'>✖ فشل الاختبار مع {mod}: {e}</span>"
-  ],
   "Create, open, or delete an archive": [
    "إنشاء أرشيف أو فتحه أو حذفه"
   ],
@@ -2414,14 +2975,11 @@
   "Encrypt the archive with a password or security key (YubiKey, Token2)": [
    "تشفير الأرشيف بكلمة مرور أو مفتاح أمان (YubiKey، Token2)"
   ],
-  "Show / hide": [
-   "إظهار / إخفاء"
+  "AI": [
+   "الذكاء الاصطناعي"
   ],
-  "Settings…": [
-   "الإعدادات…"
-  ],
-  "Exit": [
-   "خروج"
+  "Vault": [
+   "الخزنة"
   ],
   "Welcome to Transcriber": [
    "مرحباً بك في Transcriber"
@@ -2480,12 +3038,6 @@
   "{n} AI": [
    "{n} ذكاء اصطناعي"
   ],
-  "AI ✔": [
-   "ذكاء اصطناعي ✔"
-  ],
-  "TEST": [
-   "TEST"
-  ],
   "transcription finished · in SUMMARY you can generate topics and percentages": [
    "اكتمل التفريغ · في قسم الملخص يمكنك توليد المواضيع والنسب المئوية"
   ],
@@ -2501,161 +3053,32 @@
   "<span style='color:{CYA}'>▸</span> {t}": [
    "<span style='color:{CYA}'>▸</span> {t}"
   ],
-  "Version {installata} · on GitHub: {ultima}": [
-   "الإصدار {installata} · على GitHub: {ultima}"
-  ],
-  "up to date": [
-   "محدث"
-  ],
-  "update available": [
-   "يتوفر تحديث"
-  ],
-  "Transcriber is up to date ({installata}).": [
-   "Transcriber محدث لآخر إصدار ({installata})."
-  ],
-  "A new version is available ({ultima}): update with transcriber-update.": [
-   "يتوفر إصدار جديد ({ultima}): قم بالتحديث باستخدام transcriber-update."
-  ],
-  "Update available": [
-   "يتوفر تحديث"
-  ],
-  "Transcriber {ultima} is available (installed: {installata}).": [
-   "Transcriber {ultima} متوفر (المثبت: {installata})."
-  ],
-  "\n\nUpdate now? The application will restart on the same data folder.": [
-   "\n\nالتحديث الآن؟ سيتم إعادة تشغيل التطبيق على نفس مجلد البيانات."
-  ],
-  "\n\nWhat's new:\n{novita}": [
-   "\n\nما الجديد:\n{novita}"
-  ],
-  "Update": [
-   "تحديث"
-  ],
-  "Please wait for the transcription to finish.": [
-   "يرجى الانتظار حتى ينتهي التفريغ."
-  ],
-  "updating…": [
-   "جاري التحديث…"
-  ],
-  "Running in the tray: click the icon to reopen, right-click → Quit to close.": [
-   "يعمل في صينية النظام: انقر فوق الأيقونة لإعادة الفتح، انقر بزر الماوس الأيمن ← إنهاء للإغلاق."
-  ],
   "A transcription is in progress. Do you want to close? The current file will need to be redone; completed ones are saved.": [
    "عملية التفريغ جارية. هل تريد الإغلاق؟ سيتعين إعادة الملف الحالي؛ أما الملفات المكتملة فحفظت."
   ],
   "Transcription in progress": [
    "التفريغ جاري"
   ],
-  "Get new and corrected translations from GitHub": [
-   "احصل على ترجمات جديدة ومصححة من GitHub"
+  "Red alert": [
+   "تنبيه أحمر"
   ],
-  "Look for them now": [
-   "البحث عنها الآن"
+  "Amber watch": [
+   "مراقبة كهرمانية"
   ],
-  "Add a language": [
-   "إضافة لغة"
+  "Green phosphor": [
+   "فوسفور أخضر"
   ],
-  "New language:": [
-   "لغة جديدة:"
+  "Purple magma": [
+   "صهارة بنفسجية"
   ],
-  "Translated by:": [
-   "ترجمة:"
+  "Cyberpunk light": [
+   "Cyberpunk الفاتح"
   ],
-  "Forget the key": [
-   "نسيان المفتاح"
+  "Cyberpunk": [
+   "Cyberpunk"
   ],
-  "Get one": [
-   "احصل على واحد"
-  ],
-  "Your key:": [
-   "مفتاحك:"
-  ],
-  "Translate and add": [
-   "ترجمة وإضافة"
-  ],
-  "The texts of the app go to the service you choose, with your key: any cost is yours. The language stays on this computer.": [
-   "نصوص التطبيق تذهب إلى الخدمة التي تختارها، باستخدام مفتاحك: أي تكلفة تقع على عاتقك. لغة التطبيق تبقى على هذا الحاسوب."
-  ],
-  "Change the key…": [
-   "تغيير المفتاح…"
-  ],
-  "Enter the key…": [
-   "أدخل المفتاح…"
-  ],
-  "%1 (texts in English: %2)": [
-   "%1 (النصوص بالإنجليزية: %2)"
-  ],
-  "Complete": [
-   "إكمال"
-  ],
-  "Save to a file…": [
-   "الحفظ إلى ملف…"
-  ],
-  "The key is not valid.": [
-   "المفتاح غير صالح."
-  ],
-  "The service is overloaded: try again in a while.": [
-   "الخدمة مشغولة جداً: حاول مرة أخرى لاحقاً."
-  ],
-  "The credit is over.": [
-   "انتهى الرصيد."
-  ],
-  "The key is missing.": [
-   "المفتاح مفقود."
-  ],
-  "The limit of this key is reached: try again later.": [
-   "تم بلوغ الحد الأقصى لهذا المفتاح: حاول مرة أخرى لاحقاً."
-  ],
-  "It did not work: try again, or with another service.": [
-   "لم ينجح الأمر: حاول مرة أخرى، أو استخدم خدمة أخرى."
-  ],
-  "No answer: check the connection.": [
-   "لا توجد استجابة: تحقق من الاتصال."
-  ],
-  "Working…": [
-   "جاري العمل…"
-  ],
-  "Updated: %1": [
-   "المحدث: %1"
-  ],
-  "The translations are up to date.": [
-   "الترجمات محدثة."
-  ],
-  "%1 added. Texts still in English: %2.": [
-   "تمت إضافة %1. النصوص التي لا تزال بالإنجليزية: %2."
-  ],
-  "%1 is ready: choose it above.": [
-   "%1 جاهز: اختره أعلاه."
-  ],
-  "API key of %1:": [
-   "مفتاح API الخاص بـ %1:"
-  ],
-  "Key saved in the keyring.": [
-   "تم حفظ المفتاح في سلسلة المفاتيح."
-  ],
-  "There is no keyring: the key is in a file only you can read.": [
-   "لا توجد سلسلة مفاتيح: تم حفظ المفتاح في ملف لا يمكن لأحد سواك قراءته."
-  ],
-  "Where should the language be saved?": [
-   "أين تريد حفظ اللغة؟"
-  ],
-  "Language saved.": [
-   "تم حفظ اللغة."
-  ],
-  "Language of the system": [
-   "لغة النظام"
-  ],
-  "Valid from the next time you open the program.": [
-   "يسري مفعوله اعتبارًا من المرة القادمة التي تفتح فيها البرنامج."
-  ],
-  "The language was not saved:\n{e}": [
-   "لم يتم حفظ اللغة:\n{e}"
-  ],
-  "invalid value for {id}: {testo}": [
-   "قيمة غير صالحة لـ {id}: {testo}"
-  ],
-  "unknown option: {a}": [
-   "خيار غير معروف: {a}"
+  "Transcription of folders of audio, with summary and search": [
+   "تفريغ مجلدات الصوت إلى نص مع التلخيص والبحث"
   ]
  }
 }

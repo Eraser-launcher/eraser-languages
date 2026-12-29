@@ -1,7 +1,271 @@
 {
  "language": "it",
- "revision": 3,
+ "revision": 7,
  "texts": {
+  "GitHub is not reachable: {e}": [
+   "GitHub non risponde: {e}"
+  ],
+  "GitHub is not reachable or access denied:": [
+   "GitHub non raggiungibile o accesso negato:"
+  ],
+  "the versions on GitHub cannot be read (you need the invitation and “gh auth login”)": [
+   "non riesco a leggere le versioni su GitHub (servono l'invito e «gh auth login»)"
+  ],
+  "this is the development folder: it does not update itself": [
+   "questa è la cartella di sviluppo: non si aggiorna da sola"
+  ],
+  "the update failed:": [
+   "aggiornamento non riuscito:"
+  ],
+  "Color theme": [
+   "Tema dei colori"
+  ],
+  "Dark theme": [
+   "Scuro"
+  ],
+  "Light theme": [
+   "Chiaro"
+  ],
+  "Language": [
+   "Lingua"
+  ],
+  "Language of the system": [
+   "Lingua del sistema"
+  ],
+  "Start at system login (hidden in tray)": [
+   "Parti all'accesso al sistema (nascosto nella tray)"
+  ],
+  "✕ hides it in the tray instead of closing it": [
+   "Con ✕ va nella tray invece di chiudersi"
+  ],
+  "Look for a new version every time the app opens": [
+   "Cerca una versione nuova a ogni apertura"
+  ],
+  "Change of theme": [
+   "Cambio del tema"
+  ],
+  "Title bar": [
+   "Barra del titolo"
+  ],
+  "{nome} is protected: your authorization is needed to open it.": [
+   "{nome} è protetta: per aprirla serve la tua autorizzazione."
+  ],
+  "the password must have at least {MIN_PASSWORD} characters": [
+   "la password deve avere almeno {MIN_PASSWORD} caratteri"
+  ],
+  "time's up: the key was not touched": [
+   "tempo scaduto: la chiave non è stata toccata"
+  ],
+  "this key wants its PIN: write it and try again": [
+   "questa chiave vuole il PIN: scrivilo e riprova"
+  ],
+  "wrong PIN (after too many attempts the key locks itself)": [
+   "PIN sbagliato (dopo troppi tentativi la chiave si blocca)"
+  ],
+  "PIN locked: unplug the key and plug it in again, or it has to be reset": [
+   "PIN bloccato: stacca e ricollega la chiave, oppure va reimpostata"
+  ],
+  "this key is not among the registered ones": [
+   "questa chiave non è tra quelle registrate"
+  ],
+  "the key was not touched in time": [
+   "la chiave non è stata toccata in tempo"
+  ],
+  "no message": [
+   "nessun messaggio"
+  ],
+  "the key did not reply: {x}": [
+   "la chiave non ha risposto: {x}"
+  ],
+  "the reply of the key is not valid: {x}": [
+   "la risposta della chiave non è valida: {x}"
+  ],
+  "this key is not among the registered ones (no PIN was sent)": [
+   "questa chiave non è tra quelle registrate (nessun PIN mandato)"
+  ],
+  "the PIN of the key is needed too": [
+   "serve anche il PIN della chiave"
+  ],
+  "the signature of the key is not valid": [
+   "firma della chiave non valida"
+  ],
+  "authorization": [
+   "autorizzazione"
+  ],
+  "Authorization": [
+   "Autorizzazione"
+  ],
+  "Both are needed: the password and the security key.": [
+   "Servono tutte e due: la password e la chiave di sicurezza."
+  ],
+  "Password": [
+   "Password"
+  ],
+  "Unlock": [
+   "Sblocca"
+  ],
+  "Security key": [
+   "Chiave di sicurezza"
+  ],
+  "PIN of the key": [
+   "PIN della chiave"
+  ],
+  "Press the name of your key, then touch it when it blinks.": [
+   "Premi il nome della tua chiave, poi toccala quando lampeggia."
+  ],
+  "↻ Look for the keys": [
+   "↻ Cerca le chiavi"
+  ],
+  "I lost the password or the key": [
+   "Ho perso la password o la chiave"
+  ],
+  "Cancel": [
+   "Annulla"
+  ],
+  "Good. Now the password.": [
+   "Bene. Ora la password."
+  ],
+  "Good. Now the security key.": [
+   "Bene. Ora la chiave di sicurezza."
+  ],
+  "No key plugged in.": [
+   "Nessuna chiave collegata."
+  ],
+  "Wrong password.": [
+   "Password sbagliata."
+  ],
+  "Recovery code": [
+   "Codice di recupero"
+  ],
+  "Write the recovery code you saved when you turned the protection on:": [
+   "Scrivi il codice di recupero che hai conservato quando hai acceso la protezione:"
+  ],
+  "Wrong recovery code.": [
+   "Codice di recupero sbagliato."
+  ],
+  "Touch the security key (it is blinking)…": [
+   "Tocca la chiave di sicurezza (lampeggia)…"
+  ],
+  "Set password": [
+   "Imposta password"
+  ],
+  "Remove password": [
+   "Togli password"
+  ],
+  "Security keys (YubiKey, Token2…)": [
+   "Chiavi di sicurezza (YubiKey, Token2…)"
+  ],
+  "+ Register a key": [
+   "+ Registra una chiave"
+  ],
+  "With the security key ask for the PIN too, not only the touch": [
+   "Con la chiave di sicurezza chiedi anche il PIN, non solo il tocco"
+  ],
+  "When and how": [
+   "Quando e come"
+  ],
+  "Ask to open {nome}": [
+   "Chiedi per aprire {nome}"
+  ],
+  "One is enough: password or key": [
+   "Ne basta una: password o chiave"
+  ],
+  "Both are needed: password and key": [
+   "Servono tutte e due: password e chiave"
+  ],
+  "New recovery code": [
+   "Nuovo codice di recupero"
+  ],
+  "It keeps out whoever uses your computer for a moment. It does not encrypt the files: whoever can reach them can still read them, and can remove the protection by deleting {file}.": [
+   "Tiene fuori chi usa il tuo PC al volo. Non cifra i file: chi può raggiungerli può leggerli lo stesso, e può togliere la protezione cancellando {file}."
+  ],
+  "To change the protection your authorization is needed.": [
+   "Per cambiare la protezione serve la tua autorizzazione."
+  ],
+  "Write down this code and keep it in a safe place: it opens {nome} if you lose the password or the key. It is shown only now.": [
+   "Scrivi questo codice e conservalo in un posto sicuro: apre {nome} se perdi la password o la chiave. Si vede solo adesso."
+  ],
+  "Copy and close": [
+   "Copia e chiudi"
+  ],
+  "I wrote it down": [
+   "L'ho scritto"
+  ],
+  "No password": [
+   "Non impostata"
+  ],
+  "Password set": [
+   "Impostata"
+  ],
+  "Change password": [
+   "Cambia password"
+  ],
+  "Remove": [
+   "Togli"
+  ],
+  "Protection off: set a password or register a key.": [
+   "Protezione spenta: imposta una password o registra una chiave."
+  ],
+  "The box below is not ticked: the authorization is never asked for.": [
+   "La casella qui sotto non è spuntata: l'autorizzazione non viene mai chiesta."
+  ],
+  "New password (at least {MIN_PASSWORD} characters):": [
+   "Nuova password (almeno {MIN_PASSWORD} caratteri):"
+  ],
+  "Write it again:": [
+   "Ripetila:"
+  ],
+  "The two passwords are different.": [
+   "Le due password sono diverse."
+  ],
+  "Key": [
+   "Chiave"
+  ],
+  "The tools of libfido2 are missing (package “libfido2” or “fido2-tools”).": [
+   "Mancano gli strumenti di libfido2 (pacchetto «libfido2» o «fido2-tools»)."
+  ],
+  "No key plugged in: plug it in and try again.": [
+   "Nessuna chiave collegata: inseriscila e riprova."
+  ],
+  "Register a key": [
+   "Registra una chiave"
+  ],
+  "Write the PIN if the key has one, then press its name and touch it when it blinks.": [
+   "Scrivi il PIN se la chiave ne ha uno, poi premi il suo nome e toccala quando lampeggia."
+  ],
+  "PIN of the key (empty if it has none)": [
+   "PIN della chiave (vuoto se non ce l'ha)"
+  ],
+  "Name to give it, for example “YubiKey of the key ring”": [
+   "Nome da darle, per esempio «YubiKey del portachiavi»"
+  ],
+  "Encrypted vault": [
+   "Caveau cifrato"
+  ],
+  "Ready: what you protect becomes unreadable without its password or security key.": [
+   "Pronta: ciò che proteggi diventa illeggibile senza la sua password o chiave di sicurezza."
+  ],
+  "Vault folder": [
+   "Cartella del caveau"
+  ],
+  "Usual folder": [
+   "Cartella solita"
+  ],
+  "Choose…": [
+   "Scegli…"
+  ],
+  "It is used for what you protect from now on: what is already protected stays where it is.": [
+   "Vale per ciò che proteggi da adesso: quello che è già protetto resta dov'è."
+  ],
+  "🔒 Lock everything now": [
+   "🔒 Blocca tutto adesso"
+  ],
+  "Everything is locked.": [
+   "È tutto bloccato."
+  ],
+  "Still open, some program is using them: {nomi}": [
+   "Ancora aperte, qualche programma le sta usando: {nomi}"
+  ],
   "to open «{nome}» you need the password or the security key": [
    "per aprire «{nome}» serve la password o la chiave di sicurezza"
   ],
@@ -31,9 +295,6 @@
   ],
   "incorrect password": [
    "password sbagliata"
-  ],
-  "no message": [
-   "nessun messaggio"
   ],
   "{cosa} failed (cppcryptfs): {ultima}": [
    "{cosa} non riuscito (cppcryptfs): {ultima}"
@@ -173,6 +434,567 @@
   "the name «{nuovo}» is not available: choose another one": [
    "il nome «{nuovo}» non è disponibile: scegline un altro"
   ],
+  "Stop": [
+   "Interrompi"
+  ],
+  "Stops without changing anything": [
+   "Si ferma senza cambiare niente"
+  ],
+  "copying and checking {nome}  ·  {fatti} of {totale}": [
+   "copio e controllo {nome}  ·  {fatti} di {totale}"
+  ],
+  "stopping…": [
+   "mi fermo…"
+  ],
+  "choose the key…": [
+   "scegli la chiave…"
+  ],
+  "no key connected: connect it and press ↻": [
+   "nessuna chiave collegata: collegala e premi ↻"
+  ],
+  "Security key (YubiKey, Token2…: touch + PIN)": [
+   "Chiave di sicurezza (YubiKey, Token2…: tocco + PIN)"
+  ],
+  "at least 8 characters": [
+   "almeno 8 caratteri"
+  ],
+  "repeat password": [
+   "ripeti la password"
+  ],
+  "Repeat": [
+   "Ripeti"
+  ],
+  "Search for connected keys again": [
+   "Cerca di nuovo le chiavi collegate"
+  ],
+  "Key FIDO2 PIN": [
+   "PIN FIDO2 della chiave"
+  ],
+  "The key FIDO2 PIN is required (set it up with Yubico Authenticator or the Token2 app). After «OK» touch the key when it flashes, even multiple times. Opening it will require the key and its PIN.": [
+   "Serve il PIN FIDO2 della chiave (si imposta con Yubico Authenticator o l'app di Token2). Dopo «OK» tocca la chiave quando lampeggia, anche più volte. Per aprire serviranno la chiave e il suo PIN."
+  ],
+  "Hide from the list (reopen with «Open hidden…» by typing the exact name)": [
+   "Nascondi dall'elenco (si riapre con «Apri nascosto…» scrivendo il nome esatto)"
+  ],
+  "The password must have at least 8 characters.": [
+   "La password deve avere almeno 8 caratteri."
+  ],
+  "The two passwords do not match.": [
+   "Le due password non sono uguali."
+  ],
+  "Choose the key from the list (if it is not there, connect it and press ↻).": [
+   "Scegli la chiave dall'elenco (se non c'è, collegala e premi ↻)."
+  ],
+  "Type the key FIDO2 PIN (at least 4 characters).": [
+   "Scrivi il PIN FIDO2 della chiave (almeno 4 caratteri)."
+  ],
+  "Recovery key": [
+   "Chiave di recupero"
+  ],
+  "Recovery key · {nome}": [
+   "Chiave di recupero · {nome}"
+  ],
+  "gocryptfs did not show the recovery key: without a password or security key it cannot be reopened.": [
+   "gocryptfs non ha mostrato la chiave di recupero: senza password o chiave di sicurezza non si potrà riaprire."
+  ],
+  "Write it on paper and keep it in a safe place. It opens even if you forget the password or lose the security key. <b>It will not be shown again.</b> Anyone who has it can read everything: do not save it in a plain text file.": [
+   "Scrivila su carta e tienila in un posto sicuro. Apre anche se dimentichi la password o perdi la chiave di sicurezza. <b>Non verrà mostrata di nuovo.</b> Chi la possiede può leggere tutto: non salvarla in un file in chiaro."
+  ],
+  "⧉ Copy": [
+   "⧉ Copia"
+  ],
+  "Copy to clipboard (to print it or save it in a password manager)": [
+   "Copia negli appunti (per stamparla o scriverla in un gestore di password)"
+  ],
+  "I wrote down the recovery key in a safe place": [
+   "Ho scritto la chiave di recupero in un posto sicuro"
+  ],
+  "Close": [
+   "Chiudi"
+  ],
+  "Protected": [
+   "Protetti"
+  ],
+  "It is encrypted.": [
+   "È cifrata."
+  ],
+  "It is protected with a security key, which cannot be used on Windows: it opens with the recovery key.": [
+   "È protetta con una chiave di sicurezza, che su Windows non si può usare: si apre con la chiave di recupero."
+  ],
+  "Choose the security key you used to protect it, enter its PIN, and press «Open»: then touch it when it flashes.": [
+   "Scegli la chiave di sicurezza con cui l'hai protetta, scrivi il suo PIN e premi «Apri»: poi toccala quando lampeggia."
+  ],
+  "Enter the password to open it.": [
+   "Scrivi la password per aprirla."
+  ],
+  "Key PIN": [
+   "PIN della chiave"
+  ],
+  "password": [
+   "password"
+  ],
+  "I lost the key or the PIN: use the recovery key": [
+   "Ho perso la chiave o il PIN: uso la chiave di recupero"
+  ],
+  "I lost the password: use the recovery key": [
+   "Ho perso la password: uso la chiave di recupero"
+  ],
+  "xxxxxxxx-xxxxxxxx-… (64 digits)": [
+   "xxxxxxxx-xxxxxxxx-… (64 cifre)"
+  ],
+  "🔓 Open": [
+   "🔓 Apri"
+  ],
+  "Enter the PIN of the chosen key (at least 4 characters).": [
+   "Scrivi il PIN della chiave scelta (almeno 4 caratteri)."
+  ],
+  "Opening": [
+   "Apro"
+  ],
+  "Opened with the recovery key. Set a new password or key immediately from «🔒 Protected»": [
+   "Aperta con la chiave di recupero. Imposta subito una nuova password o chiave da «🔒 Protetti»"
+  ],
+  "(«Change method or key»).": [
+   "(«Cambia metodo o chiave»)."
+  ],
+  "(«New recovery key…»).": [
+   "(«Nuova chiave di recupero…»)."
+  ],
+  "Exact name:": [
+   "Nome esatto:"
+  ],
+  "Open hidden": [
+   "Apri nascosto"
+  ],
+  "Nothing hidden with this name.": [
+   "Niente di nascosto con questo nome."
+  ],
+  "Protected · {nome}": [
+   "Protetti · {nome}"
+  ],
+  "security key (FIDO2) + PIN": [
+   "chiave di sicurezza (FIDO2) + PIN"
+  ],
+  "● protected with {metodo}. It is open now (readable only in memory, by you): it closes again when you close the program, open another one or press «Lock now».": [
+   "● protetta con {metodo}. Ora è aperta (in chiaro solo in memoria, per te): si richiude chiudendo il programma, aprendone un'altra o con «Blocca ora»."
+  ],
+  "Closes it and makes it unreadable": [
+   "La chiude e la rende illeggibile"
+  ],
+  "🔒 Lock now": [
+   "🔒 Blocca ora"
+  ],
+  "Change method or key…": [
+   "Cambia metodo o chiave…"
+  ],
+  "From password to security key (or vice versa), or another key": [
+   "Da password a chiave di sicurezza (o viceversa), o un'altra chiave"
+  ],
+  "New recovery key…": [
+   "Nuova chiave di recupero…"
+  ],
+  "Recreates the vault with a new password and a new recovery key": [
+   "Rifà il caveau con una nuova password e una nuova chiave di recupero"
+  ],
+  "● hidden: does not appear in the list; reopen it with «Open hidden…» by typing the exact name.": [
+   "● nascosta: non compare nell'elenco; si riapre con «Apri nascosta…» scrivendo il nome esatto."
+  ],
+  "Show in list": [
+   "Mostra nell'elenco"
+  ],
+  "🙈 Hide from list and close": [
+   "🙈 Nascondi dall'elenco e chiudi"
+  ],
+  "No longer appears in the list: the exact name is required to reopen it": [
+   "Non compare più nell'elenco: per riaprirla serve il nome esatto"
+  ],
+  "By protecting it, everything in its folder goes into an encrypted folder (the vault, AES-256): without a password or security key, it is unreadable.": [
+   "Proteggendola, tutto quello che c'è nella sua cartella finisce in una cartella cifrata (il caveau, AES-256): senza password o chiave di sicurezza è illeggibile."
+  ],
+  "🔒 Protect…": [
+   "🔒 Proteggi…"
+  ],
+  "Install Dokany…": [
+   "Installa Dokany…"
+  ],
+  "The driver required to open protected folders (requests administrator permission)": [
+   "Il driver che serve per aprire le cartelle protette (chiede il permesso di amministratore)"
+  ],
+  "Unprotect…": [
+   "Togli protezione…"
+  ],
+  "Installing Dokany": [
+   "Installo Dokany"
+  ],
+  "Dokany installed: you can now protect.": [
+   "Dokany installato: ora si può proteggere."
+  ],
+  "Please wait for the current operation to finish.": [
+   "Attendi la fine dell'operazione in corso."
+  ],
+  "Choose how to open it from now on.": [
+   "Scegli come aprirlo d'ora in poi."
+  ],
+  "Protect": [
+   "Proteggi"
+  ],
+  "Protecting": [
+   "Proteggo"
+  ],
+  "Not protected, nothing has changed:\n{e}": [
+   "Non protetta, niente è cambiato:\n{e}"
+  ],
+  "Current password:": [
+   "Password attuale:"
+  ],
+  "New password": [
+   "Nuova password"
+  ],
+  "Password changed. The recovery key remains the same.": [
+   "Password cambiata. La chiave di recupero resta la stessa."
+  ],
+  "Change method or key": [
+   "Cambia metodo o chiave"
+  ],
+  "Recreate vault": [
+   "Rifai il caveau"
+  ],
+  "The vault will be recreated with the new method (everything is copied, then swapped): you will receive a NEW recovery key, and the old one will no longer work.": [
+   "Il caveau viene rifatto con il nuovo metodo (copia di tutto, poi scambio): riceverai una NUOVA chiave di recupero, la vecchia non varrà più."
+  ],
+  "Recreating vault": [
+   "Rifaccio il caveau"
+  ],
+  "Method not changed:\n{e}": [
+   "Metodo non cambiato:\n{e}"
+  ],
+  "Hide": [
+   "Nascondi"
+  ],
+  "«{nome}» will disappear from the list and close. To reopen it: «Open hidden…» and the EXACT name (including uppercase letters), then password or key.\n\nIf you forget the name, the program will no longer find it. Continue?": [
+   "«{nome}» sparisce dall'elenco e si chiude. Per riaprirla: «Apri nascosta…» e il nome ESATTO (maiuscole comprese), poi password o chiave.\n\nSe dimentichi il nome, il programma non la ritrova più. Continuare?"
+  ],
+  "Back in the list.": [
+   "Di nuovo nell'elenco."
+  ],
+  "It will return unencrypted to its folder, and the encrypted vault will be deleted. Continue?": [
+   "Torna in chiaro nella sua cartella e il caveau cifrato viene cancellato. Continuare?"
+  ],
+  "Unprotect": [
+   "Togli protezione"
+  ],
+  "Unprotecting": [
+   "Tolgo la protezione"
+  ],
+  "Protection not removed, nothing has changed:\n{e}": [
+   "Protezione non tolta, niente è cambiato:\n{e}"
+  ],
+  "Back in the clear.": [
+   "Di nuovo in chiaro."
+  ],
+  "Maximize / restore": [
+   "Ingrandisci / ripristina"
+  ],
+  "Minimize": [
+   "Riduci"
+  ],
+  "{nome}: unexpected error": [
+   "{nome}: errore imprevisto"
+  ],
+  "Something went wrong, but {nome} remains open.\n\n{breve}\n\nDetails in {registro}": [
+   "Qualcosa non è andato, ma {nome} resta aperto.\n\n{breve}\n\nDettagli in {registro}"
+  ],
+  "⚙ Settings": [
+   "⚙ Impostazioni"
+  ],
+  "Show / hide": [
+   "Mostra / nascondi"
+  ],
+  "Settings…": [
+   "Impostazioni…"
+  ],
+  "Exit": [
+   "Esci"
+  ],
+  "Updates": [
+   "Aggiornamenti"
+  ],
+  "{nome} {versione} is up to date.": [
+   "{nome} {versione} è aggiornata."
+  ],
+  "New version": [
+   "Versione nuova"
+  ],
+  "{nome} {ultima} is available (here: {versione}).": [
+   "È disponibile {nome} {ultima} (qui: {versione})."
+  ],
+  "Update": [
+   "Aggiorna"
+  ],
+  "updating…": [
+   "aggiornamento in corso…"
+  ],
+  "Done. Open {nome} again now, to use the new version?": [
+   "Fatto. Riapro {nome} adesso, per usare la versione nuova?"
+  ],
+  "Running in the tray: click the icon to reopen, right-click → Exit to close.": [
+   "È nella tray: clic sull'icona per riaprirla, clic destro → Esci per chiuderla."
+  ],
+  "Opening and closing": [
+   "Apertura e chiusura"
+  ],
+  "To close it for good: right-click on the icon in the tray → Exit.": [
+   "Per chiuderla davvero: clic destro sull'icona nella tray → Esci."
+  ],
+  "Change": [
+   "Cambia"
+  ],
+  "Theme": [
+   "Tema"
+  ],
+  "Dark from": [
+   "Scuro dalle"
+  ],
+  "until": [
+   "alle"
+  ],
+  "+ New theme from this one": [
+   "+ Nuovo tema da questo"
+  ],
+  "Folder of the themes": [
+   "Cartella dei temi"
+  ],
+  "Window": [
+   "Finestra"
+  ],
+  "Size of the text (not with the theme of the system)": [
+   "Dimensione del testo (non vale col tema del sistema)"
+  ],
+  "More languages…": [
+   "Altre lingue…"
+  ],
+  "Add a language with your own AI key, and look for corrected translations": [
+   "Aggiungi una lingua con la tua chiave IA, e cerca traduzioni corrette"
+  ],
+  "Valid from the next time you open the app.": [
+   "Vale dalla prossima apertura dell'app."
+  ],
+  "Press a small square to change that color.": [
+   "Premi un quadratino per cambiare quel colore."
+  ],
+  "To change the colors create a theme of yours from this one.": [
+   "Per cambiare i colori crea un tema tuo partendo da questo."
+  ],
+  "Name of the theme:": [
+   "Nome del tema:"
+  ],
+  "New theme": [
+   "Nuovo tema"
+  ],
+  "Languages": [
+   "Lingue"
+  ],
+  "Look for updates now": [
+   "Cerca aggiornamenti adesso"
+  ],
+  "This copy ({cartella}) does not update itself.": [
+   "Questa copia ({cartella}) non si aggiorna da sola."
+  ],
+  "Settings": [
+   "Impostazioni"
+  ],
+  "General": [
+   "Generale"
+  ],
+  "Keys": [
+   "Tasti"
+  ],
+  "Appearance": [
+   "Aspetto"
+  ],
+  "Protection": [
+   "Protezione"
+  ],
+  "Version": [
+   "Versione"
+  ],
+  "Get new and corrected translations from GitHub": [
+   "Prendi da GitHub le traduzioni nuove e corrette"
+  ],
+  "Look for them now": [
+   "Cerca adesso"
+  ],
+  "Add a language": [
+   "Aggiungi una lingua"
+  ],
+  "New language:": [
+   "Lingua nuova:"
+  ],
+  "Translated by:": [
+   "Tradotta da:"
+  ],
+  "Forget the key": [
+   "Dimentica la chiave"
+  ],
+  "Get one": [
+   "Procurane una"
+  ],
+  "Your key:": [
+   "La tua chiave:"
+  ],
+  "Translate and add": [
+   "Traduci e aggiungi"
+  ],
+  "The texts of the app go to the service you choose, with your key: any cost is yours. The language stays on this computer.": [
+   "I testi dell'app vanno al servizio che scegli, con la tua chiave: gli eventuali costi sono tuoi. La lingua resta su questo computer."
+  ],
+  "Change the key…": [
+   "Cambia la chiave…"
+  ],
+  "Enter the key…": [
+   "Inserisci la chiave…"
+  ],
+  "%1 (texts in English: %2)": [
+   "%1 (testi in inglese: %2)"
+  ],
+  "Complete": [
+   "Completa"
+  ],
+  "Save to a file…": [
+   "Salva in un file…"
+  ],
+  "The key is not valid.": [
+   "La chiave non è valida."
+  ],
+  "The service is overloaded: try again in a while.": [
+   "Il servizio è sovraccarico: riprova tra un po'."
+  ],
+  "The credit is over.": [
+   "Il credito è finito."
+  ],
+  "The key is missing.": [
+   "Manca la chiave."
+  ],
+  "The limit of this key is reached: try again later.": [
+   "Questa chiave ha raggiunto il limite: riprova più tardi."
+  ],
+  "It did not work: try again, or with another service.": [
+   "Non ha funzionato: riprova, o prova con un altro servizio."
+  ],
+  "No answer: check the connection.": [
+   "Nessuna risposta: controlla la connessione."
+  ],
+  "Working…": [
+   "Al lavoro…"
+  ],
+  "Updated: %1": [
+   "Aggiornate: %1"
+  ],
+  "The translations are up to date.": [
+   "Le traduzioni sono aggiornate."
+  ],
+  "%1 added. Texts still in English: %2.": [
+   "%1 aggiunta. Testi ancora in inglese: %2."
+  ],
+  "%1 is ready: choose it above.": [
+   "%1 è pronta: sceglila qui sopra."
+  ],
+  "API key of %1:": [
+   "Chiave API di %1:"
+  ],
+  "Key saved in the keyring.": [
+   "Chiave salvata nel portachiavi."
+  ],
+  "There is no keyring: the key is in a file only you can read.": [
+   "Non c'è un portachiavi: la chiave è in un file che puoi leggere solo tu."
+  ],
+  "Where should the language be saved?": [
+   "Dove salvo la lingua?"
+  ],
+  "Language saved.": [
+   "Lingua salvata."
+  ],
+  "invalid value for {id}: {testo}": [
+   "valore non valido per {id}: {testo}"
+  ],
+  "unknown option: {a}": [
+   "opzione sconosciuta: {a}"
+  ],
+  "Click a box and press the keys you want. Two for each command; Delete empties the box.": [
+   "Clicca una casella e premi i tasti che vuoi. Due per ogni comando; Canc svuota la casella."
+  ],
+  "Command": [
+   "Comando"
+  ],
+  "Or": [
+   "Oppure"
+  ],
+  "Back to the original keys": [
+   "Torna ai tasti originali"
+  ],
+  "Those keys were of “{nome}”: now it does not have them any more.": [
+   "Quei tasti erano di «{nome}»: ora non li ha più."
+  ],
+  "Background": [
+   "Sfondo"
+  ],
+  "Borders": [
+   "Bordi"
+  ],
+  "Fields": [
+   "Campi"
+  ],
+  "Panels": [
+   "Pannelli"
+  ],
+  "Primary": [
+   "Principale"
+  ],
+  "Accent": [
+   "Accento"
+  ],
+  "Buttons": [
+   "Pulsanti"
+  ],
+  "Danger": [
+   "Pericolo"
+  ],
+  "Good": [
+   "Va bene"
+  ],
+  "Warning": [
+   "Avviso"
+  ],
+  "Faint text": [
+   "Testo tenue"
+  ],
+  "Text": [
+   "Testo"
+  ],
+  "Text on the primary color": [
+   "Testo sul principale"
+  ],
+  "Always the same": [
+   "Sempre lo stesso"
+  ],
+  "Light or dark by the clock": [
+   "Chiaro o scuro a orario"
+  ],
+  "Light or dark like the system": [
+   "Chiaro o scuro come il sistema"
+  ],
+  "Like the theme": [
+   "Come il tema"
+  ],
+  "Of the app": [
+   "Dell'app"
+  ],
+  "Of the system": [
+   "Del sistema"
+  ],
+  "The one of the system": [
+   "Quello del sistema"
+  ],
   "The archive «{nome}» is protected.": [
    "L'archivio «{nome}» è protetto."
   ],
@@ -221,8 +1043,8 @@
   "Done: {fatti} transcribed, {errori} errors.": [
    "Fatto: {fatti} trascritti, {errori} errori."
   ],
-  "AI not ready ({motivo}): configure it in the window (SETTINGS)": [
-   "IA non pronta ({motivo}): configurala nella finestra (IMPOSTAZIONI)"
+  "AI not ready ({motivo}): configure it in the window (⚙ Settings → AI)": [
+   "IA non pronta ({motivo}): configurala nella finestra (⚙ Impostazioni → IA)"
   ],
   "Summarizing with {motivo}…": [
    "Riassunto con {motivo}…"
@@ -371,23 +1193,8 @@
   "{x} h {x2:02d} min": [
    "{x} h {x2:02d} min"
   ],
-  "Language": [
-   "Lingua"
-  ],
-  "Start at system login (hidden in system tray)": [
-   "Parte all'accesso al sistema (nascosto nella tray)"
-  ],
-  "Minimize to system tray on ✕ instead of closing": [
-   "Con ✕ va nella tray invece di chiudersi"
-  ],
-  "Check for updates on startup": [
-   "Cerca aggiornamenti all'avvio"
-  ],
   "Release GPU memory at the end of the queue": [
    "Libera la scheda video alla fine della coda"
-  ],
-  "System window frame (starting from next launch)": [
-   "Barra della finestra del sistema (dal prossimo avvio)"
   ],
   "unreadable archive: {file}": [
    "archivio non leggibile: {file}"
@@ -605,8 +1412,8 @@
   "cleaning up: {metodo}…": [
    "pulizia: {metodo}…"
   ],
-  "not downloaded: SETTINGS → Tools for difficult parts": [
-   "non è scaricato: IMPOSTAZIONI → Strumenti per i pezzi difficili"
+  "not downloaded: ⚙ Settings → VoiceStudio": [
+   "non è scaricato: ⚙ Impostazioni → VoiceStudio"
   ],
   "DeepFilterNet failed: {x}": [
    "DeepFilterNet non è riuscito: {x}"
@@ -743,8 +1550,8 @@
   "Gemini HTTP {code}{hint}: {x}": [
    "Gemini HTTP {code}{hint}: {x}"
   ],
-  "missing Gemini API key (SETTINGS)": [
-   "manca la chiave API di Gemini (IMPOSTAZIONI)"
+  "missing Gemini API key (⚙ Settings → AI)": [
+   "manca la chiave API di Gemini (⚙ Impostazioni → IA)"
   ],
   "Gemini unreachable: {e}": [
    "Gemini non raggiungibile: {e}"
@@ -767,8 +1574,8 @@
   "Gemini key is missing": [
    "manca la chiave di Gemini"
   ],
-  "click ✔ Test in SETTINGS to test {modello_gemini}": [
-   "premi ✔ Test in IMPOSTAZIONI per provare {modello_gemini}"
+  "click ✔ Test in ⚙ Settings → AI to test {modello_gemini}": [
+   "premi ✔ Test in ⚙ Impostazioni → IA per provare {modello_gemini}"
   ],
   "Gemini · {modello_gemini}": [
    "Gemini · {modello_gemini}"
@@ -884,51 +1691,6 @@
   "Part {k}: {r}": [
    "Parte {k}: {r}"
   ],
-  "updates require the gh command (GitHub CLI) connected: gh auth login": [
-   "per gli aggiornamenti serve il comando gh (GitHub CLI) collegato: gh auth login"
-  ],
-  "GitHub did not respond in time": [
-   "GitHub non ha risposto in tempo"
-  ],
-  "cannot read releases for {REPO_ORG} (organization invitation and «gh auth login» are required):\n{x}": [
-   "non riesco a leggere le release di {REPO_ORG} (serve l'invito nell'organizzazione e «gh auth login»):\n{x}"
-  ],
-  "release {ultima} is missing {nome_f}": [
-   "nella release {ultima} manca {nome_f}"
-  ],
-  "download failed: {x}": [
-   "download non riuscito: {x}"
-  ],
-  "installer fingerprint does not match: update canceled": [
-   "l'impronta dell'installatore non corrisponde: aggiornamento annullato"
-  ],
-  "GitHub unreachable or access denied («gh auth login» required):\n": [
-   "GitHub non raggiungibile o accesso negato (serve «gh auth login»):\n"
-  ],
-  "transcriber-update is missing in the installed copy": [
-   "manca transcriber-update nella copia installata"
-  ],
-  "the update did not finish within 10 minutes": [
-   "l'aggiornamento non è terminato in 10 minuti"
-  ],
-  "update failed (code {returncode}):\n{x}": [
-   "aggiornamento non riuscito (codice {returncode}):\n{x}"
-  ],
-  "Close": [
-   "Chiudi"
-  ],
-  "Maximize / restore": [
-   "Ingrandisci / ripristina"
-  ],
-  "Minimize": [
-   "Riduci"
-  ],
-  "{nome}: unexpected error": [
-   "{nome}: errore imprevisto"
-  ],
-  "Something went wrong, but {nome} remains open.\n\n{breve}\n\nDetails in {registro}": [
-   "Qualcosa non è andato, ma {nome} resta aperto.\n\n{breve}\n\nDettagli in {registro}"
-  ],
   "DONE": [
    "FATTO"
   ],
@@ -974,12 +1736,6 @@
   "no file selected": [
    "nessun file scelto"
   ],
-  "Cancel": [
-   "Annulla"
-  ],
-  "//AUDIO → TEXT": [
-   "//AUDIO → TESTO"
-  ],
   "ARCHIVE": [
    "ARCHIVIO"
   ],
@@ -1009,9 +1765,6 @@
   ],
   "⏸ Pause": [
    "⏸ Pausa"
-  ],
-  "Stop": [
-   "Interrompi"
   ],
   "No audio · click a timestamp ▶ in a transcription to play from there": [
    "Nessun audio · clicca un orario ▶ in una trascrizione per ascoltare da lì"
@@ -1088,9 +1841,6 @@
   "Exact archive name:": [
    "Nome esatto dell'archivio:"
   ],
-  "Open hidden": [
-   "Apri nascosto"
-  ],
   "No hidden archive with this name.": [
    "Nessun archivio nascosto con questo nome."
   ],
@@ -1103,44 +1853,8 @@
   "Delete archive": [
    "Elimina archivio"
   ],
-  "Stops without changing anything": [
-   "Si ferma senza cambiare niente"
-  ],
-  "copying and checking {nome}  ·  {fatti} of {totale}": [
-   "copio e controllo {nome}  ·  {fatti} di {totale}"
-  ],
-  "stopping…": [
-   "mi fermo…"
-  ],
-  "choose the key…": [
-   "scegli la chiave…"
-  ],
-  "no key connected: connect it and press ↻": [
-   "nessuna chiave collegata: collegala e premi ↻"
-  ],
-  "Password": [
-   "Password"
-  ],
-  "Security key (YubiKey, Token2…: touch + PIN)": [
-   "Chiave di sicurezza (YubiKey, Token2…: tocco + PIN)"
-  ],
-  "at least 8 characters": [
-   "almeno 8 caratteri"
-  ],
-  "repeat password": [
-   "ripeti la password"
-  ],
-  "Repeat": [
-   "Ripeti"
-  ],
-  "Key": [
-   "Chiave"
-  ],
   "Search connected keys again": [
    "Cerca di nuovo le chiavi collegate"
-  ],
-  "Key FIDO2 PIN": [
-   "PIN FIDO2 della chiave"
   ],
   "The FIDO2 PIN of the key is required (set it up with Yubico Authenticator or the Token2 app). After clicking «OK», touch the key when it flashes, even multiple times. To open the archive, you will need the key and its PIN.": [
    "Serve il PIN FIDO2 della chiave (si imposta con Yubico Authenticator o l'app di Token2). Dopo «OK» tocca la chiave quando lampeggia, anche più volte. Per aprire l'archivio serviranno la chiave e il suo PIN."
@@ -1163,38 +1877,17 @@
   "List of archives": [
    "Elenco degli archivi"
   ],
-  "Hide from the list (reopen with «Open hidden…» by typing the exact name)": [
-   "Nascondi dall'elenco (si riapre con «Apri nascosto…» scrivendo il nome esatto)"
-  ],
   "The password must be at least 8 characters long.": [
    "La password deve avere almeno 8 caratteri."
   ],
-  "The two passwords do not match.": [
-   "Le due password non sono uguali."
-  ],
-  "Choose the key from the list (if it is not there, connect it and press ↻).": [
-   "Scegli la chiave dall'elenco (se non c'è, collegala e premi ↻)."
-  ],
   "Type the FIDO2 PIN of the key (at least 4 characters).": [
    "Scrivi il PIN FIDO2 della chiave (almeno 4 caratteri)."
-  ],
-  "Recovery key": [
-   "Chiave di recupero"
-  ],
-  "Recovery key · {nome}": [
-   "Chiave di recupero · {nome}"
   ],
   "The recovery key was not shown: without a password or security key, the archive cannot be reopened.": [
    "La chiave di recupero non è stata mostrata: senza password o chiave di sicurezza l'archivio non si potrà riaprire."
   ],
   "Write it down on paper and keep it in a safe place. It opens the archive even if you forget your password or lose your security key. <b>It will not be shown again.</b> Anyone who has it can read the archive: do not save it in a plain text file.": [
    "Scrivila su carta e tienila in un posto sicuro. Apre l'archivio anche se dimentichi la password o perdi la chiave di sicurezza. <b>Non verrà mostrata di nuovo.</b> Chi la possiede può leggere l'archivio: non salvarla in un file in chiaro."
-  ],
-  "⧉ Copy": [
-   "⧉ Copia"
-  ],
-  "Copy to clipboard (to print it or save it in a password manager)": [
-   "Copia negli appunti (per stamparla o scriverla in un gestore di password)"
   ],
   "I have written down the recovery key in a safe place": [
    "Ho scritto la chiave di recupero in un posto sicuro"
@@ -1211,53 +1904,17 @@
   "Type the password to open it.": [
    "Scrivi la password per aprirlo."
   ],
-  "Key PIN": [
-   "PIN della chiave"
-  ],
-  "password": [
-   "password"
-  ],
   "I forgot the password: use the recovery key": [
    "Ho dimenticato la password: uso la chiave di recupero"
-  ],
-  "I lost the key or the PIN: use the recovery key": [
-   "Ho perso la chiave o il PIN: uso la chiave di recupero"
-  ],
-  "xxxxxxxx-xxxxxxxx-… (64 digits)": [
-   "xxxxxxxx-xxxxxxxx-… (64 cifre)"
-  ],
-  "🔓 Open": [
-   "🔓 Apri"
   ],
   "Type the PIN of the chosen key (at least 4 characters).": [
    "Scrivi il PIN della chiave scelta (almeno 4 caratteri)."
   ],
-  "Protected": [
-   "Protetti"
-  ],
-  "Protected · {nome}": [
-   "Protetti · {nome}"
-  ],
-  "security key (FIDO2) + PIN": [
-   "chiave di sicurezza (FIDO2) + PIN"
-  ],
   "<span style='color:{GRN}'>● protected</span> with {metodo}. It is now open (unencrypted only in memory, for you): it closes when you exit the program, open another archive, or click «Lock now».": [
    "<span style='color:{GRN}'>● protetto</span> con {metodo}. Ora è aperto (in chiaro solo in memoria, per te): si richiude chiudendo il programma, aprendo un altro archivio o con «Blocca ora»."
   ],
-  "Encrypted vault": [
-   "Caveau cifrato"
-  ],
   "Closes the archive and makes it unreadable": [
    "Chiude l'archivio e lo rende illeggibile"
-  ],
-  "🔒 Lock now": [
-   "🔒 Blocca ora"
-  ],
-  "Change password": [
-   "Cambia password"
-  ],
-  "Change method or key…": [
-   "Cambia metodo o chiave…"
   ],
   "Switch from password to security key (or vice versa), or use another key": [
    "Passa da password a chiave di sicurezza (o viceversa), o usa un'altra chiave"
@@ -1265,23 +1922,14 @@
   "<span style='color:%s'>● hidden</span>: does not appear in the archive list; reopen with \"Open hidden…\" by typing the exact name.": [
    "<span style='color:%s'>● nascosto</span>: non compare nell'elenco degli archivi; si riapre con «Apri nascosto…» scrivendo il nome esatto."
   ],
-  "Show in list": [
-   "Mostra nell'elenco"
-  ],
-  "🙈 Hide from list and close": [
-   "🙈 Nascondi dall'elenco e chiudi"
-  ],
   "No longer appears among archives: to reopen it, you need the exact name": [
    "Non compare più tra gli archivi: per riaprirlo serve il nome esatto"
   ],
   "By protecting the archive, everything goes into an encrypted folder (the vault, AES-256): archive, transcriptions, summaries, searches, .txt files, and a copy of the audio. Without the password or security key, it is unreadable. Audio added later is also copied into the vault.": [
    "Proteggendo l'archivio, tutto finisce in una cartella cifrata (il caveau, AES-256): archivio, trascrizioni, riassunti, ricerche, .txt e una copia degli audio. Senza password o chiave di sicurezza è illeggibile. Gli audio aggiunti dopo vengono copiati anche loro nel caveau."
   ],
-  "Vault folder": [
-   "Cartella del caveau"
-  ],
-  "(change folder in SETTINGS)": [
-   "(la cartella si cambia in IMPOSTAZIONI)"
+  "(change folder in ⚙ Settings → Vault)": [
+   "(la cartella si cambia in ⚙ Impostazioni → Cassaforte)"
   ],
   "To copy: {x} audio files, {byte}.": [
    "Da copiare: {x} file audio, {byte}."
@@ -1291,9 +1939,6 @@
   ],
   "Remove protection…": [
    "Togli protezione…"
-  ],
-  "Choose how to open it from now on.": [
-   "Scegli come aprirlo d'ora in poi."
   ],
   "Protect archive": [
    "Proteggi l'archivio"
@@ -1313,32 +1958,11 @@
   "The archive «{nome}» disappears from the list and closes. To reopen it: Archives → «Open hidden…» and type the EXACT name (including uppercase), then password or key.\n\nIf you forget the name, the archive can no longer be found from the program.": [
    "L'archivio «{nome}» sparisce dall'elenco e si chiude. Per riaprirlo: Archivi → «Apri nascosto…» e scrivi il nome ESATTO (maiuscole comprese), poi password o chiave.\n\nSe dimentichi il nome, l'archivio non si ritrova più dal programma."
   ],
-  "Hide": [
-   "Nascondi"
-  ],
   "The archive is back in the list.": [
    "L'archivio è di nuovo nell'elenco."
   ],
-  "Current password:": [
-   "Password attuale:"
-  ],
-  "New password": [
-   "Nuova password"
-  ],
-  "Password changed. The recovery key remains the same.": [
-   "Password cambiata. La chiave di recupero resta la stessa."
-  ],
-  "Change method or key": [
-   "Cambia metodo o chiave"
-  ],
   "The vault is recreated with the new method (copy everything, then swap): you will receive a NEW recovery key, the old one will no longer work.": [
    "Il caveau viene rifatto con il nuovo metodo (copia di tutto, poi scambio): riceverai una NUOVA chiave di recupero, la vecchia non varrà più."
-  ],
-  "Recreating vault": [
-   "Rifaccio il caveau"
-  ],
-  "Method not changed:\n{e}": [
-   "Metodo non cambiato:\n{e}"
   ],
   "Remove protection": [
    "Togli protezione"
@@ -1354,9 +1978,6 @@
   ],
   "Removing protection": [
    "Tolgo la protezione"
-  ],
-  "Protection not removed, nothing has changed:\n{e}": [
-   "Protezione non tolta, niente è cambiato:\n{e}"
   ],
   "Archive unencrypted again. Audio in {dest}.": [
    "Archivio di nuovo in chiaro. Audio in {dest}."
@@ -1430,11 +2051,11 @@
   "Low text in a part: retry with Whisper PyTorch": [
    "Poco testo in un pezzo: riprova con Whisper PyTorch"
   ],
-  "The standard VoiceStudio engine has a filter that skips «voice-free» parts: on difficult recordings, it may also skip speech. If a part still has little text even after trying channels, VoiceStudio switches that part to Whisper PyTorch (without filter, slower) and then returns to the standard engine. Requires Whisper PyTorch to be downloaded (SETTINGS → Tools).": [
-   "Il motore normale di VoiceStudio ha un filtro che salta le parti «senza voce»: su registrazioni difficili salta anche il parlato. Se un pezzo resta con poco testo anche provando i canali, VoiceStudio passa per quel pezzo a Whisper PyTorch (senza filtro, più lento) e poi torna al motore normale. Serve Whisper PyTorch scaricato (IMPOSTAZIONI → Strumenti)."
+  "The standard VoiceStudio engine has a filter that skips «voice-free» parts: on difficult recordings, it may also skip speech. If a part still has little text even after trying channels, VoiceStudio switches that part to Whisper PyTorch (without filter, slower) and then returns to the standard engine. Requires Whisper PyTorch to be downloaded (⚙ Settings → VoiceStudio).": [
+   "Il motore normale di VoiceStudio ha un filtro che salta le parti «senza voce»: su registrazioni difficili salta anche il parlato. Se un pezzo resta con poco testo anche provando i canali, VoiceStudio passa per quel pezzo a Whisper PyTorch (senza filtro, più lento) e poi torna al motore normale. Serve Whisper PyTorch scaricato (⚙ Impostazioni → VoiceStudio)."
   ],
-  "Engine for all files in the archive.\nFaster-Whisper: fast, with a filter that skips voice-free parts (on distant recordings it may also skip speech).\nWhisper PyTorch: no filter, suitable for distant recordings; about 10 times slower. VoiceStudio uses it for the queue and then returns to the previous engine. Requires downloading (SETTINGS → Tools).": [
-   "Motore per tutti i file dell'archivio.\nFaster-Whisper: veloce, con un filtro che salta le parti senza voce (su registrazioni da lontano salta anche il parlato).\nWhisper PyTorch: niente filtro, adatto alle registrazioni prese da lontano; circa 10 volte più lento. VoiceStudio ci passa per la coda e poi torna al motore di prima. Serve scaricarlo (IMPOSTAZIONI → Strumenti)."
+  "Engine for all files in the archive.\nFaster-Whisper: fast, with a filter that skips voice-free parts (on distant recordings it may also skip speech).\nWhisper PyTorch: no filter, suitable for distant recordings; about 10 times slower. VoiceStudio uses it for the queue and then returns to the previous engine. Requires downloading (⚙ Settings → VoiceStudio).": [
+   "Motore per tutti i file dell'archivio.\nFaster-Whisper: veloce, con un filtro che salta le parti senza voce (su registrazioni da lontano salta anche il parlato).\nWhisper PyTorch: niente filtro, adatto alle registrazioni prese da lontano; circa 10 volte più lento. VoiceStudio ci passa per la coda e poi torna al motore di prima. Serve scaricarlo (⚙ Impostazioni → VoiceStudio)."
   ],
   "Engine": [
    "Motore"
@@ -1576,9 +2197,6 @@
   ],
   "Remove «{s}» from the archive?\n\nThe files and .txt files on disk will remain; files that came only from there will disappear from the archive.": [
    "Tolgo «{s}» dall'archivio?\n\nI file e i .txt su disco restano; dall'archivio spariscono i file che venivano solo da lì."
-  ],
-  "Remove": [
-   "Togli"
   ],
   "Folder for .txt files": [
    "Cartella per i .txt"
@@ -1883,8 +2501,8 @@
   "{parole} words; without repetitions about {x} (people usually speak at 100–150 words per minute)": [
    "{parole} parole; senza ripetizioni circa {x} (si parla di solito a 100–150 parole al minuto)"
   ],
-  "{nome_c}  (to be downloaded in SETTINGS)": [
-   "{nome_c}  (da scaricare in IMPOSTAZIONI)"
+  "{nome_c}  (to be downloaded in ⚙ Settings)": [
+   "{nome_c}  (da scaricare in ⚙ Impostazioni)"
   ],
   "Restores the other version of this part: {i}, {x} useful words (now: {x2}). The current version remains as the other: switch back by pressing it again.": [
    "Rimette l'altra versione di questo pezzo: {i}, {x} parole utili (ora: {x2}). La versione attuale resta come altra: si torna indietro premendolo di nuovo."
@@ -1967,9 +2585,6 @@
   "Click a topic on the left.": [
    "Clicca un argomento a sinistra."
   ],
-  "Text": [
-   "Testo"
-  ],
   "☰ Open in transcription": [
    "☰ Apri nella trascrizione"
   ],
@@ -1994,8 +2609,8 @@
   "AI: <b style='color:{x}'>{motivo}</b>": [
    "IA: <b style='color:{x}'>{motivo}</b>"
   ],
-  "you can use manual copy, or configure the AI in SETTINGS": [
-   "si può usare la copia manuale, oppure configura l'IA in IMPOSTAZIONI"
+  "you can use manual copy, or configure the AI in ⚙ Settings": [
+   "si può usare la copia manuale, oppure configura l'IA in ⚙ Impostazioni"
   ],
   "⧉ Summary with manual copy": [
    "⧉ Riassunto con copia manuale"
@@ -2213,9 +2828,6 @@
   "results saved to {dest}": [
    "risultati salvati in {dest}"
   ],
-  "SETTINGS": [
-   "IMPOSTAZIONI"
-  ],
   "Artificial intelligence (summary and AI search)": [
    "Intelligenza artificiale (riassunto e ricerca IA)"
   ],
@@ -2255,6 +2867,39 @@
   "Maximum text per request": [
    "Testo massimo per richiesta"
   ],
+  "Key:": [
+   "Chiave:"
+  ],
+  "fast": [
+   "veloce"
+  ],
+  "<span style='color:{RED}'>✖ models list not read: {e}</span>": [
+   "<span style='color:{RED}'>✖ elenco dei modelli non letto: {e}</span>"
+  ],
+  "key saved": [
+   "chiave salvata"
+  ],
+  "<span style='color:{ORG}'>Enter the key</span>, then choose the model and press ✔ Test.": [
+   "<span style='color:{ORG}'>Inserisci la chiave</span>, poi scegli il modello e premi ✔ Test."
+  ],
+  "<span style='color:{GRN}'>✔ Test passed with {mod}</span>": [
+   "<span style='color:{GRN}'>✔ Test superato con {mod}</span>"
+  ],
+  "<span style='color:{ORG}'>Press ✔ Test</span> to try {mod} (use is enabled after the test).": [
+   "<span style='color:{ORG}'>Premi ✔ Test</span> per provare {mod} (l'uso si abilita dopo il test)."
+  ],
+  "Enter your Gemini API key first.": [
+   "Inserisci prima la chiave API di Gemini."
+  ],
+  "<span style='color:{DIM}'>⟳ trying {mod}…</span>": [
+   "<span style='color:{DIM}'>⟳ provo {mod}…</span>"
+  ],
+  "Gemini test successful ({mod}: «{t}»)": [
+   "test Gemini riuscito ({mod}: «{t}»)"
+  ],
+  "<span style='color:{RED}'>✖ Test failed with {mod}: {e}</span>": [
+   "<span style='color:{RED}'>✖ Test fallito con {mod}: {e}</span>"
+  ],
   "Check": [
    "Controlla"
   ],
@@ -2276,68 +2921,14 @@
   "↻ Recheck": [
    "↻ Ricontrolla"
   ],
-  "Vault (protected archives)": [
-   "Caveau (archivi protetti)"
-  ],
-  "Protected archives are stored here, encrypted, each in its own subfolder (with audio copies: space is required). The folder applies to archives you protect from now on; already protected ones stay where they are.": [
-   "Gli archivi protetti stanno qui, cifrati, ognuno nella sua sottocartella (con le copie degli audio: serve spazio). La cartella vale per gli archivi che proteggi d'ora in poi; quelli già protetti restano dove sono."
-  ],
   "Install Dokany": [
    "Installa Dokany"
   ],
   "The driver for protected folders: requests administrator permission": [
    "Il driver per le cartelle protette: chiede il permesso di amministratore"
   ],
-  "Appearance": [
-   "Aspetto"
-  ],
-  "Text size throughout the window (default {DIM_PREDEFINITA} px)": [
-   "Grandezza del testo in tutta la finestra (predefinita {DIM_PREDEFINITA} px)"
-  ],
-  "Text size": [
-   "Dimensione testo"
-  ],
-  "Default": [
-   "Predefinita"
-  ],
-  "Language…": [
-   "Lingua…"
-  ],
-  "Choose the language of the program, or add one": [
-   "Scegli la lingua del programma, o aggiungine una"
-  ],
-  "Program": [
-   "Programma"
-  ],
-  "Check for updates on startup (GitHub)": [
-   "Controlla gli aggiornamenti all'avvio (GitHub)"
-  ],
-  "Start at system login (hidden in tray)": [
-   "Parti all'accesso al sistema (nascosto nella tray)"
-  ],
-  "When I press ✕, minimize to tray instead of closing (transcription continues)": [
-   "Quando premo ✕, riduci nella tray invece di chiudere (la trascrizione continua)"
-  ],
-  "To truly exit: tray icon menu → Exit, or Ctrl+Q.": [
-   "Per uscire davvero: menu dell'icona nella tray → Esci, oppure Ctrl+Q."
-  ],
-  "Use system window frame instead of themed buttons (applies from next startup)": [
-   "Usa la barra della finestra del sistema invece dei pulsanti a tema (vale dal prossimo avvio)"
-  ],
-  "↻ Check for updates now": [
-   "↻ Controlla aggiornamenti ora"
-  ],
   "📂 Data folder": [
    "📂 Cartella dei dati"
-  ],
-  "Key:": [
-   "Chiave:"
-  ],
-  "Version {VERSIONE} · code in {SORGENTE} · data in {DATI}": [
-   "Versione {VERSIONE} · codice in {SORGENTE} · dati in {DATI}"
-  ],
-  "Could not change automatic startup: {e}": [
-   "Non riesco a cambiare l'avvio automatico: {e}"
   ],
   "Dokany installed: archives can now be protected.": [
    "Dokany installato: ora gli archivi si possono proteggere."
@@ -2372,36 +2963,6 @@
   "Failed to download:\n\n": [
    "Non sono riuscito a scaricare:\n\n"
   ],
-  "fast": [
-   "veloce"
-  ],
-  "<span style='color:{RED}'>✖ models list not read: {e}</span>": [
-   "<span style='color:{RED}'>✖ elenco dei modelli non letto: {e}</span>"
-  ],
-  "key saved": [
-   "chiave salvata"
-  ],
-  "<span style='color:{ORG}'>Enter the key</span>, then choose the model and press ✔ Test.": [
-   "<span style='color:{ORG}'>Inserisci la chiave</span>, poi scegli il modello e premi ✔ Test."
-  ],
-  "<span style='color:{GRN}'>✔ Test passed with {mod}</span>": [
-   "<span style='color:{GRN}'>✔ Test superato con {mod}</span>"
-  ],
-  "<span style='color:{ORG}'>Press ✔ Test</span> to try {mod} (use is enabled after the test).": [
-   "<span style='color:{ORG}'>Premi ✔ Test</span> per provare {mod} (l'uso si abilita dopo il test)."
-  ],
-  "Enter your Gemini API key first.": [
-   "Inserisci prima la chiave API di Gemini."
-  ],
-  "<span style='color:{DIM}'>⟳ trying {mod}…</span>": [
-   "<span style='color:{DIM}'>⟳ provo {mod}…</span>"
-  ],
-  "Gemini test successful ({mod}: «{t}»)": [
-   "test Gemini riuscito ({mod}: «{t}»)"
-  ],
-  "<span style='color:{RED}'>✖ Test failed with {mod}: {e}</span>": [
-   "<span style='color:{RED}'>✖ Test fallito con {mod}: {e}</span>"
-  ],
   "Create, open, or delete an archive": [
    "Crea, apri o elimina un archivio"
   ],
@@ -2414,14 +2975,11 @@
   "Encrypt the archive with a password or security key (YubiKey, Token2)": [
    "Cifra l'archivio con password o chiave di sicurezza (YubiKey, Token2)"
   ],
-  "Show / hide": [
-   "Mostra / nascondi"
+  "AI": [
+   "IA"
   ],
-  "Settings…": [
-   "Impostazioni…"
-  ],
-  "Exit": [
-   "Esci"
+  "Vault": [
+   "Cassaforte"
   ],
   "Welcome to Transcriber": [
    "Benvenuto in Transcriber"
@@ -2480,12 +3038,6 @@
   "{n} AI": [
    "{n} IA"
   ],
-  "AI ✔": [
-   "IA ✔"
-  ],
-  "TEST": [
-   "TEST"
-  ],
   "transcription finished · in SUMMARY you can generate topics and percentages": [
    "trascrizione finita · in RIASSUNTO puoi generare argomenti e percentuali"
   ],
@@ -2501,161 +3053,32 @@
   "<span style='color:{CYA}'>▸</span> {t}": [
    "<span style='color:{CYA}'>▸</span> {t}"
   ],
-  "Version {installata} · on GitHub: {ultima}": [
-   "Versione {installata} · su GitHub: {ultima}"
-  ],
-  "up to date": [
-   "aggiornato"
-  ],
-  "update available": [
-   "aggiornamento disponibile"
-  ],
-  "Transcriber is up to date ({installata}).": [
-   "Transcriber è aggiornato ({installata})."
-  ],
-  "A new version is available ({ultima}): update with transcriber-update.": [
-   "C'è una versione nuova ({ultima}): aggiorna con transcriber-update."
-  ],
-  "Update available": [
-   "Aggiornamento disponibile"
-  ],
-  "Transcriber {ultima} is available (installed: {installata}).": [
-   "È disponibile Transcriber {ultima} (installata: {installata})."
-  ],
-  "\n\nUpdate now? The application will restart on the same data folder.": [
-   "\n\nAggiornare ora? Il programma si riavvia sullo stesso archivio."
-  ],
-  "\n\nWhat's new:\n{novita}": [
-   "\n\nNovità:\n{novita}"
-  ],
-  "Update": [
-   "Aggiorna"
-  ],
-  "Please wait for the transcription to finish.": [
-   "Attendi la fine della trascrizione."
-  ],
-  "updating…": [
-   "aggiornamento in corso…"
-  ],
-  "Running in the tray: click the icon to reopen, right-click → Quit to close.": [
-   "Continua nella tray: clic sull'icona per riaprire, tasto destro → Esci per chiudere."
-  ],
   "A transcription is in progress. Do you want to close? The current file will need to be redone; completed ones are saved.": [
    "C'è una trascrizione in corso. Chiudere? Il file in corso andrà rifatto; quelli già finiti restano salvati."
   ],
   "Transcription in progress": [
    "Trascrizione in corso"
   ],
-  "Get new and corrected translations from GitHub": [
-   "Prendi da GitHub le traduzioni nuove e corrette"
+  "Red alert": [
+   "Allerta rossa"
   ],
-  "Look for them now": [
-   "Cerca adesso"
+  "Amber watch": [
+   "Ambra di guardia"
   ],
-  "Add a language": [
-   "Aggiungi una lingua"
+  "Green phosphor": [
+   "Fosfori verdi"
   ],
-  "New language:": [
-   "Lingua nuova:"
+  "Purple magma": [
+   "Magma viola"
   ],
-  "Translated by:": [
-   "Tradotta da:"
+  "Cyberpunk light": [
+   "Cyberpunk chiaro"
   ],
-  "Forget the key": [
-   "Dimentica la chiave"
+  "Cyberpunk": [
+   "Cyberpunk"
   ],
-  "Get one": [
-   "Procurane una"
-  ],
-  "Your key:": [
-   "La tua chiave:"
-  ],
-  "Translate and add": [
-   "Traduci e aggiungi"
-  ],
-  "The texts of the app go to the service you choose, with your key: any cost is yours. The language stays on this computer.": [
-   "I testi dell'app vanno al servizio che scegli, con la tua chiave: gli eventuali costi sono tuoi. La lingua resta su questo computer."
-  ],
-  "Change the key…": [
-   "Cambia la chiave…"
-  ],
-  "Enter the key…": [
-   "Inserisci la chiave…"
-  ],
-  "%1 (texts in English: %2)": [
-   "%1 (testi in inglese: %2)"
-  ],
-  "Complete": [
-   "Completa"
-  ],
-  "Save to a file…": [
-   "Salva in un file…"
-  ],
-  "The key is not valid.": [
-   "La chiave non è valida."
-  ],
-  "The service is overloaded: try again in a while.": [
-   "Il servizio è sovraccarico: riprova tra un po'."
-  ],
-  "The credit is over.": [
-   "Il credito è finito."
-  ],
-  "The key is missing.": [
-   "Manca la chiave."
-  ],
-  "The limit of this key is reached: try again later.": [
-   "Questa chiave ha raggiunto il limite: riprova più tardi."
-  ],
-  "It did not work: try again, or with another service.": [
-   "Non ha funzionato: riprova, o prova con un altro servizio."
-  ],
-  "No answer: check the connection.": [
-   "Nessuna risposta: controlla la connessione."
-  ],
-  "Working…": [
-   "Al lavoro…"
-  ],
-  "Updated: %1": [
-   "Aggiornate: %1"
-  ],
-  "The translations are up to date.": [
-   "Le traduzioni sono aggiornate."
-  ],
-  "%1 added. Texts still in English: %2.": [
-   "%1 aggiunta. Testi ancora in inglese: %2."
-  ],
-  "%1 is ready: choose it above.": [
-   "%1 è pronta: sceglila qui sopra."
-  ],
-  "API key of %1:": [
-   "Chiave API di %1:"
-  ],
-  "Key saved in the keyring.": [
-   "Chiave salvata nel portachiavi."
-  ],
-  "There is no keyring: the key is in a file only you can read.": [
-   "Non c'è un portachiavi: la chiave è in un file che puoi leggere solo tu."
-  ],
-  "Where should the language be saved?": [
-   "Dove salvo la lingua?"
-  ],
-  "Language saved.": [
-   "Lingua salvata."
-  ],
-  "Language of the system": [
-   "Lingua del sistema"
-  ],
-  "Valid from the next time you open the program.": [
-   "Vale dalla prossima apertura del programma."
-  ],
-  "The language was not saved:\n{e}": [
-   "La lingua non è stata salvata:\n{e}"
-  ],
-  "invalid value for {id}: {testo}": [
-   "valore non valido per {id}: {testo}"
-  ],
-  "unknown option: {a}": [
-   "opzione sconosciuta: {a}"
+  "Transcription of folders of audio, with summary and search": [
+   "Trascrizione di cartelle di audio, con riassunto e ricerca"
   ]
  }
 }
