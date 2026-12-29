@@ -1,6 +1,6 @@
 {
  "language": "ru",
- "revision": 14,
+ "revision": 15,
  "texts": {
   "GitHub is not reachable: {e}": [
    "GitHub не отвечает: {e}"
@@ -220,6 +220,9 @@
   ],
   "Key": [
    "Ключ"
+  ],
+  "On Windows only the password works, for now.": [
+   "В Windows пока работает только пароль."
   ],
   "The tools of libfido2 are missing (package “libfido2” or “fido2-tools”).": [
    "Отсутствуют инструменты libfido2 (пакет «libfido2» или «fido2-tools»)."
@@ -3262,11 +3265,11 @@
   "Discarding the interrupted execution. If anything was already done you will need to rescan before a new plan.": [
    "Прерванное выполнение сбрасывается. Если что-то уже было сделано, перед новым планом потребуется заново запустить сканирование."
   ],
-  "Vault": [
-   "Хранилище"
-  ],
   "Wait for the current operation to finish.": [
    "Дождитесь окончания текущей операции."
+  ],
+  "Vault": [
+   "Хранилище"
   ],
   "There is an interrupted execution: you can resume it": [
    "Обнаружено прерванное выполнение: вы можете возобновить его"

@@ -1,6 +1,6 @@
 {
  "language": "fr",
- "revision": 13,
+ "revision": 14,
  "texts": {
   "GitHub is not reachable: {e}": [
    "GitHub ne répond pas : {e}"
@@ -220,6 +220,9 @@
   ],
   "Key": [
    "Clé"
+  ],
+  "On Windows only the password works, for now.": [
+   "Sous Windows, seul le mot de passe fonctionne pour l'instant."
   ],
   "The tools of libfido2 are missing (package “libfido2” or “fido2-tools”).": [
    "Les outils libfido2 sont manquants (paquet « libfido2 » ou « fido2-tools »)."
@@ -3258,11 +3261,11 @@
   "Discarding the interrupted execution. If anything was already done you will need to rescan before a new plan.": [
    "Abandon de l'exécution interrompue. Si des modifications ont déjà été effectuées, tu devras relancer l'analyse avant de créer un nouveau plan."
   ],
-  "Vault": [
-   "Coffre-fort"
-  ],
   "Wait for the current operation to finish.": [
    "Attends la fin de l'opération en cours."
+  ],
+  "Vault": [
+   "Coffre-fort"
   ],
   "There is an interrupted execution: you can resume it": [
    "Il y a une exécution interrompue : tu peux la reprendre"

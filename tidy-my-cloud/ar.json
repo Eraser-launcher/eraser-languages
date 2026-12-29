@@ -1,6 +1,6 @@
 {
  "language": "ar",
- "revision": 14,
+ "revision": 15,
  "texts": {
   "GitHub is not reachable: {e}": [
    "GitHub لا يستجيب: {e}"
@@ -220,6 +220,9 @@
   ],
   "Key": [
    "مفتاح"
+  ],
+  "On Windows only the password works, for now.": [
+   "على نظام Windows، تعمل كلمة المرور فقط في الوقت الحالي."
   ],
   "The tools of libfido2 are missing (package “libfido2” or “fido2-tools”).": [
    "أدوات libfido2 غير موجودة (الحزمة “libfido2” أو “fido2-tools”)."
@@ -3274,11 +3277,11 @@
   "Discarding the interrupted execution. If anything was already done you will need to rescan before a new plan.": [
    "جاري تجاهل التنفيذ المقاطع. إذا تم تنفيذ أي شيء مسبقاً، فسيتعين عليك إعادة الفحص قبل إنشاء خطة جديدة."
   ],
-  "Vault": [
-   "الخزنة"
-  ],
   "Wait for the current operation to finish.": [
    "انتظر حتى تنتهي العملية الحالية."
+  ],
+  "Vault": [
+   "الخزنة"
   ],
   "There is an interrupted execution: you can resume it": [
    "هناك تنفيذ مقاطع: يمكنك استئنافه"

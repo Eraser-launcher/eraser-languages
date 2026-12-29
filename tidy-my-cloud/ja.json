@@ -1,6 +1,6 @@
 {
  "language": "ja",
- "revision": 14,
+ "revision": 15,
  "texts": {
   "GitHub is not reachable: {e}": [
    "GitHubに接続できません：{e}"
@@ -220,6 +220,9 @@
   ],
   "Key": [
    "キー"
+  ],
+  "On Windows only the password works, for now.": [
+   "Windowsでは今のところパスワードのみ使用できます。"
   ],
   "The tools of libfido2 are missing (package “libfido2” or “fido2-tools”).": [
    "libfido2 のツールが見つかりません（「libfido2」または「fido2-tools」パッケージが必要です）。"
@@ -3254,11 +3257,11 @@
   "Discarding the interrupted execution. If anything was already done you will need to rescan before a new plan.": [
    "中断された実行を破棄します。すでに実行された操作がある場合は、新しいプランの前に再スキャンが必要です。"
   ],
-  "Vault": [
-   "ヴォールト"
-  ],
   "Wait for the current operation to finish.": [
    "現在実行中の操作が完了するまでお待ちください。"
+  ],
+  "Vault": [
+   "ヴォールト"
   ],
   "There is an interrupted execution: you can resume it": [
    "中断された処理があります。再開できます"
