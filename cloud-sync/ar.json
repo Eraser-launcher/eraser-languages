@@ -1,7 +1,550 @@
 {
  "language": "ar",
- "revision": 8,
+ "revision": 11,
  "texts": {
+  "GitHub is not reachable: {e}": [
+   "GitHub لا يستجيب: {e}"
+  ],
+  "GitHub is not reachable or access denied:": [
+   "GitHub غير قابلة للوصول أو تم رفض الوصول:"
+  ],
+  "the versions on GitHub cannot be read (you need the invitation and “gh auth login”)": [
+   "تعذر قراءة الإصدارات على GitHub (تحتاج إلى الدعوة و «gh auth login»)"
+  ],
+  "this is the development folder: it does not update itself": [
+   "هذا مجلد التطوير: لا يتم تحديثه تلقائيًا"
+  ],
+  "the update failed:": [
+   "فشل التحديث:"
+  ],
+  "Color theme": [
+   "سمة الألوان"
+  ],
+  "Dark theme": [
+   "داكن"
+  ],
+  "Light theme": [
+   "فاتح"
+  ],
+  "Language": [
+   "اللغة"
+  ],
+  "Language of the system": [
+   "لغة النظام"
+  ],
+  "Start at system login (hidden in tray)": [
+   "الفتح عند تسجيل الدخول (مخفي في صينية النظام)"
+  ],
+  "✕ hides it in the tray instead of closing it": [
+   "✕ يخفيه في علبة النظام بدلاً من إغلاقه"
+  ],
+  "Look for a new version every time the app opens": [
+   "التحقق من وجود إصدار جديد عند فتح التطبيق"
+  ],
+  "Change of theme": [
+   "تغيير المظهر"
+  ],
+  "Title bar": [
+   "شريط العنوان"
+  ],
+  "{nome} is protected: your authorization is needed to open it.": [
+   "{nome} محمي: يلزم إذنك لفتحه."
+  ],
+  "the password must have at least {MIN_PASSWORD} characters": [
+   "يجب أن تتكون كلمة المرور من {MIN_PASSWORD} أحرف على الأقل"
+  ],
+  "time's up: the key was not touched": [
+   "انتهى الوقت: لم يتم لمس المفتاح"
+  ],
+  "this key wants its PIN: write it and try again": [
+   "هذا المفتاح يحتاج إلى رقم PIN الخاص به: اكتبه وحاول مرة أخرى"
+  ],
+  "wrong PIN (after too many attempts the key locks itself)": [
+   "رقم PIN خاطئ (بعد محاولات كثيرة يتم قفل المفتاح تلقائيًا)"
+  ],
+  "PIN locked: unplug the key and plug it in again, or it has to be reset": [
+   "تم قفل رقم PIN: افصل المفتاح وأوصله مرة أخرى، أو يجب إعادة تعيينه"
+  ],
+  "this key is not among the registered ones": [
+   "هذا المفتاح ليس من بين المفاتيح المسجلة"
+  ],
+  "the key was not touched in time": [
+   "لم يتم لمس المفتاح في الوقت المناسب"
+  ],
+  "no message": [
+   "لا توجد رسالة"
+  ],
+  "the key did not reply: {x}": [
+   "لم يستجب المفتاح: {x}"
+  ],
+  "the reply of the key is not valid: {x}": [
+   "رد المفتاح غير صالح: {x}"
+  ],
+  "this key is not among the registered ones (no PIN was sent)": [
+   "هذا المفتاح ليس من بين المفاتيح المسجلة (لم يتم إرسال رقم PIN)"
+  ],
+  "the PIN of the key is needed too": [
+   "مطلوب أيضًا رقم PIN الخاص بالمفتاح"
+  ],
+  "the signature of the key is not valid": [
+   "توقيع المفتاح غير صالح"
+  ],
+  "authorization": [
+   "التفويض"
+  ],
+  "Authorization": [
+   "التفويض"
+  ],
+  "Both are needed: the password and the security key.": [
+   "كلاهما مطلوب: كلمة المرور ومفتاح الأمان."
+  ],
+  "Password": [
+   "كلمة المرور"
+  ],
+  "Unlock": [
+   "فتح القفل"
+  ],
+  "Security key": [
+   "مفتاح الأمان"
+  ],
+  "PIN of the key": [
+   "رقم PIN الخاص بالمفتاح"
+  ],
+  "Press the name of your key, then touch it when it blinks.": [
+   "اضغط على اسم مفتاحك، ثم العبث به عندما ييوميض."
+  ],
+  "↻ Look for the keys": [
+   "↻ البحث عن المفاتيح"
+  ],
+  "I lost the password or the key": [
+   "لقد فقدت كلمة المرور أو المفتاح"
+  ],
+  "Cancel": [
+   "إلغاء"
+  ],
+  "Good. Now the password.": [
+   "رائع. الآن كلمة المرور."
+  ],
+  "Good. Now the security key.": [
+   "رائع. الآن مفتاح الأمان."
+  ],
+  "No key plugged in.": [
+   "لا توجد مفاتيح متصلة."
+  ],
+  "Wrong password.": [
+   "كلمة المرور خاطئة."
+  ],
+  "Recovery code": [
+   "رمز الاسترداد"
+  ],
+  "Write the recovery code you saved when you turned the protection on:": [
+   "اكتب رمز الاسترداد الذي حفظته عند تفعيل الحماية:"
+  ],
+  "Wrong recovery code.": [
+   "رمز الاسترداد غير صحيح."
+  ],
+  "Touch the security key (it is blinking)…": [
+   "المس مفتاح الأمان (يومض)..."
+  ],
+  "Set password": [
+   "تعيين كلمة المرور"
+  ],
+  "Remove password": [
+   "إزالة كلمة المرور"
+  ],
+  "Security keys (YubiKey, Token2…)": [
+   "مفاتيح الأمان (YubiKey، Token2…)"
+  ],
+  "+ Register a key": [
+   "+ تسجيل مفتاح"
+  ],
+  "With the security key ask for the PIN too, not only the touch": [
+   "باستخدام مفتاح الأمان، اطلب رقم PIN أيضاً وليس اللمس فقط"
+  ],
+  "When and how": [
+   "متى وكيف"
+  ],
+  "Ask to open {nome}": [
+   "طلب الإذن عند فتح {nome}"
+  ],
+  "One is enough: password or key": [
+   "يكفي واحد فقط: كلمة المرور أو المفتاح"
+  ],
+  "Both are needed: password and key": [
+   "كلاهما مطلوب: كلمة المرور والمفتاح"
+  ],
+  "New recovery code": [
+   "رمز استرداد جديد"
+  ],
+  "It keeps out whoever uses your computer for a moment. It does not encrypt the files: whoever can reach them can still read them, and can remove the protection by deleting {file}.": [
+   "تمنع من يستخدم حاسوبك للحظات. لا تشفّر الملفات: من يمكنه الوصول إليها يستطيع قراءتها، ويمكنه إزالة الحماية بحذف {file}."
+  ],
+  "To change the protection your authorization is needed.": [
+   "لتغيير الحماية، يلزم الحصول على إذنك."
+  ],
+  "Write down this code and keep it in a safe place: it opens {nome} if you lose the password or the key. It is shown only now.": [
+   "اكتب هذا الرمز واحتفظ به في مكان آمن: فهو يفتح {nome} إذا فقدت كلمة المرور أو المفتاح. يظهر هذا الرمز الآن فقط."
+  ],
+  "Copy and close": [
+   "نسخ وإغلاق"
+  ],
+  "I wrote it down": [
+   "لقد قمت بكتابته"
+  ],
+  "No password": [
+   "بلا كلمة مرور"
+  ],
+  "Password set": [
+   "تم تعيين كلمة المرور"
+  ],
+  "Change password": [
+   "تغيير كلمة المرور"
+  ],
+  "Remove": [
+   "إزالة"
+  ],
+  "Protection off: set a password or register a key.": [
+   "الحماية معطلة: قم بتعيين كلمة مرور أو تسجيل مفتاح."
+  ],
+  "The box below is not ticked: the authorization is never asked for.": [
+   "المربع أدناه غير محدد: لن يُطلب الإذن أبدًا."
+  ],
+  "New password (at least {MIN_PASSWORD} characters):": [
+   "كلمة المرور الجديدة ({MIN_PASSWORD} أحرف على الأقل):"
+  ],
+  "Write it again:": [
+   "اكتبها مرة أخرى:"
+  ],
+  "The two passwords are different.": [
+   "كلمتا المرور غير متطابقتين."
+  ],
+  "Key": [
+   "مفتاح"
+  ],
+  "The tools of libfido2 are missing (package “libfido2” or “fido2-tools”).": [
+   "أدوات libfido2 غير موجودة (الحزمة “libfido2” أو “fido2-tools”)."
+  ],
+  "No key plugged in: plug it in and try again.": [
+   "لا يوجد مفتاح متصل: قم بتوصيله وحاول مرة أخرى."
+  ],
+  "Register a key": [
+   "تسجيل مفتاح"
+  ],
+  "Write the PIN if the key has one, then press its name and touch it when it blinks.": [
+   "اكتب رقم PIN إذا كان المفتاح يمتلك واحداً، ثم اضغط على اسمه ولمسه عندما يومض."
+  ],
+  "PIN of the key (empty if it has none)": [
+   "رقم PIN الخاص بالمفتاح (اتركه فارغاً إذا لم يكن له رقم)"
+  ],
+  "Name to give it, for example “YubiKey of the key ring”": [
+   "الاسم المراد تعيينه، مثل “YubiKey الخاص بسلسلة المفاتيح”"
+  ],
+  "Close": [
+   "إغلاق"
+  ],
+  "Maximize / restore": [
+   "تكبير / استعادة"
+  ],
+  "Minimize": [
+   "تصغير"
+  ],
+  "{nome}: unexpected error": [
+   "{nome}: خطأ غير متوقع"
+  ],
+  "Something went wrong, but {nome} remains open.\n\n{breve}\n\nDetails in {registro}": [
+   "حدث خطأ ما، لكن {nome} يظل مفتوحاً.\n\n{breve}\n\nالتفاصيل في {registro}"
+  ],
+  "⚙ Settings": [
+   "⚙ الإعدادات"
+  ],
+  "Show / hide": [
+   "إظهار / إخفاء"
+  ],
+  "Settings…": [
+   "الإعدادات…"
+  ],
+  "Exit": [
+   "خروج"
+  ],
+  "Updates": [
+   "التحديثات"
+  ],
+  "{nome} {versione} is up to date.": [
+   "{nome} {versione} محدث."
+  ],
+  "New version": [
+   "إصدار جديد"
+  ],
+  "{nome} {ultima} is available (here: {versione}).": [
+   "{nome} {ultima} متاح (هنا: {versione})."
+  ],
+  "Update": [
+   "تحديث"
+  ],
+  "updating…": [
+   "جاري التحديث…"
+  ],
+  "Done. Open {nome} again now, to use the new version?": [
+   "تم. هل تريد إعادة فتح {nome} الآن لاستخدام الإصدار الجديد؟"
+  ],
+  "Running in the tray: click the icon to reopen, right-click → Exit to close.": [
+   "يعمل في علبة النظام: انقر على الأيقونة لإعادة الفتح، وانقر بالزر الأيمن → خروج للإغلاق."
+  ],
+  "Opening and closing": [
+   "الفتح والإغلاق"
+  ],
+  "To close it for good: right-click on the icon in the tray → Exit.": [
+   "لإغلاق التطبيق نهائيًا: انقر بالزر الأيمن على الأيقونة في علبة النظام → خروج."
+  ],
+  "Change": [
+   "تغيير"
+  ],
+  "Theme": [
+   "السمة"
+  ],
+  "Dark from": [
+   "داكن من الساعة"
+  ],
+  "until": [
+   "حتى"
+  ],
+  "+ New theme from this one": [
+   "+ سمة جديدة من هذه السمة"
+  ],
+  "Folder of the themes": [
+   "مجلد السمات"
+  ],
+  "Window": [
+   "النافذة"
+  ],
+  "Size of the text (not with the theme of the system)": [
+   "حجم النص (لا ينطبق مع سمة النظام)"
+  ],
+  "More languages…": [
+   "المزيد من اللغات…"
+  ],
+  "Add a language with your own AI key, and look for corrected translations": [
+   "إضافة لغة باستخدام مفتاح الذكاء الاصطناعي الخاص بك، والبحث عن ترجمات صحيحة"
+  ],
+  "Valid from the next time you open the app.": [
+   "يسري اعتباراً من المرة القادمة التي تفتح فيها التطبيق."
+  ],
+  "Press a small square to change that color.": [
+   "اضغط على مربع صغير لتغيير هذا اللون."
+  ],
+  "To change the colors create a theme of yours from this one.": [
+   "لتغيير الألوان، أنشئ سمة خاصة بك بناءً على هذه السمة."
+  ],
+  "Name of the theme:": [
+   "اسم السمة:"
+  ],
+  "New theme": [
+   "سمة جديدة"
+  ],
+  "Languages": [
+   "اللغات"
+  ],
+  "Look for updates now": [
+   "التحقق من وجود تحديثات الآن"
+  ],
+  "This copy ({cartella}) does not update itself.": [
+   "هذه النسخة ({cartella}) لا يتم تحديثها تلقائيًا."
+  ],
+  "Settings": [
+   "الإعدادات"
+  ],
+  "General": [
+   "عام"
+  ],
+  "Keys": [
+   "المفاتيح"
+  ],
+  "Appearance": [
+   "المظهر"
+  ],
+  "Protection": [
+   "الحماية"
+  ],
+  "Version": [
+   "الإصدار"
+  ],
+  "Get new and corrected translations from GitHub": [
+   "احصل على ترجمات جديدة ومصححة من GitHub"
+  ],
+  "Look for them now": [
+   "البحث عنها الآن"
+  ],
+  "Add a language": [
+   "إضافة لغة"
+  ],
+  "New language:": [
+   "لغة جديدة:"
+  ],
+  "Translated by:": [
+   "ترجمة:"
+  ],
+  "Forget the key": [
+   "نسيان المفتاح"
+  ],
+  "Get one": [
+   "احصل على واحد"
+  ],
+  "Your key:": [
+   "مفتاحك:"
+  ],
+  "Translate and add": [
+   "ترجمة وإضافة"
+  ],
+  "The texts of the app go to the service you choose, with your key: any cost is yours. The language stays on this computer.": [
+   "نصوص التطبيق تذهب إلى الخدمة التي تختارها، باستخدام مفتاحك: أي تكلفة تقع على عاتقك. لغة التطبيق تبقى على هذا الحاسوب."
+  ],
+  "Change the key…": [
+   "تغيير المفتاح…"
+  ],
+  "Enter the key…": [
+   "أدخل المفتاح…"
+  ],
+  "%1 (texts in English: %2)": [
+   "%1 (النصوص بالإنجليزية: %2)"
+  ],
+  "Complete": [
+   "إكمال"
+  ],
+  "Save to a file…": [
+   "الحفظ إلى ملف…"
+  ],
+  "The key is not valid.": [
+   "المفتاح غير صالح."
+  ],
+  "The service is overloaded: try again in a while.": [
+   "الخدمة مشغولة جداً: حاول مرة أخرى لاحقاً."
+  ],
+  "The credit is over.": [
+   "انتهى الرصيد."
+  ],
+  "The key is missing.": [
+   "المفتاح مفقود."
+  ],
+  "The limit of this key is reached: try again later.": [
+   "تم بلوغ الحد الأقصى لهذا المفتاح: حاول مرة أخرى لاحقاً."
+  ],
+  "It did not work: try again, or with another service.": [
+   "لم ينجح الأمر: حاول مرة أخرى، أو استخدم خدمة أخرى."
+  ],
+  "No answer: check the connection.": [
+   "لا توجد استجابة: تحقق من الاتصال."
+  ],
+  "Working…": [
+   "جاري العمل…"
+  ],
+  "Updated: %1": [
+   "المحدث: %1"
+  ],
+  "The translations are up to date.": [
+   "الترجمات محدثة."
+  ],
+  "%1 added. Texts still in English: %2.": [
+   "تمت إضافة %1. النصوص التي لا تزال بالإنجليزية: %2."
+  ],
+  "%1 is ready: choose it above.": [
+   "%1 جاهز: اختره أعلاه."
+  ],
+  "API key of %1:": [
+   "مفتاح API الخاص بـ %1:"
+  ],
+  "Key saved in the keyring.": [
+   "تم حفظ المفتاح في سلسلة المفاتيح."
+  ],
+  "There is no keyring: the key is in a file only you can read.": [
+   "لا توجد سلسلة مفاتيح: تم حفظ المفتاح في ملف لا يمكن لأحد سواك قراءته."
+  ],
+  "Where should the language be saved?": [
+   "أين تريد حفظ اللغة؟"
+  ],
+  "Language saved.": [
+   "تم حفظ اللغة."
+  ],
+  "invalid value for {id}: {testo}": [
+   "قيمة غير صالحة لـ {id}: {testo}"
+  ],
+  "unknown option: {a}": [
+   "خيار غير معروف: {a}"
+  ],
+  "Click a box and press the keys you want. Two for each command; Delete empties the box.": [
+   "انقر فوق مربع واضغط على المفاتيح التي تريدها. مفتاحان لكل أمر؛ زر Delete يفرغ المربع."
+  ],
+  "Command": [
+   "الأمر"
+  ],
+  "Or": [
+   "أو"
+  ],
+  "Back to the original keys": [
+   "العودة إلى المفاتيح الأصلية"
+  ],
+  "Those keys were of “{nome}”: now it does not have them any more.": [
+   "تلك المفاتيح تخص «{nome}»: لم تعد مخصصة له بعد الآن."
+  ],
+  "Background": [
+   "الخلفية"
+  ],
+  "Borders": [
+   "الحدود"
+  ],
+  "Fields": [
+   "الحقول"
+  ],
+  "Panels": [
+   "لوحات"
+  ],
+  "Primary": [
+   "أساسي"
+  ],
+  "Accent": [
+   "اللون الرئيسي"
+  ],
+  "Buttons": [
+   "الأزرار"
+  ],
+  "Danger": [
+   "خطر"
+  ],
+  "Good": [
+   "جيد"
+  ],
+  "Warning": [
+   "تحذير"
+  ],
+  "Faint text": [
+   "نص باهت"
+  ],
+  "Text": [
+   "النص"
+  ],
+  "Text on the primary color": [
+   "النص على اللون الرئيسي"
+  ],
+  "Always the same": [
+   "دائمًا نفسه"
+  ],
+  "Light or dark by the clock": [
+   "فاتح أو داكن حسب الوقت"
+  ],
+  "Light or dark like the system": [
+   "فاتح أو داكن مثل النظام"
+  ],
+  "Like the theme": [
+   "مثل السمة"
+  ],
+  "Of the app": [
+   "للتطبيق"
+  ],
+  "Of the system": [
+   "للنظام"
+  ],
+  "The one of the system": [
+   "سمة النظام"
+  ],
   "Login page: {url}": [
    "صفحة تسجيل الدخول: {url}"
   ],
@@ -665,9 +1208,6 @@
   ],
   "Never": [
    "أبداً"
-  ],
-  "Language": [
-   "اللغة"
   ],
   "Start Cloud-sync in the tray on login": [
    "تشغيل Cloud-sync في الشاشة عند تسجيل الدخول"
@@ -1987,9 +2527,6 @@
   "Email": [
    "البريد الإلكتروني"
   ],
-  "Password": [
-   "كلمة المرور"
-  ],
   "2FA code": [
    "رمز التحقق بخطوتين"
   ],
@@ -2101,9 +2638,6 @@
   "Add": [
    "إضافة"
   ],
-  "Remove": [
-   "إزالة"
-  ],
   "Configure": [
    "تكوين"
   ],
@@ -2155,8 +2689,8 @@
   "Until resumed": [
    "حتى الاستئناف"
   ],
-  "Settings": [
-   "الإعدادات"
+  "Tray not available: on GNOME install the «AppIndicator and KStatusNotifierItem Support» extension.": [
+   "علبة النظام غير متوفرة: على GNOME قم بتثبيت امتداد «AppIndicator and KStatusNotifierItem Support»."
   ],
   "Conflicts…": [
    "التعارضات…"
@@ -2170,35 +2704,11 @@
   "Resume synchronization": [
    "استئناف المزامنة"
   ],
-  "Exit": [
-   "خروج"
-  ],
-  "Update available": [
-   "يتوفر تحديث"
-  ],
-  "Cloud-sync {latest} is available (installed: {installed}).": [
-   "Cloud-sync {latest} متوفر (المثبت: {installed})."
-  ],
-  "Update now? The system will ask for your administrator password, then Cloud-sync will restart.": [
-   "التحديث الان؟ سيطلب النظام كلمة مرور المسؤول الخاص بك، ثم سيتم إعادة تشغيل Cloud-sync."
-  ],
-  "Update": [
-   "تحديث"
-  ],
-  "Cancel": [
-   "إلغاء"
-  ],
-  "Cloud-sync is installed from source: update it with git pull and ./install.sh.": [
-   "تم تثبيت Cloud-sync من المصدر: قم بتحديثه باستخدام git pull و ./install.sh."
-  ],
   "{count} transfers in progress": [
    "{count} عمليات نقل قيد التقدم"
   ],
   "{count} direct uploads in progress": [
    "{count} عمليات رفع مباشر قيد التقدم"
-  ],
-  "Tray not available: on GNOME install the «AppIndicator and KStatusNotifierItem Support» extension.": [
-   "علبة النظام غير متوفرة: على GNOME قم بتثبيت امتداد «AppIndicator and KStatusNotifierItem Support»."
   ],
   "Cloud-sync cannot start its commands: close and reopen the app.\n{error}": [
    "لا يمكن لـ Cloud-sync بدء أوامره: اغلق وأعد فتح التطبيق.\n{error}"
@@ -2239,9 +2749,6 @@
   "The files will remain as they are, with their two names": [
    "ستبقى الملفات كما هي، باسميها"
   ],
-  "Close": [
-   "إغلاق"
-  ],
   "No conflicts to resolve.": [
    "لا توجد تعارضات لحلها."
   ],
@@ -2262,12 +2769,6 @@
   ],
   "The other is for 30 days in {path}": [
    "الآخر لمدة 30 يومًا في {path}"
-  ],
-  "Unexpected error": [
-   "خطأ غير متوقع"
-  ],
-  "Something went wrong, but the program stays open.": [
-   "حدث خطأ ما، لكن البرنامج يظل مفتوحًا."
   ],
   "Refreshes open folders from the cloud": [
    "تحديث المجلدات المفتوحة من السحابة"
@@ -2358,15 +2859,6 @@
   ],
   "Attention: there is a problem": [
    "تنبيه: توجد مشكلة"
-  ],
-  "Valid from the next time you open the program.": [
-   "يسري مفعوله اعتبارًا من المرة القادمة التي تفتح فيها البرنامج."
-  ],
-  "Restart now": [
-   "إعادة التشغيل الآن"
-  ],
-  "The language was not saved:\n{e}": [
-   "لم يتم حفظ اللغة:\n{e}"
   ],
   "fingerprinting script not loaded: {name}": [
    "لم يتم تحميل نص البصمة: {name}"
@@ -2533,9 +3025,6 @@
   "Mount of {name}": [
    "نقطة وصل {name}"
   ],
-  "Agent": [
-   "الوكيل"
-  ],
   "Keeps «always available» files up to date, applies cache limits, records history, and tracks deletions made by other devices.": [
    "يحافظ على تحديث الملفات المحتفظ بها دائماً على الجهاز، ويطبق حدود التذاكر المؤقتة، ويسجل السجل، ويتعقب عمليات الحذف التي تتم بواسطة الأجهزة الأخرى."
   ],
@@ -2545,8 +3034,8 @@
   "Stop": [
    "إيقاف"
   ],
-  "Cloud mounts": [
-   "نقاط وصل السحابة"
+  "Agent": [
+   "الوكيل"
   ],
   "Service": [
    "الخدمة"
@@ -2560,8 +3049,8 @@
   "Unmount all": [
    "إلغاء وصل الكل"
   ],
-  "rclone and diagnostics": [
-   "rclone والتشخيصات"
+  "Cloud mounts": [
+   "نقاط وصل السحابة"
   ],
   "Install the latest version of rclone": [
    "تثبيت أحدث إصدار من rclone"
@@ -2574,6 +3063,9 @@
   ],
   "Show log": [
    "عرض السجل"
+  ],
+  "rclone and diagnostics": [
+   "rclone والتشخيصات"
   ],
   "Status: active": [
    "الحالة: نشط"
@@ -2710,17 +3202,14 @@
   "When you open a folder, Cloud-sync downloads the thumbnails already prepared on the server, not the files. It works with Dolphin and file managers that read them from ~/.cache/thumbnails.": [
    "عندما تفتح مجلداً، يقوم Cloud-sync بتنزيل المصغرات المعدة مسبقاً على الخادم، وليس الملفات. يعمل مع Dolphin ومديري الملفات التي تقرأها من ~/.cache/thumbnails."
   ],
-  "Appearance and startup": [
-   "المظهر والبدء"
-  ],
   "Colored icons": [
    "أيقونات ملونة"
   ],
   "White icons (for dark panels)": [
    "أيقونات بيضاء (للّوحات الداكنة)"
   ],
-  "Language…": [
-   "اللغة…"
+  "Polling and cache settings apply from the next mount.": [
+   "تطبق إعدادات الاستطلاع والذاكرة المؤقتة بدءاً من الوصل التالي."
   ],
   "Transfer to another PC": [
    "النقل إلى حاسوب آخر"
@@ -2734,59 +3223,11 @@
   "Import…": [
    "استيراد…"
   ],
-  "Save": [
-   "حفظ"
-  ],
   "Discard changes": [
    "تجاهل التغييرات"
   ],
-  "Polling and cache settings apply from the next mount.": [
-   "تطبق إعدادات الاستطلاع والذاكرة المؤقتة بدءاً من الوصل التالي."
-  ],
-  "Updates": [
-   "التحديثات"
-  ],
-  "Installed version: {version}": [
-   "الإصدار المثبت: {version}"
-  ],
-  "Check for updates": [
-   "التحقق من وجود تحديثات"
-  ],
-  "Install and restart": [
-   "ثبت وأعد التشغيل"
-  ],
-  "Downloads the package from GitHub, checks its hash, and installs it: the system will ask for your administrator password": [
-   "يقوم بتنزيل الحزمة من GitHub، والتحقق من قيمتها التثبتية (hash)، وتثبيتها: سيطلب النظام كلمة مرور المسؤول الخاص بك"
-  ],
-  "What's new": [
-   "ما الجديد"
-  ],
-  "Checking on GitHub…": [
-   "جارٍ التحقق على GitHub…"
-  ],
-  "Check failed: {error}": [
-   "فشل التحقق: {error}"
-  ],
-  "Cloud-sync is up to date (version {version}).": [
-   "Cloud-sync محدث (الإصدار {version})."
-  ],
-  "Version {latest} available (installed: {installed}).": [
-   "الإصدار {latest} متوفر (المثبت: {installed})."
-  ],
-  "Install {version} and restart": [
-   "تثبيت {version} وإعادة التشغيل"
-  ],
-  "Downloading and installing… the system will ask for your administrator password.": [
-   "جاري التنزيل والتثبيت… سيطلب النظام كلمة مرور المسؤول."
-  ],
-  "Update failed: {error}": [
-   "فشل التحديث: {error}"
-  ],
-  "No updates to install.": [
-   "لا توجد تحديثات لتثبيتها."
-  ],
-  "Updated to {version}: Cloud-sync is restarting…": [
-   "تم التحديث إلى {version}: جاري إعادة تشغيل Cloud-sync…"
+  "Save": [
+   "حفظ"
   ],
   "Browse…": [
    "تصفح…"
@@ -2799,9 +3240,6 @@
   ],
   "folder, e.g. Documents/Office": [
    "مجلد، مثلاً Documents/Office"
-  ],
-  "Automatic cloud copy (encrypted)": [
-   "نسخة سحابية تلقائية (مشفرة)"
   ],
   "Account where settings copies will be saved": [
    "الحساب الذي سيتم حفظ نسخ الإعدادات فيه"
@@ -2817,6 +3255,9 @@
   ],
   "Save now": [
    "حفظ الآن"
+  ],
+  "Automatic cloud copy (encrypted)": [
+   "نسخة سحابية تلقائية (مشفرة)"
   ],
   "Change backup password…": [
    "تغيير كلمة مرور النسخ الاحتياطي…"
@@ -3023,9 +3464,6 @@
   "Security key sign-in failed.": [
    "فشل تسجيل الدخول بمفتاح الأمان."
   ],
-  "Security key": [
-   "مفتاح الأمان"
-  ],
   "Sign in to {site}": [
    "تسجيل الدخول إلى {site}"
   ],
@@ -3050,116 +3488,50 @@
   "Services": [
    "الخدمات"
   ],
-  "Version {version}": [
-   "الإصدار {version}"
-  ],
-  "Cloud-sync {version}": [
-   "Cloud-sync {version}"
+  "Support me ☕": [
+   "ادعمني ☕"
   ],
   "Do you like Cloud-sync? Buy me a 1UP!": [
    "هل يعجبك Cloud-sync؟ اشترِ لي 1UP!"
   ],
-  "Support me ☕": [
-   "ادعمني ☕"
+  "Copies and transfer": [
+   "النسخ والنقل"
   ],
-  "Language of the system": [
-   "لغة النظام"
+  "Synchronization": [
+   "المزامنة"
   ],
-  "Get new and corrected translations from GitHub": [
-   "احصل على ترجمات جديدة ومصححة من GitHub"
+  "Checking on GitHub…": [
+   "جارٍ التحقق على GitHub…"
   ],
-  "Look for them now": [
-   "البحث عنها الآن"
+  "Check failed: {error}": [
+   "فشل التحقق: {error}"
   ],
-  "Add a language": [
-   "إضافة لغة"
+  "Cloud-sync is up to date (version {version}).": [
+   "Cloud-sync محدث (الإصدار {version})."
   ],
-  "New language:": [
-   "لغة جديدة:"
+  "Update available": [
+   "يتوفر تحديث"
   ],
-  "Translated by:": [
-   "ترجمة:"
+  "Cloud-sync {latest} is available (installed: {installed}).": [
+   "Cloud-sync {latest} متوفر (المثبت: {installed})."
   ],
-  "Forget the key": [
-   "نسيان المفتاح"
+  "Update now? The system will ask for your administrator password, then Cloud-sync will restart.": [
+   "التحديث الان؟ سيطلب النظام كلمة مرور المسؤول الخاص بك، ثم سيتم إعادة تشغيل Cloud-sync."
   ],
-  "Get one": [
-   "احصل على واحد"
+  "Cloud-sync is installed from source: update it with git pull and ./install.sh.": [
+   "تم تثبيت Cloud-sync من المصدر: قم بتحديثه باستخدام git pull و ./install.sh."
   ],
-  "Your key:": [
-   "مفتاحك:"
+  "Downloading and installing… the system will ask for your administrator password.": [
+   "جاري التنزيل والتثبيت… سيطلب النظام كلمة مرور المسؤول."
   ],
-  "Translate and add": [
-   "ترجمة وإضافة"
+  "Update failed: {error}": [
+   "فشل التحديث: {error}"
   ],
-  "The texts of the app go to the service you choose, with your key: any cost is yours. The language stays on this computer.": [
-   "نصوص التطبيق تذهب إلى الخدمة التي تختارها، باستخدام مفتاحك: أي تكلفة تقع على عاتقك. لغة التطبيق تبقى على هذا الحاسوب."
+  "No updates to install.": [
+   "لا توجد تحديثات لتثبيتها."
   ],
-  "Change the key…": [
-   "تغيير المفتاح…"
-  ],
-  "Enter the key…": [
-   "أدخل المفتاح…"
-  ],
-  "%1 (texts in English: %2)": [
-   "%1 (النصوص بالإنجليزية: %2)"
-  ],
-  "Complete": [
-   "إكمال"
-  ],
-  "Save to a file…": [
-   "الحفظ إلى ملف…"
-  ],
-  "The key is not valid.": [
-   "المفتاح غير صالح."
-  ],
-  "The service is overloaded: try again in a while.": [
-   "الخدمة مشغولة جداً: حاول مرة أخرى لاحقاً."
-  ],
-  "The credit is over.": [
-   "انتهى الرصيد."
-  ],
-  "The key is missing.": [
-   "المفتاح مفقود."
-  ],
-  "The limit of this key is reached: try again later.": [
-   "تم بلوغ الحد الأقصى لهذا المفتاح: حاول مرة أخرى لاحقاً."
-  ],
-  "It did not work: try again, or with another service.": [
-   "لم ينجح الأمر: حاول مرة أخرى، أو استخدم خدمة أخرى."
-  ],
-  "No answer: check the connection.": [
-   "لا توجد استجابة: تحقق من الاتصال."
-  ],
-  "Working…": [
-   "جاري العمل…"
-  ],
-  "Updated: %1": [
-   "المحدث: %1"
-  ],
-  "The translations are up to date.": [
-   "الترجمات محدثة."
-  ],
-  "%1 added. Texts still in English: %2.": [
-   "تمت إضافة %1. النصوص التي لا تزال بالإنجليزية: %2."
-  ],
-  "%1 is ready: choose it above.": [
-   "%1 جاهز: اختره أعلاه."
-  ],
-  "API key of %1:": [
-   "مفتاح API الخاص بـ %1:"
-  ],
-  "Key saved in the keyring.": [
-   "تم حفظ المفتاح في سلسلة المفاتيح."
-  ],
-  "There is no keyring: the key is in a file only you can read.": [
-   "لا توجد سلسلة مفاتيح: تم حفظ المفتاح في ملف لا يمكن لأحد سواك قراءته."
-  ],
-  "Where should the language be saved?": [
-   "أين تريد حفظ اللغة؟"
-  ],
-  "Language saved.": [
-   "تم حفظ اللغة."
+  "Updated to {version}: Cloud-sync is restarting…": [
+   "تم التحديث إلى {version}: جاري إعادة تشغيل Cloud-sync…"
   ],
   "Upload to cloud…": [
    "رفع إلى السحابة…"
@@ -3259,6 +3631,24 @@
   ],
   "missing token for {remote!r}": [
    "الرمز المميز مفقود لـ {remote!r}"
+  ],
+  "Red alert": [
+   "تنبيه أحمر"
+  ],
+  "Amber watch": [
+   "مراقبة كهرمانية"
+  ],
+  "Green phosphor": [
+   "فوسفور أخضر"
+  ],
+  "Purple magma": [
+   "صهارة بنفسجية"
+  ],
+  "Cyberpunk light": [
+   "Cyberpunk الفاتح"
+  ],
+  "Cyberpunk": [
+   "Cyberpunk"
   ]
  }
 }

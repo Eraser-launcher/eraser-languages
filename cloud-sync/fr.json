@@ -1,7 +1,550 @@
 {
  "language": "fr",
- "revision": 6,
+ "revision": 9,
  "texts": {
+  "GitHub is not reachable: {e}": [
+   "GitHub ne répond pas : {e}"
+  ],
+  "GitHub is not reachable or access denied:": [
+   "GitHub est injoignable ou l'accès est refusé :"
+  ],
+  "the versions on GitHub cannot be read (you need the invitation and “gh auth login”)": [
+   "les versions sur GitHub ne peuvent pas être lues (l'invitation et « gh auth login » sont requises)"
+  ],
+  "this is the development folder: it does not update itself": [
+   "ceci est le dossier de développement : il ne se met pas à jour tout seul"
+  ],
+  "the update failed:": [
+   "échec de la mise à jour :"
+  ],
+  "Color theme": [
+   "Thème de couleurs"
+  ],
+  "Dark theme": [
+   "Thème sombre"
+  ],
+  "Light theme": [
+   "Thème clair"
+  ],
+  "Language": [
+   "Langue"
+  ],
+  "Language of the system": [
+   "Langue du système"
+  ],
+  "Start at system login (hidden in tray)": [
+   "Lancer à la connexion du système (masqué dans la zone de notification)"
+  ],
+  "✕ hides it in the tray instead of closing it": [
+   "✕ le réduit dans la barre des tâches au lieu de le fermer"
+  ],
+  "Look for a new version every time the app opens": [
+   "Rechercher une nouvelle version à chaque ouverture de l'application"
+  ],
+  "Change of theme": [
+   "Changement de thème"
+  ],
+  "Title bar": [
+   "Barre de titre"
+  ],
+  "{nome} is protected: your authorization is needed to open it.": [
+   "{nome} est protégé : votre autorisation est requise pour l'ouvrir."
+  ],
+  "the password must have at least {MIN_PASSWORD} characters": [
+   "le mot de passe doit comporter au moins {MIN_PASSWORD} caractères"
+  ],
+  "time's up: the key was not touched": [
+   "temps écoulé : la clé n'a pas été touchée"
+  ],
+  "this key wants its PIN: write it and try again": [
+   "cette clé requiert son PIN : saisissez-le et réessayez"
+  ],
+  "wrong PIN (after too many attempts the key locks itself)": [
+   "PIN erroné (après trop de tentatives, la clé se verrouille)"
+  ],
+  "PIN locked: unplug the key and plug it in again, or it has to be reset": [
+   "PIN verrouillé : débranchez et rebranchez la clé, ou réinitialisez-la"
+  ],
+  "this key is not among the registered ones": [
+   "cette clé ne fait pas partie des clés enregistrées"
+  ],
+  "the key was not touched in time": [
+   "la clé n'a pas été touchée à temps"
+  ],
+  "no message": [
+   "aucun message"
+  ],
+  "the key did not reply: {x}": [
+   "la clé n'a pas répondu : {x}"
+  ],
+  "the reply of the key is not valid: {x}": [
+   "la réponse de la clé n'est pas valide : {x}"
+  ],
+  "this key is not among the registered ones (no PIN was sent)": [
+   "cette clé ne fait pas partie des clés enregistrées (aucun PIN envoyé)"
+  ],
+  "the PIN of the key is needed too": [
+   "le PIN de la clé est également requis"
+  ],
+  "the signature of the key is not valid": [
+   "la signature de la clé n'est pas valide"
+  ],
+  "authorization": [
+   "autorisation"
+  ],
+  "Authorization": [
+   "Autorisation"
+  ],
+  "Both are needed: the password and the security key.": [
+   "Les deux sont requis : le mot de passe et la clé de sécurité."
+  ],
+  "Password": [
+   "Mot de passe"
+  ],
+  "Unlock": [
+   "Déverrouiller"
+  ],
+  "Security key": [
+   "Clé de sécurité"
+  ],
+  "PIN of the key": [
+   "PIN de la clé"
+  ],
+  "Press the name of your key, then touch it when it blinks.": [
+   "Appuyez sur le nom de votre clé, puis touchez-la lorsqu'elle clignote."
+  ],
+  "↻ Look for the keys": [
+   "↻ Rechercher les clés"
+  ],
+  "I lost the password or the key": [
+   "J'ai perdu le mot de passe ou la clé"
+  ],
+  "Cancel": [
+   "Annuler"
+  ],
+  "Good. Now the password.": [
+   "Bien. Maintenant, le mot de passe."
+  ],
+  "Good. Now the security key.": [
+   "Bien. Maintenant, la clé de sécurité."
+  ],
+  "No key plugged in.": [
+   "Aucune clé branchée."
+  ],
+  "Wrong password.": [
+   "Mot de passe erroné."
+  ],
+  "Recovery code": [
+   "Code de récupération"
+  ],
+  "Write the recovery code you saved when you turned the protection on:": [
+   "Écrivez le code de récupération que vous avez enregistré lors de l'activation de la protection :"
+  ],
+  "Wrong recovery code.": [
+   "Code de récupération incorrect."
+  ],
+  "Touch the security key (it is blinking)…": [
+   "Touchez la clé de sécurité (elle clignote)…"
+  ],
+  "Set password": [
+   "Définir le mot de passe"
+  ],
+  "Remove password": [
+   "Supprimer le mot de passe"
+  ],
+  "Security keys (YubiKey, Token2…)": [
+   "Clés de sécurité (YubiKey, Token2…)"
+  ],
+  "+ Register a key": [
+   "+ Enregistrer une clé"
+  ],
+  "With the security key ask for the PIN too, not only the touch": [
+   "Avec la clé de sécurité, demander aussi le PIN, pas seulement le contact tactile"
+  ],
+  "When and how": [
+   "Quand et comment"
+  ],
+  "Ask to open {nome}": [
+   "Demander une autorisation pour ouvrir {nome}"
+  ],
+  "One is enough: password or key": [
+   "Un seul suffit : le mot de passe ou la clé"
+  ],
+  "Both are needed: password and key": [
+   "Les deux sont requis : le mot de passe et la clé"
+  ],
+  "New recovery code": [
+   "Nouveau code de récupération"
+  ],
+  "It keeps out whoever uses your computer for a moment. It does not encrypt the files: whoever can reach them can still read them, and can remove the protection by deleting {file}.": [
+   "Elle tient à l'écart ceux qui utilisent votre ordinateur un instant. Elle ne chiffre pas les fichiers : ceux qui peuvent y accéder peuvent toujours les lire, et peuvent retirer la protection en supprimant {file}."
+  ],
+  "To change the protection your authorization is needed.": [
+   "Votre autorisation est requise pour modifier la protection."
+  ],
+  "Write down this code and keep it in a safe place: it opens {nome} if you lose the password or the key. It is shown only now.": [
+   "Notez ce code et conservez-le dans un endroit sûr : il ouvre {nome} si vous perdez le mot de passe ou la clé. Il n'est affiché que maintenant."
+  ],
+  "Copy and close": [
+   "Copier et fermer"
+  ],
+  "I wrote it down": [
+   "Je l'ai noté"
+  ],
+  "No password": [
+   "Aucun mot de passe"
+  ],
+  "Password set": [
+   "Mot de passe défini"
+  ],
+  "Change password": [
+   "Modifier le mot de passe"
+  ],
+  "Remove": [
+   "Supprimer"
+  ],
+  "Protection off: set a password or register a key.": [
+   "Protection désactivée : définissez un mot de passe ou enregistrez une clé."
+  ],
+  "The box below is not ticked: the authorization is never asked for.": [
+   "La case ci-dessous n'est pas cochée : l'autorisation n'est jamais demandée."
+  ],
+  "New password (at least {MIN_PASSWORD} characters):": [
+   "Nouveau mot de passe (au moins {MIN_PASSWORD} caractères) :"
+  ],
+  "Write it again:": [
+   "Réécrivez-le :"
+  ],
+  "The two passwords are different.": [
+   "Les deux mots de passe sont différents."
+  ],
+  "Key": [
+   "Clé"
+  ],
+  "The tools of libfido2 are missing (package “libfido2” or “fido2-tools”).": [
+   "Les outils libfido2 sont manquants (paquet « libfido2 » ou « fido2-tools »)."
+  ],
+  "No key plugged in: plug it in and try again.": [
+   "Aucune clé branchée : branchez-la et réessayez."
+  ],
+  "Register a key": [
+   "Enregistrer une clé"
+  ],
+  "Write the PIN if the key has one, then press its name and touch it when it blinks.": [
+   "Écrivez le PIN si la clé en a un, puis appuyez sur son nom et touchez-la lorsqu'elle clignote."
+  ],
+  "PIN of the key (empty if it has none)": [
+   "PIN de la clé (vide si elle n'en a pas)"
+  ],
+  "Name to give it, for example “YubiKey of the key ring”": [
+   "Nom à lui donner, par exemple « YubiKey du trousseau de clés »"
+  ],
+  "Close": [
+   "Fermer"
+  ],
+  "Maximize / restore": [
+   "Agrandir / Restaurer"
+  ],
+  "Minimize": [
+   "Minimiser"
+  ],
+  "{nome}: unexpected error": [
+   "{nome} : erreur inattendue"
+  ],
+  "Something went wrong, but {nome} remains open.\n\n{breve}\n\nDetails in {registro}": [
+   "Un problème est survenu, mais {nome} reste ouvert.\n\n{breve}\n\nDétails dans {registro}"
+  ],
+  "⚙ Settings": [
+   "⚙ Paramètres"
+  ],
+  "Show / hide": [
+   "Afficher / masquer"
+  ],
+  "Settings…": [
+   "Paramètres…"
+  ],
+  "Exit": [
+   "Quitter"
+  ],
+  "Updates": [
+   "Mises à jour"
+  ],
+  "{nome} {versione} is up to date.": [
+   "{nome} {versione} est à jour."
+  ],
+  "New version": [
+   "Nouvelle version"
+  ],
+  "{nome} {ultima} is available (here: {versione}).": [
+   "{nome} {ultima} est disponible (ici : {versione})."
+  ],
+  "Update": [
+   "Mettre à jour"
+  ],
+  "updating…": [
+   "mise à jour…"
+  ],
+  "Done. Open {nome} again now, to use the new version?": [
+   "Terminé. Rouvrir {nome} maintenant pour utiliser la nouvelle version ?"
+  ],
+  "Running in the tray: click the icon to reopen, right-click → Exit to close.": [
+   "En cours dans la zone de notification : cliquez sur l'icône pour rouvrir, clic droit → Quitter pour fermer."
+  ],
+  "Opening and closing": [
+   "Ouverture et fermeture"
+  ],
+  "To close it for good: right-click on the icon in the tray → Exit.": [
+   "Pour la fermer définitivement : clic droit sur l'icône dans la zone de notification → Quitter."
+  ],
+  "Change": [
+   "Modifier"
+  ],
+  "Theme": [
+   "Thème"
+  ],
+  "Dark from": [
+   "Sombre de"
+  ],
+  "until": [
+   "jusqu'à"
+  ],
+  "+ New theme from this one": [
+   "+ Nouveau thème à partir de celui-ci"
+  ],
+  "Folder of the themes": [
+   "Dossier des thèmes"
+  ],
+  "Window": [
+   "Fenêtre"
+  ],
+  "Size of the text (not with the theme of the system)": [
+   "Taille du texte (ne s'applique pas avec le thème du système)"
+  ],
+  "More languages…": [
+   "Plus de langues…"
+  ],
+  "Add a language with your own AI key, and look for corrected translations": [
+   "Ajouter une langue avec votre propre clé IA et rechercher des traductions corrigées"
+  ],
+  "Valid from the next time you open the app.": [
+   "Valable dès la prochaine ouverture de l'application."
+  ],
+  "Press a small square to change that color.": [
+   "Appuyez sur un petit carré pour changer cette couleur."
+  ],
+  "To change the colors create a theme of yours from this one.": [
+   "Pour changer les couleurs, créez votre propre thème à partir de celui-ci."
+  ],
+  "Name of the theme:": [
+   "Nom du thème :"
+  ],
+  "New theme": [
+   "Nouveau thème"
+  ],
+  "Languages": [
+   "Langues"
+  ],
+  "Look for updates now": [
+   "Rechercher des mises à jour maintenant"
+  ],
+  "This copy ({cartella}) does not update itself.": [
+   "Cette copie ({cartella}) ne se met pas à jour d'elle-même."
+  ],
+  "Settings": [
+   "Paramètres"
+  ],
+  "General": [
+   "Général"
+  ],
+  "Keys": [
+   "Touches"
+  ],
+  "Appearance": [
+   "Apparence"
+  ],
+  "Protection": [
+   "Protection"
+  ],
+  "Version": [
+   "Version"
+  ],
+  "Get new and corrected translations from GitHub": [
+   "Obtenir des traductions nouvelles et corrigées depuis GitHub"
+  ],
+  "Look for them now": [
+   "Rechercher maintenant"
+  ],
+  "Add a language": [
+   "Ajouter une langue"
+  ],
+  "New language:": [
+   "Nouvelle langue :"
+  ],
+  "Translated by:": [
+   "Traduit par :"
+  ],
+  "Forget the key": [
+   "Oublier la clé"
+  ],
+  "Get one": [
+   "En obtenir une"
+  ],
+  "Your key:": [
+   "Votre clé :"
+  ],
+  "Translate and add": [
+   "Traduire et ajouter"
+  ],
+  "The texts of the app go to the service you choose, with your key: any cost is yours. The language stays on this computer.": [
+   "Les textes de l'application sont envoyés au service de votre choix, avec votre clé : les frais éventuels sont à votre charge. La langue reste sur cet ordinateur."
+  ],
+  "Change the key…": [
+   "Modifier la clé…"
+  ],
+  "Enter the key…": [
+   "Saisir la clé…"
+  ],
+  "%1 (texts in English: %2)": [
+   "%1 (textes en anglais : %2)"
+  ],
+  "Complete": [
+   "Compléter"
+  ],
+  "Save to a file…": [
+   "Enregistrer dans un fichier…"
+  ],
+  "The key is not valid.": [
+   "La clé n’est pas valide."
+  ],
+  "The service is overloaded: try again in a while.": [
+   "Le service est surchargé : réessayez dans un moment."
+  ],
+  "The credit is over.": [
+   "Le crédit est épuisé."
+  ],
+  "The key is missing.": [
+   "La clé est manquante."
+  ],
+  "The limit of this key is reached: try again later.": [
+   "La limite de cette clé est atteinte : réessayez plus tard."
+  ],
+  "It did not work: try again, or with another service.": [
+   "Échec de l’opération : réessayez ou utilisez un autre service."
+  ],
+  "No answer: check the connection.": [
+   "Aucune réponse : vérifiez la connexion."
+  ],
+  "Working…": [
+   "En cours…"
+  ],
+  "Updated: %1": [
+   "Mis à jour : %1"
+  ],
+  "The translations are up to date.": [
+   "Les traductions sont à jour."
+  ],
+  "%1 added. Texts still in English: %2.": [
+   "%1 ajouté. Textes encore en anglais : %2."
+  ],
+  "%1 is ready: choose it above.": [
+   "%1 est prêt : sélectionnez-le ci-dessus."
+  ],
+  "API key of %1:": [
+   "Clé API de %1 :"
+  ],
+  "Key saved in the keyring.": [
+   "Clé enregistrée dans le trousseau de clés."
+  ],
+  "There is no keyring: the key is in a file only you can read.": [
+   "Aucun trousseau de clés disponible : la clé est enregistrée dans un fichier accessible uniquement par vous."
+  ],
+  "Where should the language be saved?": [
+   "Où enregistrer la langue ?"
+  ],
+  "Language saved.": [
+   "Langue enregistrée."
+  ],
+  "invalid value for {id}: {testo}": [
+   "valeur non valide pour {id} : {testo}"
+  ],
+  "unknown option: {a}": [
+   "option inconnue : {a}"
+  ],
+  "Click a box and press the keys you want. Two for each command; Delete empties the box.": [
+   "Cliquez sur une case et appuyez sur les touches souhaitées. Deux pour chaque commande ; Supprimer vide la case."
+  ],
+  "Command": [
+   "Commande"
+  ],
+  "Or": [
+   "Ou"
+  ],
+  "Back to the original keys": [
+   "Revenir aux touches d'origine"
+  ],
+  "Those keys were of “{nome}”: now it does not have them any more.": [
+   "Ces touches appartenaient à « {nome} » : elles ne lui sont plus attribuées."
+  ],
+  "Background": [
+   "Arrière-plan"
+  ],
+  "Borders": [
+   "Bordures"
+  ],
+  "Fields": [
+   "Champs"
+  ],
+  "Panels": [
+   "Panneaux"
+  ],
+  "Primary": [
+   "Principal"
+  ],
+  "Accent": [
+   "Accent"
+  ],
+  "Buttons": [
+   "Boutons"
+  ],
+  "Danger": [
+   "Danger"
+  ],
+  "Good": [
+   "Bien"
+  ],
+  "Warning": [
+   "Avertissement"
+  ],
+  "Faint text": [
+   "Texte atténué"
+  ],
+  "Text": [
+   "Texte"
+  ],
+  "Text on the primary color": [
+   "Texte sur la couleur principale"
+  ],
+  "Always the same": [
+   "Toujours le même"
+  ],
+  "Light or dark by the clock": [
+   "Clair ou sombre selon l'heure"
+  ],
+  "Light or dark like the system": [
+   "Clair ou sombre comme le système"
+  ],
+  "Like the theme": [
+   "Comme le thème"
+  ],
+  "Of the app": [
+   "De l'application"
+  ],
+  "Of the system": [
+   "Du système"
+  ],
+  "The one of the system": [
+   "Celui du système"
+  ],
   "Login page: {url}": [
    "Page de connexion : {url}"
   ],
@@ -657,9 +1200,6 @@
   ],
   "Never": [
    "Jamais"
-  ],
-  "Language": [
-   "Langue"
   ],
   "Start Cloud-sync in the tray on login": [
    "Démarrer Cloud-sync dans la zone de notification à la connexion"
@@ -1971,9 +2511,6 @@
   "Email": [
    "E-mail"
   ],
-  "Password": [
-   "Mot de passe"
-  ],
   "2FA code": [
    "Code 2FA"
   ],
@@ -2085,9 +2622,6 @@
   "Add": [
    "Ajouter"
   ],
-  "Remove": [
-   "Supprimer"
-  ],
   "Configure": [
    "Configurer"
   ],
@@ -2139,8 +2673,8 @@
   "Until resumed": [
    "Jusqu'à la reprise"
   ],
-  "Settings": [
-   "Paramètres"
+  "Tray not available: on GNOME install the «AppIndicator and KStatusNotifierItem Support» extension.": [
+   "Zone de notification non disponible : sur GNOME, installez l'extension « AppIndicator and KStatusNotifierItem Support »."
   ],
   "Conflicts…": [
    "Conflits…"
@@ -2154,35 +2688,11 @@
   "Resume synchronization": [
    "Reprendre la synchronisation"
   ],
-  "Exit": [
-   "Quitter"
-  ],
-  "Update available": [
-   "Mise à jour disponible"
-  ],
-  "Cloud-sync {latest} is available (installed: {installed}).": [
-   "Cloud-sync {latest} est disponible (installée : {installed})."
-  ],
-  "Update now? The system will ask for your administrator password, then Cloud-sync will restart.": [
-   "Mettre à jour maintenant ? Le système demandera votre mot de passe administrateur, puis Cloud-sync redémarrera."
-  ],
-  "Update": [
-   "Mettre à jour"
-  ],
-  "Cancel": [
-   "Annuler"
-  ],
-  "Cloud-sync is installed from source: update it with git pull and ./install.sh.": [
-   "Cloud-sync est installé à partir des sources : mettez-le à jour avec git pull et ./install.sh."
-  ],
   "{count} transfers in progress": [
    "Transferts en cours : {count}"
   ],
   "{count} direct uploads in progress": [
    "Envois directs en cours : {count}"
-  ],
-  "Tray not available: on GNOME install the «AppIndicator and KStatusNotifierItem Support» extension.": [
-   "Zone de notification non disponible : sur GNOME, installez l'extension « AppIndicator and KStatusNotifierItem Support »."
   ],
   "Cloud-sync cannot start its commands: close and reopen the app.\n{error}": [
    "Cloud-sync ne parvient pas à démarrer ses commandes : fermez et rouvrez l'application.\n{error}"
@@ -2223,9 +2733,6 @@
   "The files will remain as they are, with their two names": [
    "Les fichiers resteront tels quels, avec leurs deux noms"
   ],
-  "Close": [
-   "Fermer"
-  ],
   "No conflicts to resolve.": [
    "Aucun conflit à résoudre."
   ],
@@ -2246,12 +2753,6 @@
   ],
   "The other is for 30 days in {path}": [
    "L'autre est pendant 30 jours dans {path}"
-  ],
-  "Unexpected error": [
-   "Erreur inattendue"
-  ],
-  "Something went wrong, but the program stays open.": [
-   "Un problème est survenu, mais le programme reste ouvert."
   ],
   "Refreshes open folders from the cloud": [
    "Actualise les dossiers ouverts depuis le cloud"
@@ -2342,15 +2843,6 @@
   ],
   "Attention: there is a problem": [
    "Attention : un problème est survenu"
-  ],
-  "Valid from the next time you open the program.": [
-   "Valable dès la prochaine ouverture du programme."
-  ],
-  "Restart now": [
-   "Redémarrer maintenant"
-  ],
-  "The language was not saved:\n{e}": [
-   "La langue n'a pas été enregistrée :\n{e}"
   ],
   "fingerprinting script not loaded: {name}": [
    "script d'empreinte non chargé : {name}"
@@ -2517,9 +3009,6 @@
   "Mount of {name}": [
    "Point de montage de {name}"
   ],
-  "Agent": [
-   "Agent"
-  ],
   "Keeps «always available» files up to date, applies cache limits, records history, and tracks deletions made by other devices.": [
    "Garde les fichiers marqués « toujours conserver sur cet appareil » à jour, applique les limites de cache, enregistre l'historique et suit les suppressions effectuées par d'autres appareils."
   ],
@@ -2529,8 +3018,8 @@
   "Stop": [
    "Arrêter"
   ],
-  "Cloud mounts": [
-   "Points de montage cloud"
+  "Agent": [
+   "Agent"
   ],
   "Service": [
    "Service"
@@ -2544,8 +3033,8 @@
   "Unmount all": [
    "Démonter tout"
   ],
-  "rclone and diagnostics": [
-   "rclone et diagnostics"
+  "Cloud mounts": [
+   "Points de montage cloud"
   ],
   "Install the latest version of rclone": [
    "Installer la dernière version de rclone"
@@ -2558,6 +3047,9 @@
   ],
   "Show log": [
    "Afficher le journal"
+  ],
+  "rclone and diagnostics": [
+   "rclone et diagnostics"
   ],
   "Status: active": [
    "État : actif"
@@ -2694,17 +3186,14 @@
   "When you open a folder, Cloud-sync downloads the thumbnails already prepared on the server, not the files. It works with Dolphin and file managers that read them from ~/.cache/thumbnails.": [
    "Lorsque tu ouvres un dossier, Cloud-sync télécharge les miniatures déjà préparées sur le serveur, et non les fichiers. Cela fonctionne avec Dolphin et les gestionnaires de fichiers qui les lisent depuis ~/.cache/thumbnails."
   ],
-  "Appearance and startup": [
-   "Apparence et démarrage"
-  ],
   "Colored icons": [
    "Icônes en couleur"
   ],
   "White icons (for dark panels)": [
    "Icônes blanches (pour les panneaux sombres)"
   ],
-  "Language…": [
-   "Langue…"
+  "Polling and cache settings apply from the next mount.": [
+   "Les paramètres d'interrogation et de cache s'appliqueront à partir du prochain montage."
   ],
   "Transfer to another PC": [
    "Transférer vers un autre PC"
@@ -2718,59 +3207,11 @@
   "Import…": [
    "Importer…"
   ],
-  "Save": [
-   "Enregistrer"
-  ],
   "Discard changes": [
    "Ignorer les modifications"
   ],
-  "Polling and cache settings apply from the next mount.": [
-   "Les paramètres d'interrogation et de cache s'appliqueront à partir du prochain montage."
-  ],
-  "Updates": [
-   "Mises à jour"
-  ],
-  "Installed version: {version}": [
-   "Version installée : {version}"
-  ],
-  "Check for updates": [
-   "Rechercher les mises à jour"
-  ],
-  "Install and restart": [
-   "Installer et redémarrer"
-  ],
-  "Downloads the package from GitHub, checks its hash, and installs it: the system will ask for your administrator password": [
-   "Télécharge le paquet depuis GitHub, vérifie son empreinte et l'installe : le système demandera ton mot de passe administrateur"
-  ],
-  "What's new": [
-   "Nouveautés"
-  ],
-  "Checking on GitHub…": [
-   "Vérification sur GitHub…"
-  ],
-  "Check failed: {error}": [
-   "Échec de la vérification : {error}"
-  ],
-  "Cloud-sync is up to date (version {version}).": [
-   "Cloud-sync est à jour (version {version})."
-  ],
-  "Version {latest} available (installed: {installed}).": [
-   "Version {latest} disponible (installée : {installed})."
-  ],
-  "Install {version} and restart": [
-   "Installer {version} et redémarrer"
-  ],
-  "Downloading and installing… the system will ask for your administrator password.": [
-   "Téléchargement et installation… le système demandera ton mot de passe administrateur."
-  ],
-  "Update failed: {error}": [
-   "Échec de la mise à jour : {error}"
-  ],
-  "No updates to install.": [
-   "Aucune mise à jour à installer."
-  ],
-  "Updated to {version}: Cloud-sync is restarting…": [
-   "Mis à jour vers {version} : Cloud-sync redémarre…"
+  "Save": [
+   "Enregistrer"
   ],
   "Browse…": [
    "Parcourir…"
@@ -2783,9 +3224,6 @@
   ],
   "folder, e.g. Documents/Office": [
    "dossier, ex. Documents/Office"
-  ],
-  "Automatic cloud copy (encrypted)": [
-   "Copie cloud automatique (chiffrée)"
   ],
   "Account where settings copies will be saved": [
    "Compte où les copies des paramètres seront enregistrées"
@@ -2801,6 +3239,9 @@
   ],
   "Save now": [
    "Enregistrer maintenant"
+  ],
+  "Automatic cloud copy (encrypted)": [
+   "Copie cloud automatique (chiffrée)"
   ],
   "Change backup password…": [
    "Changer le mot de passe de sauvegarde…"
@@ -2999,9 +3440,6 @@
   "Security key sign-in failed.": [
    "Échec de la connexion par clé de sécurité."
   ],
-  "Security key": [
-   "Clé de sécurité"
-  ],
   "Sign in to {site}": [
    "Se connecter à {site}"
   ],
@@ -3026,116 +3464,50 @@
   "Services": [
    "Services"
   ],
-  "Version {version}": [
-   "Version {version}"
-  ],
-  "Cloud-sync {version}": [
-   "Cloud-sync {version}"
+  "Support me ☕": [
+   "Me soutenir ☕"
   ],
   "Do you like Cloud-sync? Buy me a 1UP!": [
    "Vous aimez Cloud-sync ? Offrez-moi un 1UP !"
   ],
-  "Support me ☕": [
-   "Me soutenir ☕"
+  "Copies and transfer": [
+   "Copies et transfert"
   ],
-  "Language of the system": [
-   "Langue du système"
+  "Synchronization": [
+   "Synchronisation"
   ],
-  "Get new and corrected translations from GitHub": [
-   "Obtenir des traductions nouvelles et corrigées depuis GitHub"
+  "Checking on GitHub…": [
+   "Vérification sur GitHub…"
   ],
-  "Look for them now": [
-   "Rechercher maintenant"
+  "Check failed: {error}": [
+   "Échec de la vérification : {error}"
   ],
-  "Add a language": [
-   "Ajouter une langue"
+  "Cloud-sync is up to date (version {version}).": [
+   "Cloud-sync est à jour (version {version})."
   ],
-  "New language:": [
-   "Nouvelle langue :"
+  "Update available": [
+   "Mise à jour disponible"
   ],
-  "Translated by:": [
-   "Traduit par :"
+  "Cloud-sync {latest} is available (installed: {installed}).": [
+   "Cloud-sync {latest} est disponible (installée : {installed})."
   ],
-  "Forget the key": [
-   "Oublier la clé"
+  "Update now? The system will ask for your administrator password, then Cloud-sync will restart.": [
+   "Mettre à jour maintenant ? Le système demandera votre mot de passe administrateur, puis Cloud-sync redémarrera."
   ],
-  "Get one": [
-   "En obtenir une"
+  "Cloud-sync is installed from source: update it with git pull and ./install.sh.": [
+   "Cloud-sync est installé à partir des sources : mettez-le à jour avec git pull et ./install.sh."
   ],
-  "Your key:": [
-   "Votre clé :"
+  "Downloading and installing… the system will ask for your administrator password.": [
+   "Téléchargement et installation… le système demandera ton mot de passe administrateur."
   ],
-  "Translate and add": [
-   "Traduire et ajouter"
+  "Update failed: {error}": [
+   "Échec de la mise à jour : {error}"
   ],
-  "The texts of the app go to the service you choose, with your key: any cost is yours. The language stays on this computer.": [
-   "Les textes de l'application sont envoyés au service de votre choix, avec votre clé : les frais éventuels sont à votre charge. La langue reste sur cet ordinateur."
+  "No updates to install.": [
+   "Aucune mise à jour à installer."
   ],
-  "Change the key…": [
-   "Modifier la clé…"
-  ],
-  "Enter the key…": [
-   "Saisir la clé…"
-  ],
-  "%1 (texts in English: %2)": [
-   "%1 (textes en anglais : %2)"
-  ],
-  "Complete": [
-   "Compléter"
-  ],
-  "Save to a file…": [
-   "Enregistrer dans un fichier…"
-  ],
-  "The key is not valid.": [
-   "La clé n’est pas valide."
-  ],
-  "The service is overloaded: try again in a while.": [
-   "Le service est surchargé : réessayez dans un moment."
-  ],
-  "The credit is over.": [
-   "Le crédit est épuisé."
-  ],
-  "The key is missing.": [
-   "La clé est manquante."
-  ],
-  "The limit of this key is reached: try again later.": [
-   "La limite de cette clé est atteinte : réessayez plus tard."
-  ],
-  "It did not work: try again, or with another service.": [
-   "Échec de l’opération : réessayez ou utilisez un autre service."
-  ],
-  "No answer: check the connection.": [
-   "Aucune réponse : vérifiez la connexion."
-  ],
-  "Working…": [
-   "En cours…"
-  ],
-  "Updated: %1": [
-   "Mis à jour : %1"
-  ],
-  "The translations are up to date.": [
-   "Les traductions sont à jour."
-  ],
-  "%1 added. Texts still in English: %2.": [
-   "%1 ajouté. Textes encore en anglais : %2."
-  ],
-  "%1 is ready: choose it above.": [
-   "%1 est prêt : sélectionnez-le ci-dessus."
-  ],
-  "API key of %1:": [
-   "Clé API de %1 :"
-  ],
-  "Key saved in the keyring.": [
-   "Clé enregistrée dans le trousseau de clés."
-  ],
-  "There is no keyring: the key is in a file only you can read.": [
-   "Aucun trousseau de clés disponible : la clé est enregistrée dans un fichier accessible uniquement par vous."
-  ],
-  "Where should the language be saved?": [
-   "Où enregistrer la langue ?"
-  ],
-  "Language saved.": [
-   "Langue enregistrée."
+  "Updated to {version}: Cloud-sync is restarting…": [
+   "Mis à jour vers {version} : Cloud-sync redémarre…"
   ],
   "Upload to cloud…": [
    "Charger dans le cloud…"
@@ -3235,6 +3607,24 @@
   ],
   "missing token for {remote!r}": [
    "jeton manquant pour {remote!r}"
+  ],
+  "Red alert": [
+   "Alerte rouge"
+  ],
+  "Amber watch": [
+   "Surveillance orange"
+  ],
+  "Green phosphor": [
+   "Phosphore vert"
+  ],
+  "Purple magma": [
+   "Magma violet"
+  ],
+  "Cyberpunk light": [
+   "Cyberpunk clair"
+  ],
+  "Cyberpunk": [
+   "Cyberpunk"
   ]
  }
 }

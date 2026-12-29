@@ -1,7 +1,550 @@
 {
  "language": "ru",
- "revision": 4,
+ "revision": 7,
  "texts": {
+  "GitHub is not reachable: {e}": [
+   "GitHub не отвечает: {e}"
+  ],
+  "GitHub is not reachable or access denied:": [
+   "GitHub недоступен или в доступе отказано:"
+  ],
+  "the versions on GitHub cannot be read (you need the invitation and “gh auth login”)": [
+   "не удается прочитать версии на GitHub (требуются приглашение и «gh auth login»)"
+  ],
+  "this is the development folder: it does not update itself": [
+   "это папка разработчика: она не обновляется автоматически"
+  ],
+  "the update failed:": [
+   "не удалось обновить:"
+  ],
+  "Color theme": [
+   "Цветовая тема"
+  ],
+  "Dark theme": [
+   "Темная тема"
+  ],
+  "Light theme": [
+   "Светлая тема"
+  ],
+  "Language": [
+   "Язык"
+  ],
+  "Language of the system": [
+   "Язык системы"
+  ],
+  "Start at system login (hidden in tray)": [
+   "Запускать при входе в систему (скрывать в трей)"
+  ],
+  "✕ hides it in the tray instead of closing it": [
+   "✕ сворачивает в трей вместо закрытия"
+  ],
+  "Look for a new version every time the app opens": [
+   "Проверять наличие новой версии при каждом открытии"
+  ],
+  "Change of theme": [
+   "Смена темы"
+  ],
+  "Title bar": [
+   "Заголовок окна"
+  ],
+  "{nome} is protected: your authorization is needed to open it.": [
+   "{nome} защищена: для ее открытия требуется ваше разрешение."
+  ],
+  "the password must have at least {MIN_PASSWORD} characters": [
+   "пароль должен содержать не менее {MIN_PASSWORD} символов"
+  ],
+  "time's up: the key was not touched": [
+   "время вышло: ключ не был нажат"
+  ],
+  "this key wants its PIN: write it and try again": [
+   "этому ключу требуется PIN-код: введите его и попробуйте снова"
+  ],
+  "wrong PIN (after too many attempts the key locks itself)": [
+   "неверный PIN-код (после слишком многих попыток ключ заблокируется)"
+  ],
+  "PIN locked: unplug the key and plug it in again, or it has to be reset": [
+   "PIN-код заблокирован: отсоедините и снова подключите ключ либо сбросьте его настройки"
+  ],
+  "this key is not among the registered ones": [
+   "этого ключа нет среди зарегистрированных"
+  ],
+  "the key was not touched in time": [
+   "ключ не был нажат вовремя"
+  ],
+  "no message": [
+   "нет сообщений"
+  ],
+  "the key did not reply: {x}": [
+   "ключ не ответил: {x}"
+  ],
+  "the reply of the key is not valid: {x}": [
+   "ответ ключа недействителен: {x}"
+  ],
+  "this key is not among the registered ones (no PIN was sent)": [
+   "этого ключа нет среди зарегистрированных (PIN-код не отправлялся)"
+  ],
+  "the PIN of the key is needed too": [
+   "также требуется PIN-код ключа"
+  ],
+  "the signature of the key is not valid": [
+   "подпись ключа недействительна"
+  ],
+  "authorization": [
+   "разрешение"
+  ],
+  "Authorization": [
+   "Авторизация"
+  ],
+  "Both are needed: the password and the security key.": [
+   "Требуется и то, и другое: пароль и аппаратный ключ безопасности."
+  ],
+  "Password": [
+   "Пароль"
+  ],
+  "Unlock": [
+   "Разблокировать"
+  ],
+  "Security key": [
+   "Ключ безопасности"
+  ],
+  "PIN of the key": [
+   "PIN-код ключа"
+  ],
+  "Press the name of your key, then touch it when it blinks.": [
+   "Нажмите на имя вашего ключа, а затем коснитесь его, когда он замигает."
+  ],
+  "↻ Look for the keys": [
+   "↻ Найти ключи"
+  ],
+  "I lost the password or the key": [
+   "Пароль или ключ утерян"
+  ],
+  "Cancel": [
+   "Отмена"
+  ],
+  "Good. Now the password.": [
+   "Отлично. Теперь введите пароль."
+  ],
+  "Good. Now the security key.": [
+   "Отлично. Теперь используйте ключ безопасности."
+  ],
+  "No key plugged in.": [
+   "Ключ не подключен."
+  ],
+  "Wrong password.": [
+   "Неверный пароль."
+  ],
+  "Recovery code": [
+   "Код восстановления"
+  ],
+  "Write the recovery code you saved when you turned the protection on:": [
+   "Введите код восстановления, который вы сохранили при включении защиты:"
+  ],
+  "Wrong recovery code.": [
+   "Неверный код восстановления."
+  ],
+  "Touch the security key (it is blinking)…": [
+   "Коснитесь ключа безопасности (он мигает)…"
+  ],
+  "Set password": [
+   "Установить пароль"
+  ],
+  "Remove password": [
+   "Удалить пароль"
+  ],
+  "Security keys (YubiKey, Token2…)": [
+   "Ключи безопасности (YubiKey, Token2…)"
+  ],
+  "+ Register a key": [
+   "+ Зарегистрировать ключ"
+  ],
+  "With the security key ask for the PIN too, not only the touch": [
+   "Для ключа безопасности запрашивать также PIN-код, а не только касание"
+  ],
+  "When and how": [
+   "Когда и как"
+  ],
+  "Ask to open {nome}": [
+   "Запрашивать при открытии {nome}"
+  ],
+  "One is enough: password or key": [
+   "Достаточно чего-то одного: пароля или ключа"
+  ],
+  "Both are needed: password and key": [
+   "Требуется и то, и другое: пароль и ключ"
+  ],
+  "New recovery code": [
+   "Новый код восстановления"
+  ],
+  "It keeps out whoever uses your computer for a moment. It does not encrypt the files: whoever can reach them can still read them, and can remove the protection by deleting {file}.": [
+   "Это защитит приложение от тех, кто на минуту воспользуется вашим компьютером. Файлы не шифруются: тот, кто сможет получить к ним доступ, все равно сможет их прочитать и удалить защиту, удалив {file}."
+  ],
+  "To change the protection your authorization is needed.": [
+   "Для изменения защиты требуется ваше разрешение."
+  ],
+  "Write down this code and keep it in a safe place: it opens {nome} if you lose the password or the key. It is shown only now.": [
+   "Запишите этот код и храните его в надежном месте: он откроет {nome}, если вы потеряете пароль или ключ. Он показывается только сейчас."
+  ],
+  "Copy and close": [
+   "Скопировать и закрыть"
+  ],
+  "I wrote it down": [
+   "Код записан"
+  ],
+  "No password": [
+   "Нет пароля"
+  ],
+  "Password set": [
+   "Пароль установлен"
+  ],
+  "Change password": [
+   "Изменить пароль"
+  ],
+  "Remove": [
+   "Удалить"
+  ],
+  "Protection off: set a password or register a key.": [
+   "Защита выключена: установите пароль или зарегистрируйте ключ."
+  ],
+  "The box below is not ticked: the authorization is never asked for.": [
+   "Нижний флажок не установлен: разрешение никогда не запрашивается."
+  ],
+  "New password (at least {MIN_PASSWORD} characters):": [
+   "Новый пароль (не менее {MIN_PASSWORD} символов):"
+  ],
+  "Write it again:": [
+   "Повторите ввод:"
+  ],
+  "The two passwords are different.": [
+   "Введенные пароли не совпадают."
+  ],
+  "Key": [
+   "Ключ"
+  ],
+  "The tools of libfido2 are missing (package “libfido2” or “fido2-tools”).": [
+   "Отсутствуют инструменты libfido2 (пакет «libfido2» или «fido2-tools»)."
+  ],
+  "No key plugged in: plug it in and try again.": [
+   "Ключ не подключен: вставьте его и повторите попытку."
+  ],
+  "Register a key": [
+   "Зарегистрировать ключ"
+  ],
+  "Write the PIN if the key has one, then press its name and touch it when it blinks.": [
+   "Введите PIN-код, если он задан на ключе, затем нажмите на его название и коснитесь ключа, когда он замигает."
+  ],
+  "PIN of the key (empty if it has none)": [
+   "PIN-код ключа (оставьте пустым, если он отсутствует)"
+  ],
+  "Name to give it, for example “YubiKey of the key ring”": [
+   "Название, например «YubiKey с брелока»"
+  ],
+  "Close": [
+   "Закрыть"
+  ],
+  "Maximize / restore": [
+   "Развернуть / восстановить"
+  ],
+  "Minimize": [
+   "Свернуть"
+  ],
+  "{nome}: unexpected error": [
+   "{nome}: непредвиденная ошибка"
+  ],
+  "Something went wrong, but {nome} remains open.\n\n{breve}\n\nDetails in {registro}": [
+   "Что-то пошло не так, но {nome} остается открытым.\n\n{breve}\n\nПодробности в {registro}"
+  ],
+  "⚙ Settings": [
+   "⚙ Настройки"
+  ],
+  "Show / hide": [
+   "Показать / скрыть"
+  ],
+  "Settings…": [
+   "Настройки…"
+  ],
+  "Exit": [
+   "Выход"
+  ],
+  "Updates": [
+   "Обновления"
+  ],
+  "{nome} {versione} is up to date.": [
+   "{nome} {versione} у вас актуальна."
+  ],
+  "New version": [
+   "Новая версия"
+  ],
+  "{nome} {ultima} is available (here: {versione}).": [
+   "Доступна версия {nome} {ultima} (сейчас установлена: {versione})."
+  ],
+  "Update": [
+   "Обновить"
+  ],
+  "updating…": [
+   "обновление…"
+  ],
+  "Done. Open {nome} again now, to use the new version?": [
+   "Готово. Перезапустить {nome} сейчас, чтобы использовать новую версию?"
+  ],
+  "Running in the tray: click the icon to reopen, right-click → Exit to close.": [
+   "Работает в трее: нажмите значок, чтобы открыть, или щелкните правой кнопкой мыши → Выход, чтобы закрыть."
+  ],
+  "Opening and closing": [
+   "Открытие и закрытие"
+  ],
+  "To close it for good: right-click on the icon in the tray → Exit.": [
+   "Чтобы закрыть окончательно: нажмите правой кнопкой мыши по значку в трее → Выход."
+  ],
+  "Change": [
+   "Смена"
+  ],
+  "Theme": [
+   "Тема"
+  ],
+  "Dark from": [
+   "Темная с"
+  ],
+  "until": [
+   "до"
+  ],
+  "+ New theme from this one": [
+   "+ Новая тема на основе этой"
+  ],
+  "Folder of the themes": [
+   "Папка тем"
+  ],
+  "Window": [
+   "Окно"
+  ],
+  "Size of the text (not with the theme of the system)": [
+   "Размер текста (не применяется с системной темой)"
+  ],
+  "More languages…": [
+   "Другие языки…"
+  ],
+  "Add a language with your own AI key, and look for corrected translations": [
+   "Добавьте язык с собственным ключом ИИ и проверьте исправленные переводы"
+  ],
+  "Valid from the next time you open the app.": [
+   "Вступит в силу при следующем открытии приложения."
+  ],
+  "Press a small square to change that color.": [
+   "Нажмите на небольшой квадрат, чтобы изменить этот цвет."
+  ],
+  "To change the colors create a theme of yours from this one.": [
+   "Чтобы изменить цвета, создайте свою тему на основе этой."
+  ],
+  "Name of the theme:": [
+   "Имя темы:"
+  ],
+  "New theme": [
+   "Новая тема"
+  ],
+  "Languages": [
+   "Языки"
+  ],
+  "Look for updates now": [
+   "Проверить обновления"
+  ],
+  "This copy ({cartella}) does not update itself.": [
+   "Эта копия ({cartella}) не обновляется автоматически."
+  ],
+  "Settings": [
+   "Параметры"
+  ],
+  "General": [
+   "Общие"
+  ],
+  "Keys": [
+   "Клавиши"
+  ],
+  "Appearance": [
+   "Внешний вид"
+  ],
+  "Protection": [
+   "Защита"
+  ],
+  "Version": [
+   "Версия"
+  ],
+  "Get new and corrected translations from GitHub": [
+   "Получить новые и исправленные переводы с GitHub"
+  ],
+  "Look for them now": [
+   "Проверить сейчас"
+  ],
+  "Add a language": [
+   "Добавить язык"
+  ],
+  "New language:": [
+   "Новый язык:"
+  ],
+  "Translated by:": [
+   "Переводит:"
+  ],
+  "Forget the key": [
+   "Забыть ключ"
+  ],
+  "Get one": [
+   "Получить"
+  ],
+  "Your key:": [
+   "Ваш ключ:"
+  ],
+  "Translate and add": [
+   "Перевести и добавить"
+  ],
+  "The texts of the app go to the service you choose, with your key: any cost is yours. The language stays on this computer.": [
+   "Тексты приложения отправляются в выбранный вами сервис с вашим ключом: все расходы за ваш счёт. Язык остаётся на этом компьютере."
+  ],
+  "Change the key…": [
+   "Изменить ключ…"
+  ],
+  "Enter the key…": [
+   "Введите ключ…"
+  ],
+  "%1 (texts in English: %2)": [
+   "%1 (тексты на английском: %2)"
+  ],
+  "Complete": [
+   "Дополнить"
+  ],
+  "Save to a file…": [
+   "Сохранить в файл…"
+  ],
+  "The key is not valid.": [
+   "Ключ недействителен."
+  ],
+  "The service is overloaded: try again in a while.": [
+   "Служба перегружена: повторите попытку позже."
+  ],
+  "The credit is over.": [
+   "Кредит исчерпан."
+  ],
+  "The key is missing.": [
+   "Ключ отсутствует."
+  ],
+  "The limit of this key is reached: try again later.": [
+   "Достигнут лимит этого ключа: повторите попытку позже."
+  ],
+  "It did not work: try again, or with another service.": [
+   "Не удалось выполнить: повторите попытку или воспользуйтесь другой службой."
+  ],
+  "No answer: check the connection.": [
+   "Нет ответа: проверьте подключение."
+  ],
+  "Working…": [
+   "Выполняется…"
+  ],
+  "Updated: %1": [
+   "Обновлено: %1"
+  ],
+  "The translations are up to date.": [
+   "Переводы актуальны."
+  ],
+  "%1 added. Texts still in English: %2.": [
+   "Добавлено: %1. Текстов на английском: %2."
+  ],
+  "%1 is ready: choose it above.": [
+   "%1 готов: выберите его выше."
+  ],
+  "API key of %1:": [
+   "API-ключ для %1:"
+  ],
+  "Key saved in the keyring.": [
+   "Ключ сохранен в связке ключей."
+  ],
+  "There is no keyring: the key is in a file only you can read.": [
+   "Связки ключей нет: ключ хранится в файле, который можете прочитать только вы."
+  ],
+  "Where should the language be saved?": [
+   "Где следует сохранить язык?"
+  ],
+  "Language saved.": [
+   "Язык сохранен."
+  ],
+  "invalid value for {id}: {testo}": [
+   "недопустимое значение для {id}: {testo}"
+  ],
+  "unknown option: {a}": [
+   "неизвестная опция: {a}"
+  ],
+  "Click a box and press the keys you want. Two for each command; Delete empties the box.": [
+   "Нажмите на поле и нажмите нужные клавиши. Две для каждой команды; Delete очищает поле."
+  ],
+  "Command": [
+   "Команда"
+  ],
+  "Or": [
+   "Или"
+  ],
+  "Back to the original keys": [
+   "Вернуть исходные клавиши"
+  ],
+  "Those keys were of “{nome}”: now it does not have them any more.": [
+   "Эти клавиши использовались в «{nome}»: теперь они больше не назначены."
+  ],
+  "Background": [
+   "Фон"
+  ],
+  "Borders": [
+   "Границы"
+  ],
+  "Fields": [
+   "Поля"
+  ],
+  "Panels": [
+   "Панели"
+  ],
+  "Primary": [
+   "Основной"
+  ],
+  "Accent": [
+   "Акцент"
+  ],
+  "Buttons": [
+   "Кнопки"
+  ],
+  "Danger": [
+   "Опасно"
+  ],
+  "Good": [
+   "Хорошо"
+  ],
+  "Warning": [
+   "Предупреждение"
+  ],
+  "Faint text": [
+   "Блеклый текст"
+  ],
+  "Text": [
+   "Текст"
+  ],
+  "Text on the primary color": [
+   "Текст на основном цвете"
+  ],
+  "Always the same": [
+   "Всегда одна и та же"
+  ],
+  "Light or dark by the clock": [
+   "Светлая или темная по времени"
+  ],
+  "Light or dark like the system": [
+   "Светлая или темная как в системе"
+  ],
+  "Like the theme": [
+   "Как в теме"
+  ],
+  "Of the app": [
+   "От приложения"
+  ],
+  "Of the system": [
+   "Системный"
+  ],
+  "The one of the system": [
+   "Как в системе"
+  ],
   "Login page: {url}": [
    "Страница входа: {url}"
   ],
@@ -659,9 +1202,6 @@
   ],
   "Never": [
    "Никогда"
-  ],
-  "Language": [
-   "Язык"
   ],
   "Start Cloud-sync in the tray on login": [
    "Запускать Cloud-sync в трее при входе в систему"
@@ -1975,9 +2515,6 @@
   "Email": [
    "Email"
   ],
-  "Password": [
-   "Пароль"
-  ],
   "2FA code": [
    "Код 2FA"
   ],
@@ -2089,9 +2626,6 @@
   "Add": [
    "Добавить"
   ],
-  "Remove": [
-   "Удалить"
-  ],
   "Configure": [
    "Настроить"
   ],
@@ -2143,8 +2677,8 @@
   "Until resumed": [
    "До возобновления"
   ],
-  "Settings": [
-   "Параметры"
+  "Tray not available: on GNOME install the «AppIndicator and KStatusNotifierItem Support» extension.": [
+   "Лоток недоступен: в GNOME установите расширение «AppIndicator and KStatusNotifierItem Support»."
   ],
   "Conflicts…": [
    "Конфликты…"
@@ -2158,35 +2692,11 @@
   "Resume synchronization": [
    "Возобновить синхронизацию"
   ],
-  "Exit": [
-   "Выход"
-  ],
-  "Update available": [
-   "Доступно обновление"
-  ],
-  "Cloud-sync {latest} is available (installed: {installed}).": [
-   "Доступна Cloud-sync {latest} (установлена: {installed})."
-  ],
-  "Update now? The system will ask for your administrator password, then Cloud-sync will restart.": [
-   "Обновить сейчас? Система запросит пароль администратора, после чего Cloud-sync перезапустится."
-  ],
-  "Update": [
-   "Обновить"
-  ],
-  "Cancel": [
-   "Отмена"
-  ],
-  "Cloud-sync is installed from source: update it with git pull and ./install.sh.": [
-   "Cloud-sync установлена из исходного кода: обновите ее с помощью git pull и ./install.sh."
-  ],
   "{count} transfers in progress": [
    "Передач выполняется: {count}"
   ],
   "{count} direct uploads in progress": [
    "Прямых отправок выполняется: {count}"
-  ],
-  "Tray not available: on GNOME install the «AppIndicator and KStatusNotifierItem Support» extension.": [
-   "Лоток недоступен: в GNOME установите расширение «AppIndicator and KStatusNotifierItem Support»."
   ],
   "Cloud-sync cannot start its commands: close and reopen the app.\n{error}": [
    "Cloud-sync не может запустить свои команды: закройте и снова откройте приложение.\n{error}"
@@ -2227,9 +2737,6 @@
   "The files will remain as they are, with their two names": [
    "Файлы останутся как есть, с двумя своими именами"
   ],
-  "Close": [
-   "Закрыть"
-  ],
   "No conflicts to resolve.": [
    "Нет конфликтов для разрешения."
   ],
@@ -2250,12 +2757,6 @@
   ],
   "The other is for 30 days in {path}": [
    "Другая находится в течение 30 дней в {path}"
-  ],
-  "Unexpected error": [
-   "Непредвиденная ошибка"
-  ],
-  "Something went wrong, but the program stays open.": [
-   "Что-то пошло не так, но программа остается открытой."
   ],
   "Refreshes open folders from the cloud": [
    "Обновляет открытые папки из облака"
@@ -2346,15 +2847,6 @@
   ],
   "Attention: there is a problem": [
    "Внимание: возникла проблема"
-  ],
-  "Valid from the next time you open the program.": [
-   "Вступит в силу при следующем открытии программы."
-  ],
-  "Restart now": [
-   "Перезапустить сейчас"
-  ],
-  "The language was not saved:\n{e}": [
-   "Не удалось сохранить язык:\n{e}"
   ],
   "fingerprinting script not loaded: {name}": [
    "скрипт создания отпечатков не загружен: {name}"
@@ -2521,9 +3013,6 @@
   "Mount of {name}": [
    "Подключение {name}"
   ],
-  "Agent": [
-   "Агент"
-  ],
   "Keeps «always available» files up to date, applies cache limits, records history, and tracks deletions made by other devices.": [
    "Поддерживает файлы с меткой «всегда хранить на этом устройстве» в актуальном состоянии, применяет ограничения кэша, ведет историю и отслеживает удаления, выполненные с других устройств."
   ],
@@ -2533,8 +3022,8 @@
   "Stop": [
    "Остановить"
   ],
-  "Cloud mounts": [
-   "Облачные подключения"
+  "Agent": [
+   "Агент"
   ],
   "Service": [
    "Служба"
@@ -2548,8 +3037,8 @@
   "Unmount all": [
    "Отключить все"
   ],
-  "rclone and diagnostics": [
-   "rclone и диагностика"
+  "Cloud mounts": [
+   "Облачные подключения"
   ],
   "Install the latest version of rclone": [
    "Установить последнюю версию rclone"
@@ -2562,6 +3051,9 @@
   ],
   "Show log": [
    "Показать журнал"
+  ],
+  "rclone and diagnostics": [
+   "rclone и диагностика"
   ],
   "Status: active": [
    "Состояние: активен"
@@ -2698,17 +3190,14 @@
   "When you open a folder, Cloud-sync downloads the thumbnails already prepared on the server, not the files. It works with Dolphin and file managers that read them from ~/.cache/thumbnails.": [
    "Когда ты открываешь папку, Cloud-sync скачивает миниатюры, уже подготовленные на сервере, а не сами файлы. Это работает в Dolphin и файловых менеджерах, которые читают их из ~/.cache/thumbnails."
   ],
-  "Appearance and startup": [
-   "Внешний вид и запуск"
-  ],
   "Colored icons": [
    "Цветные значки"
   ],
   "White icons (for dark panels)": [
    "Белые значки (для темных панелей)"
   ],
-  "Language…": [
-   "Язык…"
+  "Polling and cache settings apply from the next mount.": [
+   "Настройки опроса и кэша вступают в силу со следующего монтирования."
   ],
   "Transfer to another PC": [
    "Перенести на другой ПК"
@@ -2722,59 +3211,11 @@
   "Import…": [
    "Импорт…"
   ],
-  "Save": [
-   "Сохранить"
-  ],
   "Discard changes": [
    "Отменить изменения"
   ],
-  "Polling and cache settings apply from the next mount.": [
-   "Настройки опроса и кэша вступают в силу со следующего монтирования."
-  ],
-  "Updates": [
-   "Обновления"
-  ],
-  "Installed version: {version}": [
-   "Установленная версия: {version}"
-  ],
-  "Check for updates": [
-   "Проверить обновления"
-  ],
-  "Install and restart": [
-   "Установить и перезапустить"
-  ],
-  "Downloads the package from GitHub, checks its hash, and installs it: the system will ask for your administrator password": [
-   "Скачивает пакет с GitHub, проверяет его хэш и устанавливает: система запросит пароль администратора"
-  ],
-  "What's new": [
-   "Что нового"
-  ],
-  "Checking on GitHub…": [
-   "Проверка на GitHub…"
-  ],
-  "Check failed: {error}": [
-   "Сбой проверки: {error}"
-  ],
-  "Cloud-sync is up to date (version {version}).": [
-   "Cloud-sync обновлен (версия {version})."
-  ],
-  "Version {latest} available (installed: {installed}).": [
-   "Доступна версия {latest} (установлена: {installed})."
-  ],
-  "Install {version} and restart": [
-   "Установить {version} и перезапустить"
-  ],
-  "Downloading and installing… the system will ask for your administrator password.": [
-   "Загрузка и установка… система запросит пароль администратора."
-  ],
-  "Update failed: {error}": [
-   "Сбой обновления: {error}"
-  ],
-  "No updates to install.": [
-   "Нет обновлений для установки."
-  ],
-  "Updated to {version}: Cloud-sync is restarting…": [
-   "Обновлено до {version}: Cloud-sync перезапускается…"
+  "Save": [
+   "Сохранить"
   ],
   "Browse…": [
    "Обзор…"
@@ -2787,9 +3228,6 @@
   ],
   "folder, e.g. Documents/Office": [
    "папка, например Documents/Office"
-  ],
-  "Automatic cloud copy (encrypted)": [
-   "Автоматическая копия в облако (зашифрованная)"
   ],
   "Account where settings copies will be saved": [
    "Аккаунт, в котором будут сохраняться копии настроек"
@@ -2805,6 +3243,9 @@
   ],
   "Save now": [
    "Сохранить сейчас"
+  ],
+  "Automatic cloud copy (encrypted)": [
+   "Автоматическая копия в облако (зашифрованная)"
   ],
   "Change backup password…": [
    "Изменить пароль резервной копии…"
@@ -3005,9 +3446,6 @@
   "Security key sign-in failed.": [
    "Сбой входа с использованием ключа безопасности."
   ],
-  "Security key": [
-   "Ключ безопасности"
-  ],
   "Sign in to {site}": [
    "Вход в {site}"
   ],
@@ -3032,116 +3470,50 @@
   "Services": [
    "Службы"
   ],
-  "Version {version}": [
-   "Версия {version}"
-  ],
-  "Cloud-sync {version}": [
-   "Cloud-sync {version}"
+  "Support me ☕": [
+   "Поддержать ☕"
   ],
   "Do you like Cloud-sync? Buy me a 1UP!": [
    "Нравится Cloud-sync? Угости меня 1UP!"
   ],
-  "Support me ☕": [
-   "Поддержать ☕"
+  "Copies and transfer": [
+   "Копии и перенос"
   ],
-  "Language of the system": [
-   "Язык системы"
+  "Synchronization": [
+   "Синхронизация"
   ],
-  "Get new and corrected translations from GitHub": [
-   "Получить новые и исправленные переводы с GitHub"
+  "Checking on GitHub…": [
+   "Проверка на GitHub…"
   ],
-  "Look for them now": [
-   "Проверить сейчас"
+  "Check failed: {error}": [
+   "Сбой проверки: {error}"
   ],
-  "Add a language": [
-   "Добавить язык"
+  "Cloud-sync is up to date (version {version}).": [
+   "Cloud-sync обновлен (версия {version})."
   ],
-  "New language:": [
-   "Новый язык:"
+  "Update available": [
+   "Доступно обновление"
   ],
-  "Translated by:": [
-   "Переводит:"
+  "Cloud-sync {latest} is available (installed: {installed}).": [
+   "Доступна Cloud-sync {latest} (установлена: {installed})."
   ],
-  "Forget the key": [
-   "Забыть ключ"
+  "Update now? The system will ask for your administrator password, then Cloud-sync will restart.": [
+   "Обновить сейчас? Система запросит пароль администратора, после чего Cloud-sync перезапустится."
   ],
-  "Get one": [
-   "Получить"
+  "Cloud-sync is installed from source: update it with git pull and ./install.sh.": [
+   "Cloud-sync установлена из исходного кода: обновите ее с помощью git pull и ./install.sh."
   ],
-  "Your key:": [
-   "Ваш ключ:"
+  "Downloading and installing… the system will ask for your administrator password.": [
+   "Загрузка и установка… система запросит пароль администратора."
   ],
-  "Translate and add": [
-   "Перевести и добавить"
+  "Update failed: {error}": [
+   "Сбой обновления: {error}"
   ],
-  "The texts of the app go to the service you choose, with your key: any cost is yours. The language stays on this computer.": [
-   "Тексты приложения отправляются в выбранный вами сервис с вашим ключом: все расходы за ваш счёт. Язык остаётся на этом компьютере."
+  "No updates to install.": [
+   "Нет обновлений для установки."
   ],
-  "Change the key…": [
-   "Изменить ключ…"
-  ],
-  "Enter the key…": [
-   "Введите ключ…"
-  ],
-  "%1 (texts in English: %2)": [
-   "%1 (тексты на английском: %2)"
-  ],
-  "Complete": [
-   "Дополнить"
-  ],
-  "Save to a file…": [
-   "Сохранить в файл…"
-  ],
-  "The key is not valid.": [
-   "Ключ недействителен."
-  ],
-  "The service is overloaded: try again in a while.": [
-   "Служба перегружена: повторите попытку позже."
-  ],
-  "The credit is over.": [
-   "Кредит исчерпан."
-  ],
-  "The key is missing.": [
-   "Ключ отсутствует."
-  ],
-  "The limit of this key is reached: try again later.": [
-   "Достигнут лимит этого ключа: повторите попытку позже."
-  ],
-  "It did not work: try again, or with another service.": [
-   "Не удалось выполнить: повторите попытку или воспользуйтесь другой службой."
-  ],
-  "No answer: check the connection.": [
-   "Нет ответа: проверьте подключение."
-  ],
-  "Working…": [
-   "Выполняется…"
-  ],
-  "Updated: %1": [
-   "Обновлено: %1"
-  ],
-  "The translations are up to date.": [
-   "Переводы актуальны."
-  ],
-  "%1 added. Texts still in English: %2.": [
-   "Добавлено: %1. Текстов на английском: %2."
-  ],
-  "%1 is ready: choose it above.": [
-   "%1 готов: выберите его выше."
-  ],
-  "API key of %1:": [
-   "API-ключ для %1:"
-  ],
-  "Key saved in the keyring.": [
-   "Ключ сохранен в связке ключей."
-  ],
-  "There is no keyring: the key is in a file only you can read.": [
-   "Связки ключей нет: ключ хранится в файле, который можете прочитать только вы."
-  ],
-  "Where should the language be saved?": [
-   "Где следует сохранить язык?"
-  ],
-  "Language saved.": [
-   "Язык сохранен."
+  "Updated to {version}: Cloud-sync is restarting…": [
+   "Обновлено до {version}: Cloud-sync перезапускается…"
   ],
   "Upload to cloud…": [
    "Загрузить в облако…"
@@ -3241,6 +3613,24 @@
   ],
   "missing token for {remote!r}": [
    "отсутствует токен для {remote!r}"
+  ],
+  "Red alert": [
+   "Красная тревога"
+  ],
+  "Amber watch": [
+   "Желтый дозор"
+  ],
+  "Green phosphor": [
+   "Зелёный люминофор"
+  ],
+  "Purple magma": [
+   "Фиолетовая магма"
+  ],
+  "Cyberpunk light": [
+   "Cyberpunk светлая"
+  ],
+  "Cyberpunk": [
+   "Cyberpunk"
   ]
  }
 }
