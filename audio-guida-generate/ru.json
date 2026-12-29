@@ -1,6 +1,6 @@
 {
  "language": "ru",
- "revision": 9,
+ "revision": 12,
  "texts": {
   "Prepare short sentences to turn into audio": [
    "Подготовьте короткие предложения для преобразования в аудио"
@@ -1406,12 +1406,6 @@
   "Path to the folder containing texts, voices, TEST and PRODUCTIONS. If it does not exist, it will be created on the next startup. Leave empty for ~/Documenti/Audio-Guida.": [
    "Путь к папке, содержащей тексты, голоса, ТЕСТ и ПРОИЗВОДСТВО. Если она не существует, она будет создана при следующем запуске. Оставьте пустым для ~/Documenti/Audio-Guida."
   ],
-  "This takes effect from the next window startup.": [
-   "Это вступает в силу со следующего запуска окна."
-  ],
-  "Startup with the system unchanged: {e}": [
-   "Запуск с неизмененной системой: {e}"
-  ],
   "VoiceStudio history: {x}.": [
    "История VoiceStudio: {x}."
   ],
@@ -1528,24 +1522,6 @@
   ],
   "ENTER chooses another folder (applies from next restart)": [
    "ENTER выбирает другую папку (применяется со следующего запуска)"
-  ],
-  "{x} System window title bar": [
-   "{x} Заголовок системного окна"
-  ],
-  "in graphic window only: instead of themed buttons · applies from next restart": [
-   "только в графическом окне: вместо стилизованных кнопок · применяется со следующего запуска"
-  ],
-  "{x} With ✕ stays next to the clock": [
-   "{x} С ✕ остаётся рядом с часами"
-  ],
-  "in graphic window only: work continues · to exit: icon → Exit": [
-   "только в графическом окне: работа продолжается · для выхода: значок → Выход"
-  ],
-  "{x} Start with system": [
-   "{x} Запускать вместе с системой"
-  ],
-  "on login only the icon appears next to the clock": [
-   "при входе в систему рядом с часами появляется только значок"
   ],
   "Check VoiceStudio and models": [
    "Проверить VoiceStudio и модели"
@@ -1811,6 +1787,9 @@
   "audio-guida-generate must be opened in a terminal.": [
    "audio-guida-generate должен быть запущен в терминале."
   ],
+  "{nome} is protected: open it from its window, which asks for the authorization.": [
+   "{nome} защищена: откройте её из её окна, которое запрашивает авторизацию."
+  ],
   "Missing program: {c}.": [
    "Отсутствует программа: {c}."
   ],
@@ -1822,6 +1801,267 @@
   ],
   "Error: {e}": [
    "Ошибка: {e}"
+  ],
+  "GitHub is not reachable: {e}": [
+   "GitHub не отвечает: {e}"
+  ],
+  "GitHub is not reachable or access denied:": [
+   "GitHub недоступен или в доступе отказано:"
+  ],
+  "the versions on GitHub cannot be read (you need the invitation and “gh auth login”)": [
+   "не удается прочитать версии на GitHub (требуются приглашение и «gh auth login»)"
+  ],
+  "this is the development folder: it does not update itself": [
+   "это папка разработчика: она не обновляется автоматически"
+  ],
+  "the update failed:": [
+   "не удалось обновить:"
+  ],
+  "Color theme": [
+   "Цветовая тема"
+  ],
+  "Dark theme": [
+   "Темная тема"
+  ],
+  "Light theme": [
+   "Светлая тема"
+  ],
+  "Language of the system": [
+   "Язык системы"
+  ],
+  "Start at system login (hidden in tray)": [
+   "Запускать при входе в систему (скрывать в трей)"
+  ],
+  "✕ hides it in the tray instead of closing it": [
+   "✕ сворачивает в трей вместо закрытия"
+  ],
+  "Look for a new version every time the app opens": [
+   "Проверять наличие новой версии при каждом открытии"
+  ],
+  "Change of theme": [
+   "Смена темы"
+  ],
+  "Title bar": [
+   "Заголовок окна"
+  ],
+  "{nome} is protected: your authorization is needed to open it.": [
+   "{nome} защищена: для ее открытия требуется ваше разрешение."
+  ],
+  "the password must have at least {MIN_PASSWORD} characters": [
+   "пароль должен содержать не менее {MIN_PASSWORD} символов"
+  ],
+  "time's up: the key was not touched": [
+   "время вышло: ключ не был нажат"
+  ],
+  "this key wants its PIN: write it and try again": [
+   "этому ключу требуется PIN-код: введите его и попробуйте снова"
+  ],
+  "wrong PIN (after too many attempts the key locks itself)": [
+   "неверный PIN-код (после слишком многих попыток ключ заблокируется)"
+  ],
+  "PIN locked: unplug the key and plug it in again, or it has to be reset": [
+   "PIN-код заблокирован: отсоедините и снова подключите ключ либо сбросьте его настройки"
+  ],
+  "this key is not among the registered ones": [
+   "этого ключа нет среди зарегистрированных"
+  ],
+  "the key was not touched in time": [
+   "ключ не был нажат вовремя"
+  ],
+  "no message": [
+   "нет сообщений"
+  ],
+  "the key did not reply: {x}": [
+   "ключ не ответил: {x}"
+  ],
+  "the reply of the key is not valid: {x}": [
+   "ответ ключа недействителен: {x}"
+  ],
+  "this key is not among the registered ones (no PIN was sent)": [
+   "этого ключа нет среди зарегистрированных (PIN-код не отправлялся)"
+  ],
+  "the PIN of the key is needed too": [
+   "также требуется PIN-код ключа"
+  ],
+  "the signature of the key is not valid": [
+   "подпись ключа недействительна"
+  ],
+  "authorization": [
+   "разрешение"
+  ],
+  "Authorization": [
+   "Авторизация"
+  ],
+  "Both are needed: the password and the security key.": [
+   "Требуется и то, и другое: пароль и аппаратный ключ безопасности."
+  ],
+  "Password": [
+   "Пароль"
+  ],
+  "Unlock": [
+   "Разблокировать"
+  ],
+  "Security key": [
+   "Ключ безопасности"
+  ],
+  "PIN of the key": [
+   "PIN-код ключа"
+  ],
+  "Press the name of your key, then touch it when it blinks.": [
+   "Нажмите на имя вашего ключа, а затем коснитесь его, когда он замигает."
+  ],
+  "↻ Look for the keys": [
+   "↻ Найти ключи"
+  ],
+  "I lost the password or the key": [
+   "Пароль или ключ утерян"
+  ],
+  "Cancel": [
+   "Отмена"
+  ],
+  "Good. Now the password.": [
+   "Отлично. Теперь введите пароль."
+  ],
+  "Good. Now the security key.": [
+   "Отлично. Теперь используйте ключ безопасности."
+  ],
+  "No key plugged in.": [
+   "Ключ не подключен."
+  ],
+  "Wrong password.": [
+   "Неверный пароль."
+  ],
+  "Recovery code": [
+   "Код восстановления"
+  ],
+  "Write the recovery code you saved when you turned the protection on:": [
+   "Введите код восстановления, который вы сохранили при включении защиты:"
+  ],
+  "Wrong recovery code.": [
+   "Неверный код восстановления."
+  ],
+  "Touch the security key (it is blinking)…": [
+   "Коснитесь ключа безопасности (он мигает)…"
+  ],
+  "Set password": [
+   "Установить пароль"
+  ],
+  "Remove password": [
+   "Удалить пароль"
+  ],
+  "Security keys (YubiKey, Token2…)": [
+   "Ключи безопасности (YubiKey, Token2…)"
+  ],
+  "+ Register a key": [
+   "+ Зарегистрировать ключ"
+  ],
+  "With the security key ask for the PIN too, not only the touch": [
+   "Для ключа безопасности запрашивать также PIN-код, а не только касание"
+  ],
+  "When and how": [
+   "Когда и как"
+  ],
+  "Ask to open {nome}": [
+   "Запрашивать при открытии {nome}"
+  ],
+  "One is enough: password or key": [
+   "Достаточно чего-то одного: пароля или ключа"
+  ],
+  "Both are needed: password and key": [
+   "Требуется и то, и другое: пароль и ключ"
+  ],
+  "New recovery code": [
+   "Новый код восстановления"
+  ],
+  "It keeps out whoever uses your computer for a moment. It does not encrypt the files: whoever can reach them can still read them, and can remove the protection by deleting {file}.": [
+   "Это защитит приложение от тех, кто на минуту воспользуется вашим компьютером. Файлы не шифруются: тот, кто сможет получить к ним доступ, все равно сможет их прочитать и удалить защиту, удалив {file}."
+  ],
+  "To change the protection your authorization is needed.": [
+   "Для изменения защиты требуется ваше разрешение."
+  ],
+  "Write down this code and keep it in a safe place: it opens {nome} if you lose the password or the key. It is shown only now.": [
+   "Запишите этот код и храните его в надежном месте: он откроет {nome}, если вы потеряете пароль или ключ. Он показывается только сейчас."
+  ],
+  "Copy and close": [
+   "Скопировать и закрыть"
+  ],
+  "I wrote it down": [
+   "Код записан"
+  ],
+  "No password": [
+   "Нет пароля"
+  ],
+  "Password set": [
+   "Пароль установлен"
+  ],
+  "Change password": [
+   "Изменить пароль"
+  ],
+  "Remove": [
+   "Удалить"
+  ],
+  "Protection off: set a password or register a key.": [
+   "Защита выключена: установите пароль или зарегистрируйте ключ."
+  ],
+  "The box below is not ticked: the authorization is never asked for.": [
+   "Нижний флажок не установлен: разрешение никогда не запрашивается."
+  ],
+  "New password (at least {MIN_PASSWORD} characters):": [
+   "Новый пароль (не менее {MIN_PASSWORD} символов):"
+  ],
+  "Write it again:": [
+   "Повторите ввод:"
+  ],
+  "The two passwords are different.": [
+   "Введенные пароли не совпадают."
+  ],
+  "Key": [
+   "Ключ"
+  ],
+  "The tools of libfido2 are missing (package “libfido2” or “fido2-tools”).": [
+   "Отсутствуют инструменты libfido2 (пакет «libfido2» или «fido2-tools»)."
+  ],
+  "No key plugged in: plug it in and try again.": [
+   "Ключ не подключен: вставьте его и повторите попытку."
+  ],
+  "Register a key": [
+   "Зарегистрировать ключ"
+  ],
+  "Write the PIN if the key has one, then press its name and touch it when it blinks.": [
+   "Введите PIN-код, если он задан на ключе, затем нажмите на его название и коснитесь ключа, когда он замигает."
+  ],
+  "PIN of the key (empty if it has none)": [
+   "PIN-код ключа (оставьте пустым, если он отсутствует)"
+  ],
+  "Name to give it, for example “YubiKey of the key ring”": [
+   "Название, например «YubiKey с брелока»"
+  ],
+  "Encrypted vault": [
+   "Зашифрованное хранилище"
+  ],
+  "Ready: what you protect becomes unreadable without its password or security key.": [
+   "Готово: то, что вы защищаете, станет нечитаемым без пароля или аппаратного ключа."
+  ],
+  "Vault folder": [
+   "Папка хранилища"
+  ],
+  "Usual folder": [
+   "Обычная папка"
+  ],
+  "Choose…": [
+   "Выберите…"
+  ],
+  "It is used for what you protect from now on: what is already protected stays where it is.": [
+   "Это применяется к тому, что вы защищаете с этого момента: то, что уже защищено, остается на своем месте."
+  ],
+  "🔒 Lock everything now": [
+   "🔒 Заблокировать всё сейчас"
+  ],
+  "Everything is locked.": [
+   "Всё заблокировано."
+  ],
+  "Still open, some program is using them: {nomi}": [
+   "Всё еще открыто, какая-то программа использует их: {nomi}"
   ],
   "to open «{nome}» you need the password or the security key": [
    "для открытия «{nome}» требуется пароль или ключ безопасности"
@@ -1852,9 +2092,6 @@
   ],
   "incorrect password": [
    "неверный пароль"
-  ],
-  "no message": [
-   "нет сообщений"
   ],
   "{cosa} failed (cppcryptfs): {ultima}": [
    "сбой {cosa} (cppcryptfs): {ultima}"
@@ -2012,9 +2249,6 @@
   "no key connected: connect it and press ↻": [
    "нет подключенного ключа: подключите его и нажмите ↻"
   ],
-  "Password": [
-   "Пароль"
-  ],
   "Security key (YubiKey, Token2…: touch + PIN)": [
    "Защитный ключ (YubiKey, Token2…: касание + PIN)"
   ],
@@ -2027,9 +2261,6 @@
   "Repeat": [
    "Повторить"
   ],
-  "Key": [
-   "Ключ"
-  ],
   "Search for connected keys again": [
    "Искать подключенные ключи снова"
   ],
@@ -2041,9 +2272,6 @@
   ],
   "Hide from the list (reopen with «Open hidden…» by typing the exact name)": [
    "Скрыть из списка (открыть снова с помощью «Открыть скрытое…», введя точное имя)"
-  ],
-  "Cancel": [
-   "Отмена"
   ],
   "The password must have at least 8 characters.": [
    "Пароль должен содержать не менее 8 символов."
@@ -2147,17 +2375,11 @@
   "● protected with {metodo}. It is open now (readable only in memory, by you): it closes again when you close the program, open another one or press «Lock now».": [
    "● защищено с помощью {metodo}. Сейчас оно открыто (расшифровано только в памяти, для вас): оно закроется снова при закрытии программы, открытии другого хранилища или нажатии кнопки «Заблокировать сейчас»."
   ],
-  "Encrypted vault": [
-   "Зашифрованное хранилище"
-  ],
   "Closes it and makes it unreadable": [
    "Закрывает его и делает нечитаемым"
   ],
   "🔒 Lock now": [
    "🔒 Заблокировать сейчас"
-  ],
-  "Change password": [
-   "Изменить пароль"
   ],
   "Change method or key…": [
    "Сменить метод или ключ…"
@@ -2185,9 +2407,6 @@
   ],
   "By protecting it, everything in its folder goes into an encrypted folder (the vault, AES-256): without a password or security key, it is unreadable.": [
    "При защите все содержимое его папки помещается в зашифрованную папку (хранилище, AES-256): без пароля или защитного ключа оно нечитаемо."
-  ],
-  "Vault folder": [
-   "Папка хранилища"
   ],
   "🔒 Protect…": [
    "🔒 Защитить…"
@@ -2270,66 +2489,6 @@
   "Back in the clear.": [
    "Снова в распакованном виде."
   ],
-  "Starts at system login (hidden in the tray)": [
-   "Запускать при входе в систему (скрыто в трее)"
-  ],
-  "Clicking ✕ minimizes to the tray instead of closing": [
-   "Клик по ✕ сворачивает в трей вместо закрытия"
-  ],
-  "System window title bar (from next start)": [
-   "Заголовок окна системы (начиная со следующего запуска)"
-  ],
-  "[ERROR] {e}: open it from audio-guide-generate (TEXTS)": [
-   "[ОШИБКА] {e}: откройте через audio-guide-generate (ТЕКСТЫ)"
-  ],
-  "English": [
-   "Английский"
-  ],
-  "French": [
-   "Французский"
-  ],
-  "German": [
-   "Немецкий"
-  ],
-  "Italian": [
-   "Итальянский"
-  ],
-  "Spanish": [
-   "Испанский"
-  ],
-  "Russian": [
-   "Русский"
-  ],
-  "[ERROR] impostazioni.json is unreadable: {e}": [
-   "[ОШИБКА] Не удается прочитать impostazioni.json: {e}"
-  ],
-  "test = only tests present in testi_TEST/; all = all texts": [
-   "test = только тесты в testi_TEST/; all = все тексты"
-  ],
-  "optional: only these languages ({LINGUE})": [
-   "необязательно: только эти языки ({LINGUE})"
-  ],
-  "only texts that start like this, e.g. --solo 05_1 13": [
-   "только тексты, начинающиеся так, например --solo 05_1 13"
-  ],
-  "TEST/audio/ (test) or audio_out/ (all) folder to work on": [
-   "папка TEST/audio/ (test) или audio_out/ (all) для работы"
-  ],
-  "[ERROR] Unknown language: {sbagliate}. Valid: {LINGUE}": [
-   "[ОШИБКА] Неизвестный язык: {sbagliate}. Доступные: {LINGUE}"
-  ],
-  "{name}/{stem} is marked as approved: uncheck to change it": [
-   "{name}/{stem} помечен как утвержденный: снимите галочку, чтобы изменить"
-  ],
-  "{x:.1f}/{x2:.1f} GB": [
-   "{x:.1f}/{x2:.1f} ГБ"
-  ],
-  "missing {lingua} sample for voice «{nome_voce}» ({wav})": [
-   "отсутствует образец ({lingua}) для голоса «{nome_voce}» ({wav})"
-  ],
-  "HTTP {code}: {x}": [
-   "HTTP {code}: {x}"
-  ],
   "Maximize / restore": [
    "Развернуть / восстановить"
   ],
@@ -2341,6 +2500,291 @@
   ],
   "Something went wrong, but {nome} remains open.\n\n{breve}\n\nDetails in {registro}": [
    "Что-то пошло не так, но {nome} остается открытым.\n\n{breve}\n\nПодробности в {registro}"
+  ],
+  "⚙ Settings": [
+   "⚙ Настройки"
+  ],
+  "Show / hide": [
+   "Показать / скрыть"
+  ],
+  "Settings…": [
+   "Настройки…"
+  ],
+  "Exit": [
+   "Выход"
+  ],
+  "Updates": [
+   "Обновления"
+  ],
+  "{nome} {versione} is up to date.": [
+   "{nome} {versione} у вас актуальна."
+  ],
+  "New version": [
+   "Новая версия"
+  ],
+  "{nome} {ultima} is available (here: {versione}).": [
+   "Доступна версия {nome} {ultima} (сейчас установлена: {versione})."
+  ],
+  "Update": [
+   "Обновить"
+  ],
+  "updating…": [
+   "обновление…"
+  ],
+  "Done. Open {nome} again now, to use the new version?": [
+   "Готово. Перезапустить {nome} сейчас, чтобы использовать новую версию?"
+  ],
+  "Running in the tray: click the icon to reopen, right-click → Exit to close.": [
+   "Работает в трее: нажмите значок, чтобы открыть, или щелкните правой кнопкой мыши → Выход, чтобы закрыть."
+  ],
+  "Opening and closing": [
+   "Открытие и закрытие"
+  ],
+  "To close it for good: right-click on the icon in the tray → Exit.": [
+   "Чтобы закрыть окончательно: нажмите правой кнопкой мыши по значку в трее → Выход."
+  ],
+  "Change": [
+   "Смена"
+  ],
+  "Theme": [
+   "Тема"
+  ],
+  "Dark from": [
+   "Темная с"
+  ],
+  "until": [
+   "до"
+  ],
+  "+ New theme from this one": [
+   "+ Новая тема на основе этой"
+  ],
+  "Folder of the themes": [
+   "Папка тем"
+  ],
+  "Window": [
+   "Окно"
+  ],
+  "Size of the text (not with the theme of the system)": [
+   "Размер текста (не применяется с системной темой)"
+  ],
+  "More languages…": [
+   "Другие языки…"
+  ],
+  "Add a language with your own AI key, and look for corrected translations": [
+   "Добавьте язык с собственным ключом ИИ и проверьте исправленные переводы"
+  ],
+  "Valid from the next time you open the app.": [
+   "Вступит в силу при следующем открытии приложения."
+  ],
+  "Press a small square to change that color.": [
+   "Нажмите на небольшой квадрат, чтобы изменить этот цвет."
+  ],
+  "To change the colors create a theme of yours from this one.": [
+   "Чтобы изменить цвета, создайте свою тему на основе этой."
+  ],
+  "Name of the theme:": [
+   "Имя темы:"
+  ],
+  "New theme": [
+   "Новая тема"
+  ],
+  "Languages": [
+   "Языки"
+  ],
+  "Look for updates now": [
+   "Проверить обновления"
+  ],
+  "This copy ({cartella}) does not update itself.": [
+   "Эта копия ({cartella}) не обновляется автоматически."
+  ],
+  "Settings": [
+   "Параметры"
+  ],
+  "General": [
+   "Общие"
+  ],
+  "Keys": [
+   "Клавиши"
+  ],
+  "Appearance": [
+   "Внешний вид"
+  ],
+  "Protection": [
+   "Защита"
+  ],
+  "Get new and corrected translations from GitHub": [
+   "Получить новые и исправленные переводы с GitHub"
+  ],
+  "Look for them now": [
+   "Проверить сейчас"
+  ],
+  "Add a language": [
+   "Добавить язык"
+  ],
+  "New language:": [
+   "Новый язык:"
+  ],
+  "Translated by:": [
+   "Переводит:"
+  ],
+  "Forget the key": [
+   "Забыть ключ"
+  ],
+  "Get one": [
+   "Получить"
+  ],
+  "Your key:": [
+   "Ваш ключ:"
+  ],
+  "Translate and add": [
+   "Перевести и добавить"
+  ],
+  "The texts of the app go to the service you choose, with your key: any cost is yours. The language stays on this computer.": [
+   "Тексты приложения отправляются в выбранный вами сервис с вашим ключом: все расходы за ваш счёт. Язык остаётся на этом компьютере."
+  ],
+  "Change the key…": [
+   "Изменить ключ…"
+  ],
+  "Enter the key…": [
+   "Введите ключ…"
+  ],
+  "%1 (texts in English: %2)": [
+   "%1 (тексты на английском: %2)"
+  ],
+  "Complete": [
+   "Дополнить"
+  ],
+  "Save to a file…": [
+   "Сохранить в файл…"
+  ],
+  "The key is not valid.": [
+   "Ключ недействителен."
+  ],
+  "The service is overloaded: try again in a while.": [
+   "Служба перегружена: повторите попытку позже."
+  ],
+  "The credit is over.": [
+   "Кредит исчерпан."
+  ],
+  "The key is missing.": [
+   "Ключ отсутствует."
+  ],
+  "The limit of this key is reached: try again later.": [
+   "Достигнут лимит этого ключа: повторите попытку позже."
+  ],
+  "It did not work: try again, or with another service.": [
+   "Не удалось выполнить: повторите попытку или воспользуйтесь другой службой."
+  ],
+  "No answer: check the connection.": [
+   "Нет ответа: проверьте подключение."
+  ],
+  "Working…": [
+   "Выполняется…"
+  ],
+  "Updated: %1": [
+   "Обновлено: %1"
+  ],
+  "The translations are up to date.": [
+   "Переводы актуальны."
+  ],
+  "%1 added. Texts still in English: %2.": [
+   "Добавлено: %1. Текстов на английском: %2."
+  ],
+  "%1 is ready: choose it above.": [
+   "%1 готов: выберите его выше."
+  ],
+  "API key of %1:": [
+   "API-ключ для %1:"
+  ],
+  "Key saved in the keyring.": [
+   "Ключ сохранен в связке ключей."
+  ],
+  "There is no keyring: the key is in a file only you can read.": [
+   "Связки ключей нет: ключ хранится в файле, который можете прочитать только вы."
+  ],
+  "Where should the language be saved?": [
+   "Где следует сохранить язык?"
+  ],
+  "Language saved.": [
+   "Язык сохранен."
+  ],
+  "invalid value for {id}: {testo}": [
+   "недопустимое значение для {id}: {testo}"
+  ],
+  "unknown option: {a}": [
+   "неизвестная опция: {a}"
+  ],
+  "Click a box and press the keys you want. Two for each command; Delete empties the box.": [
+   "Нажмите на поле и нажмите нужные клавиши. Две для каждой команды; Delete очищает поле."
+  ],
+  "Command": [
+   "Команда"
+  ],
+  "Or": [
+   "Или"
+  ],
+  "Back to the original keys": [
+   "Вернуть исходные клавиши"
+  ],
+  "Those keys were of “{nome}”: now it does not have them any more.": [
+   "Эти клавиши использовались в «{nome}»: теперь они больше не назначены."
+  ],
+  "Background": [
+   "Фон"
+  ],
+  "Borders": [
+   "Границы"
+  ],
+  "Fields": [
+   "Поля"
+  ],
+  "Panels": [
+   "Панели"
+  ],
+  "Primary": [
+   "Основной"
+  ],
+  "Accent": [
+   "Акцент"
+  ],
+  "Buttons": [
+   "Кнопки"
+  ],
+  "Danger": [
+   "Опасно"
+  ],
+  "Good": [
+   "Хорошо"
+  ],
+  "Warning": [
+   "Предупреждение"
+  ],
+  "Faint text": [
+   "Блеклый текст"
+  ],
+  "Text on the primary color": [
+   "Текст на основном цвете"
+  ],
+  "Always the same": [
+   "Всегда одна и та же"
+  ],
+  "Light or dark by the clock": [
+   "Светлая или темная по времени"
+  ],
+  "Light or dark like the system": [
+   "Светлая или темная как в системе"
+  ],
+  "Like the theme": [
+   "Как в теме"
+  ],
+  "Of the app": [
+   "От приложения"
+  ],
+  "Of the system": [
+   "Системный"
+  ],
+  "The one of the system": [
+   "Как в системе"
   ],
   "{testo} characters · Ctrl+Enter to confirm": [
    "{testo} символов · Ctrl+Enter для подтверждения"
@@ -2366,9 +2810,6 @@
   "＋ Folder…": [
    "＋ Папка…"
   ],
-  "Remove": [
-   "Удалить"
-  ],
   "Texts (*.txt *.md *.docx *.odt *.pdf)": [
    "Тексты (*.txt *.md *.docx *.odt *.pdf)"
   ],
@@ -2383,6 +2824,9 @@
   ],
   "Value": [
    "Значение"
+  ],
+  "Missing program {mancano}.": [
+   "Отсутствует программа {mancano}."
   ],
   "🔒 Protected": [
    "🔒 Защищено"
@@ -2404,12 +2848,6 @@
   ],
   "📂 Data folder": [
    "📂 Папка данных"
-  ],
-  "Language…": [
-   "Язык…"
-  ],
-  "Choose the language of the program, or add one": [
-   "Выберите язык программы или добавьте новый"
   ],
   "filter the list (e.g. 05_1, a word from the sentence…)": [
    "фильтровать список (например, 05_1, слово из предложения…)"
@@ -2489,8 +2927,14 @@
   "Encrypts the texts, sentences, TESTS, and PRODUCTIONS of the series; voices remain in the data folder.": [
    "Шифрует тексты, предложения, ТЕСТЫ и ПРОИЗВОДСТВО серии; голоса остаются в папке данных."
   ],
-  "Running in the system tray: click the icon to reopen, right click → Exit to close.": [
-   "Работает в системном трее: нажмите на значок, чтобы открыть, или щелкните правой кнопкой мыши → Выход для закрытия."
+  "Data folder, voice engine, audio of the guides and Gemini key are in the section “{name}” of the main window.": [
+   "Папка данных, движок голоса, аудиозаписи гидов и ключ Gemini находятся в разделе «{name}» главного окна."
+  ],
+  "Open “{name}”": [
+   "Открыть «{name}»"
+  ],
+  "Audio guides": [
+   "Аудиогиды"
   ],
   "A job is currently running ({title}). Exiting will stop it. Exit?": [
    "В данный момент выполняется задача ({title}). При выходе она будет остановлена. Выйти?"
@@ -2498,20 +2942,56 @@
   "Exit?": [
    "Выйти?"
   ],
-  "Show": [
-   "Показать"
+  "[ERROR] {e}: open it from audio-guide-generate (TEXTS)": [
+   "[ОШИБКА] {e}: откройте через audio-guide-generate (ТЕКСТЫ)"
   ],
-  "Settings…": [
-   "Настройки…"
+  "English": [
+   "Английский"
   ],
-  "Exit": [
-   "Выход"
+  "French": [
+   "Французский"
   ],
-  "No graphic display: use audio-guida-generate in the terminal.": [
-   "Нет графического дисплея: используйте audio-guida-generate в терминале."
+  "German": [
+   "Немецкий"
   ],
-  "Missing program {mancano}.": [
-   "Отсутствует программа {mancano}."
+  "Italian": [
+   "Итальянский"
+  ],
+  "Spanish": [
+   "Испанский"
+  ],
+  "Russian": [
+   "Русский"
+  ],
+  "[ERROR] impostazioni.json is unreadable: {e}": [
+   "[ОШИБКА] Не удается прочитать impostazioni.json: {e}"
+  ],
+  "test = only tests present in testi_TEST/; all = all texts": [
+   "test = только тесты в testi_TEST/; all = все тексты"
+  ],
+  "optional: only these languages ({LINGUE})": [
+   "необязательно: только эти языки ({LINGUE})"
+  ],
+  "only texts that start like this, e.g. --solo 05_1 13": [
+   "только тексты, начинающиеся так, например --solo 05_1 13"
+  ],
+  "TEST/audio/ (test) or audio_out/ (all) folder to work on": [
+   "папка TEST/audio/ (test) или audio_out/ (all) для работы"
+  ],
+  "[ERROR] Unknown language: {sbagliate}. Valid: {LINGUE}": [
+   "[ОШИБКА] Неизвестный язык: {sbagliate}. Доступные: {LINGUE}"
+  ],
+  "{name}/{stem} is marked as approved: uncheck to change it": [
+   "{name}/{stem} помечен как утвержденный: снимите галочку, чтобы изменить"
+  ],
+  "{x:.1f}/{x2:.1f} GB": [
+   "{x:.1f}/{x2:.1f} ГБ"
+  ],
+  "missing {lingua} sample for voice «{nome_voce}» ({wav})": [
+   "отсутствует образец ({lingua}) для голоса «{nome_voce}» ({wav})"
+  ],
+  "HTTP {code}: {x}": [
+   "HTTP {code}: {x}"
   ],
   "unsupported format: {suffix}": [
    "неподдерживаемый формат: {suffix}"
@@ -2648,111 +3128,6 @@
   "adds languages": [
    "добавляет языки"
   ],
-  "Language of the system": [
-   "Язык системы"
-  ],
-  "Valid from the next time you open the program.": [
-   "Вступит в силу при следующем открытии программы."
-  ],
-  "The language was not saved:\n{e}": [
-   "Не удалось сохранить язык:\n{e}"
-  ],
-  "Get new and corrected translations from GitHub": [
-   "Получить новые и исправленные переводы с GitHub"
-  ],
-  "Look for them now": [
-   "Проверить сейчас"
-  ],
-  "Add a language": [
-   "Добавить язык"
-  ],
-  "New language:": [
-   "Новый язык:"
-  ],
-  "Translated by:": [
-   "Переводит:"
-  ],
-  "Forget the key": [
-   "Забыть ключ"
-  ],
-  "Get one": [
-   "Получить"
-  ],
-  "Your key:": [
-   "Ваш ключ:"
-  ],
-  "Translate and add": [
-   "Перевести и добавить"
-  ],
-  "The texts of the app go to the service you choose, with your key: any cost is yours. The language stays on this computer.": [
-   "Тексты приложения отправляются в выбранный вами сервис с вашим ключом: все расходы за ваш счёт. Язык остаётся на этом компьютере."
-  ],
-  "Change the key…": [
-   "Изменить ключ…"
-  ],
-  "Enter the key…": [
-   "Введите ключ…"
-  ],
-  "%1 (texts in English: %2)": [
-   "%1 (тексты на английском: %2)"
-  ],
-  "Complete": [
-   "Дополнить"
-  ],
-  "Save to a file…": [
-   "Сохранить в файл…"
-  ],
-  "The key is not valid.": [
-   "Ключ недействителен."
-  ],
-  "The service is overloaded: try again in a while.": [
-   "Служба перегружена: повторите попытку позже."
-  ],
-  "The credit is over.": [
-   "Кредит исчерпан."
-  ],
-  "The key is missing.": [
-   "Ключ отсутствует."
-  ],
-  "The limit of this key is reached: try again later.": [
-   "Достигнут лимит этого ключа: повторите попытку позже."
-  ],
-  "It did not work: try again, or with another service.": [
-   "Не удалось выполнить: повторите попытку или воспользуйтесь другой службой."
-  ],
-  "No answer: check the connection.": [
-   "Нет ответа: проверьте подключение."
-  ],
-  "Working…": [
-   "Выполняется…"
-  ],
-  "Updated: %1": [
-   "Обновлено: %1"
-  ],
-  "The translations are up to date.": [
-   "Переводы актуальны."
-  ],
-  "%1 added. Texts still in English: %2.": [
-   "Добавлено: %1. Текстов на английском: %2."
-  ],
-  "%1 is ready: choose it above.": [
-   "%1 готов: выберите его выше."
-  ],
-  "API key of %1:": [
-   "API-ключ для %1:"
-  ],
-  "Key saved in the keyring.": [
-   "Ключ сохранен в связке ключей."
-  ],
-  "There is no keyring: the key is in a file only you can read.": [
-   "Связки ключей нет: ключ хранится в файле, который можете прочитать только вы."
-  ],
-  "Where should the language be saved?": [
-   "Где следует сохранить язык?"
-  ],
-  "Language saved.": [
-   "Язык сохранен."
-  ],
   "VoiceStudio is not installed (AUR package voicestudio-git)": [
    "VoiceStudio не установлен (пакет AUR voicestudio-git)"
   ],
@@ -2807,12 +3182,6 @@
   "All ready.": [
    "Всё готово."
   ],
-  "invalid value for {id}: {testo}": [
-   "недопустимое значение для {id}: {testo}"
-  ],
-  "unknown option: {a}": [
-   "неизвестная опция: {a}"
-  ],
   "MULTILINGUAL AUDIO GUIDES": [
    "МНОГОЯЗЫЧНЫЕ АУДИОГИДЫ"
   ],
@@ -2863,6 +3232,27 @@
   ],
   "to redo it: python3 2_genera_audio.py tutto {lang} --solo {name} --cartella {name2} --rifai, then 3_unisci_audio.py with the same choices (without --rifai)": [
    "чтобы переделать: python3 2_genera_audio.py tutto {lang} --solo {name} --cartella {name2} --rifai, затем 3_unisci_audio.py с тем же выбором (без --rifai)"
+  ],
+  "Red alert": [
+   "Красная тревога"
+  ],
+  "Amber watch": [
+   "Желтый дозор"
+  ],
+  "Green phosphor": [
+   "Зелёный люминофор"
+  ],
+  "Purple magma": [
+   "Фиолетовая магма"
+  ],
+  "Cyberpunk light": [
+   "Cyberpunk светлая"
+  ],
+  "Cyberpunk": [
+   "Cyberpunk"
+  ],
+  "Audio guides in many languages with Qwen3-TTS (needs NVIDIA)": [
+   "Аудиогиды на многих языках с Qwen3-TTS (требуется NVIDIA)"
   ]
  }
 }

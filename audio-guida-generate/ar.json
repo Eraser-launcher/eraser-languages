@@ -1,6 +1,6 @@
 {
  "language": "ar",
- "revision": 9,
+ "revision": 12,
  "texts": {
   "Prepare short sentences to turn into audio": [
    "قم بتجهيز جمل قصيرة لتحويلها إلى صوت"
@@ -1406,12 +1406,6 @@
   "Path to the folder containing texts, voices, TEST and PRODUCTIONS. If it does not exist, it will be created on the next startup. Leave empty for ~/Documenti/Audio-Guida.": [
    "مسار المجلد الذي يحتوي على النصوص والأصوات وTEST وPRODUCTIONS. إذا لم يكن موجوداً، سيتم إنشاؤه عند بدء التشغيل التالي. اتركه فارغاً لـ ~/Documenti/Audio-Guida."
   ],
-  "This takes effect from the next window startup.": [
-   "يسري هذا المفعول بدءاً من تشغيل النافذة التالي."
-  ],
-  "Startup with the system unchanged: {e}": [
-   "بدء التشغيل مع عدم تغير النظام: {e}"
-  ],
   "VoiceStudio history: {x}.": [
    "سجل VoiceStudio: {x}."
   ],
@@ -1528,24 +1522,6 @@
   ],
   "ENTER chooses another folder (applies from next restart)": [
    "ENTER يختار مجلداً آخر (يسري بدءاً من إعادة التشغيل التالية)"
-  ],
-  "{x} System window title bar": [
-   "{x} شريط عنوان نافذة النظام"
-  ],
-  "in graphic window only: instead of themed buttons · applies from next restart": [
-   "في النافذة الرسومية فقط: بدلاً من الأزرار ذات السمات · يسري بدءاً من إعادة التشغيل التالية"
-  ],
-  "{x} With ✕ stays next to the clock": [
-   "{x} مع ✕ يظل بجوار الساعة"
-  ],
-  "in graphic window only: work continues · to exit: icon → Exit": [
-   "في النافذة الرسومية فقط: يستمر العمل · للخروج: أيقونة → خروج"
-  ],
-  "{x} Start with system": [
-   "{x} البدء مع النظام"
-  ],
-  "on login only the icon appears next to the clock": [
-   "عند تسجيل الدخول تظهر الأيقونة فقط بجوار الساعة"
   ],
   "Check VoiceStudio and models": [
    "التحقق من VoiceStudio والنماذج"
@@ -1811,6 +1787,9 @@
   "audio-guida-generate must be opened in a terminal.": [
    "يجب فتح audio-guida-generate في نافذة طرفية (terminal)."
   ],
+  "{nome} is protected: open it from its window, which asks for the authorization.": [
+   "{nome} محمي: افتحه من نافذته، التي تطلب التفويض."
+  ],
   "Missing program: {c}.": [
    "البرنامج المفقود: {c}."
   ],
@@ -1822,6 +1801,267 @@
   ],
   "Error: {e}": [
    "خطأ: {e}"
+  ],
+  "GitHub is not reachable: {e}": [
+   "GitHub لا يستجيب: {e}"
+  ],
+  "GitHub is not reachable or access denied:": [
+   "GitHub غير قابلة للوصول أو تم رفض الوصول:"
+  ],
+  "the versions on GitHub cannot be read (you need the invitation and “gh auth login”)": [
+   "تعذر قراءة الإصدارات على GitHub (تحتاج إلى الدعوة و «gh auth login»)"
+  ],
+  "this is the development folder: it does not update itself": [
+   "هذا مجلد التطوير: لا يتم تحديثه تلقائيًا"
+  ],
+  "the update failed:": [
+   "فشل التحديث:"
+  ],
+  "Color theme": [
+   "سمة الألوان"
+  ],
+  "Dark theme": [
+   "داكن"
+  ],
+  "Light theme": [
+   "فاتح"
+  ],
+  "Language of the system": [
+   "لغة النظام"
+  ],
+  "Start at system login (hidden in tray)": [
+   "الفتح عند تسجيل الدخول (مخفي في صينية النظام)"
+  ],
+  "✕ hides it in the tray instead of closing it": [
+   "✕ يخفيه في علبة النظام بدلاً من إغلاقه"
+  ],
+  "Look for a new version every time the app opens": [
+   "التحقق من وجود إصدار جديد عند فتح التطبيق"
+  ],
+  "Change of theme": [
+   "تغيير المظهر"
+  ],
+  "Title bar": [
+   "شريط العنوان"
+  ],
+  "{nome} is protected: your authorization is needed to open it.": [
+   "{nome} محمي: يلزم إذنك لفتحه."
+  ],
+  "the password must have at least {MIN_PASSWORD} characters": [
+   "يجب أن تتكون كلمة المرور من {MIN_PASSWORD} أحرف على الأقل"
+  ],
+  "time's up: the key was not touched": [
+   "انتهى الوقت: لم يتم لمس المفتاح"
+  ],
+  "this key wants its PIN: write it and try again": [
+   "هذا المفتاح يحتاج إلى رقم PIN الخاص به: اكتبه وحاول مرة أخرى"
+  ],
+  "wrong PIN (after too many attempts the key locks itself)": [
+   "رقم PIN خاطئ (بعد محاولات كثيرة يتم قفل المفتاح تلقائيًا)"
+  ],
+  "PIN locked: unplug the key and plug it in again, or it has to be reset": [
+   "تم قفل رقم PIN: افصل المفتاح وأوصله مرة أخرى، أو يجب إعادة تعيينه"
+  ],
+  "this key is not among the registered ones": [
+   "هذا المفتاح ليس من بين المفاتيح المسجلة"
+  ],
+  "the key was not touched in time": [
+   "لم يتم لمس المفتاح في الوقت المناسب"
+  ],
+  "no message": [
+   "لا توجد رسالة"
+  ],
+  "the key did not reply: {x}": [
+   "لم يستجب المفتاح: {x}"
+  ],
+  "the reply of the key is not valid: {x}": [
+   "رد المفتاح غير صالح: {x}"
+  ],
+  "this key is not among the registered ones (no PIN was sent)": [
+   "هذا المفتاح ليس من بين المفاتيح المسجلة (لم يتم إرسال رقم PIN)"
+  ],
+  "the PIN of the key is needed too": [
+   "مطلوب أيضًا رقم PIN الخاص بالمفتاح"
+  ],
+  "the signature of the key is not valid": [
+   "توقيع المفتاح غير صالح"
+  ],
+  "authorization": [
+   "التفويض"
+  ],
+  "Authorization": [
+   "التفويض"
+  ],
+  "Both are needed: the password and the security key.": [
+   "كلاهما مطلوب: كلمة المرور ومفتاح الأمان."
+  ],
+  "Password": [
+   "كلمة المرور"
+  ],
+  "Unlock": [
+   "فتح القفل"
+  ],
+  "Security key": [
+   "مفتاح الأمان"
+  ],
+  "PIN of the key": [
+   "رقم PIN الخاص بالمفتاح"
+  ],
+  "Press the name of your key, then touch it when it blinks.": [
+   "اضغط على اسم مفتاحك، ثم العبث به عندما ييوميض."
+  ],
+  "↻ Look for the keys": [
+   "↻ البحث عن المفاتيح"
+  ],
+  "I lost the password or the key": [
+   "لقد فقدت كلمة المرور أو المفتاح"
+  ],
+  "Cancel": [
+   "إلغاء"
+  ],
+  "Good. Now the password.": [
+   "رائع. الآن كلمة المرور."
+  ],
+  "Good. Now the security key.": [
+   "رائع. الآن مفتاح الأمان."
+  ],
+  "No key plugged in.": [
+   "لا توجد مفاتيح متصلة."
+  ],
+  "Wrong password.": [
+   "كلمة المرور خاطئة."
+  ],
+  "Recovery code": [
+   "رمز الاسترداد"
+  ],
+  "Write the recovery code you saved when you turned the protection on:": [
+   "اكتب رمز الاسترداد الذي حفظته عند تفعيل الحماية:"
+  ],
+  "Wrong recovery code.": [
+   "رمز الاسترداد غير صحيح."
+  ],
+  "Touch the security key (it is blinking)…": [
+   "المس مفتاح الأمان (يومض)..."
+  ],
+  "Set password": [
+   "تعيين كلمة المرور"
+  ],
+  "Remove password": [
+   "إزالة كلمة المرور"
+  ],
+  "Security keys (YubiKey, Token2…)": [
+   "مفاتيح الأمان (YubiKey، Token2…)"
+  ],
+  "+ Register a key": [
+   "+ تسجيل مفتاح"
+  ],
+  "With the security key ask for the PIN too, not only the touch": [
+   "باستخدام مفتاح الأمان، اطلب رقم PIN أيضاً وليس اللمس فقط"
+  ],
+  "When and how": [
+   "متى وكيف"
+  ],
+  "Ask to open {nome}": [
+   "طلب الإذن عند فتح {nome}"
+  ],
+  "One is enough: password or key": [
+   "يكفي واحد فقط: كلمة المرور أو المفتاح"
+  ],
+  "Both are needed: password and key": [
+   "كلاهما مطلوب: كلمة المرور والمفتاح"
+  ],
+  "New recovery code": [
+   "رمز استرداد جديد"
+  ],
+  "It keeps out whoever uses your computer for a moment. It does not encrypt the files: whoever can reach them can still read them, and can remove the protection by deleting {file}.": [
+   "تمنع من يستخدم حاسوبك للحظات. لا تشفّر الملفات: من يمكنه الوصول إليها يستطيع قراءتها، ويمكنه إزالة الحماية بحذف {file}."
+  ],
+  "To change the protection your authorization is needed.": [
+   "لتغيير الحماية، يلزم الحصول على إذنك."
+  ],
+  "Write down this code and keep it in a safe place: it opens {nome} if you lose the password or the key. It is shown only now.": [
+   "اكتب هذا الرمز واحتفظ به في مكان آمن: فهو يفتح {nome} إذا فقدت كلمة المرور أو المفتاح. يظهر هذا الرمز الآن فقط."
+  ],
+  "Copy and close": [
+   "نسخ وإغلاق"
+  ],
+  "I wrote it down": [
+   "لقد قمت بكتابته"
+  ],
+  "No password": [
+   "بلا كلمة مرور"
+  ],
+  "Password set": [
+   "تم تعيين كلمة المرور"
+  ],
+  "Change password": [
+   "تغيير كلمة المرور"
+  ],
+  "Remove": [
+   "إزالة"
+  ],
+  "Protection off: set a password or register a key.": [
+   "الحماية معطلة: قم بتعيين كلمة مرور أو تسجيل مفتاح."
+  ],
+  "The box below is not ticked: the authorization is never asked for.": [
+   "المربع أدناه غير محدد: لن يُطلب الإذن أبدًا."
+  ],
+  "New password (at least {MIN_PASSWORD} characters):": [
+   "كلمة المرور الجديدة ({MIN_PASSWORD} أحرف على الأقل):"
+  ],
+  "Write it again:": [
+   "اكتبها مرة أخرى:"
+  ],
+  "The two passwords are different.": [
+   "كلمتا المرور غير متطابقتين."
+  ],
+  "Key": [
+   "مفتاح"
+  ],
+  "The tools of libfido2 are missing (package “libfido2” or “fido2-tools”).": [
+   "أدوات libfido2 غير موجودة (الحزمة “libfido2” أو “fido2-tools”)."
+  ],
+  "No key plugged in: plug it in and try again.": [
+   "لا يوجد مفتاح متصل: قم بتوصيله وحاول مرة أخرى."
+  ],
+  "Register a key": [
+   "تسجيل مفتاح"
+  ],
+  "Write the PIN if the key has one, then press its name and touch it when it blinks.": [
+   "اكتب رقم PIN إذا كان المفتاح يمتلك واحداً، ثم اضغط على اسمه ولمسه عندما يومض."
+  ],
+  "PIN of the key (empty if it has none)": [
+   "رقم PIN الخاص بالمفتاح (اتركه فارغاً إذا لم يكن له رقم)"
+  ],
+  "Name to give it, for example “YubiKey of the key ring”": [
+   "الاسم المراد تعيينه، مثل “YubiKey الخاص بسلسلة المفاتيح”"
+  ],
+  "Encrypted vault": [
+   "خزنة مشفرة"
+  ],
+  "Ready: what you protect becomes unreadable without its password or security key.": [
+   "جاهز: يصبح ما تحميه غير قابل للقراءة بدون كلمة المرور أو مفتاح الأمان الخاص به."
+  ],
+  "Vault folder": [
+   "مجلد الخزنة"
+  ],
+  "Usual folder": [
+   "المجلد المعتاد"
+  ],
+  "Choose…": [
+   "اختر…"
+  ],
+  "It is used for what you protect from now on: what is already protected stays where it is.": [
+   "يسري هذا على ما تحميه من الآن فصاعداً: أما ما هو محمي مسبقاً فيبقى في مكانه."
+  ],
+  "🔒 Lock everything now": [
+   "🔒 قفل كل شيء الآن"
+  ],
+  "Everything is locked.": [
+   "تم قفل كل شيء."
+  ],
+  "Still open, some program is using them: {nomi}": [
+   "لا يزال مفتوحاً، هناك برنامج يستخدمه: {nomi}"
   ],
   "to open «{nome}» you need the password or the security key": [
    "فتح «{nome}» يتطلب كلمة المرور أو مفتاح الأمان"
@@ -1852,9 +2092,6 @@
   ],
   "incorrect password": [
    "كلمة المرور غير صحيحة"
-  ],
-  "no message": [
-   "لا توجد رسالة"
   ],
   "{cosa} failed (cppcryptfs): {ultima}": [
    "فشل {cosa} (cppcryptfs): {ultima}"
@@ -2012,9 +2249,6 @@
   "no key connected: connect it and press ↻": [
    "لا يوجد مفتاح متصل: قم بتوصيله واضغط على ↻"
   ],
-  "Password": [
-   "كلمة المرور"
-  ],
   "Security key (YubiKey, Token2…: touch + PIN)": [
    "مفتاح الأمان (YubiKey، Token2…: لمس + رقم PIN)"
   ],
@@ -2027,9 +2261,6 @@
   "Repeat": [
    "إعادة"
   ],
-  "Key": [
-   "مفتاح"
-  ],
   "Search for connected keys again": [
    "البحث عن المفاتيح المتصلة مرة أخرى"
   ],
@@ -2041,9 +2272,6 @@
   ],
   "Hide from the list (reopen with «Open hidden…» by typing the exact name)": [
    "إخفاء من القائمة (أعد فتحه عبر «فتح العناصر المخفية…» بكتابة الاسم بدقة)"
-  ],
-  "Cancel": [
-   "إلغاء"
   ],
   "The password must have at least 8 characters.": [
    "يجب أن تتكون كلمة المرور من 8 أحرف على الأقل."
@@ -2147,17 +2375,11 @@
   "● protected with {metodo}. It is open now (readable only in memory, by you): it closes again when you close the program, open another one or press «Lock now».": [
    "● محمي بواسطة {metodo}. إنه مفتوح الآن (يمكن قراءته فقط في الذاكرة، من قبلك): سيغلق مرة أخرى عند إغلاق البرنامج، أو فتح برنامج آخر أو الضغط على «قفل الآن»."
   ],
-  "Encrypted vault": [
-   "خزنة مشفرة"
-  ],
   "Closes it and makes it unreadable": [
    "يغلقه ويجعله غير قابل للقراءة"
   ],
   "🔒 Lock now": [
    "🔒 قفل الآن"
-  ],
-  "Change password": [
-   "تغيير كلمة المرور"
   ],
   "Change method or key…": [
    "تغيير الطريقة أو المفتاح…"
@@ -2185,9 +2407,6 @@
   ],
   "By protecting it, everything in its folder goes into an encrypted folder (the vault, AES-256): without a password or security key, it is unreadable.": [
    "من خلال حمايته، ينتقل كل ما يوجد في مجلدها إلى مجلد مشفر (الخزنة، AES-256): بدون كلمة مرور أو مفتاح أمان، يصبح غير قابل للقراءة."
-  ],
-  "Vault folder": [
-   "مجلد الخزنة"
   ],
   "🔒 Protect…": [
    "🔒 حماية…"
@@ -2270,66 +2489,6 @@
   "Back in the clear.": [
    "العودة إلى وضع الوضوح."
   ],
-  "Starts at system login (hidden in the tray)": [
-   "يبدأ عند تسجيل الدخول للنظام (مخفي في منطقة التعليمات البرمجية)"
-  ],
-  "Clicking ✕ minimizes to the tray instead of closing": [
-   "النقر على ✕ يصغر النافذة إلى منطقة النظام بدلاً من إغلاقها"
-  ],
-  "System window title bar (from next start)": [
-   "شريط عنوان نافذة النظام (من التشغيل القادم)"
-  ],
-  "[ERROR] {e}: open it from audio-guide-generate (TEXTS)": [
-   "[خطأ] {e}: افتحه من audio-guide-generate (TEXTS)"
-  ],
-  "English": [
-   "الإنجليزية"
-  ],
-  "French": [
-   "الفرنسية"
-  ],
-  "German": [
-   "الألمانية"
-  ],
-  "Italian": [
-   "الإيطالية"
-  ],
-  "Spanish": [
-   "الإسبانية"
-  ],
-  "Russian": [
-   "الروسية"
-  ],
-  "[ERROR] impostazioni.json is unreadable: {e}": [
-   "[خطأ] impostazioni.json غير مقروء: {e}"
-  ],
-  "test = only tests present in testi_TEST/; all = all texts": [
-   "test = الاختبارات الموجودة في testi_TEST/ فقط؛ all = كل النصوص"
-  ],
-  "optional: only these languages ({LINGUE})": [
-   "اختياري: هذه اللغات فقط ({LINGUE})"
-  ],
-  "only texts that start like this, e.g. --solo 05_1 13": [
-   "النصوص التي تبدأ هكذا فقط، مثل --solo 05_1 13"
-  ],
-  "TEST/audio/ (test) or audio_out/ (all) folder to work on": [
-   "مجلد TEST/audio/ (test) أو audio_out/ (all) للعمل عليه"
-  ],
-  "[ERROR] Unknown language: {sbagliate}. Valid: {LINGUE}": [
-   "[خطأ] لغة غير معروفة: {sbagliate}. الصالحة: {LINGUE}"
-  ],
-  "{name}/{stem} is marked as approved: uncheck to change it": [
-   "{name}/{stem} معلم كمعتمد: أزل التحديد لتغييره"
-  ],
-  "{x:.1f}/{x2:.1f} GB": [
-   "{x:.1f}/{x2:.1f} جيجابايت"
-  ],
-  "missing {lingua} sample for voice «{nome_voce}» ({wav})": [
-   "عينة {lingua} للصوت «{nome_voce}» ({wav}) مفقودة"
-  ],
-  "HTTP {code}: {x}": [
-   "HTTP {code}: {x}"
-  ],
   "Maximize / restore": [
    "تكبير / استعادة"
   ],
@@ -2341,6 +2500,291 @@
   ],
   "Something went wrong, but {nome} remains open.\n\n{breve}\n\nDetails in {registro}": [
    "حدث خطأ ما، لكن {nome} يظل مفتوحاً.\n\n{breve}\n\nالتفاصيل في {registro}"
+  ],
+  "⚙ Settings": [
+   "⚙ الإعدادات"
+  ],
+  "Show / hide": [
+   "إظهار / إخفاء"
+  ],
+  "Settings…": [
+   "الإعدادات…"
+  ],
+  "Exit": [
+   "خروج"
+  ],
+  "Updates": [
+   "التحديثات"
+  ],
+  "{nome} {versione} is up to date.": [
+   "{nome} {versione} محدث."
+  ],
+  "New version": [
+   "إصدار جديد"
+  ],
+  "{nome} {ultima} is available (here: {versione}).": [
+   "{nome} {ultima} متاح (هنا: {versione})."
+  ],
+  "Update": [
+   "تحديث"
+  ],
+  "updating…": [
+   "جاري التحديث…"
+  ],
+  "Done. Open {nome} again now, to use the new version?": [
+   "تم. هل تريد إعادة فتح {nome} الآن لاستخدام الإصدار الجديد؟"
+  ],
+  "Running in the tray: click the icon to reopen, right-click → Exit to close.": [
+   "يعمل في علبة النظام: انقر على الأيقونة لإعادة الفتح، وانقر بالزر الأيمن → خروج للإغلاق."
+  ],
+  "Opening and closing": [
+   "الفتح والإغلاق"
+  ],
+  "To close it for good: right-click on the icon in the tray → Exit.": [
+   "لإغلاق التطبيق نهائيًا: انقر بالزر الأيمن على الأيقونة في علبة النظام → خروج."
+  ],
+  "Change": [
+   "تغيير"
+  ],
+  "Theme": [
+   "السمة"
+  ],
+  "Dark from": [
+   "داكن من الساعة"
+  ],
+  "until": [
+   "حتى"
+  ],
+  "+ New theme from this one": [
+   "+ سمة جديدة من هذه السمة"
+  ],
+  "Folder of the themes": [
+   "مجلد السمات"
+  ],
+  "Window": [
+   "النافذة"
+  ],
+  "Size of the text (not with the theme of the system)": [
+   "حجم النص (لا ينطبق مع سمة النظام)"
+  ],
+  "More languages…": [
+   "المزيد من اللغات…"
+  ],
+  "Add a language with your own AI key, and look for corrected translations": [
+   "إضافة لغة باستخدام مفتاح الذكاء الاصطناعي الخاص بك، والبحث عن ترجمات صحيحة"
+  ],
+  "Valid from the next time you open the app.": [
+   "يسري اعتباراً من المرة القادمة التي تفتح فيها التطبيق."
+  ],
+  "Press a small square to change that color.": [
+   "اضغط على مربع صغير لتغيير هذا اللون."
+  ],
+  "To change the colors create a theme of yours from this one.": [
+   "لتغيير الألوان، أنشئ سمة خاصة بك بناءً على هذه السمة."
+  ],
+  "Name of the theme:": [
+   "اسم السمة:"
+  ],
+  "New theme": [
+   "سمة جديدة"
+  ],
+  "Languages": [
+   "اللغات"
+  ],
+  "Look for updates now": [
+   "التحقق من وجود تحديثات الآن"
+  ],
+  "This copy ({cartella}) does not update itself.": [
+   "هذه النسخة ({cartella}) لا يتم تحديثها تلقائيًا."
+  ],
+  "Settings": [
+   "الإعدادات"
+  ],
+  "General": [
+   "عام"
+  ],
+  "Keys": [
+   "المفاتيح"
+  ],
+  "Appearance": [
+   "المظهر"
+  ],
+  "Protection": [
+   "الحماية"
+  ],
+  "Get new and corrected translations from GitHub": [
+   "احصل على ترجمات جديدة ومصححة من GitHub"
+  ],
+  "Look for them now": [
+   "البحث عنها الآن"
+  ],
+  "Add a language": [
+   "إضافة لغة"
+  ],
+  "New language:": [
+   "لغة جديدة:"
+  ],
+  "Translated by:": [
+   "ترجمة:"
+  ],
+  "Forget the key": [
+   "نسيان المفتاح"
+  ],
+  "Get one": [
+   "احصل على واحد"
+  ],
+  "Your key:": [
+   "مفتاحك:"
+  ],
+  "Translate and add": [
+   "ترجمة وإضافة"
+  ],
+  "The texts of the app go to the service you choose, with your key: any cost is yours. The language stays on this computer.": [
+   "نصوص التطبيق تذهب إلى الخدمة التي تختارها، باستخدام مفتاحك: أي تكلفة تقع على عاتقك. لغة التطبيق تبقى على هذا الحاسوب."
+  ],
+  "Change the key…": [
+   "تغيير المفتاح…"
+  ],
+  "Enter the key…": [
+   "أدخل المفتاح…"
+  ],
+  "%1 (texts in English: %2)": [
+   "%1 (النصوص بالإنجليزية: %2)"
+  ],
+  "Complete": [
+   "إكمال"
+  ],
+  "Save to a file…": [
+   "الحفظ إلى ملف…"
+  ],
+  "The key is not valid.": [
+   "المفتاح غير صالح."
+  ],
+  "The service is overloaded: try again in a while.": [
+   "الخدمة مشغولة جداً: حاول مرة أخرى لاحقاً."
+  ],
+  "The credit is over.": [
+   "انتهى الرصيد."
+  ],
+  "The key is missing.": [
+   "المفتاح مفقود."
+  ],
+  "The limit of this key is reached: try again later.": [
+   "تم بلوغ الحد الأقصى لهذا المفتاح: حاول مرة أخرى لاحقاً."
+  ],
+  "It did not work: try again, or with another service.": [
+   "لم ينجح الأمر: حاول مرة أخرى، أو استخدم خدمة أخرى."
+  ],
+  "No answer: check the connection.": [
+   "لا توجد استجابة: تحقق من الاتصال."
+  ],
+  "Working…": [
+   "جاري العمل…"
+  ],
+  "Updated: %1": [
+   "المحدث: %1"
+  ],
+  "The translations are up to date.": [
+   "الترجمات محدثة."
+  ],
+  "%1 added. Texts still in English: %2.": [
+   "تمت إضافة %1. النصوص التي لا تزال بالإنجليزية: %2."
+  ],
+  "%1 is ready: choose it above.": [
+   "%1 جاهز: اختره أعلاه."
+  ],
+  "API key of %1:": [
+   "مفتاح API الخاص بـ %1:"
+  ],
+  "Key saved in the keyring.": [
+   "تم حفظ المفتاح في سلسلة المفاتيح."
+  ],
+  "There is no keyring: the key is in a file only you can read.": [
+   "لا توجد سلسلة مفاتيح: تم حفظ المفتاح في ملف لا يمكن لأحد سواك قراءته."
+  ],
+  "Where should the language be saved?": [
+   "أين تريد حفظ اللغة؟"
+  ],
+  "Language saved.": [
+   "تم حفظ اللغة."
+  ],
+  "invalid value for {id}: {testo}": [
+   "قيمة غير صالحة لـ {id}: {testo}"
+  ],
+  "unknown option: {a}": [
+   "خيار غير معروف: {a}"
+  ],
+  "Click a box and press the keys you want. Two for each command; Delete empties the box.": [
+   "انقر فوق مربع واضغط على المفاتيح التي تريدها. مفتاحان لكل أمر؛ زر Delete يفرغ المربع."
+  ],
+  "Command": [
+   "الأمر"
+  ],
+  "Or": [
+   "أو"
+  ],
+  "Back to the original keys": [
+   "العودة إلى المفاتيح الأصلية"
+  ],
+  "Those keys were of “{nome}”: now it does not have them any more.": [
+   "تلك المفاتيح تخص «{nome}»: لم تعد مخصصة له بعد الآن."
+  ],
+  "Background": [
+   "الخلفية"
+  ],
+  "Borders": [
+   "الحدود"
+  ],
+  "Fields": [
+   "الحقول"
+  ],
+  "Panels": [
+   "لوحات"
+  ],
+  "Primary": [
+   "أساسي"
+  ],
+  "Accent": [
+   "اللون الرئيسي"
+  ],
+  "Buttons": [
+   "الأزرار"
+  ],
+  "Danger": [
+   "خطر"
+  ],
+  "Good": [
+   "جيد"
+  ],
+  "Warning": [
+   "تحذير"
+  ],
+  "Faint text": [
+   "نص باهت"
+  ],
+  "Text on the primary color": [
+   "النص على اللون الرئيسي"
+  ],
+  "Always the same": [
+   "دائمًا نفسه"
+  ],
+  "Light or dark by the clock": [
+   "فاتح أو داكن حسب الوقت"
+  ],
+  "Light or dark like the system": [
+   "فاتح أو داكن مثل النظام"
+  ],
+  "Like the theme": [
+   "مثل السمة"
+  ],
+  "Of the app": [
+   "للتطبيق"
+  ],
+  "Of the system": [
+   "للنظام"
+  ],
+  "The one of the system": [
+   "سمة النظام"
   ],
   "{testo} characters · Ctrl+Enter to confirm": [
    "{testo} حرفاً · Ctrl+Enter للتأكيد"
@@ -2366,9 +2810,6 @@
   "＋ Folder…": [
    "＋ مجلد…"
   ],
-  "Remove": [
-   "إزالة"
-  ],
   "Texts (*.txt *.md *.docx *.odt *.pdf)": [
    "النصوص (*.txt *.md *.docx *.odt *.pdf)"
   ],
@@ -2383,6 +2824,9 @@
   ],
   "Value": [
    "القيمة"
+  ],
+  "Missing program {mancano}.": [
+   "البرنامج مفقود {mancano}."
   ],
   "🔒 Protected": [
    "🔒 محمي"
@@ -2404,12 +2848,6 @@
   ],
   "📂 Data folder": [
    "📂 مجلد البيانات"
-  ],
-  "Language…": [
-   "اللغة…"
-  ],
-  "Choose the language of the program, or add one": [
-   "اختر لغة البرنامج، أو أضف لغة جديدة"
   ],
   "filter the list (e.g. 05_1, a word from the sentence…)": [
    "تصفية القائمة (مثل 05_1، كلمة من الجملة…)"
@@ -2489,8 +2927,14 @@
   "Encrypts the texts, sentences, TESTS, and PRODUCTIONS of the series; voices remain in the data folder.": [
    "يشفر نصوص وجمل وTESTS وPRODUCTIONS الخاصة بالسلسلة؛ تظل الأصوات في مجلد البيانات."
   ],
-  "Running in the system tray: click the icon to reopen, right click → Exit to close.": [
-   "قيد التشغيل في منطقة النظام: انقر على الأيقونة لإعادة الفتح، انقر بزر الماوس الأيمن ← خروج للإغلاق."
+  "Data folder, voice engine, audio of the guides and Gemini key are in the section “{name}” of the main window.": [
+   "مجلد البيانات، محرك الأصوات، صوت الدليلات ومفتاح Gemini موجودة في قسم «{name}» بالنافذة الرئيسية."
+  ],
+  "Open “{name}”": [
+   "فتح «{name}»"
+  ],
+  "Audio guides": [
+   "الأدلة الصوتية"
   ],
   "A job is currently running ({title}). Exiting will stop it. Exit?": [
    "هناك عمل قيد التشغيل حالياً ({title}). سيؤدي الخروج إلى إيقافه. هل تريد الخروج؟"
@@ -2498,20 +2942,56 @@
   "Exit?": [
    "خروج؟"
   ],
-  "Show": [
-   "إظهار"
+  "[ERROR] {e}: open it from audio-guide-generate (TEXTS)": [
+   "[خطأ] {e}: افتحه من audio-guide-generate (TEXTS)"
   ],
-  "Settings…": [
-   "الإعدادات…"
+  "English": [
+   "الإنجليزية"
   ],
-  "Exit": [
-   "خروج"
+  "French": [
+   "الفرنسية"
   ],
-  "No graphic display: use audio-guida-generate in the terminal.": [
-   "لا توجد شاشة رسومية: استخدم audio-guida-generate في الطرفية."
+  "German": [
+   "الألمانية"
   ],
-  "Missing program {mancano}.": [
-   "البرنامج مفقود {mancano}."
+  "Italian": [
+   "الإيطالية"
+  ],
+  "Spanish": [
+   "الإسبانية"
+  ],
+  "Russian": [
+   "الروسية"
+  ],
+  "[ERROR] impostazioni.json is unreadable: {e}": [
+   "[خطأ] impostazioni.json غير مقروء: {e}"
+  ],
+  "test = only tests present in testi_TEST/; all = all texts": [
+   "test = الاختبارات الموجودة في testi_TEST/ فقط؛ all = كل النصوص"
+  ],
+  "optional: only these languages ({LINGUE})": [
+   "اختياري: هذه اللغات فقط ({LINGUE})"
+  ],
+  "only texts that start like this, e.g. --solo 05_1 13": [
+   "النصوص التي تبدأ هكذا فقط، مثل --solo 05_1 13"
+  ],
+  "TEST/audio/ (test) or audio_out/ (all) folder to work on": [
+   "مجلد TEST/audio/ (test) أو audio_out/ (all) للعمل عليه"
+  ],
+  "[ERROR] Unknown language: {sbagliate}. Valid: {LINGUE}": [
+   "[خطأ] لغة غير معروفة: {sbagliate}. الصالحة: {LINGUE}"
+  ],
+  "{name}/{stem} is marked as approved: uncheck to change it": [
+   "{name}/{stem} معلم كمعتمد: أزل التحديد لتغييره"
+  ],
+  "{x:.1f}/{x2:.1f} GB": [
+   "{x:.1f}/{x2:.1f} جيجابايت"
+  ],
+  "missing {lingua} sample for voice «{nome_voce}» ({wav})": [
+   "عينة {lingua} للصوت «{nome_voce}» ({wav}) مفقودة"
+  ],
+  "HTTP {code}: {x}": [
+   "HTTP {code}: {x}"
   ],
   "unsupported format: {suffix}": [
    "تنسيق غير مدعوم: {suffix}"
@@ -2648,111 +3128,6 @@
   "adds languages": [
    "يضيف لغات"
   ],
-  "Language of the system": [
-   "لغة النظام"
-  ],
-  "Valid from the next time you open the program.": [
-   "يسري مفعوله اعتبارًا من المرة القادمة التي تفتح فيها البرنامج."
-  ],
-  "The language was not saved:\n{e}": [
-   "لم يتم حفظ اللغة:\n{e}"
-  ],
-  "Get new and corrected translations from GitHub": [
-   "احصل على ترجمات جديدة ومصححة من GitHub"
-  ],
-  "Look for them now": [
-   "البحث عنها الآن"
-  ],
-  "Add a language": [
-   "إضافة لغة"
-  ],
-  "New language:": [
-   "لغة جديدة:"
-  ],
-  "Translated by:": [
-   "ترجمة:"
-  ],
-  "Forget the key": [
-   "نسيان المفتاح"
-  ],
-  "Get one": [
-   "احصل على واحد"
-  ],
-  "Your key:": [
-   "مفتاحك:"
-  ],
-  "Translate and add": [
-   "ترجمة وإضافة"
-  ],
-  "The texts of the app go to the service you choose, with your key: any cost is yours. The language stays on this computer.": [
-   "نصوص التطبيق تذهب إلى الخدمة التي تختارها، باستخدام مفتاحك: أي تكلفة تقع على عاتقك. لغة التطبيق تبقى على هذا الحاسوب."
-  ],
-  "Change the key…": [
-   "تغيير المفتاح…"
-  ],
-  "Enter the key…": [
-   "أدخل المفتاح…"
-  ],
-  "%1 (texts in English: %2)": [
-   "%1 (النصوص بالإنجليزية: %2)"
-  ],
-  "Complete": [
-   "إكمال"
-  ],
-  "Save to a file…": [
-   "الحفظ إلى ملف…"
-  ],
-  "The key is not valid.": [
-   "المفتاح غير صالح."
-  ],
-  "The service is overloaded: try again in a while.": [
-   "الخدمة مشغولة جداً: حاول مرة أخرى لاحقاً."
-  ],
-  "The credit is over.": [
-   "انتهى الرصيد."
-  ],
-  "The key is missing.": [
-   "المفتاح مفقود."
-  ],
-  "The limit of this key is reached: try again later.": [
-   "تم بلوغ الحد الأقصى لهذا المفتاح: حاول مرة أخرى لاحقاً."
-  ],
-  "It did not work: try again, or with another service.": [
-   "لم ينجح الأمر: حاول مرة أخرى، أو استخدم خدمة أخرى."
-  ],
-  "No answer: check the connection.": [
-   "لا توجد استجابة: تحقق من الاتصال."
-  ],
-  "Working…": [
-   "جاري العمل…"
-  ],
-  "Updated: %1": [
-   "المحدث: %1"
-  ],
-  "The translations are up to date.": [
-   "الترجمات محدثة."
-  ],
-  "%1 added. Texts still in English: %2.": [
-   "تمت إضافة %1. النصوص التي لا تزال بالإنجليزية: %2."
-  ],
-  "%1 is ready: choose it above.": [
-   "%1 جاهز: اختره أعلاه."
-  ],
-  "API key of %1:": [
-   "مفتاح API الخاص بـ %1:"
-  ],
-  "Key saved in the keyring.": [
-   "تم حفظ المفتاح في سلسلة المفاتيح."
-  ],
-  "There is no keyring: the key is in a file only you can read.": [
-   "لا توجد سلسلة مفاتيح: تم حفظ المفتاح في ملف لا يمكن لأحد سواك قراءته."
-  ],
-  "Where should the language be saved?": [
-   "أين تريد حفظ اللغة؟"
-  ],
-  "Language saved.": [
-   "تم حفظ اللغة."
-  ],
   "VoiceStudio is not installed (AUR package voicestudio-git)": [
    "VoiceStudio غير مثبت (حزمة AUR voicestudio-git)"
   ],
@@ -2807,12 +3182,6 @@
   "All ready.": [
    "كل شيء جاهز."
   ],
-  "invalid value for {id}: {testo}": [
-   "قيمة غير صالحة لـ {id}: {testo}"
-  ],
-  "unknown option: {a}": [
-   "خيار غير معروف: {a}"
-  ],
   "MULTILINGUAL AUDIO GUIDES": [
    "أدلة صوتية متعددة اللغات"
   ],
@@ -2863,6 +3232,27 @@
   ],
   "to redo it: python3 2_genera_audio.py tutto {lang} --solo {name} --cartella {name2} --rifai, then 3_unisci_audio.py with the same choices (without --rifai)": [
    "لإعادة إنشائه: python3 2_genera_audio.py tutto {lang} --solo {name} --cartella {name2} --rifai، ثم 3_unisci_audio.py بنفس الخيارات (بدون --rifai)"
+  ],
+  "Red alert": [
+   "تنبيه أحمر"
+  ],
+  "Amber watch": [
+   "مراقبة كهرمانية"
+  ],
+  "Green phosphor": [
+   "فوسفور أخضر"
+  ],
+  "Purple magma": [
+   "صهارة بنفسجية"
+  ],
+  "Cyberpunk light": [
+   "Cyberpunk الفاتح"
+  ],
+  "Cyberpunk": [
+   "Cyberpunk"
+  ],
+  "Audio guides in many languages with Qwen3-TTS (needs NVIDIA)": [
+   "أدلة صوتية بلغات عديدة باستخدام Qwen3-TTS (يتطلب NVIDIA)"
   ]
  }
 }

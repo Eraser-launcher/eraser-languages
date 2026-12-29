@@ -1,6 +1,6 @@
 {
  "language": "it",
- "revision": 7,
+ "revision": 8,
  "texts": {
   "GitHub is not reachable: {e}": [
    "GitHub non risponde: {e}"
@@ -2628,7 +2628,7 @@
    "<span style='color:{GRN}'>✔ Riassunto aggiornato</span> <span style='color:{DIM}'>({x}, {totale_secondi} di audio)</span>"
   ],
   "<span style='color:{DIM}'>AI notes: {note}</span>": [
-   "<p style='color:{DIM}'>Note dell'IA: {note}</p>"
+   "<span style='color:{DIM}'>Note dell'IA: {note}</span>"
   ],
   "<ul style='color:{YEL}'>{frasi}</ul>{corpo}{note}": [
    "<ul style='color:{YEL}'>{frasi}</ul>{corpo}{note}"
