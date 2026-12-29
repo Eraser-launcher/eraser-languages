@@ -1,6 +1,6 @@
 {
  "language": "ja",
- "revision": 12,
+ "revision": 13,
  "texts": {
   "Example: colored veil": [
    "例：カラーヴェール"
@@ -1721,6 +1721,9 @@
   "\n{MAGENTA}PRESET{FINE}  {GRIGIO}(soul-spark crea foto.jpg -p NAME){FINE}": [
    "\n{MAGENTA}PRESET{FINE}  {GRIGIO}(soul-spark crea foto.jpg -p NAME){FINE}"
   ],
+  ", yours": [
+   "、作成者"
+  ],
   "{GRIGIO}with Invoke: soul-spark invoke variante PHOTO --stile {invoke_variante}{FINE}": [
    "{GRIGIO}Invokeを使用: soul-spark invoke variante PHOTO --stile {invoke_variante}{FINE}"
   ],
@@ -1739,11 +1742,11 @@
   "\n{MAGENTA}GRID LAYOUTS{FINE}  {GRIGIO}(soul-spark griglia … -l NAME){FINE}": [
    "\n{MAGENTA}GRID LAYOUTS{FINE}  {GRIGIO}(soul-spark griglia … -l NAME){FINE}"
   ],
+  "{n} photo": [
+   "{n} 枚の写真"
+  ],
   "\n{MAGENTA}TEMPLATES{FINE}  {GRIGIO}(soul-spark slideshow|griglia --modello NAME foto…){FINE}": [
    "\n{MAGENTA}TEMPLATES{FINE}  {GRIGIO}(soul-spark slideshow|griglia --modello NAME foto…){FINE}"
-  ],
-  ", yours": [
-   "、作成者"
   ],
   "\n{MAGENTA}COLOR VARIANTS{FINE}  {GRIGIO}(--colori caldo,bn,t120 · groups: {GRUPPI}){FINE}": [
    "\n{MAGENTA}COLOR VARIANTS{FINE}  {GRIGIO}(--colori caldo,bn,t120 · グループ: {GRUPPI}){FINE}"
@@ -2495,8 +2498,8 @@
   "part of the Invoke model name (default: the first suitable one)": [
    "Invoke モデル名の一部（デフォルト：適した最初のモデル）"
   ],
-  "output folder (the PNG goes to <folder>/invoke/)": [
-   "出力先フォルダ（PNG は <folder>/invoke/ に保存されます）"
+  "output folder (the PNG goes to [folder]/invoke/)": [
+   "出力先フォルダ（PNG は [フォルダ]/invoke/ に保存されます）"
   ],
   "your prompts and the images born from each: generate with Invoke, compare with other sites, choose": [
    "プロンプトと、それぞれから生成された画像：Invoke で生成し、他のサイトと比較して選択する"
@@ -5650,9 +5653,6 @@
   ],
   "{k} of {n}  ·  {nome}": [
    "{n} 件中 {k} 件  ·  {nome}"
-  ],
-  "{n} photo": [
-   "{n} 枚の写真"
   ],
   "Available": [
    "利用可能"

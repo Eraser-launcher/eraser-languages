@@ -1,6 +1,6 @@
 {
  "language": "zh_CN",
- "revision": 10,
+ "revision": 11,
  "texts": {
   "Example: colored veil": [
    "示例：彩色面纱"
@@ -1721,6 +1721,9 @@
   "\n{MAGENTA}PRESET{FINE}  {GRIGIO}(soul-spark crea foto.jpg -p NAME){FINE}": [
    "\n{MAGENTA}预设{FINE}  {GRIGIO}(soul-spark crea foto.jpg -p NAME){FINE}"
   ],
+  ", yours": [
+   "，你的"
+  ],
   "{GRIGIO}with Invoke: soul-spark invoke variante PHOTO --stile {invoke_variante}{FINE}": [
    "{GRIGIO}使用 Invoke：soul-spark invoke variante PHOTO --stile {invoke_variante}{FINE}"
   ],
@@ -1739,11 +1742,11 @@
   "\n{MAGENTA}GRID LAYOUTS{FINE}  {GRIGIO}(soul-spark griglia … -l NAME){FINE}": [
    "\n{MAGENTA}网格布局{FINE}  {GRIGIO}(soul-spark griglia … -l NAME){FINE}"
   ],
+  "{n} photo": [
+   "{n} 张照片"
+  ],
   "\n{MAGENTA}TEMPLATES{FINE}  {GRIGIO}(soul-spark slideshow|griglia --modello NAME foto…){FINE}": [
    "\n{MAGENTA}模板{FINE}  {GRIGIO}(soul-spark slideshow|griglia --modello NAME foto…){FINE}"
-  ],
-  ", yours": [
-   "，你的"
   ],
   "\n{MAGENTA}COLOR VARIANTS{FINE}  {GRIGIO}(--colori caldo,bn,t120 · groups: {GRUPPI}){FINE}": [
    "\n{MAGENTA}色彩变体{FINE}  {GRIGIO}(--colori caldo,bn,t120 · 组：{GRUPPI}){FINE}"
@@ -2495,8 +2498,8 @@
   "part of the Invoke model name (default: the first suitable one)": [
    "Invoke 模型名称的一部分（默认：第一个合适的模型）"
   ],
-  "output folder (the PNG goes to <folder>/invoke/)": [
-   "输出文件夹（PNG 将保存到 <folder>/invoke/）"
+  "output folder (the PNG goes to [folder]/invoke/)": [
+   "输出文件夹（PNG 将保存到 [文件夹]/invoke/）"
   ],
   "your prompts and the images born from each: generate with Invoke, compare with other sites, choose": [
    "你的提示词以及每个提示词生成的图片：使用 Invoke 生成，与其他网站对比并进行选择"
@@ -5650,9 +5653,6 @@
   ],
   "{k} of {n}  ·  {nome}": [
    "{k}/{n}  ·  {nome}"
-  ],
-  "{n} photo": [
-   "{n} 张照片"
   ],
   "Available": [
    "可用"

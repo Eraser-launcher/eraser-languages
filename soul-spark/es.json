@@ -1,6 +1,6 @@
 {
  "language": "es",
- "revision": 10,
+ "revision": 11,
  "texts": {
   "Example: colored veil": [
    "Ejemplo: velo de color"
@@ -1721,6 +1721,9 @@
   "\n{MAGENTA}PRESET{FINE}  {GRIGIO}(soul-spark crea foto.jpg -p NAME){FINE}": [
    "\n{MAGENTA}PRESET{FINE}  {GRIGIO}(soul-spark crea foto.jpg -p NAME){FINE}"
   ],
+  ", yours": [
+   ", tuyo"
+  ],
   "{GRIGIO}with Invoke: soul-spark invoke variante PHOTO --stile {invoke_variante}{FINE}": [
    "{GRIGIO}con Invoke: soul-spark invoke variante FOTO --stile {invoke_variante}{FINE}"
   ],
@@ -1739,11 +1742,12 @@
   "\n{MAGENTA}GRID LAYOUTS{FINE}  {GRIGIO}(soul-spark griglia … -l NAME){FINE}": [
    "\n{MAGENTA}GRID LAYOUTS{FINE}  {GRIGIO}(soul-spark griglia … -l NAME){FINE}"
   ],
+  "{n} photo": [
+   "{n} foto",
+   "{n} fotos"
+  ],
   "\n{MAGENTA}TEMPLATES{FINE}  {GRIGIO}(soul-spark slideshow|griglia --modello NAME foto…){FINE}": [
    "\n{MAGENTA}TEMPLATES{FINE}  {GRIGIO}(soul-spark slideshow|griglia --modello NAME foto…){FINE}"
-  ],
-  ", yours": [
-   ", tuyo"
   ],
   "\n{MAGENTA}COLOR VARIANTS{FINE}  {GRIGIO}(--colori caldo,bn,t120 · groups: {GRUPPI}){FINE}": [
    "\n{MAGENTA}COLOR VARIANTS{FINE}  {GRIGIO}(--colori caldo,bn,t120 · grupos: {GRUPPI}){FINE}"
@@ -2496,8 +2500,8 @@
   "part of the Invoke model name (default: the first suitable one)": [
    "parte del nombre del modelo de Invoke (predeterminado: el primero adecuado)"
   ],
-  "output folder (the PNG goes to <folder>/invoke/)": [
-   "carpeta de salida (el PNG va a <folder>/invoke/)"
+  "output folder (the PNG goes to [folder]/invoke/)": [
+   "carpeta de salida (el PNG va a [carpeta]/invoke/)"
   ],
   "your prompts and the images born from each: generate with Invoke, compare with other sites, choose": [
    "tus prompts y las imágenes nacidas de cada uno: genera con Invoke, compara con otros sitios, elige"
@@ -5673,10 +5677,6 @@
   ],
   "{k} of {n}  ·  {nome}": [
    "{k} de {n}  ·  {nome}"
-  ],
-  "{n} photo": [
-   "{n} foto",
-   "{n} fotos"
   ],
   "Available": [
    "Disponibles"

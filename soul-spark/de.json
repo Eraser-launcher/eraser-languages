@@ -1,6 +1,6 @@
 {
  "language": "de",
- "revision": 10,
+ "revision": 11,
  "texts": {
   "Example: colored veil": [
    "Beispiel: farbiger Schleier"
@@ -1721,6 +1721,9 @@
   "\n{MAGENTA}PRESET{FINE}  {GRIGIO}(soul-spark crea foto.jpg -p NAME){FINE}": [
    "\n{MAGENTA}PRESET{FINE}  {GRIGIO}(soul-spark crea foto.jpg -p NAME){FINE}"
   ],
+  ", yours": [
+   ", deine"
+  ],
   "{GRIGIO}with Invoke: soul-spark invoke variante PHOTO --stile {invoke_variante}{FINE}": [
    "{GRIGIO}mit Invoke: soul-spark invoke variante FOTO --stile {invoke_variante}{FINE}"
   ],
@@ -1739,11 +1742,12 @@
   "\n{MAGENTA}GRID LAYOUTS{FINE}  {GRIGIO}(soul-spark griglia … -l NAME){FINE}": [
    "\n{MAGENTA}GRID LAYOUTS{FINE}  {GRIGIO}(soul-spark griglia … -l NAME){FINE}"
   ],
+  "{n} photo": [
+   "{n} Foto",
+   "{n} Fotos"
+  ],
   "\n{MAGENTA}TEMPLATES{FINE}  {GRIGIO}(soul-spark slideshow|griglia --modello NAME foto…){FINE}": [
    "\n{MAGENTA}TEMPLATES{FINE}  {GRIGIO}(soul-spark slideshow|griglia --modello NAME foto…){FINE}"
-  ],
-  ", yours": [
-   ", deine"
   ],
   "\n{MAGENTA}COLOR VARIANTS{FINE}  {GRIGIO}(--colori caldo,bn,t120 · groups: {GRUPPI}){FINE}": [
    "\n{MAGENTA}COLOR VARIANTS{FINE}  {GRIGIO}(--colori caldo,bn,t120 · Gruppen: {GRUPPI}){FINE}"
@@ -2496,8 +2500,8 @@
   "part of the Invoke model name (default: the first suitable one)": [
    "Teil des Invoke-Modellnamens (Standard: das erste passende)"
   ],
-  "output folder (the PNG goes to <folder>/invoke/)": [
-   "Ausgabeordner (das PNG wird in <folder>/invoke/ gespeichert)"
+  "output folder (the PNG goes to [folder]/invoke/)": [
+   "Ausgabeordner (das PNG wird in [Ordner]/invoke/ gespeichert)"
   ],
   "your prompts and the images born from each: generate with Invoke, compare with other sites, choose": [
    "Deine Prompts und die daraus entstandenen Bilder: mit Invoke generieren, mit anderen Websites vergleichen, auswählen"
@@ -5673,10 +5677,6 @@
   ],
   "{k} of {n}  ·  {nome}": [
    "{k} von {n} · {nome}"
-  ],
-  "{n} photo": [
-   "{n} Foto",
-   "{n} Fotos"
   ],
   "Available": [
    "Verfügbar"

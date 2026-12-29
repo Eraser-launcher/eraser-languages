@@ -1,6 +1,6 @@
 {
  "language": "it",
- "revision": 11,
+ "revision": 12,
  "texts": {
   "Example: colored veil": [
    "Esempio: velo colorato"
@@ -1721,6 +1721,9 @@
   "\n{MAGENTA}PRESET{FINE}  {GRIGIO}(soul-spark crea foto.jpg -p NAME){FINE}": [
    "\n{MAGENTA}PRESET{FINE}  {GRIGIO}(soul-spark crea foto.jpg -p NOME){FINE}"
   ],
+  ", yours": [
+   ", tuo"
+  ],
   "{GRIGIO}with Invoke: soul-spark invoke variante PHOTO --stile {invoke_variante}{FINE}": [
    "{GRIGIO}con Invoke: soul-spark invoke variante FOTO --stile {invoke_variante}{FINE}"
   ],
@@ -1739,11 +1742,12 @@
   "\n{MAGENTA}GRID LAYOUTS{FINE}  {GRIGIO}(soul-spark griglia … -l NAME){FINE}": [
    "\n{MAGENTA}LAYOUT DELLE GRIGLIE{FINE}  {GRIGIO}(soul-spark griglia … -l NOME){FINE}"
   ],
+  "{n} photo": [
+   "{n} foto",
+   "{n} foto"
+  ],
   "\n{MAGENTA}TEMPLATES{FINE}  {GRIGIO}(soul-spark slideshow|griglia --modello NAME foto…){FINE}": [
    "\n{MAGENTA}MODELLI{FINE}  {GRIGIO}(soul-spark slideshow|griglia --modello NOME foto…){FINE}"
-  ],
-  ", yours": [
-   ", tuo"
   ],
   "\n{MAGENTA}COLOR VARIANTS{FINE}  {GRIGIO}(--colori caldo,bn,t120 · groups: {GRUPPI}){FINE}": [
    "\n{MAGENTA}VARIANTI COLORE{FINE}  {GRIGIO}(--colori caldo,bn,t120 · gruppi: {GRUPPI}){FINE}"
@@ -2496,8 +2500,8 @@
   "part of the Invoke model name (default: the first suitable one)": [
    "parte del nome del modello di Invoke (predefinito: il primo adatto)"
   ],
-  "output folder (the PNG goes to <folder>/invoke/)": [
-   "cartella di uscita (il PNG va in <cartella>/invoke/)"
+  "output folder (the PNG goes to [folder]/invoke/)": [
+   "cartella di uscita (il PNG va in [cartella]/invoke/)"
   ],
   "your prompts and the images born from each: generate with Invoke, compare with other sites, choose": [
    "i tuoi prompt e le immagini nate da ognuno: genera con Invoke, confronta con altri siti, scegli"
@@ -5673,10 +5677,6 @@
   ],
   "{k} of {n}  ·  {nome}": [
    "{k} di {n}  ·  {nome}"
-  ],
-  "{n} photo": [
-   "{n} foto",
-   "{n} foto"
   ],
   "Available": [
    "Liberi"

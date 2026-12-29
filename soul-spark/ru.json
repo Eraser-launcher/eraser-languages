@@ -1,6 +1,6 @@
 {
  "language": "ru",
- "revision": 10,
+ "revision": 11,
  "texts": {
   "Example: colored veil": [
    "Пример: цветная вуаль"
@@ -1721,6 +1721,9 @@
   "\n{MAGENTA}PRESET{FINE}  {GRIGIO}(soul-spark crea foto.jpg -p NAME){FINE}": [
    "\n{MAGENTA}ПРЕСЕТ{FINE}  {GRIGIO}(soul-spark crea foto.jpg -p NAME){FINE}"
   ],
+  ", yours": [
+   ", ваши"
+  ],
   "{GRIGIO}with Invoke: soul-spark invoke variante PHOTO --stile {invoke_variante}{FINE}": [
    "{GRIGIO}с Invoke: soul-spark invoke variante PHOTO --stile {invoke_variante}{FINE}"
   ],
@@ -1739,11 +1742,13 @@
   "\n{MAGENTA}GRID LAYOUTS{FINE}  {GRIGIO}(soul-spark griglia … -l NAME){FINE}": [
    "\n{MAGENTA} МАКЕТЫ СЕТКИ{FINE}  {GRIGIO}(soul-spark griglia … -l NAME){FINE}"
   ],
+  "{n} photo": [
+   "{n} фото",
+   "{n} фото",
+   "{n} фото"
+  ],
   "\n{MAGENTA}TEMPLATES{FINE}  {GRIGIO}(soul-spark slideshow|griglia --modello NAME foto…){FINE}": [
    "\n{MAGENTA}ШАБЛОНЫ{FINE}  {GRIGIO}(soul-spark slideshow|griglia --modello NAME фото…){FINE}"
-  ],
-  ", yours": [
-   ", ваши"
   ],
   "\n{MAGENTA}COLOR VARIANTS{FINE}  {GRIGIO}(--colori caldo,bn,t120 · groups: {GRUPPI}){FINE}": [
    "\n{MAGENTA}ЦВЕТОВЫЕ ВАРИАНТЫ{FINE}  {GRIGIO}(--colori caldo,bn,t120 · группы: {GRUPPI}){FINE}"
@@ -2497,8 +2502,8 @@
   "part of the Invoke model name (default: the first suitable one)": [
    "часть имени модели Invoke (по умолчанию: первая подходящая)"
   ],
-  "output folder (the PNG goes to <folder>/invoke/)": [
-   "папка для вывода (PNG сохраняется в <folder>/invoke/)"
+  "output folder (the PNG goes to [folder]/invoke/)": [
+   "папка для вывода (PNG сохраняется в [папка]/invoke/)"
   ],
   "your prompts and the images born from each: generate with Invoke, compare with other sites, choose": [
    "твои промпты и созданные на их основе изображения: генерируй с Invoke, сравнивай с другими сайтами, выбирай"
@@ -5696,11 +5701,6 @@
   ],
   "{k} of {n}  ·  {nome}": [
    "{k} из {n}  ·  {nome}"
-  ],
-  "{n} photo": [
-   "{n} фото",
-   "{n} фото",
-   "{n} фото"
   ],
   "Available": [
    "Доступно"

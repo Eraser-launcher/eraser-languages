@@ -1,6 +1,6 @@
 {
  "language": "fr",
- "revision": 10,
+ "revision": 11,
  "texts": {
   "Example: colored veil": [
    "Exemple : voile coloré"
@@ -1721,6 +1721,9 @@
   "\n{MAGENTA}PRESET{FINE}  {GRIGIO}(soul-spark crea foto.jpg -p NAME){FINE}": [
    "\n{MAGENTA}PRÉRÉGLAGES{FINE}  {GRIGIO}(soul-spark crea photo.jpg -p NAME){FINE}"
   ],
+  ", yours": [
+   ", vôtre"
+  ],
   "{GRIGIO}with Invoke: soul-spark invoke variante PHOTO --stile {invoke_variante}{FINE}": [
    "{GRIGIO}avec Invoke : soul-spark invoke variante PHOTO --stile {invoke_variante}{FINE}"
   ],
@@ -1739,11 +1742,12 @@
   "\n{MAGENTA}GRID LAYOUTS{FINE}  {GRIGIO}(soul-spark griglia … -l NAME){FINE}": [
    "\n{MAGENTA}MISES EN PAGE DE GRILLE{FINE}  {GRIGIO}(soul-spark griglia … -l NAME){FINE}"
   ],
+  "{n} photo": [
+   "{n} photo",
+   "{n} photos"
+  ],
   "\n{MAGENTA}TEMPLATES{FINE}  {GRIGIO}(soul-spark slideshow|griglia --modello NAME foto…){FINE}": [
    "\n{MAGENTA}MODÈLES{FINE}  {GRIGIO}(soul-spark slideshow|griglia --modello NAME foto…){FINE}"
-  ],
-  ", yours": [
-   ", vôtre"
   ],
   "\n{MAGENTA}COLOR VARIANTS{FINE}  {GRIGIO}(--colori caldo,bn,t120 · groups: {GRUPPI}){FINE}": [
    "\n{MAGENTA}VARIANTES DE COULEUR{FINE}  {GRIGIO}(--colori caldo,bn,t120 · groupes : {GRUPPI}){FINE}"
@@ -2496,8 +2500,8 @@
   "part of the Invoke model name (default: the first suitable one)": [
    "partie du nom du modèle Invoke (par défaut : le premier adapté)"
   ],
-  "output folder (the PNG goes to <folder>/invoke/)": [
-   "dossier de sortie (le PNG va dans <folder>/invoke/)"
+  "output folder (the PNG goes to [folder]/invoke/)": [
+   "dossier de sortie (le PNG va dans [dossier]/invoke/)"
   ],
   "your prompts and the images born from each: generate with Invoke, compare with other sites, choose": [
    "vos prompts et les images nées de chacun : générez avec Invoke, comparez avec d'autres sites, choisissez"
@@ -5673,10 +5677,6 @@
   ],
   "{k} of {n}  ·  {nome}": [
    "{k} sur {n}  ·  {nome}"
-  ],
-  "{n} photo": [
-   "{n} photo",
-   "{n} photos"
   ],
   "Available": [
    "Disponibles"
