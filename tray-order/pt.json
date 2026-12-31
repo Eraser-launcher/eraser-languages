@@ -1,6 +1,6 @@
 {
  "language": "pt",
- "revision": 2,
+ "revision": 12,
  "texts": {
   "General": [
    "Geral"
@@ -17,6 +17,18 @@
   "Language": [
    "Idioma"
   ],
+  "Compact tray": [
+   "Área de notificação compacta"
+  ],
+  "Show fewer icons": [
+   "Mostrar menos ícones"
+  ],
+  "Show more icons": [
+   "Mostrar mais ícones"
+  ],
+  "Hold and drag to choose how many icons are always visible": [
+   "Manter premido e arrastar para escolher quantos ícones ficam sempre visíveis"
+  ],
   "Show hidden icons": [
    "Mostrar ícones ocultos"
   ],
@@ -29,6 +41,12 @@
   ],
   "No hidden icons": [
    "Sem ícones ocultos"
+  ],
+  "Pin (always visible)": [
+   "Afixar (sempre visível)"
+  ],
+  "Unpin (visible only when the arrow is open)": [
+   "Desafixar (visível apenas quando a seta está aberta)"
   ],
   "Hide (move to hidden icons)": [
    "Ocultar (mover para os ícones ocultos)"
@@ -228,6 +246,24 @@
   "Drag the handle (or use the arrows) to change the order. Icons that are not running now are greyed out; they keep their place when the application starts again.": [
    "Arraste a pega (ou utilize as setas) para alterar a ordem. Os ícones que não estão a ser executados aparecem a cinzento; mantêm a sua posição quando a aplicação for iniciada novamente."
   ],
+  "Compact tray, with an arrow that shows the other icons": [
+   "Área de notificação compacta, com uma seta que mostra os outros ícones"
+  ],
+  "The arrow opens and closes:": [
+   "A seta abre e fecha:"
+  ],
+  "By itself, when the pointer comes and goes": [
+   "Sozinha, ao passar o cursor"
+  ],
+  "Only with a click": [
+   "Apenas com um clique"
+  ],
+  "Closes when the pointer leaves, after:": [
+   "Fecha quando o ponteiro sai, após:"
+  ],
+  "Icons without the “Pinned” check are visible only when the arrow is open, each in its place. In the panel you can also hold the arrow and drag it.": [
+   "Os ícones sem a opção «Afixado» só ficam visíveis com a seta aberta, cada um no seu lugar. No painel, também pode manter premida a seta e arrastá-la."
+  ],
   "%1 (not running)": [
    "%1 (inativo)"
   ],
@@ -236,6 +272,15 @@
   ],
   "Plasma widget (not installed)": [
    "Widget do Plasma (não instalado)"
+  ],
+  "Pinned": [
+   "Afixado"
+  ],
+  "Always visible": [
+   "Sempre visível"
+  ],
+  "Visible only when the arrow is open": [
+   "Visível apenas quando a seta está aberta"
   ],
   "Move up": [
    "Mover para cima"
@@ -305,9 +350,6 @@
   ],
   "Keep open until the arrow is clicked again": [
    "Manter aberto até clicar de novo na seta"
-  ],
-  "Closes when the pointer leaves, after:": [
-   "Fecha quando o ponteiro sai, após:"
   ],
   "Like Tray Order? Buy me a 1UP!": [
    "Gosta do Tray Order? Pague-me um 1UP!"

@@ -1,6 +1,6 @@
 {
  "language": "it",
- "revision": 1,
+ "revision": 6,
  "texts": {
   "General": [
    "Generale"
@@ -17,6 +17,18 @@
   "Language": [
    "Lingua"
   ],
+  "Compact tray": [
+   "Vassoio compatto"
+  ],
+  "Show fewer icons": [
+   "Mostra meno icone"
+  ],
+  "Show more icons": [
+   "Mostra altre icone"
+  ],
+  "Hold and drag to choose how many icons are always visible": [
+   "Tieni premuto e trascina per scegliere quante icone restano sempre visibili"
+  ],
   "Show hidden icons": [
    "Mostra le icone nascoste"
   ],
@@ -29,6 +41,12 @@
   ],
   "No hidden icons": [
    "Nessuna icona nascosta"
+  ],
+  "Pin (always visible)": [
+   "Pin (sempre visibile)"
+  ],
+  "Unpin (visible only when the arrow is open)": [
+   "Unpin (visibile solo aprendo la freccia)"
   ],
   "Hide (move to hidden icons)": [
    "Nascondi (sposta nelle icone nascoste)"
@@ -228,6 +246,24 @@
   "Drag the handle (or use the arrows) to change the order. Icons that are not running now are greyed out; they keep their place when the application starts again.": [
    "Trascina la maniglia (o usa le frecce) per cambiare l'ordine. Le icone delle applicazioni non in esecuzione sono in grigio: ritrovano il loro posto quando l'applicazione riparte."
   ],
+  "Compact tray, with an arrow that shows the other icons": [
+   "Vassoio compatto, con una freccia che mostra le altre icone"
+  ],
+  "The arrow opens and closes:": [
+   "La freccia si apre e si chiude:"
+  ],
+  "By itself, when the pointer comes and goes": [
+   "Da sola, al passaggio del puntatore"
+  ],
+  "Only with a click": [
+   "Solo a clic"
+  ],
+  "Closes when the pointer leaves, after:": [
+   "Si chiude quando il puntatore se ne va, dopo:"
+  ],
+  "Icons without the “Pinned” check are visible only when the arrow is open, each in its place. In the panel you can also hold the arrow and drag it.": [
+   "Le icone senza la spunta «Pin» si vedono solo quando la freccia è aperta, ognuna al suo posto. Nel pannello puoi anche tenere premuta la freccia e trascinarla."
+  ],
   "%1 (not running)": [
    "%1 (non in esecuzione)"
   ],
@@ -236,6 +272,15 @@
   ],
   "Plasma widget (not installed)": [
    "Widget di Plasma (non installato)"
+  ],
+  "Pinned": [
+   "Pin"
+  ],
+  "Always visible": [
+   "Sempre visibile"
+  ],
+  "Visible only when the arrow is open": [
+   "Visibile solo aprendo la freccia"
   ],
   "Move up": [
    "Sposta su"
@@ -305,9 +350,6 @@
   ],
   "Keep open until the arrow is clicked again": [
    "Tieni aperto finché non clicco di nuovo la freccia"
-  ],
-  "Closes when the pointer leaves, after:": [
-   "Si chiude quando il puntatore se ne va, dopo:"
   ],
   "Like Tray Order? Buy me a 1UP!": [
    "Ti piace Tray Order? Offrimi un 1UP!"

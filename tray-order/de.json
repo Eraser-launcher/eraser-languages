@@ -1,6 +1,6 @@
 {
  "language": "de",
- "revision": 2,
+ "revision": 10,
  "texts": {
   "General": [
    "Allgemein"
@@ -17,6 +17,18 @@
   "Language": [
    "Sprache"
   ],
+  "Compact tray": [
+   "Kompakter Systembereich"
+  ],
+  "Show fewer icons": [
+   "Weniger Symbole anzeigen"
+  ],
+  "Show more icons": [
+   "Mehr Symbole anzeigen"
+  ],
+  "Hold and drag to choose how many icons are always visible": [
+   "Gedrückt halten und ziehen, um auszuwählen, wie viele Symbole immer sichtbar sind"
+  ],
   "Show hidden icons": [
    "Versteckte Symbole anzeigen"
   ],
@@ -29,6 +41,12 @@
   ],
   "No hidden icons": [
    "Keine versteckten Symbole"
+  ],
+  "Pin (always visible)": [
+   "Anheften (immer sichtbar)"
+  ],
+  "Unpin (visible only when the arrow is open)": [
+   "Lösen (nur bei geöffnetem Pfeil sichtbar)"
   ],
   "Hide (move to hidden icons)": [
    "Ausblenden (zu versteckten Symbolen verschieben)"
@@ -228,6 +246,24 @@
   "Drag the handle (or use the arrows) to change the order. Icons that are not running now are greyed out; they keep their place when the application starts again.": [
    "Ziehen Sie den Griff (oder verwenden Sie die Pfeile), um die Reihenfolge zu ändern. Symbole von Anwendungen, die derzeit nicht ausgeführt werden, sind abgeblendet; sie behalten ihren Platz, wenn die Anwendung erneut gestartet wird."
   ],
+  "Compact tray, with an arrow that shows the other icons": [
+   "Kompakter Systembereich mit einem Pfeil, der die anderen Symbole anzeigt"
+  ],
+  "The arrow opens and closes:": [
+   "Der Pfeil öffnet und schließt sich:"
+  ],
+  "By itself, when the pointer comes and goes": [
+   "Von selbst, wenn der Zeiger kommt und geht"
+  ],
+  "Only with a click": [
+   "Nur mit einem Klick"
+  ],
+  "Closes when the pointer leaves, after:": [
+   "Schließt, wenn der Zeiger weg ist, nach:"
+  ],
+  "Icons without the “Pinned” check are visible only when the arrow is open, each in its place. In the panel you can also hold the arrow and drag it.": [
+   "Symbole ohne das Häkchen „Angeheftet“ sind nur bei geöffnetem Pfeil sichtbar, jedes an seinem Platz. Im Panel kannst du den Pfeil auch gedrückt halten und ziehen."
+  ],
   "%1 (not running)": [
    "%1 (wird nicht ausgeführt)"
   ],
@@ -236,6 +272,15 @@
   ],
   "Plasma widget (not installed)": [
    "Plasma-Miniprogramm (nicht installiert)"
+  ],
+  "Pinned": [
+   "Angeheftet"
+  ],
+  "Always visible": [
+   "Immer sichtbar"
+  ],
+  "Visible only when the arrow is open": [
+   "Nur bei geöffnetem Pfeil sichtbar"
   ],
   "Move up": [
    "Nach oben verschieben"
@@ -305,9 +350,6 @@
   ],
   "Keep open until the arrow is clicked again": [
    "Geöffnet lassen, bis der Pfeil erneut angeklickt wird"
-  ],
-  "Closes when the pointer leaves, after:": [
-   "Schließt, wenn der Zeiger weg ist, nach:"
   ],
   "Like Tray Order? Buy me a 1UP!": [
    "Gefällt Ihnen Tray Order? Spendieren Sie mir ein 1UP!"

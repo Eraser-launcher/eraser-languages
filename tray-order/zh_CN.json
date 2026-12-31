@@ -1,6 +1,6 @@
 {
  "language": "zh_CN",
- "revision": 2,
+ "revision": 12,
  "texts": {
   "General": [
    "常规"
@@ -17,6 +17,18 @@
   "Language": [
    "语言"
   ],
+  "Compact tray": [
+   "紧凑托盘"
+  ],
+  "Show fewer icons": [
+   "显示较少图标"
+  ],
+  "Show more icons": [
+   "显示更多图标"
+  ],
+  "Hold and drag to choose how many icons are always visible": [
+   "按住并拖动以选择始终可见的图标数量"
+  ],
   "Show hidden icons": [
    "显示隐藏的图标"
   ],
@@ -28,6 +40,12 @@
   ],
   "No hidden icons": [
    "没有隐藏的图标"
+  ],
+  "Pin (always visible)": [
+   "固定（始终可见）"
+  ],
+  "Unpin (visible only when the arrow is open)": [
+   "取消固定（仅在展开箭头时可见）"
   ],
   "Hide (move to hidden icons)": [
    "隐藏（移至隐藏图标）"
@@ -227,6 +245,24 @@
   "Drag the handle (or use the arrows) to change the order. Icons that are not running now are greyed out; they keep their place when the application starts again.": [
    "拖动手柄（或使用箭头）来更改顺序。未运行的应用程序图标呈灰色显示；当应用程序再次启动时，它们将保留其位置。"
   ],
+  "Compact tray, with an arrow that shows the other icons": [
+   "紧凑托盘，带有用于显示其他图标的箭头"
+  ],
+  "The arrow opens and closes:": [
+   "箭头打开和关闭的方式："
+  ],
+  "By itself, when the pointer comes and goes": [
+   "鼠标悬停时自动切换"
+  ],
+  "Only with a click": [
+   "仅在点击时"
+  ],
+  "Closes when the pointer leaves, after:": [
+   "指针离开后自动关闭，延迟："
+  ],
+  "Icons without the “Pinned” check are visible only when the arrow is open, each in its place. In the panel you can also hold the arrow and drag it.": [
+   "未勾选“已固定”的图标仅在箭头展开时可见，且各自保持在原来的位置。在面板中，您也可以按住并拖动箭头。"
+  ],
   "%1 (not running)": [
    "%1（未运行）"
   ],
@@ -235,6 +271,15 @@
   ],
   "Plasma widget (not installed)": [
    "Plasma 小部件（未安装）"
+  ],
+  "Pinned": [
+   "已固定"
+  ],
+  "Always visible": [
+   "始终显示"
+  ],
+  "Visible only when the arrow is open": [
+   "仅在展开箭头时显示"
   ],
   "Move up": [
    "上移"
@@ -304,9 +349,6 @@
   ],
   "Keep open until the arrow is clicked again": [
    "保持打开，直到再次点击箭头"
-  ],
-  "Closes when the pointer leaves, after:": [
-   "指针离开后自动关闭，延迟："
   ],
   "Like Tray Order? Buy me a 1UP!": [
    "喜欢 Tray Order 吗？请买个 1UP 支持我！"

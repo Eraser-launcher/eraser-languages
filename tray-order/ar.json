@@ -1,6 +1,6 @@
 {
  "language": "ar",
- "revision": 2,
+ "revision": 13,
  "texts": {
   "General": [
    "عام"
@@ -16,6 +16,18 @@
   ],
   "Language": [
    "اللغة"
+  ],
+  "Compact tray": [
+   "صينية مصغرة"
+  ],
+  "Show fewer icons": [
+   "إظهار أيقونات أقل"
+  ],
+  "Show more icons": [
+   "إظهار أيقونات أكثر"
+  ],
+  "Hold and drag to choose how many icons are always visible": [
+   "اضغط مع الاستمرار واسحب لاختيار عدد الأيقونات الظاهرة دائمًا"
   ],
   "Show hidden icons": [
    "إظهار الأيقونات المخفية"
@@ -33,6 +45,12 @@
   ],
   "No hidden icons": [
    "لا توجد أيقونات مخفية"
+  ],
+  "Pin (always visible)": [
+   "تثبيت (مرئي دائماً)"
+  ],
+  "Unpin (visible only when the arrow is open)": [
+   "إلغاء التثبيت (مرئي فقط عند فتح السهم)"
   ],
   "Hide (move to hidden icons)": [
    "إخفاء (نقل إلى الأيقونات المخفية)"
@@ -232,6 +250,24 @@
   "Drag the handle (or use the arrows) to change the order. Icons that are not running now are greyed out; they keep their place when the application starts again.": [
    "اسحب المقبض (أو استخدم الأسهم) لتغيير الترتيب. الأيقونات غير العاملة حالياً تظهر باهتة؛ وتحتفظ بمكانها عند إعادة تشغيل التطبيق."
   ],
+  "Compact tray, with an arrow that shows the other icons": [
+   "صينية مصغرة، مع سهم يظهر الأيقونات الأخرى"
+  ],
+  "The arrow opens and closes:": [
+   "السهم يفتح ويغلق:"
+  ],
+  "By itself, when the pointer comes and goes": [
+   "من تلقاء نفسه عند مرور المؤشر"
+  ],
+  "Only with a click": [
+   "عند النقر فقط"
+  ],
+  "Closes when the pointer leaves, after:": [
+   "يُغلق عند ابتعاد المؤشر، بعد:"
+  ],
+  "Icons without the “Pinned” check are visible only when the arrow is open, each in its place. In the panel you can also hold the arrow and drag it.": [
+   "الأيقونات التي ليست عليها علامة «تثبيت» لا تظهر إلا عندما يكون السهم مفتوحاً، وكل واحدة في مكانها. في اللوحة يمكنك أيضاً الضغط باستمرار على السهم وسحبه."
+  ],
   "%1 (not running)": [
    "%1 (لا يعمل)"
   ],
@@ -240,6 +276,15 @@
   ],
   "Plasma widget (not installed)": [
    "ودجة بلازما (غير مثبتة)"
+  ],
+  "Pinned": [
+   "تثبيت"
+  ],
+  "Always visible": [
+   "دائماً مرئي"
+  ],
+  "Visible only when the arrow is open": [
+   "مرئي فقط عند فتح السهم"
   ],
   "Move up": [
    "نقل للأعلى"
@@ -309,9 +354,6 @@
   ],
   "Keep open until the arrow is clicked again": [
    "أبقه مفتوحًا حتى النقر على السهم مجددًا"
-  ],
-  "Closes when the pointer leaves, after:": [
-   "يُغلق عند ابتعاد المؤشر، بعد:"
   ],
   "Like Tray Order? Buy me a 1UP!": [
    "هل يعجبك Tray Order؟ ادعمني بـ 1UP!"

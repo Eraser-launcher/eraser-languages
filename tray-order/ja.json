@@ -1,6 +1,6 @@
 {
  "language": "ja",
- "revision": 2,
+ "revision": 11,
  "texts": {
   "General": [
    "一般"
@@ -17,6 +17,18 @@
   "Language": [
    "言語"
   ],
+  "Compact tray": [
+   "コンパクトトレイ"
+  ],
+  "Show fewer icons": [
+   "アイコンを減らして表示"
+  ],
+  "Show more icons": [
+   "アイコンを増やして表示"
+  ],
+  "Hold and drag to choose how many icons are always visible": [
+   "長押ししてドラッグし、常時表示するアイコンの数を選択します"
+  ],
   "Show hidden icons": [
    "隠しアイコンを表示"
   ],
@@ -28,6 +40,12 @@
   ],
   "No hidden icons": [
    "隠しアイコンはありません"
+  ],
+  "Pin (always visible)": [
+   "ピン留め (常に表示)"
+  ],
+  "Unpin (visible only when the arrow is open)": [
+   "ピン留め解除 (矢印を開いた時のみ表示)"
   ],
   "Hide (move to hidden icons)": [
    "非表示にする (隠しアイコンに移動)"
@@ -227,6 +245,24 @@
   "Drag the handle (or use the arrows) to change the order. Icons that are not running now are greyed out; they keep their place when the application starts again.": [
    "順序を変更するには、ハンドルをドラッグするか矢印を使用します。現在実行中でないアイコンはグレー表示されますが、アプリケーションを再起動したときにその位置が維持されます。"
   ],
+  "Compact tray, with an arrow that shows the other icons": [
+   "コンパクトトレイ（その他のアイコンを表示する矢付き）"
+  ],
+  "The arrow opens and closes:": [
+   "矢印が開閉する動作："
+  ],
+  "By itself, when the pointer comes and goes": [
+   "ポインターが近づいたり離れたりしたとき（自動）"
+  ],
+  "Only with a click": [
+   "クリック時のみ"
+  ],
+  "Closes when the pointer leaves, after:": [
+   "ポインターが離れてから閉じるまで："
+  ],
+  "Icons without the “Pinned” check are visible only when the arrow is open, each in its place. In the panel you can also hold the arrow and drag it.": [
+   "「ピン留め」にチェックが入っていないアイコンは、矢印を開いたときだけ、それぞれの位置に表示されます。パネルでは矢印を長押ししてドラッグすることもできます。"
+  ],
   "%1 (not running)": [
    "%1 (実行中ではありません)"
   ],
@@ -235,6 +271,15 @@
   ],
   "Plasma widget (not installed)": [
    "Plasma ウィジェット（未インストール）"
+  ],
+  "Pinned": [
+   "ピン留め"
+  ],
+  "Always visible": [
+   "常に表示"
+  ],
+  "Visible only when the arrow is open": [
+   "矢印を開いた時のみ表示"
   ],
   "Move up": [
    "上に移動"
@@ -304,9 +349,6 @@
   ],
   "Keep open until the arrow is clicked again": [
    "矢印をもう一度クリックするまで開いたままにする"
-  ],
-  "Closes when the pointer leaves, after:": [
-   "ポインターが離れてから閉じるまで："
   ],
   "Like Tray Order? Buy me a 1UP!": [
    "Tray Order が気に入りましたか？1UP を奢る！"

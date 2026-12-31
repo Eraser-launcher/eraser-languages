@@ -1,6 +1,6 @@
 {
  "language": "ru",
- "revision": 2,
+ "revision": 12,
  "texts": {
   "General": [
    "Общие"
@@ -17,6 +17,18 @@
   "Language": [
    "Язык"
   ],
+  "Compact tray": [
+   "Компактный лоток"
+  ],
+  "Show fewer icons": [
+   "Показывать меньше значков"
+  ],
+  "Show more icons": [
+   "Показывать больше значков"
+  ],
+  "Hold and drag to choose how many icons are always visible": [
+   "Удерживайте и перетащите, чтобы выбрать количество всегда видимых значков"
+  ],
   "Show hidden icons": [
    "Показать скрытые значки"
   ],
@@ -30,6 +42,12 @@
   ],
   "No hidden icons": [
    "Нет скрытых значков"
+  ],
+  "Pin (always visible)": [
+   "Закрепить (всегда видимый)"
+  ],
+  "Unpin (visible only when the arrow is open)": [
+   "Открепить (виден только при нажатии на стрелку)"
   ],
   "Hide (move to hidden icons)": [
    "Скрыть (перенести в скрытые значки)"
@@ -229,6 +247,24 @@
   "Drag the handle (or use the arrows) to change the order. Icons that are not running now are greyed out; they keep their place when the application starts again.": [
    "Перетащите за ручку (или используйте стрелки), чтобы изменить порядок. Значки приложений, которые сейчас не запущены, выделены серым цветом; они сохранят своё положение при повторном запуске приложения."
   ],
+  "Compact tray, with an arrow that shows the other icons": [
+   "Компактный лоток со стрелкой для отображения остальных значков"
+  ],
+  "The arrow opens and closes:": [
+   "Стрелка открывается и закрывается:"
+  ],
+  "By itself, when the pointer comes and goes": [
+   "Сама по себе, при наведении курсора"
+  ],
+  "Only with a click": [
+   "Только по клику"
+  ],
+  "Closes when the pointer leaves, after:": [
+   "Закрывать, когда указатель ушёл, через:"
+  ],
+  "Icons without the “Pinned” check are visible only when the arrow is open, each in its place. In the panel you can also hold the arrow and drag it.": [
+   "Значки без отметки «Закреплён» видны только при открытой стрелке, каждый на своём месте. На панели вы также можете зажать стрелку и перетащить её."
+  ],
   "%1 (not running)": [
    "%1 (не запущен)"
   ],
@@ -237,6 +273,15 @@
   ],
   "Plasma widget (not installed)": [
    "Виджет Plasma (не установлен)"
+  ],
+  "Pinned": [
+   "Закреплён"
+  ],
+  "Always visible": [
+   "Всегда видимый"
+  ],
+  "Visible only when the arrow is open": [
+   "Виден только при открытой стрелке"
   ],
   "Move up": [
    "Переместить выше"
@@ -306,9 +351,6 @@
   ],
   "Keep open until the arrow is clicked again": [
    "Не закрывать до повторного нажатия на стрелку"
-  ],
-  "Closes when the pointer leaves, after:": [
-   "Закрывать, когда указатель ушёл, через:"
   ],
   "Like Tray Order? Buy me a 1UP!": [
    "Нравится Tray Order? Купите мне 1UP!"

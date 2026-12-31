@@ -1,6 +1,6 @@
 {
  "language": "fr",
- "revision": 2,
+ "revision": 11,
  "texts": {
   "General": [
    "Général"
@@ -17,6 +17,18 @@
   "Language": [
    "Langue"
   ],
+  "Compact tray": [
+   "Boîte à miniatures compacte"
+  ],
+  "Show fewer icons": [
+   "Afficher moins d'icônes"
+  ],
+  "Show more icons": [
+   "Afficher plus d'icônes"
+  ],
+  "Hold and drag to choose how many icons are always visible": [
+   "Maintenir et glisser pour choisir combien d'icônes sont toujours visibles"
+  ],
   "Show hidden icons": [
    "Afficher les icônes cachées"
   ],
@@ -29,6 +41,12 @@
   ],
   "No hidden icons": [
    "Aucune icône cachée"
+  ],
+  "Pin (always visible)": [
+   "Épingler (toujours visible)"
+  ],
+  "Unpin (visible only when the arrow is open)": [
+   "Détacher (visible uniquement lorsque la flèche est ouverte)"
   ],
   "Hide (move to hidden icons)": [
    "Masquer (déplacer vers les icônes cachées)"
@@ -228,6 +246,24 @@
   "Drag the handle (or use the arrows) to change the order. Icons that are not running now are greyed out; they keep their place when the application starts again.": [
    "Faites glisser la poignée (ou utilisez les flèches) pour modifier l'ordre. Les icônes qui ne sont pas en cours d'exécution sont grisées ; elles conservent leur place au redémarrage de l'application."
   ],
+  "Compact tray, with an arrow that shows the other icons": [
+   "Boîte à miniatures compacte, avec une flèche qui affiche les autres icônes"
+  ],
+  "The arrow opens and closes:": [
+   "La flèche s'ouvre et se ferme :"
+  ],
+  "By itself, when the pointer comes and goes": [
+   "D'elle-même, au passage du pointeur"
+  ],
+  "Only with a click": [
+   "Uniquement au clic"
+  ],
+  "Closes when the pointer leaves, after:": [
+   "Se ferme quand le pointeur s'en va, après :"
+  ],
+  "Icons without the “Pinned” check are visible only when the arrow is open, each in its place. In the panel you can also hold the arrow and drag it.": [
+   "Les icônes sans la case « Épinglé » ne sont visibles que lorsque la flèche est ouverte, chacune à sa place. Dans le panneau, vous pouvez également maintenir la flèche enfoncée et la glisser."
+  ],
   "%1 (not running)": [
    "%1 (arrêtée)"
   ],
@@ -236,6 +272,15 @@
   ],
   "Plasma widget (not installed)": [
    "Widget Plasma (non installé)"
+  ],
+  "Pinned": [
+   "Épinglé"
+  ],
+  "Always visible": [
+   "Toujours visible"
+  ],
+  "Visible only when the arrow is open": [
+   "Visible uniquement lorsque la flèche est ouverte"
   ],
   "Move up": [
    "Déplacer vers le haut"
@@ -305,9 +350,6 @@
   ],
   "Keep open until the arrow is clicked again": [
    "Garder ouvert jusqu'à un nouveau clic sur la flèche"
-  ],
-  "Closes when the pointer leaves, after:": [
-   "Se ferme quand le pointeur s'en va, après :"
   ],
   "Like Tray Order? Buy me a 1UP!": [
    "Vous aimez Tray Order ? Offrez-moi un 1UP !"

@@ -1,6 +1,6 @@
 {
  "language": "es",
- "revision": 2,
+ "revision": 12,
  "texts": {
   "General": [
    "General"
@@ -17,6 +17,18 @@
   "Language": [
    "Idioma"
   ],
+  "Compact tray": [
+   "Bandeja compacta"
+  ],
+  "Show fewer icons": [
+   "Mostrar menos iconos"
+  ],
+  "Show more icons": [
+   "Mostrar más iconos"
+  ],
+  "Hold and drag to choose how many icons are always visible": [
+   "Mantén pulsado y arrastra para elegir cuántos iconos están siempre visibles"
+  ],
   "Show hidden icons": [
    "Mostrar iconos ocultos"
   ],
@@ -29,6 +41,12 @@
   ],
   "No hidden icons": [
    "No hay iconos ocultos"
+  ],
+  "Pin (always visible)": [
+   "Anclar (siempre visible)"
+  ],
+  "Unpin (visible only when the arrow is open)": [
+   "Desanclar (visible solo al abrir la flecha)"
   ],
   "Hide (move to hidden icons)": [
    "Ocultar (mover a los iconos ocultos)"
@@ -228,6 +246,24 @@
   "Drag the handle (or use the arrows) to change the order. Icons that are not running now are greyed out; they keep their place when the application starts again.": [
    "Arrastra el controlador (o usa las flechas) para cambiar el orden. Los iconos que no se están ejecutando aparecen atenuados; mantendrán su posición cuando la aplicación se vuelva a iniciar."
   ],
+  "Compact tray, with an arrow that shows the other icons": [
+   "Bandeja compacta, con una flecha que muestra los demás iconos"
+  ],
+  "The arrow opens and closes:": [
+   "La flecha se abre y se cierra:"
+  ],
+  "By itself, when the pointer comes and goes": [
+   "Por sí sola, cuando el puntero entra y sale"
+  ],
+  "Only with a click": [
+   "Solo con un clic"
+  ],
+  "Closes when the pointer leaves, after:": [
+   "Se cierra cuando el puntero se va, tras:"
+  ],
+  "Icons without the “Pinned” check are visible only when the arrow is open, each in its place. In the panel you can also hold the arrow and drag it.": [
+   "Los iconos sin la marca «Anclado» solo son visibles con la flecha abierta, cada uno en su lugar. En el panel también puedes mantener pulsada la flecha y arrastrarla."
+  ],
   "%1 (not running)": [
    "%1 (no se está ejecutando)"
   ],
@@ -236,6 +272,15 @@
   ],
   "Plasma widget (not installed)": [
    "Widget de Plasma (no instalado)"
+  ],
+  "Pinned": [
+   "Anclado"
+  ],
+  "Always visible": [
+   "Siempre visible"
+  ],
+  "Visible only when the arrow is open": [
+   "Visible solo cuando se abre la flecha"
   ],
   "Move up": [
    "Subir"
@@ -305,9 +350,6 @@
   ],
   "Keep open until the arrow is clicked again": [
    "Mantener abierto hasta volver a pulsar la flecha"
-  ],
-  "Closes when the pointer leaves, after:": [
-   "Se cierra cuando el puntero se va, tras:"
   ],
   "Like Tray Order? Buy me a 1UP!": [
    "¿Te gusta Tray Order? ¡Invítame a un 1UP!"
