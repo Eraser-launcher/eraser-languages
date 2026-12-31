@@ -1,0 +1,40 @@
+{
+ "nome": "Red eye",
+ "nomi": {
+  "it": "Occhio rosso"
+ },
+ "stile": "libero",
+ "gruppo": "fantascienza",
+ "fondo": "#0c0c0d",
+ "pannello": "#141416",
+ "pannello2": "#202023",
+ "bordo": "#4a4a50",
+ "primario": "#ff3a2e",
+ "primario_testo": "#ff5247",
+ "accento": "#ff3a2e",
+ "secondario": "#f2f2f2",
+ "ok": "#5df28a",
+ "avviso": "#ffc24d",
+ "pericolo": "#ff8a4a",
+ "testo": "#ffffff",
+ "tenue": "#c0c0c0",
+ "su_primario": "#0b0d14",
+ "forma": {
+  "cielo": [
+   "#4a0a06",
+   "#120506",
+   "#0a0a0b"
+  ],
+  "verso": "tondo",
+  "materiale": "piatto",
+  "raggio": 1,
+  "bottone": "1px",
+  "titolo": "Noto Sans",
+  "testo": "Noto Sans",
+  "corpo": 13,
+  "spazio": 1,
+  "nastro": "linea",
+  "vetro": 235
+ },
+ "revisione": 1
+}

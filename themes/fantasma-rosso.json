@@ -1,0 +1,45 @@
+{
+ "nome": "Phantom red",
+ "nomi": {
+  "it": "Fantasma rosso"
+ },
+ "stile": "libero",
+ "gruppo": "giochi",
+ "fondo": "#8a0012",
+ "pannello": "#120204",
+ "pannello2": "#24060a",
+ "bordo": "#e0263c",
+ "primario": "#ffffff",
+ "primario_testo": "#ffffff",
+ "accento": "#ffd21f",
+ "secondario": "#ffd9de",
+ "ok": "#5df28a",
+ "avviso": "#ffe27a",
+ "pericolo": "#ffc0c8",
+ "testo": "#ffffff",
+ "tenue": "#e1bdc1",
+ "su_primario": "#0b0d14",
+ "forma": {
+  "cielo": [
+   "#a00016",
+   "#6a000e"
+  ],
+  "verso": "obliquo",
+  "disegno": "fette",
+  "tinte": [
+   "#000000",
+   "#000000"
+  ],
+  "materiale": "pieno",
+  "raggio": 0,
+  "bottone": "0px 14px 0px 14px",
+  "titolo": "Antonio",
+  "testo": "Rajdhani",
+  "corpo": 15,
+  "spazio": 1,
+  "maiuscole": true,
+  "nastro": "strisce",
+  "vetro": 235
+ },
+ "revisione": 1
+}

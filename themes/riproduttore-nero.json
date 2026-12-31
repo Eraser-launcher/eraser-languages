@@ -1,0 +1,54 @@
+{
+ "nome": "Black player",
+ "nomi": {
+  "it": "Riproduttore nero"
+ },
+ "stile": "libero",
+ "gruppo": "anni2000",
+ "fondo": "#0b1016",
+ "pannello": "#05080c",
+ "pannello2": "#121a24",
+ "bordo": "#3a4c60",
+ "primario": "#3fb0ff",
+ "primario_testo": "#6dc3ff",
+ "accento": "#2a7fd0",
+ "secondario": "#a8d8ff",
+ "ok": "#5df28a",
+ "avviso": "#ffc24d",
+ "pericolo": "#ff9faa",
+ "testo": "#f2f8ff",
+ "tenue": "#b6bcc2",
+ "su_primario": "#0b0d14",
+ "forma": {
+  "cielo": [
+   "#3a4858",
+   "#10161e",
+   "#04060a"
+  ],
+  "verso": "giu",
+  "disegno": "onde",
+  "tinte": [
+   "#1f8ae0",
+   "#0f4c90"
+  ],
+  "forza": 70,
+  "materiale": "vetro",
+  "raggio": 8,
+  "bottone": "12px",
+  "titolo": "Segoe UI",
+  "testo": "Segoe UI",
+  "nastro": "luce",
+  "testata": {
+   "tinte": [
+    "#46525f",
+    "#151b22",
+    "#05070a"
+   ],
+   "testo": "#f2f8ff",
+   "rigata": false
+  },
+  "vetro": 200,
+  "lucido": true
+ },
+ "revisione": 1
+}

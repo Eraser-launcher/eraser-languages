@@ -1,0 +1,47 @@
+{
+ "nome": "Orange haze",
+ "nomi": {
+  "it": "Foschia arancione"
+ },
+ "stile": "libero",
+ "gruppo": "fantascienza",
+ "fondo": "#3a1a08",
+ "pannello": "#1f0e06",
+ "pannello2": "#33190a",
+ "bordo": "#8a4a1c",
+ "primario": "#ffa04a",
+ "primario_testo": "#ffab60",
+ "accento": "#1fa0a8",
+ "secondario": "#ffc48a",
+ "ok": "#5df28a",
+ "avviso": "#ffc24d",
+ "pericolo": "#ffa7b2",
+ "testo": "#fff3e6",
+ "tenue": "#ccbbac",
+ "su_primario": "#0b0d14",
+ "forma": {
+  "cielo": [
+   "#1a0b05",
+   "#5a2a0a",
+   "#74380e"
+  ],
+  "verso": "giu",
+  "disegno": "raggi",
+  "tinte": [
+   "#ff9a3c",
+   "#ff5a10"
+  ],
+  "forza": 35,
+  "materiale": "piatto",
+  "raggio": 2,
+  "bottone": "2px",
+  "titolo": "Antonio",
+  "testo": "Rajdhani",
+  "corpo": 15,
+  "spazio": 2,
+  "maiuscole": true,
+  "nastro": "linea",
+  "vetro": 215
+ },
+ "revisione": 1
+}

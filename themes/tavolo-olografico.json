@@ -1,0 +1,44 @@
+{
+ "nome": "Holo table",
+ "nomi": {
+  "it": "Tavolo olografico"
+ },
+ "stile": "libero",
+ "gruppo": "fantascienza",
+ "fondo": "#041026",
+ "pannello": "#06162e",
+ "pannello2": "#0b2346",
+ "bordo": "#22508c",
+ "primario": "#7fc4ff",
+ "primario_testo": "#7fc4ff",
+ "accento": "#3a7fe0",
+ "secondario": "#a4d8ff",
+ "ok": "#5df28a",
+ "avviso": "#ffc24d",
+ "pericolo": "#ff6f80",
+ "testo": "#eaf5ff",
+ "tenue": "#aeb9c7",
+ "su_primario": "#0b0d14",
+ "forma": {
+  "cielo": [
+   "#030a1a",
+   "#08244a"
+  ],
+  "verso": "tondo",
+  "disegno": "mappa",
+  "tinte": [
+   "#4fa8ff",
+   "#b4e4ff"
+  ],
+  "materiale": "neon",
+  "raggio": 4,
+  "bottone": "10px",
+  "nastro": "luce",
+  "vetro": 185,
+  "titolo": "Rajdhani",
+  "testo": "Rajdhani",
+  "corpo": 15,
+  "spazio": 1
+ },
+ "revisione": 1
+}

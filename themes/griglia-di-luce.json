@@ -1,0 +1,45 @@
+{
+ "nome": "Light grid",
+ "nomi": {
+  "it": "Griglia di luce"
+ },
+ "stile": "libero",
+ "gruppo": "fantascienza",
+ "fondo": "#020a10",
+ "pannello": "#04121b",
+ "pannello2": "#08202e",
+ "bordo": "#1c6a86",
+ "primario": "#5df0ff",
+ "primario_testo": "#5df0ff",
+ "accento": "#1fa8d0",
+ "secondario": "#9af6ff",
+ "ok": "#5df28a",
+ "avviso": "#ffc24d",
+ "pericolo": "#ff6f80",
+ "testo": "#e8fdff",
+ "tenue": "#acbec1",
+ "su_primario": "#0b0d14",
+ "forma": {
+  "cielo": [
+   "#01060a",
+   "#04182a"
+  ],
+  "verso": "giu",
+  "disegno": "griglia",
+  "tinte": [
+   "#1fd8ff",
+   "#b0f8ff"
+  ],
+  "materiale": "neon",
+  "raggio": 3,
+  "bottone": "3px",
+  "nastro": "linea",
+  "vetro": 205,
+  "maiuscole": true,
+  "titolo": "Orbitron",
+  "testo": "Rajdhani",
+  "corpo": 15,
+  "spazio": 2
+ },
+ "revisione": 1
+}

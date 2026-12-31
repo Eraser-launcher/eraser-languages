@@ -1,0 +1,52 @@
+{
+ "nome": "Classic player",
+ "nomi": {
+  "it": "Lettore classico"
+ },
+ "stile": "libero",
+ "gruppo": "anni2000",
+ "fondo": "#2b2b40",
+ "pannello": "#101018",
+ "pannello2": "#1b1b2a",
+ "bordo": "#5c5c7d",
+ "primario": "#00e000",
+ "primario_testo": "#00e000",
+ "accento": "#d8b04a",
+ "secondario": "#9ff09f",
+ "ok": "#00e000",
+ "avviso": "#ffc24d",
+ "pericolo": "#ff8997",
+ "testo": "#e6ffe6",
+ "tenue": "#b5c8bb",
+ "su_primario": "#0b0d14",
+ "forma": {
+  "cielo": [
+   "#3a3a55",
+   "#26263a"
+  ],
+  "verso": "giu",
+  "disegno": "spettro",
+  "tinte": [
+   "#00d800",
+   "#e8d800"
+  ],
+  "forza": 42,
+  "materiale": "rilievo",
+  "raggio": 0,
+  "bottone": "0px",
+  "titolo": "Silkscreen",
+  "testo": "Noto Sans",
+  "corpo": 13,
+  "nastro": "led",
+  "testata": {
+   "tinte": [
+    "#5a5a80",
+    "#2c2c46"
+   ],
+   "testo": "#f7e6a8",
+   "rigata": true
+  },
+  "vetro": 255
+ },
+ "revisione": 1
+}

@@ -1,0 +1,54 @@
+{
+ "nome": "Seventh sky",
+ "nomi": {
+  "it": "Settimo cielo"
+ },
+ "stile": "libero",
+ "gruppo": "vetro",
+ "fondo": "#134a82",
+ "pannello": "#0a2744",
+ "pannello2": "#10375e",
+ "bordo": "#4f94d0",
+ "primario": "#7fd0ff",
+ "primario_testo": "#92d7ff",
+ "accento": "#ff9a2e",
+ "secondario": "#c4e6ff",
+ "ok": "#5df28a",
+ "avviso": "#ffc452",
+ "pericolo": "#ffbdc5",
+ "testo": "#ffffff",
+ "tenue": "#c2d0de",
+ "su_primario": "#0b0d14",
+ "forma": {
+  "cielo": [
+   "#0a2f66",
+   "#17568f",
+   "#0b3a72"
+  ],
+  "verso": "giu",
+  "disegno": "raggi",
+  "tinte": [
+   "#7fd4ff",
+   "#2f9fe8"
+  ],
+  "forza": 55,
+  "materiale": "vetro",
+  "raggio": 6,
+  "bottone": "4px",
+  "titolo": "Segoe UI",
+  "testo": "Segoe UI",
+  "nastro": "luce",
+  "vetro": 165,
+  "lucido": true,
+  "testata": {
+   "tinte": [
+    "#35699e",
+    "#235388",
+    "#1a4778"
+   ],
+   "testo": "#ffffff",
+   "rigata": false
+  }
+ },
+ "revisione": 1
+}

@@ -1,0 +1,42 @@
+{
+ "nome": "Test chamber",
+ "nomi": {
+  "it": "Camera di prova"
+ },
+ "stile": "libero",
+ "gruppo": "giochi",
+ "fondo": "#e9ecee",
+ "pannello": "#ffffff",
+ "pannello2": "#eef2f5",
+ "bordo": "#aab4bc",
+ "primario": "#0a6fc2",
+ "primario_testo": "#085ea5",
+ "accento": "#c25400",
+ "secondario": "#0a558f",
+ "ok": "#1c6b2a",
+ "avviso": "#7a4300",
+ "pericolo": "#b01a22",
+ "testo": "#12181d",
+ "tenue": "#4a4f53",
+ "su_primario": "#ffffff",
+ "forma": {
+  "cielo": [
+   "#f8fafb",
+   "#d8dee2"
+  ],
+  "verso": "giu",
+  "disegno": "progetto",
+  "tinte": [
+   "#6f8494",
+   "#6f8494"
+  ],
+  "materiale": "piatto",
+  "raggio": 3,
+  "bottone": "3px",
+  "titolo": "Rajdhani",
+  "testo": "Noto Sans",
+  "nastro": "linea",
+  "vetro": 235
+ },
+ "revisione": 1
+}

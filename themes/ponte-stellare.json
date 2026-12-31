@@ -1,0 +1,45 @@
+{
+ "nome": "Star deck",
+ "nomi": {
+  "it": "Ponte stellare"
+ },
+ "stile": "libero",
+ "gruppo": "fantascienza",
+ "fondo": "#000000",
+ "pannello": "#08080c",
+ "pannello2": "#16141f",
+ "bordo": "#5a4a78",
+ "primario": "#ff9c2a",
+ "primario_testo": "#ff9c2a",
+ "accento": "#cc88cc",
+ "secondario": "#a9a9ff",
+ "ok": "#9fd48a",
+ "avviso": "#ffcc66",
+ "pericolo": "#ff7766",
+ "testo": "#ffe8c8",
+ "tenue": "#bdac94",
+ "su_primario": "#0b0d14",
+ "forma": {
+  "cielo": [
+   "#000000"
+  ],
+  "materiale": "pieno",
+  "raggio": 16,
+  "bottone": "16px 4px 4px 16px",
+  "titolo": "Antonio",
+  "testo": "Antonio",
+  "corpo": 15,
+  "spazio": 1,
+  "maiuscole": true,
+  "nastro": "strisce",
+  "testata": {
+   "tinte": [
+    "#ff9c2a"
+   ],
+   "testo": "#000000",
+   "rigata": false
+  },
+  "vetro": 255
+ },
+ "revisione": 1
+}

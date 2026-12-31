@@ -1,0 +1,44 @@
+{
+ "nome": "Armor visor",
+ "nomi": {
+  "it": "Visore dell'armatura"
+ },
+ "stile": "libero",
+ "gruppo": "fantascienza",
+ "fondo": "#06121a",
+ "pannello": "#081922",
+ "pannello2": "#0e2835",
+ "bordo": "#23627c",
+ "primario": "#ffcf4a",
+ "primario_testo": "#ffcf4a",
+ "accento": "#d6202c",
+ "secondario": "#7fe6ff",
+ "ok": "#5df28a",
+ "avviso": "#ffc24d",
+ "pericolo": "#ff6f80",
+ "testo": "#eafaff",
+ "tenue": "#afbec3",
+ "su_primario": "#0b0d14",
+ "forma": {
+  "cielo": [
+   "#0d2c3a",
+   "#040c12"
+  ],
+  "verso": "tondo",
+  "disegno": "mirino",
+  "tinte": [
+   "#5fe0ff",
+   "#ffcf4a"
+  ],
+  "materiale": "contorno",
+  "raggio": 2,
+  "bottone": "0px 10px 0px 10px",
+  "nastro": "linea",
+  "vetro": 195,
+  "titolo": "Orbitron",
+  "testo": "Rajdhani",
+  "corpo": 15,
+  "spazio": 1
+ },
+ "revisione": 1
+}

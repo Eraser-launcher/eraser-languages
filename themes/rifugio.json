@@ -1,0 +1,44 @@
+{
+ "nome": "Underground shelter",
+ "nomi": {
+  "it": "Rifugio sotterraneo"
+ },
+ "stile": "libero",
+ "gruppo": "giochi",
+ "fondo": "#0c2f56",
+ "pannello": "#08213e",
+ "pannello2": "#113c6b",
+ "bordo": "#3f74ac",
+ "primario": "#ffd23a",
+ "primario_testo": "#ffd23a",
+ "accento": "#ffb000",
+ "secondario": "#ffe58a",
+ "ok": "#5df28a",
+ "avviso": "#ffc24d",
+ "pericolo": "#ff8997",
+ "testo": "#fffbe8",
+ "tenue": "#c0c6c2",
+ "su_primario": "#0b0d14",
+ "forma": {
+  "cielo": [
+   "#0f3c6c",
+   "#082542"
+  ],
+  "verso": "giu",
+  "disegno": "cantiere",
+  "tinte": [
+   "#ffd23a"
+  ],
+  "materiale": "rilievo",
+  "raggio": 3,
+  "bottone": "3px",
+  "titolo": "Antonio",
+  "testo": "Rajdhani",
+  "corpo": 15,
+  "spazio": 1,
+  "maiuscole": true,
+  "nastro": "strisce",
+  "vetro": 245
+ },
+ "revisione": 1
+}

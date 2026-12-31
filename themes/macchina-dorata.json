@@ -1,0 +1,44 @@
+{
+ "nome": "Golden machine",
+ "nomi": {
+  "it": "Macchina dorata"
+ },
+ "stile": "libero",
+ "gruppo": "giochi",
+ "fondo": "#0d0b06",
+ "pannello": "#14110a",
+ "pannello2": "#221c0f",
+ "bordo": "#6a5320",
+ "primario": "#ffc23a",
+ "primario_testo": "#ffc23a",
+ "accento": "#e08a10",
+ "secondario": "#ffd980",
+ "ok": "#5df28a",
+ "avviso": "#ffc24d",
+ "pericolo": "#ff6f80",
+ "testo": "#fff8e6",
+ "tenue": "#c0baac",
+ "su_primario": "#0b0d14",
+ "forma": {
+  "cielo": [
+   "#080704",
+   "#2a1f0a"
+  ],
+  "verso": "obliquo",
+  "disegno": "triangoli",
+  "tinte": [
+   "#ffb81f",
+   "#ff8a10"
+  ],
+  "materiale": "contorno",
+  "raggio": 0,
+  "bottone": "0px 9px 0px 9px",
+  "nastro": "linea",
+  "vetro": 215,
+  "titolo": "Rajdhani",
+  "testo": "Rajdhani",
+  "corpo": 15,
+  "spazio": 1
+ },
+ "revisione": 1
+}

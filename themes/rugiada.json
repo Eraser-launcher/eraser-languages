@@ -1,0 +1,44 @@
+{
+ "nome": "Morning dew",
+ "nomi": {
+  "it": "Rugiada"
+ },
+ "stile": "libero",
+ "gruppo": "anni2000",
+ "fondo": "#b9eab0",
+ "pannello": "#fbfffa",
+ "pannello2": "#e6f8e4",
+ "bordo": "#5fb56a",
+ "primario": "#187a27",
+ "primario_testo": "#12591c",
+ "accento": "#0a7299",
+ "secondario": "#125826",
+ "ok": "#185b24",
+ "avviso": "#764100",
+ "pericolo": "#9b171e",
+ "testo": "#08210f",
+ "tenue": "#365539",
+ "su_primario": "#ffffff",
+ "forma": {
+  "cielo": [
+   "#a6e3f5",
+   "#c9f2c4",
+   "#8fd86a"
+  ],
+  "verso": "giu",
+  "disegno": "onde",
+  "tinte": [
+   "#3fb54a",
+   "#7fdc4a"
+  ],
+  "materiale": "gel",
+  "raggio": 14,
+  "bottone": "15px",
+  "titolo": "Segoe UI",
+  "testo": "Segoe UI",
+  "nastro": "luce",
+  "vetro": 215,
+  "lucido": true
+ },
+ "revisione": 1
+}

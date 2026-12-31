@@ -1,0 +1,44 @@
+{
+ "nome": "Glass evidence",
+ "nomi": {
+  "it": "Prove su vetro"
+ },
+ "stile": "libero",
+ "gruppo": "fantascienza",
+ "fondo": "#b2ccd6",
+ "pannello": "#f2f9fc",
+ "pannello2": "#dcebf1",
+ "bordo": "#5f8a9c",
+ "primario": "#0f5f7c",
+ "primario_testo": "#0c4b62",
+ "accento": "#1d6f8f",
+ "secondario": "#0c4a62",
+ "ok": "#155120",
+ "avviso": "#683900",
+ "pericolo": "#8b151b",
+ "testo": "#06202b",
+ "tenue": "#304852",
+ "su_primario": "#ffffff",
+ "forma": {
+  "cielo": [
+   "#d6e8ee",
+   "#9fbfcc"
+  ],
+  "verso": "obliquo",
+  "disegno": "mirino",
+  "tinte": [
+   "#ffffff",
+   "#0f7fa8"
+  ],
+  "materiale": "contorno",
+  "raggio": 2,
+  "bottone": "2px",
+  "titolo": "Rajdhani",
+  "testo": "Rajdhani",
+  "corpo": 15,
+  "spazio": 1,
+  "nastro": "linea",
+  "vetro": 165
+ },
+ "revisione": 1
+}

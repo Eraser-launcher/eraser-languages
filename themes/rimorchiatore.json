@@ -1,0 +1,51 @@
+{
+ "nome": "Space tug",
+ "nomi": {
+  "it": "Rimorchiatore spaziale"
+ },
+ "stile": "libero",
+ "gruppo": "fantascienza",
+ "fondo": "#d2cdbd",
+ "pannello": "#f3f0e6",
+ "pannello2": "#e2dccb",
+ "bordo": "#8f8871",
+ "primario": "#b8400a",
+ "primario_testo": "#812d07",
+ "accento": "#a8440c",
+ "secondario": "#5c3410",
+ "ok": "#165521",
+ "avviso": "#6f3d00",
+ "pericolo": "#90151c",
+ "testo": "#1d1a12",
+ "tenue": "#4c493e",
+ "su_primario": "#ffffff",
+ "forma": {
+  "cielo": [
+   "#ded9ca",
+   "#c4bea9"
+  ],
+  "verso": "giu",
+  "disegno": "cantiere",
+  "tinte": [
+   "#d8640f"
+  ],
+  "materiale": "rilievo",
+  "raggio": 2,
+  "bottone": "2px",
+  "titolo": "Antonio",
+  "testo": "Rajdhani",
+  "corpo": 15,
+  "spazio": 1,
+  "maiuscole": true,
+  "nastro": "nessuno",
+  "testata": {
+   "tinte": [
+    "#3b382f",
+    "#25231d"
+   ],
+   "testo": "#ffb45c",
+   "rigata": false
+  }
+ },
+ "revisione": 1
+}

@@ -1,0 +1,54 @@
+{
+ "nome": "Royal night",
+ "nomi": {
+  "it": "Notte reale"
+ },
+ "stile": "libero",
+ "gruppo": "anni2000",
+ "fondo": "#1c1e22",
+ "pannello": "#121316",
+ "pannello2": "#26282d",
+ "bordo": "#4c5058",
+ "primario": "#ff8a1e",
+ "primario_testo": "#ff8a1e",
+ "accento": "#e8701a",
+ "secondario": "#ffc48a",
+ "ok": "#5df28a",
+ "avviso": "#ffc24d",
+ "pericolo": "#ff7c8b",
+ "testo": "#f6f4f1",
+ "tenue": "#bdbcbb",
+ "su_primario": "#0b0d14",
+ "forma": {
+  "cielo": [
+   "#34373d",
+   "#17181b"
+  ],
+  "verso": "giu",
+  "disegno": "fette",
+  "tinte": [
+   "#ff8a1e",
+   "#8a4a10"
+  ],
+  "forza": 55,
+  "testata": {
+   "tinte": [
+    "#5a5e66",
+    "#2b2d32",
+    "#1a1b1f",
+    "#33363c"
+   ],
+   "testo": "#ffffff",
+   "rigata": false
+  },
+  "materiale": "plastica",
+  "raggio": 4,
+  "bottone": "3px",
+  "titolo": "Trebuchet MS",
+  "testo": "Tahoma",
+  "nastro": "nessuno",
+  "vetro": 245,
+  "lucido": true
+ },
+ "revisione": 1
+}

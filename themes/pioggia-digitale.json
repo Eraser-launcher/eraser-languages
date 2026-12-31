@@ -1,0 +1,43 @@
+{
+ "nome": "Digital rain",
+ "nomi": {
+  "it": "Pioggia digitale"
+ },
+ "stile": "libero",
+ "gruppo": "fantascienza",
+ "fondo": "#000a03",
+ "pannello": "#010f05",
+ "pannello2": "#04200c",
+ "bordo": "#0f5a26",
+ "primario": "#3cff70",
+ "primario_testo": "#3cff70",
+ "accento": "#12a840",
+ "secondario": "#7dffa0",
+ "ok": "#b4ff3c",
+ "avviso": "#ffc24d",
+ "pericolo": "#ff6f80",
+ "testo": "#d6ffe0",
+ "tenue": "#9ebfa7",
+ "su_primario": "#0b0d14",
+ "forma": {
+  "cielo": [
+   "#000501",
+   "#02180a"
+  ],
+  "verso": "giu",
+  "disegno": "pioggia",
+  "tinte": [
+   "#1fe05a",
+   "#d8ffe4"
+  ],
+  "materiale": "contorno",
+  "raggio": 0,
+  "bottone": "0px",
+  "titolo": "Hack",
+  "testo": "Hack",
+  "corpo": 12,
+  "nastro": "linea",
+  "vetro": 222
+ },
+ "revisione": 1
+}

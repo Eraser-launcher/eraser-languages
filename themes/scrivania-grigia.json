@@ -1,0 +1,43 @@
+{
+ "nome": "Grey desktop",
+ "nomi": {
+  "it": "Scrivania grigia"
+ },
+ "stile": "libero",
+ "gruppo": "anni2000",
+ "fondo": "#c0c0c0",
+ "pannello": "#ffffff",
+ "pannello2": "#d4d0c8",
+ "bordo": "#808080",
+ "primario": "#000080",
+ "primario_testo": "#000080",
+ "accento": "#000080",
+ "secondario": "#000070",
+ "ok": "#175822",
+ "avviso": "#6f3d00",
+ "pericolo": "#90151c",
+ "testo": "#000000",
+ "tenue": "#323232",
+ "su_primario": "#ffffff",
+ "forma": {
+  "materiale": "rilievo",
+  "raggio": 0,
+  "bottone": "0px",
+  "titolo": "Tahoma",
+  "testo": "Tahoma",
+  "corpo": 13,
+  "nastro": "nessuno",
+  "testata": {
+   "tinte": [
+    "#0a246a",
+    "#1c4a9c"
+   ],
+   "testo": "#ffffff",
+   "rigata": false
+  },
+  "cielo": [
+   "#c0c0c0"
+  ]
+ },
+ "revisione": 1
+}

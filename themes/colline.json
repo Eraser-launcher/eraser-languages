@@ -1,0 +1,54 @@
+{
+ "nome": "Green hills",
+ "nomi": {
+  "it": "Colline verdi"
+ },
+ "stile": "libero",
+ "gruppo": "anni2000",
+ "fondo": "#9cc8f5",
+ "pannello": "#ffffff",
+ "pannello2": "#f1efe2",
+ "bordo": "#7f9db9",
+ "primario": "#256a17",
+ "primario_testo": "#13370c",
+ "accento": "#1f5fd0",
+ "secondario": "#072b6d",
+ "ok": "#0f3816",
+ "avviso": "#472700",
+ "pericolo": "#610e13",
+ "testo": "#04070d",
+ "tenue": "#25303e",
+ "su_primario": "#ffffff",
+ "forma": {
+  "cielo": [
+   "#5f9fe8",
+   "#a9d2f8",
+   "#dcedfc"
+  ],
+  "verso": "giu",
+  "disegno": "colline",
+  "tinte": [
+   "#8ecf56",
+   "#72b83e"
+  ],
+  "testata": {
+   "tinte": [
+    "#2470e4",
+    "#0c5ae0",
+    "#0a4cc8",
+    "#1560e8"
+   ],
+   "testo": "#ffffff",
+   "rigata": false
+  },
+  "materiale": "plastica",
+  "raggio": 4,
+  "bottone": "3px",
+  "titolo": "Trebuchet MS",
+  "testo": "Tahoma",
+  "nastro": "nessuno",
+  "vetro": 245,
+  "lucido": true
+ },
+ "revisione": 1
+}

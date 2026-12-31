@@ -1,0 +1,44 @@
+{
+ "nome": "Green armor",
+ "nomi": {
+  "it": "Armatura verde"
+ },
+ "stile": "libero",
+ "gruppo": "giochi",
+ "fondo": "#141c12",
+ "pannello": "#10180f",
+ "pannello2": "#20301d",
+ "bordo": "#4c6b3c",
+ "primario": "#ffb52e",
+ "primario_testo": "#ffb52e",
+ "accento": "#4fa8e0",
+ "secondario": "#9fdcff",
+ "ok": "#5df28a",
+ "avviso": "#ffc24d",
+ "pericolo": "#ff929e",
+ "testo": "#f0f8ec",
+ "tenue": "#b7bfb3",
+ "su_primario": "#0b0d14",
+ "forma": {
+  "cielo": [
+   "#33462a",
+   "#1a2616"
+  ],
+  "verso": "giu",
+  "disegno": "esagoni",
+  "tinte": [
+   "#8fc46a",
+   "#ffb52e"
+  ],
+  "materiale": "metallo",
+  "raggio": 4,
+  "bottone": "10px 3px 10px 3px",
+  "nastro": "led",
+  "vetro": 215,
+  "titolo": "Rajdhani",
+  "testo": "Rajdhani",
+  "corpo": 15,
+  "spazio": 1
+ },
+ "revisione": 1
+}

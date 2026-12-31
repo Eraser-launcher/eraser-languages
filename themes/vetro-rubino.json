@@ -1,0 +1,45 @@
+{
+ "nome": "Ruby glass",
+ "nomi": {
+  "it": "Vetro rubino"
+ },
+ "stile": "libero",
+ "gruppo": "vetro",
+ "fondo": "#2e060d",
+ "pannello": "#20050a",
+ "pannello2": "#3d0b15",
+ "bordo": "#8a2c3c",
+ "primario": "#ff7a8c",
+ "primario_testo": "#ff7a8c",
+ "accento": "#d8344e",
+ "secondario": "#ffc0c8",
+ "ok": "#5df28a",
+ "avviso": "#ffc24d",
+ "pericolo": "#ff6f80",
+ "testo": "#fff4f5",
+ "tenue": "#c9b6b9",
+ "su_primario": "#0b0d14",
+ "forma": {
+  "cielo": [
+   "#1c0408",
+   "#5c0f1e",
+   "#25050b"
+  ],
+  "verso": "obliquo",
+  "disegno": "veli",
+  "tinte": [
+   "#ff5068",
+   "#ffa060"
+  ],
+  "forza": 66,
+  "materiale": "vetro",
+  "raggio": 7,
+  "bottone": "4px",
+  "titolo": "Segoe UI",
+  "testo": "Segoe UI",
+  "nastro": "luce",
+  "vetro": 165,
+  "lucido": true
+ },
+ "revisione": 1
+}

@@ -1,0 +1,40 @@
+{
+ "nome": "Acid skin",
+ "nomi": {
+  "it": "Skin acida"
+ },
+ "stile": "libero",
+ "gruppo": "anni2000",
+ "fondo": "#1b2408",
+ "pannello": "#0c1203",
+ "pannello2": "#1c280a",
+ "bordo": "#5c7f1a",
+ "primario": "#b6f01e",
+ "primario_testo": "#b6f01e",
+ "accento": "#ff5ad0",
+ "secondario": "#d2ff5c",
+ "ok": "#5df28a",
+ "avviso": "#ffc24d",
+ "pericolo": "#ffb8c1",
+ "testo": "#f4ffdc",
+ "tenue": "#c6cfb2",
+ "su_primario": "#0b0d14",
+ "forma": {
+  "cielo": [
+   "#3f5a0a",
+   "#1b2408",
+   "#0e1404"
+  ],
+  "verso": "tondo",
+  "disegno": "cellule",
+  "materiale": "gel",
+  "raggio": 16,
+  "bottone": "16px 5px 16px 5px",
+  "titolo": "Audiowide",
+  "testo": "Rajdhani",
+  "corpo": 15,
+  "nastro": "filamenti",
+  "vetro": 205
+ },
+ "revisione": 1
+}

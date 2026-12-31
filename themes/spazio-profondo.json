@@ -1,0 +1,45 @@
+{
+ "nome": "Deep space",
+ "nomi": {
+  "it": "Spazio profondo"
+ },
+ "stile": "libero",
+ "gruppo": "fantascienza",
+ "fondo": "#04050f",
+ "pannello": "#0a0c1c",
+ "pannello2": "#14172e",
+ "bordo": "#363c6a",
+ "primario": "#a8b8ff",
+ "primario_testo": "#a8b8ff",
+ "accento": "#ff7ab0",
+ "secondario": "#c8d4ff",
+ "ok": "#5df28a",
+ "avviso": "#ffc24d",
+ "pericolo": "#ff6f80",
+ "testo": "#f4f6ff",
+ "tenue": "#b6b7c1",
+ "su_primario": "#0b0d14",
+ "forma": {
+  "cielo": [
+   "#02030a",
+   "#120c2c",
+   "#04050f"
+  ],
+  "verso": "obliquo",
+  "disegno": "stelle",
+  "tinte": [
+   "#a8c4ff",
+   "#ffd0a0"
+  ],
+  "materiale": "piatto",
+  "raggio": 10,
+  "bottone": "10px",
+  "nastro": "luce",
+  "vetro": 185,
+  "titolo": "Rajdhani",
+  "testo": "Rajdhani",
+  "corpo": 15,
+  "spazio": 1
+ },
+ "revisione": 1
+}

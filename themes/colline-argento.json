@@ -1,0 +1,52 @@
+{
+ "nome": "Silver hills",
+ "nomi": {
+  "it": "Colline argento"
+ },
+ "stile": "libero",
+ "gruppo": "anni2000",
+ "fondo": "#d3d4e0",
+ "pannello": "#ffffff",
+ "pannello2": "#f0f0f6",
+ "bordo": "#9a9bb0",
+ "primario": "#4a4f8c",
+ "primario_testo": "#3f4377",
+ "accento": "#5a5fa8",
+ "secondario": "#3b3f74",
+ "ok": "#165521",
+ "avviso": "#6b3b00",
+ "pericolo": "#8b151b",
+ "testo": "#15161f",
+ "tenue": "#464751",
+ "su_primario": "#ffffff",
+ "forma": {
+  "cielo": [
+   "#b9bbcd",
+   "#e9e9f1"
+  ],
+  "verso": "giu",
+  "disegno": "colline",
+  "tinte": [
+   "#c4c6d6",
+   "#a9abc2"
+  ],
+  "testata": {
+   "tinte": [
+    "#f4f4fa",
+    "#c2c3d6",
+    "#a9abc4"
+   ],
+   "testo": "#1c1d33",
+   "rigata": false
+  },
+  "materiale": "plastica",
+  "raggio": 4,
+  "bottone": "3px",
+  "titolo": "Trebuchet MS",
+  "testo": "Tahoma",
+  "nastro": "nessuno",
+  "vetro": 245,
+  "lucido": true
+ },
+ "revisione": 1
+}

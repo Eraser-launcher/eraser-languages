@@ -1,0 +1,53 @@
+{
+ "nome": "Blue player",
+ "nomi": {
+  "it": "Riproduttore blu"
+ },
+ "stile": "libero",
+ "gruppo": "anni2000",
+ "fondo": "#16357f",
+ "pannello": "#0a1a48",
+ "pannello2": "#12296a",
+ "bordo": "#4c78d6",
+ "primario": "#8fd0ff",
+ "primario_testo": "#8fd0ff",
+ "accento": "#ff9d2e",
+ "secondario": "#b9d6ff",
+ "ok": "#5df28a",
+ "avviso": "#ffc24d",
+ "pericolo": "#ffb0b9",
+ "testo": "#f4f8ff",
+ "tenue": "#bcc7df",
+ "su_primario": "#0b0d14",
+ "forma": {
+  "cielo": [
+   "#2148a4",
+   "#122c70",
+   "#0b1c4c"
+  ],
+  "verso": "giu",
+  "disegno": "fette",
+  "tinte": [
+   "#5b92ff",
+   "#8fc4ff"
+  ],
+  "materiale": "gel",
+  "raggio": 12,
+  "bottone": "13px",
+  "titolo": "Trebuchet MS",
+  "testo": "Tahoma",
+  "nastro": "luce",
+  "testata": {
+   "tinte": [
+    "#4673d0",
+    "#2c58b8",
+    "#1e4299"
+   ],
+   "testo": "#ffffff",
+   "rigata": false
+  },
+  "vetro": 225,
+  "lucido": true
+ },
+ "revisione": 1
+}

@@ -1,0 +1,47 @@
+{
+ "nome": "White jukebox",
+ "nomi": {
+  "it": "Jukebox bianco"
+ },
+ "stile": "libero",
+ "gruppo": "anni2000",
+ "fondo": "#ececee",
+ "pannello": "#ffffff",
+ "pannello2": "#e6eefa",
+ "bordo": "#b2b6bd",
+ "primario": "#1c66c4",
+ "primario_testo": "#195db2",
+ "accento": "#1c66c4",
+ "secondario": "#1c5bb0",
+ "ok": "#1c6b2a",
+ "avviso": "#7a4300",
+ "pericolo": "#b01a22",
+ "testo": "#1b1d21",
+ "tenue": "#515356",
+ "su_primario": "#ffffff",
+ "forma": {
+  "cielo": [
+   "#fafafa",
+   "#e2e3e6"
+  ],
+  "verso": "giu",
+  "disegno": "righe",
+  "materiale": "gel",
+  "raggio": 8,
+  "bottone": "14px",
+  "titolo": "Lucida Grande",
+  "testo": "Lucida Grande",
+  "nastro": "nessuno",
+  "testata": {
+   "tinte": [
+    "#f8f8f8",
+    "#cfd1d6"
+   ],
+   "testo": "#24262b",
+   "rigata": false
+  },
+  "vetro": 255,
+  "lucido": true
+ },
+ "revisione": 1
+}

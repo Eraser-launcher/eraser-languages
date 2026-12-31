@@ -1,0 +1,46 @@
+{
+ "nome": "Spice desert",
+ "nomi": {
+  "it": "Deserto della spezia"
+ },
+ "stile": "libero",
+ "gruppo": "fantascienza",
+ "fondo": "#e6b878",
+ "pannello": "#fff6e6",
+ "pannello2": "#f6e2c0",
+ "bordo": "#a8743a",
+ "primario": "#a03c0c",
+ "primario_testo": "#702a08",
+ "accento": "#1f5f9c",
+ "secondario": "#6b2e0c",
+ "ok": "#144e1f",
+ "avviso": "#603500",
+ "pericolo": "#801319",
+ "testo": "#2a1406",
+ "tenue": "#563b22",
+ "su_primario": "#ffffff",
+ "forma": {
+  "cielo": [
+   "#f3d6a4",
+   "#e0a860"
+  ],
+  "verso": "giu",
+  "disegno": "mappa",
+  "tinte": [
+   "#8a4a14",
+   "#5c2a08"
+  ],
+  "forza": 75,
+  "materiale": "piatto",
+  "raggio": 2,
+  "bottone": "2px 12px 2px 12px",
+  "titolo": "Antonio",
+  "testo": "Rajdhani",
+  "corpo": 15,
+  "spazio": 2,
+  "maiuscole": true,
+  "nastro": "linea",
+  "vetro": 205
+ },
+ "revisione": 1
+}

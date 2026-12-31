@@ -1,0 +1,45 @@
+{
+ "nome": "Golden glass",
+ "nomi": {
+  "it": "Vetro dorato"
+ },
+ "stile": "libero",
+ "gruppo": "vetro",
+ "fondo": "#2a1a05",
+ "pannello": "#1e1304",
+ "pannello2": "#382408",
+ "bordo": "#8a6424",
+ "primario": "#ffc44d",
+ "primario_testo": "#ffc44d",
+ "accento": "#d98a10",
+ "secondario": "#ffe0a0",
+ "ok": "#5df28a",
+ "avviso": "#ffc24d",
+ "pericolo": "#ff8d9b",
+ "testo": "#fffaf0",
+ "tenue": "#c8c0b3",
+ "su_primario": "#0b0d14",
+ "forma": {
+  "cielo": [
+   "#1a1003",
+   "#573808",
+   "#231604"
+  ],
+  "verso": "obliquo",
+  "disegno": "raggi",
+  "tinte": [
+   "#ffc44d",
+   "#ff8a2a"
+  ],
+  "forza": 42,
+  "materiale": "vetro",
+  "raggio": 7,
+  "bottone": "4px",
+  "titolo": "Segoe UI",
+  "testo": "Segoe UI",
+  "nastro": "luce",
+  "vetro": 165,
+  "lucido": true
+ },
+ "revisione": 1
+}

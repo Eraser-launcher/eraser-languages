@@ -1,0 +1,45 @@
+{
+ "nome": "Amethyst glass",
+ "nomi": {
+  "it": "Vetro ametista"
+ },
+ "stile": "libero",
+ "gruppo": "vetro",
+ "fondo": "#1c0f34",
+ "pannello": "#140a26",
+ "pannello2": "#281748",
+ "bordo": "#5f449a",
+ "primario": "#c39bff",
+ "primario_testo": "#c39bff",
+ "accento": "#a678ff",
+ "secondario": "#dcc8ff",
+ "ok": "#5df28a",
+ "avviso": "#ffc24d",
+ "pericolo": "#ff6f80",
+ "testo": "#f8f4ff",
+ "tenue": "#bfb8ca",
+ "su_primario": "#0b0d14",
+ "forma": {
+  "cielo": [
+   "#110722",
+   "#3b2070",
+   "#180c30"
+  ],
+  "verso": "obliquo",
+  "disegno": "veli",
+  "tinte": [
+   "#b07cff",
+   "#ff7ad8"
+  ],
+  "forza": 66,
+  "materiale": "vetro",
+  "raggio": 7,
+  "bottone": "4px",
+  "titolo": "Segoe UI",
+  "testo": "Segoe UI",
+  "nastro": "luce",
+  "vetro": 165,
+  "lucido": true
+ },
+ "revisione": 1
+}

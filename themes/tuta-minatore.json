@@ -1,0 +1,45 @@
+{
+ "nome": "Miner's hologram",
+ "nomi": {
+  "it": "Ologramma del minatore"
+ },
+ "stile": "libero",
+ "gruppo": "giochi",
+ "fondo": "#0a1214",
+ "pannello": "#0c181b",
+ "pannello2": "#14282d",
+ "bordo": "#2c5c66",
+ "primario": "#6ff0ff",
+ "primario_testo": "#6ff0ff",
+ "accento": "#d8702a",
+ "secondario": "#a6f4ff",
+ "ok": "#5df28a",
+ "avviso": "#ffc24d",
+ "pericolo": "#ff6f80",
+ "testo": "#eafcff",
+ "tenue": "#b0bfc2",
+ "su_primario": "#0b0d14",
+ "forma": {
+  "cielo": [
+   "#1a1210",
+   "#0a1214",
+   "#0c2a30"
+  ],
+  "verso": "obliquo",
+  "disegno": "esagoni",
+  "tinte": [
+   "#4fd8ee",
+   "#d8702a"
+  ],
+  "materiale": "contorno",
+  "raggio": 0,
+  "bottone": "0px 8px 0px 8px",
+  "nastro": "linea",
+  "vetro": 190,
+  "titolo": "Orbitron",
+  "testo": "Rajdhani",
+  "corpo": 15,
+  "spazio": 1
+ },
+ "revisione": 1
+}

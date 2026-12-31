@@ -1,0 +1,45 @@
+{
+ "nome": "Smoked glass",
+ "nomi": {
+  "it": "Vetro fumé"
+ },
+ "stile": "libero",
+ "gruppo": "vetro",
+ "fondo": "#1e2124",
+ "pannello": "#15171a",
+ "pannello2": "#2a2e32",
+ "bordo": "#5a6168",
+ "primario": "#dfe6ec",
+ "primario_testo": "#dfe6ec",
+ "accento": "#8fa0b0",
+ "secondario": "#dbe3ea",
+ "ok": "#5df28a",
+ "avviso": "#ffc24d",
+ "pericolo": "#ff96a2",
+ "testo": "#fafcfd",
+ "tenue": "#c1c3c5",
+ "su_primario": "#0b0d14",
+ "forma": {
+  "cielo": [
+   "#121416",
+   "#3c4248",
+   "#181a1d"
+  ],
+  "verso": "obliquo",
+  "disegno": "fette",
+  "tinte": [
+   "#ffffff",
+   "#9fb0c0"
+  ],
+  "forza": 45,
+  "materiale": "vetro",
+  "raggio": 7,
+  "bottone": "4px",
+  "titolo": "Segoe UI",
+  "testo": "Segoe UI",
+  "nastro": "luce",
+  "vetro": 165,
+  "lucido": true
+ },
+ "revisione": 1
+}

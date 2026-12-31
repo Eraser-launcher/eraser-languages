@@ -1,0 +1,43 @@
+{
+ "nome": "Pocket console",
+ "nomi": {
+  "it": "Console tascabile"
+ },
+ "stile": "libero",
+ "gruppo": "giochi",
+ "fondo": "#b8cc3a",
+ "pannello": "#c6d84e",
+ "pannello2": "#aec232",
+ "bordo": "#4a6a1c",
+ "primario": "#1f4a18",
+ "primario_testo": "#1f4a18",
+ "accento": "#2a5a1c",
+ "secondario": "#12380f",
+ "ok": "#12480f",
+ "avviso": "#4a3a00",
+ "pericolo": "#5c1a08",
+ "testo": "#0a2608",
+ "tenue": "#344c14",
+ "su_primario": "#ffffff",
+ "forma": {
+  "cielo": [
+   "#c2d446",
+   "#b0c434"
+  ],
+  "verso": "giu",
+  "disegno": "progetto",
+  "tinte": [
+   "#2a5a1c"
+  ],
+  "forza": 45,
+  "materiale": "pieno",
+  "raggio": 0,
+  "bottone": "0px",
+  "titolo": "Silkscreen",
+  "testo": "VT323",
+  "corpo": 18,
+  "nastro": "nessuno",
+  "vetro": 255
+ },
+ "revisione": 1
+}

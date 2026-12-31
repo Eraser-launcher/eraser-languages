@@ -1,0 +1,45 @@
+{
+ "nome": "Rogue program",
+ "nomi": {
+  "it": "Programma ribelle"
+ },
+ "stile": "libero",
+ "gruppo": "fantascienza",
+ "fondo": "#0e0602",
+ "pannello": "#180a03",
+ "pannello2": "#2a1206",
+ "bordo": "#8a3a0c",
+ "primario": "#ff8a1e",
+ "primario_testo": "#ff8a1e",
+ "accento": "#ff5a00",
+ "secondario": "#ffb066",
+ "ok": "#5df28a",
+ "avviso": "#ffc24d",
+ "pericolo": "#ff6f80",
+ "testo": "#fff1e4",
+ "tenue": "#c0b4a9",
+ "su_primario": "#0b0d14",
+ "forma": {
+  "cielo": [
+   "#080300",
+   "#2a0f02"
+  ],
+  "verso": "giu",
+  "disegno": "griglia",
+  "tinte": [
+   "#ff7a10",
+   "#ffd08a"
+  ],
+  "materiale": "neon",
+  "raggio": 3,
+  "bottone": "3px",
+  "nastro": "linea",
+  "vetro": 205,
+  "maiuscole": true,
+  "titolo": "Orbitron",
+  "testo": "Rajdhani",
+  "corpo": 15,
+  "spazio": 2
+ },
+ "revisione": 1
+}

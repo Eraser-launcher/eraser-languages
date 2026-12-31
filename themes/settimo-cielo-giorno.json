@@ -1,0 +1,54 @@
+{
+ "nome": "Seventh sky, day",
+ "nomi": {
+  "it": "Settimo cielo, giorno"
+ },
+ "stile": "libero",
+ "gruppo": "vetro",
+ "fondo": "#c4dcf2",
+ "pannello": "#ffffff",
+ "pannello2": "#eef5fc",
+ "bordo": "#7fa6cc",
+ "primario": "#1f6fc0",
+ "primario_testo": "#185492",
+ "accento": "#a84a00",
+ "secondario": "#164f8c",
+ "ok": "#196126",
+ "avviso": "#7a4300",
+ "pericolo": "#a51820",
+ "testo": "#0a1c30",
+ "tenue": "#3a4e62",
+ "su_primario": "#ffffff",
+ "forma": {
+  "cielo": [
+   "#b4d2ef",
+   "#dcebf9",
+   "#b9d6f0"
+  ],
+  "verso": "giu",
+  "disegno": "raggi",
+  "tinte": [
+   "#ffffff",
+   "#6fb4ea"
+  ],
+  "forza": 100,
+  "materiale": "vetro",
+  "raggio": 6,
+  "bottone": "4px",
+  "titolo": "Segoe UI",
+  "testo": "Segoe UI",
+  "nastro": "luce",
+  "vetro": 215,
+  "lucido": true,
+  "testata": {
+   "tinte": [
+    "#e4f0fb",
+    "#b6d0ea",
+    "#a4c4e4"
+   ],
+   "testo": "#0a1c30",
+   "rigata": false
+  }
+ },
+ "revisione": 1
+}

@@ -1,0 +1,52 @@
+{
+ "nome": "Olive hills",
+ "nomi": {
+  "it": "Colline oliva"
+ },
+ "stile": "libero",
+ "gruppo": "anni2000",
+ "fondo": "#dcdcb4",
+ "pannello": "#ffffff",
+ "pannello2": "#f3f1df",
+ "bordo": "#a2a87a",
+ "primario": "#5c7a1f",
+ "primario_testo": "#435917",
+ "accento": "#6b7a2c",
+ "secondario": "#475a16",
+ "ok": "#196126",
+ "avviso": "#7a4300",
+ "pericolo": "#a51820",
+ "testo": "#1a1c0c",
+ "tenue": "#4c4e38",
+ "su_primario": "#ffffff",
+ "forma": {
+  "cielo": [
+   "#c9d2a0",
+   "#eceacb"
+  ],
+  "verso": "giu",
+  "disegno": "colline",
+  "tinte": [
+   "#b3c07a",
+   "#94a658"
+  ],
+  "testata": {
+   "tinte": [
+    "#697940",
+    "#5c6c34",
+    "#50602a"
+   ],
+   "testo": "#ffffff",
+   "rigata": false
+  },
+  "materiale": "plastica",
+  "raggio": 4,
+  "bottone": "3px",
+  "titolo": "Trebuchet MS",
+  "testo": "Tahoma",
+  "nastro": "nessuno",
+  "vetro": 245,
+  "lucido": true
+ },
+ "revisione": 1
+}

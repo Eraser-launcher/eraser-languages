@@ -1,0 +1,45 @@
+{
+ "nome": "Ice glass",
+ "nomi": {
+  "it": "Vetro ghiaccio"
+ },
+ "stile": "libero",
+ "gruppo": "vetro",
+ "fondo": "#cfe9f2",
+ "pannello": "#ffffff",
+ "pannello2": "#e8f5fa",
+ "bordo": "#86b4c6",
+ "primario": "#1b7898",
+ "primario_testo": "#155f78",
+ "accento": "#2a6f9c",
+ "secondario": "#155068",
+ "ok": "#1b6829",
+ "avviso": "#7a4300",
+ "pericolo": "#ab1921",
+ "testo": "#08222e",
+ "tenue": "#3c5661",
+ "su_primario": "#ffffff",
+ "forma": {
+  "cielo": [
+   "#eefaff",
+   "#b4dcec",
+   "#e6f6fb"
+  ],
+  "verso": "obliquo",
+  "disegno": "triangoli",
+  "tinte": [
+   "#ffffff",
+   "#5fb4d6"
+  ],
+  "forza": 100,
+  "materiale": "vetro",
+  "raggio": 7,
+  "bottone": "4px",
+  "titolo": "Segoe UI",
+  "testo": "Segoe UI",
+  "nastro": "luce",
+  "vetro": 180,
+  "lucido": true
+ },
+ "revisione": 1
+}

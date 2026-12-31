@@ -1,0 +1,49 @@
+{
+ "nome": "8-bit world",
+ "nomi": {
+  "it": "Mondo a 8 bit"
+ },
+ "stile": "libero",
+ "gruppo": "giochi",
+ "fondo": "#8fb8ff",
+ "pannello": "#fff8e8",
+ "pannello2": "#ffe9c0",
+ "bordo": "#5a3414",
+ "primario": "#c83c0c",
+ "primario_testo": "#7a2507",
+ "accento": "#0a7a1e",
+ "secondario": "#7a2408",
+ "ok": "#155120",
+ "avviso": "#683900",
+ "pericolo": "#86141a",
+ "testo": "#140c04",
+ "tenue": "#343945",
+ "su_primario": "#ffffff",
+ "forma": {
+  "cielo": [
+   "#8fb8ff"
+  ],
+  "disegno": "colline",
+  "tinte": [
+   "#7ade62",
+   "#5ccb46"
+  ],
+  "materiale": "rilievo",
+  "raggio": 0,
+  "bottone": "0px",
+  "titolo": "Silkscreen",
+  "testo": "VT323",
+  "corpo": 18,
+  "nastro": "nessuno",
+  "testata": {
+   "tinte": [
+    "#c84c0c",
+    "#a83a06"
+   ],
+   "testo": "#ffffff",
+   "rigata": false
+  },
+  "vetro": 245
+ },
+ "revisione": 1
+}

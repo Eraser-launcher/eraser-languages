@@ -1,0 +1,46 @@
+{
+ "nome": "Star relay",
+ "nomi": {
+  "it": "Ripetitore stellare"
+ },
+ "stile": "libero",
+ "gruppo": "giochi",
+ "fondo": "#0a0f1c",
+ "pannello": "#0e1526",
+ "pannello2": "#17223c",
+ "bordo": "#34507c",
+ "primario": "#ff7a2a",
+ "primario_testo": "#ff7a2a",
+ "accento": "#3f8fe0",
+ "secondario": "#8fc8ff",
+ "ok": "#5df28a",
+ "avviso": "#ffc24d",
+ "pericolo": "#ff6f80",
+ "testo": "#f0f6ff",
+ "tenue": "#b4bac4",
+ "su_primario": "#0b0d14",
+ "forma": {
+  "cielo": [
+   "#050812",
+   "#142a4e",
+   "#3a1a1a"
+  ],
+  "verso": "obliquo",
+  "disegno": "fette",
+  "tinte": [
+   "#3f9fff",
+   "#ff7a2a"
+  ],
+  "forza": 80,
+  "materiale": "piatto",
+  "raggio": 8,
+  "bottone": "2px 12px 2px 12px",
+  "nastro": "luce",
+  "vetro": 205,
+  "titolo": "Rajdhani",
+  "testo": "Rajdhani",
+  "corpo": 15,
+  "spazio": 1
+ },
+ "revisione": 1
+}

@@ -1,0 +1,52 @@
+{
+ "nome": "Modern player",
+ "nomi": {
+  "it": "Lettore moderno"
+ },
+ "stile": "libero",
+ "gruppo": "anni2000",
+ "fondo": "#34425a",
+ "pannello": "#141c2a",
+ "pannello2": "#202c40",
+ "bordo": "#64789a",
+ "primario": "#7fc4ff",
+ "primario_testo": "#a5d6ff",
+ "accento": "#3f8fe0",
+ "secondario": "#b7dcff",
+ "ok": "#5df28a",
+ "avviso": "#ffc962",
+ "pericolo": "#ffc1c8",
+ "testo": "#fdfeff",
+ "tenue": "#ced2d8",
+ "su_primario": "#0b0d14",
+ "forma": {
+  "cielo": [
+   "#465671",
+   "#2a364b"
+  ],
+  "verso": "giu",
+  "disegno": "spettro",
+  "tinte": [
+   "#58b4ff",
+   "#c4e4ff"
+  ],
+  "forza": 40,
+  "materiale": "metallo",
+  "raggio": 6,
+  "bottone": "8px 2px 8px 2px",
+  "titolo": "Audiowide",
+  "testo": "Noto Sans",
+  "nastro": "led",
+  "testata": {
+   "tinte": [
+    "#5d7194",
+    "#43546f",
+    "#33425b"
+   ],
+   "testo": "#ffffff",
+   "rigata": false
+  },
+  "vetro": 235
+ },
+ "revisione": 1
+}

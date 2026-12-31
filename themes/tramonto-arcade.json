@@ -1,0 +1,46 @@
+{
+ "nome": "Arcade sunset",
+ "nomi": {
+  "it": "Tramonto arcade"
+ },
+ "stile": "libero",
+ "gruppo": "giochi",
+ "fondo": "#170a33",
+ "pannello": "#1a0b38",
+ "pannello2": "#2a1354",
+ "bordo": "#6a2fa8",
+ "primario": "#ff5ec4",
+ "primario_testo": "#ff68c8",
+ "accento": "#ff8a3c",
+ "secondario": "#5ff0ff",
+ "ok": "#5df28a",
+ "avviso": "#ffd24a",
+ "pericolo": "#ff7384",
+ "testo": "#fdf0ff",
+ "tenue": "#c1b4ca",
+ "su_primario": "#0b0d14",
+ "forma": {
+  "cielo": [
+   "#0d0524",
+   "#3a0f5c",
+   "#5c1450"
+  ],
+  "verso": "giu",
+  "disegno": "tramonto",
+  "forza": 56,
+  "tinte": [
+   "#ff4fd0",
+   "#ff3f9c"
+  ],
+  "materiale": "neon",
+  "raggio": 5,
+  "bottone": "5px",
+  "titolo": "Audiowide",
+  "testo": "Rajdhani",
+  "corpo": 15,
+  "spazio": 1,
+  "nastro": "arcobaleno",
+  "vetro": 200
+ },
+ "revisione": 1
+}

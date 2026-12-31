@@ -1,0 +1,48 @@
+{
+ "nome": "Carbon deck",
+ "nomi": {
+  "it": "Piastra al carbonio"
+ },
+ "stile": "libero",
+ "gruppo": "anni2000",
+ "fondo": "#17181b",
+ "pannello": "#0e0f11",
+ "pannello2": "#202226",
+ "bordo": "#4a4d55",
+ "primario": "#ff7a1a",
+ "primario_testo": "#ff7a1a",
+ "accento": "#ff9d3c",
+ "secondario": "#ffb066",
+ "ok": "#5df28a",
+ "avviso": "#ffc24d",
+ "pericolo": "#ff6f80",
+ "testo": "#f6f3ef",
+ "tenue": "#bcbab8",
+ "su_primario": "#0b0d14",
+ "forma": {
+  "cielo": [
+   "#2a2c31",
+   "#121315"
+  ],
+  "verso": "giu",
+  "disegno": "carbonio",
+  "materiale": "metallo",
+  "raggio": 5,
+  "bottone": "4px",
+  "titolo": "Audiowide",
+  "testo": "Rajdhani",
+  "corpo": 15,
+  "nastro": "led",
+  "testata": {
+   "tinte": [
+    "#4a4d55",
+    "#24262b",
+    "#17181b"
+   ],
+   "testo": "#ffb066",
+   "rigata": false
+  },
+  "vetro": 235
+ },
+ "revisione": 1
+}
