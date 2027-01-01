@@ -1,6 +1,6 @@
 {
  "language": "de",
- "revision": 19,
+ "revision": 20,
  "texts": {
   "GitHub is not reachable: {e}": [
    "GitHub ist nicht erreichbar: {e}"
@@ -263,6 +263,12 @@
   "it did not answer": [
    "hat nicht geantwortet"
   ],
+  "The themes cannot be downloaded: check the network and try again in a while.": [
+   "Die Themes können nicht heruntergeladen werden: Überprüfe das Netzwerk und versuche es später noch einmal."
+  ],
+  "The download arrived damaged: nothing has been installed. Try again.": [
+   "Der Download ist beschädigt: Es wurde nichts installiert. Versuche es noch einmal."
+  ],
   "it does not have this theme: open it once with the network on. Check also that the theme is not turned off in «Starting theme»": [
    "hat dieses Thema nicht: Öffne es einmal bei eingeschaltetem Netzwerk. Prüfe auch, ob das Thema unter „Startthema“ deaktiviert ist"
   ],
@@ -341,6 +347,12 @@
   "Kvantum is missing: without it the buttons inside the windows do not change. Install it…": [
    "Kvantum fehlt: Ohne Kvantum ändern sich die Schaltflächen in den Fenstern nicht. Installieren…"
   ],
+  "Adds our small extension to Firefox: it is signed by Mozilla and reads nothing of yours": [
+   "Fügt unsere kleine Erweiterung zu Firefox hinzu: Sie ist von Mozilla signiert und liest keine deiner Daten aus"
+  ],
+  "Firefox: change its colors at once, without closing it…": [
+   "Firefox: Farben sofort ändern, ohne ihn zu schließen…"
+  ],
   "The computer": [
    "Der Computer"
   ],
@@ -349,6 +361,9 @@
   ],
   "My looks: everything as it was the day you saved it": [
    "Mein Aussehen: Alles so, wie es an dem Tag war, als du es gespeichert hast"
+  ],
+  "Remove the themes from the desktop and Firefox…": [
+   "Themes vom Desktop und Firefox entfernen…"
   ],
   "Change…": [
    "Ändern…"
@@ -377,8 +392,47 @@
   "＋ Save how it is now…": [
    "＋ Aktuelles Aussehen speichern…"
   ],
+  "There are new themes for the desktop and Firefox.": [
+   "Es gibt neue Themes für den Desktop und Firefox."
+  ],
+  "Add the Firefox and mail themes…": [
+   "Firefox- und E-Mail-Themes hinzufügen…"
+  ],
+  "Add the desktop and Firefox themes…": [
+   "Desktop- und Firefox-Themes hinzufügen…"
+  ],
+  "Update the desktop themes": [
+   "Desktop-Themes aktualisieren"
+  ],
+  "For now the themes change only our apps. They can change the desktop, Firefox, the mail and Code too.": [
+   "Vorerst ändern die Themes nur unsere Apps. Sie können auch den Desktop, Firefox, E-Mail und Code ändern."
+  ],
+  "For now the themes change only our apps. They can change Firefox, the mail and Code too. The desktop cannot: it takes KDE Plasma 6.": [
+   "Vorerst ändern die Themes nur unsere Apps. Sie können auch Firefox, E-Mail und Code ändern. Der Desktop nicht: Dafür wird KDE Plasma 6 benötigt."
+  ],
+  "The themes are downloaded and added to your computer, without a password.\n\nNothing changes now: afterwards you choose a theme and where to use it. You can remove them whenever you want, from this page.\n\nGo on?": [
+   "Die Themes werden ohne Passwort heruntergeladen und auf deinem Computer hinzugefügt.\n\nJetzt ändert sich noch nichts: Du wählst später ein Theme aus und wo es verwendet werden soll. Du kannst sie jederzeit von dieser Seite aus wieder entfernen.\n\nMöchtest du fortfahren?"
+  ],
   "Done: now press «Choose one theme for everything…».": [
    "Fertig: Drücke jetzt auf „Ein Thema für alles auswählen…“."
+  ],
+  "Downloading and adding the themes: a minute or two, depending on the network…": [
+   "Themes werden heruntergeladen und hinzugefügt: Das dauert je nach Netzwerk ein oder zwei Minuten…"
+  ],
+  "Remove our themes from the desktop, Firefox, the mail and Code? They go back to how they were before. Our apps keep their themes, and you can add all of this again.": [
+   "Unsere Themes von Desktop, Firefox, E-Mail und Code entfernen? Sie kehren zu ihrem vorherigen Zustand zurück. Unsere Apps behalten ihre Themes, und du kannst alles jederzeit wieder hinzufügen."
+  ],
+  "Removed. Firefox and the mail go back to how they were when you close them and open them again.": [
+   "Entfernt. Firefox und E-Mail kehren zu ihrem ursprünglichen Zustand zurück, sobald du sie schließt und wieder öffnest."
+  ],
+  "Removing the themes…": [
+   "Themes werden entfernt…"
+  ],
+  "Firefox asks if you want to add «Eraser Themes»: press «Add», then «Look again» here.": [
+   "Firefox fragt, ob du „Eraser Themes“ hinzufügen möchtest: Klicke auf „Hinzufügen“ und danach hier auf „Erneut prüfen“."
+  ],
+  "Firefox did not open.": [
+   "Firefox wurde nicht geöffnet."
   ],
   "Installing Kvantum…": [
    "Kvantum wird installiert…"

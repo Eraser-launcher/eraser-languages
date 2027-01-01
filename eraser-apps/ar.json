@@ -1,6 +1,6 @@
 {
  "language": "ar",
- "revision": 18,
+ "revision": 21,
  "texts": {
   "GitHub is not reachable: {e}": [
    "GitHub لا يستجيب: {e}"
@@ -263,6 +263,12 @@
   "it did not answer": [
    "لم يرد"
   ],
+  "The themes cannot be downloaded: check the network and try again in a while.": [
+   "تعذر تنزيل السمات: تحقق من الشبكة وحاول مرة أخرى لاحقاً."
+  ],
+  "The download arrived damaged: nothing has been installed. Try again.": [
+   "وصل التنزيل تالفاً: لم يتم تثبيت أي شيء. حاول مرة أخرى."
+  ],
   "it does not have this theme: open it once with the network on. Check also that the theme is not turned off in «Starting theme»": [
    "لا يحتوي على هذه السمة: افتحه مرة واحدة مع اتصال الشبكة. تحقق أيضاً من عدم إيقاف السمة في «سمة البدء»"
   ],
@@ -341,6 +347,12 @@
   "Kvantum is missing: without it the buttons inside the windows do not change. Install it…": [
    "Kvantum مفقود: بدونه لا تتغير الأزرار داخل النوافذ. قم بتثبيته…"
   ],
+  "Adds our small extension to Firefox: it is signed by Mozilla and reads nothing of yours": [
+   "أضف إضافتنا الصغيرة إلى Firefox: فهي موقعة من Mozilla ولا تقرأ شيئاً من بياناتك"
+  ],
+  "Firefox: change its colors at once, without closing it…": [
+   "Firefox: قم بتغيير ألوانه فوراً، دون إغلاقه…"
+  ],
   "The computer": [
    "الكمبيوتر"
   ],
@@ -349,6 +361,9 @@
   ],
   "My looks: everything as it was the day you saved it": [
    "مظهري: كل شيء كما كان في يوم حفظه"
+  ],
+  "Remove the themes from the desktop and Firefox…": [
+   "إزالة السمات من سطح المكتب وFirefox…"
   ],
   "Change…": [
    "تغيير…"
@@ -377,8 +392,47 @@
   "＋ Save how it is now…": [
    "＋ حفظ الوضع الحالي…"
   ],
+  "There are new themes for the desktop and Firefox.": [
+   "توفرت سمات جديدة لسطح المكتب وFirefox."
+  ],
+  "Add the Firefox and mail themes…": [
+   "أضف سمات Firefox والبريد الإلكتروني…"
+  ],
+  "Add the desktop and Firefox themes…": [
+   "أضف سمات سطح المكتب وFirefox…"
+  ],
+  "Update the desktop themes": [
+   "تحديث سمات سطح المكتب"
+  ],
+  "For now the themes change only our apps. They can change the desktop, Firefox, the mail and Code too.": [
+   "في الوقت الحالي، تؤثر السمات على تطبيقاتنا فقط. ويمكنها أيضاً تغيير سطح المكتب وFirefox والبريد الإلكتروني وCode."
+  ],
+  "For now the themes change only our apps. They can change Firefox, the mail and Code too. The desktop cannot: it takes KDE Plasma 6.": [
+   "في الوقت الحالي، تؤثر السمات على تطبيقاتنا فقط. ويمكنها أيضاً تغيير Firefox والبريد الإلكتروني وCode. أما سطح المكتب فلا: فهو يتطلب KDE Plasma 6."
+  ],
+  "The themes are downloaded and added to your computer, without a password.\n\nNothing changes now: afterwards you choose a theme and where to use it. You can remove them whenever you want, from this page.\n\nGo on?": [
+   "سيتم تنزيل السمات وإضافتها إلى جهازك، دون الحاجة إلى كلمة مرور.\n\nلن يتغير شيء الآن: بعد ذلك تختار السمة والمكان الذي تريد استخدامها فيه. يمكنك إزالتها متى شئت من هذه الصفحة.\n\nهل تريد المتابعة؟"
+  ],
   "Done: now press «Choose one theme for everything…».": [
    "تم: اضغط الآن على «اختر سمة واحدة للكل…»."
+  ],
+  "Downloading and adding the themes: a minute or two, depending on the network…": [
+   "جاري تنزيل السمات وإضافتها: قد يستغرق ذلك دقيقة أو دقيقتين، حسب سرعة الشبكة…"
+  ],
+  "Remove our themes from the desktop, Firefox, the mail and Code? They go back to how they were before. Our apps keep their themes, and you can add all of this again.": [
+   "إزالة سماتنا من سطح المكتب وFirefox والبريد الإلكتروني وCode؟ ستعود إلى حالتها الأصلية. ستحتفظ تطبيقاتنا بسماتها، ويمكنك إضافة كل هذا مرة أخرى."
+  ],
+  "Removed. Firefox and the mail go back to how they were when you close them and open them again.": [
+   "تمت الإزالة. سيعود Firefox والبريد الإلكتروني إلى حالتهما الطبيعية عند إغلاقهما وإعادة فتحهما."
+  ],
+  "Removing the themes…": [
+   "جاري إزالة السمات…"
+  ],
+  "Firefox asks if you want to add «Eraser Themes»: press «Add», then «Look again» here.": [
+   "يسأل Firefox عما إذا كنت تريد إضافة «Eraser Themes»: اضغط على «إضافة»، ثم «تحقق مرة أخرى» هنا."
+  ],
+  "Firefox did not open.": [
+   "لم يتم فتح Firefox."
   ],
   "Installing Kvantum…": [
    "جاري تثبيت Kvantum…"

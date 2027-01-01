@@ -1,6 +1,6 @@
 {
  "language": "ru",
- "revision": 16,
+ "revision": 18,
  "texts": {
   "GitHub is not reachable: {e}": [
    "GitHub не отвечает: {e}"
@@ -263,6 +263,12 @@
   "it did not answer": [
    "не ответил"
   ],
+  "The themes cannot be downloaded: check the network and try again in a while.": [
+   "Не удается скачать темы: проверьте сеть и повторите попытку через некоторое время."
+  ],
+  "The download arrived damaged: nothing has been installed. Try again.": [
+   "Загруженный файл поврежден: ничего не было установлено. Повторите попытку."
+  ],
   "it does not have this theme: open it once with the network on. Check also that the theme is not turned off in «Starting theme»": [
    "у него нет этого темы: откройте её один раз при включенной сети. Также проверьте, не отключена ли тема в пункте «Исходная тема»"
   ],
@@ -341,6 +347,12 @@
   "Kvantum is missing: without it the buttons inside the windows do not change. Install it…": [
    "Отсутствует Kvantum: без него кнопки внутри окон не меняются. Установите его…"
   ],
+  "Adds our small extension to Firefox: it is signed by Mozilla and reads nothing of yours": [
+   "Добавляет в Firefox наше небольшое расширение: оно подписано Mozilla и не читает ваши данные"
+  ],
+  "Firefox: change its colors at once, without closing it…": [
+   "Firefox: измените цвета сразу, не закрывая его…"
+  ],
   "The computer": [
    "Компьютер"
   ],
@@ -349,6 +361,9 @@
   ],
   "My looks: everything as it was the day you saved it": [
    "Мой вид: всё так же, как в день сохранения"
+  ],
+  "Remove the themes from the desktop and Firefox…": [
+   "Удалить темы с рабочего стола и из Firefox…"
   ],
   "Change…": [
    "Изменить…"
@@ -377,8 +392,47 @@
   "＋ Save how it is now…": [
    "＋ Сохранить текущий вид…"
   ],
+  "There are new themes for the desktop and Firefox.": [
+   "Доступны новые темы для рабочего стола и Firefox."
+  ],
+  "Add the Firefox and mail themes…": [
+   "Добавить темы для Firefox и почты…"
+  ],
+  "Add the desktop and Firefox themes…": [
+   "Добавить темы для рабочего стола и Firefox…"
+  ],
+  "Update the desktop themes": [
+   "Обновить темы рабочего стола"
+  ],
+  "For now the themes change only our apps. They can change the desktop, Firefox, the mail and Code too.": [
+   "Пока темы меняют только наши приложения. Они также могут изменять рабочий стол, Firefox, почту и Code."
+  ],
+  "For now the themes change only our apps. They can change Firefox, the mail and Code too. The desktop cannot: it takes KDE Plasma 6.": [
+   "Пока темы меняют только наши приложения. Они также могут изменять Firefox, почту и Code. Рабочий стол — нет: для него нужна KDE Plasma 6."
+  ],
+  "The themes are downloaded and added to your computer, without a password.\n\nNothing changes now: afterwards you choose a theme and where to use it. You can remove them whenever you want, from this page.\n\nGo on?": [
+   "Темы загружаются и добавляются на ваш компьютер без ввода пароля.\n\nСейчас ничего не меняется: затем вы сами выберете тему и где ее использовать. Вы можете удалить их в любое время на этой странице.\n\nПродолжить?"
+  ],
   "Done: now press «Choose one theme for everything…».": [
    "Готово: теперь нажмите «Выбрать одну тему для всего…»."
+  ],
+  "Downloading and adding the themes: a minute or two, depending on the network…": [
+   "Загрузка и добавление тем: займет минуту или две в зависимости от сети…"
+  ],
+  "Remove our themes from the desktop, Firefox, the mail and Code? They go back to how they were before. Our apps keep their themes, and you can add all of this again.": [
+   "Удалить наши темы с рабочего стола, из Firefox, почты и Code? Они вернутся к прежнему виду. Наши приложения сохранят свои темы, и вы сможете снова все это добавить."
+  ],
+  "Removed. Firefox and the mail go back to how they were when you close them and open them again.": [
+   "Удалено. Firefox и почта вернутся к прежнему виду после закрытия и повторного открытия."
+  ],
+  "Removing the themes…": [
+   "Удаление тем…"
+  ],
+  "Firefox asks if you want to add «Eraser Themes»: press «Add», then «Look again» here.": [
+   "Firefox запрашивает разрешение на добавление «Eraser Themes»: нажмите «Добавить», а затем здесь — «Проверить снова»."
+  ],
+  "Firefox did not open.": [
+   "Firefox не открылся."
   ],
   "Installing Kvantum…": [
    "Установка Kvantum…"

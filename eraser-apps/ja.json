@@ -1,6 +1,6 @@
 {
  "language": "ja",
- "revision": 16,
+ "revision": 18,
  "texts": {
   "GitHub is not reachable: {e}": [
    "GitHubに接続できません：{e}"
@@ -263,6 +263,12 @@
   "it did not answer": [
    "応答がありませんでした"
   ],
+  "The themes cannot be downloaded: check the network and try again in a while.": [
+   "テーマをダウンロードできませんでした。ネットワークを確認して、しばらくしてからもう一度お試しください。"
+  ],
+  "The download arrived damaged: nothing has been installed. Try again.": [
+   "ダウンロードしたファイルが破損しているため、何もインストールされませんでした。もう一度お試しください。"
+  ],
   "it does not have this theme: open it once with the network on. Check also that the theme is not turned off in «Starting theme»": [
    "このテーマはありません。ネットワーク接続をオンにして一度開いてください。「開始時のテーマ」でテーマが無効になっていないことも確認してください"
   ],
@@ -341,6 +347,12 @@
   "Kvantum is missing: without it the buttons inside the windows do not change. Install it…": [
    "Kvantumが見つかりません。これがないとウィンドウ内のボタンが変わりません。インストールしてください…"
   ],
+  "Adds our small extension to Firefox: it is signed by Mozilla and reads nothing of yours": [
+   "Firefoxに小さな拡張機能を追加します：Mozillaによる署名済みで、お客様の個人情報は読み取りません"
+  ],
+  "Firefox: change its colors at once, without closing it…": [
+   "Firefox：閉じることなく、すぐに色を変更します…"
+  ],
   "The computer": [
    "コンピューター"
   ],
@@ -349,6 +361,9 @@
   ],
   "My looks: everything as it was the day you saved it": [
    "マイ設定：保存した日の状態をそのまま復元"
+  ],
+  "Remove the themes from the desktop and Firefox…": [
+   "デスクトップとFirefoxからテーマを削除する…"
   ],
   "Change…": [
    "変更…"
@@ -377,8 +392,47 @@
   "＋ Save how it is now…": [
    "＋ 現在の状態を保存…"
   ],
+  "There are new themes for the desktop and Firefox.": [
+   "デスクトップとFirefox用の新しいテーマがあります。"
+  ],
+  "Add the Firefox and mail themes…": [
+   "Firefoxとメールのテーマを追加する…"
+  ],
+  "Add the desktop and Firefox themes…": [
+   "デスクトップとFirefoxのテーマを追加する…"
+  ],
+  "Update the desktop themes": [
+   "デスクトップテーマをアップデート"
+  ],
+  "For now the themes change only our apps. They can change the desktop, Firefox, the mail and Code too.": [
+   "現在、テーマはEraserのアプリのみを変更します。デスクトップ、Firefox、メール、Codeも変更可能です。"
+  ],
+  "For now the themes change only our apps. They can change Firefox, the mail and Code too. The desktop cannot: it takes KDE Plasma 6.": [
+   "現在、テーマはEraserのアプリのみを変更します。Firefox、メール、Codeも変更可能です。デスクトップはKDE Plasma 6が必要なため変更できません。"
+  ],
+  "The themes are downloaded and added to your computer, without a password.\n\nNothing changes now: afterwards you choose a theme and where to use it. You can remove them whenever you want, from this page.\n\nGo on?": [
+   "テーマをダウンロードしてパソコンに追加します（パスワード不要）。\n\nこの時点では何も変更されません。後から使用するテーマと適用先を選択できます。このページからいつでも削除できます。\n\n続行しますか？"
+  ],
   "Done: now press «Choose one theme for everything…».": [
    "完了しました。「すべてに共通のテーマを選択…」を押してください。"
+  ],
+  "Downloading and adding the themes: a minute or two, depending on the network…": [
+   "テーマをダウンロードして追加中：ネットワークの状況によって1〜2分かかります…"
+  ],
+  "Remove our themes from the desktop, Firefox, the mail and Code? They go back to how they were before. Our apps keep their themes, and you can add all of this again.": [
+   "デスクトップ、Firefox、メール、Codeからテーマを削除しますか？元の状態に戻ります。Eraserのアプリはテーマを維持し、いつでも再度すべてを追加できます。"
+  ],
+  "Removed. Firefox and the mail go back to how they were when you close them and open them again.": [
+   "削除しました。Firefoxとメールは、一度閉じてから開き直すと元の状態に戻ります。"
+  ],
+  "Removing the themes…": [
+   "テーマを削除中…"
+  ],
+  "Firefox asks if you want to add «Eraser Themes»: press «Add», then «Look again» here.": [
+   "Firefoxで「Eraser Themes」を追加するかどうか確認されます。「追加」を押してから、ここで「再確認」を押してください。"
+  ],
+  "Firefox did not open.": [
+   "Firefoxが開かれませんでした。"
   ],
   "Installing Kvantum…": [
    "Kvantumをインストール中…"

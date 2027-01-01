@@ -1,6 +1,6 @@
 {
  "language": "zh_CN",
- "revision": 18,
+ "revision": 20,
  "texts": {
   "GitHub is not reachable: {e}": [
    "GitHub 无法访问：{e}"
@@ -263,6 +263,12 @@
   "it did not answer": [
    "未响应"
   ],
+  "The themes cannot be downloaded: check the network and try again in a while.": [
+   "无法下载主题：请检查网络后稍后重试。"
+  ],
+  "The download arrived damaged: nothing has been installed. Try again.": [
+   "下载的文件已损坏：未安装任何内容。请重试。"
+  ],
   "it does not have this theme: open it once with the network on. Check also that the theme is not turned off in «Starting theme»": [
    "没有此主题：请在联网状态下打开一次。同时检查“起始主题”中是否禁用了该主题"
   ],
@@ -341,6 +347,12 @@
   "Kvantum is missing: without it the buttons inside the windows do not change. Install it…": [
    "缺少 Kvantum：没有它，窗口内的按钮将无法更改。立即安装…"
   ],
+  "Adds our small extension to Firefox: it is signed by Mozilla and reads nothing of yours": [
+   "为 Firefox 添加我们的精巧扩展：经 Mozilla 签名，且绝不读取您的任何隐私数据"
+  ],
+  "Firefox: change its colors at once, without closing it…": [
+   "Firefox：立即更改其颜色，无需关闭…"
+  ],
   "The computer": [
    "计算机"
   ],
@@ -349,6 +361,9 @@
   ],
   "My looks: everything as it was the day you saved it": [
    "我的外观：恢复到你保存当天的所有设置"
+  ],
+  "Remove the themes from the desktop and Firefox…": [
+   "从桌面和 Firefox 中移除主题…"
   ],
   "Change…": [
    "更改…"
@@ -377,8 +392,47 @@
   "＋ Save how it is now…": [
    "＋ 保存当前外观…"
   ],
+  "There are new themes for the desktop and Firefox.": [
+   "有适用于桌面和 Firefox 的新主题。"
+  ],
+  "Add the Firefox and mail themes…": [
+   "添加 Firefox 和邮件主题…"
+  ],
+  "Add the desktop and Firefox themes…": [
+   "添加桌面和 Firefox 主题…"
+  ],
+  "Update the desktop themes": [
+   "更新桌面主题"
+  ],
+  "For now the themes change only our apps. They can change the desktop, Firefox, the mail and Code too.": [
+   "目前主题仅更改我们的应用。它们还可以更改桌面、Firefox、邮件和 Code。"
+  ],
+  "For now the themes change only our apps. They can change Firefox, the mail and Code too. The desktop cannot: it takes KDE Plasma 6.": [
+   "目前主题仅更改我们的应用。它们还可以更改 Firefox、邮件和 Code。桌面无法更改：需要 KDE Plasma 6。"
+  ],
+  "The themes are downloaded and added to your computer, without a password.\n\nNothing changes now: afterwards you choose a theme and where to use it. You can remove them whenever you want, from this page.\n\nGo on?": [
+   "主题将下载并添加到您的电脑，无需密码。\n\n此时不会发生任何更改：之后由您选择主题及其应用位置。您可以随时在此页面中将其移除。\n\n是否继续？"
+  ],
   "Done: now press «Choose one theme for everything…».": [
    "完成：现在请点击“为所有内容选择一个主题…”。"
+  ],
+  "Downloading and adding the themes: a minute or two, depending on the network…": [
+   "正在下载并添加主题：大约一两分钟，取决于网络状况…"
+  ],
+  "Remove our themes from the desktop, Firefox, the mail and Code? They go back to how they were before. Our apps keep their themes, and you can add all of this again.": [
+   "从桌面、Firefox、邮件和 Code 中移除我们的主题？它们将恢复至先前的外观。我们的应用将保留其主题，并且您可以随时重新添加所有内容。"
+  ],
+  "Removed. Firefox and the mail go back to how they were when you close them and open them again.": [
+   "已移除。关闭并重新打开 Firefox 和邮件后，它们将恢复原样。"
+  ],
+  "Removing the themes…": [
+   "正在移除主题…"
+  ],
+  "Firefox asks if you want to add «Eraser Themes»: press «Add», then «Look again» here.": [
+   "Firefox 询问是否添加 «Eraser Themes»：请点击«添加»，然后点击此处的«重新检查»。"
+  ],
+  "Firefox did not open.": [
+   "Firefox 未能打开。"
   ],
   "Installing Kvantum…": [
    "正在安装 Kvantum…"
