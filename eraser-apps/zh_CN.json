@@ -1,6 +1,6 @@
 {
  "language": "zh_CN",
- "revision": 10,
+ "revision": 18,
  "texts": {
   "GitHub is not reachable: {e}": [
    "GitHub 无法访问：{e}"
@@ -242,8 +242,332 @@
   "Name to give it, for example “YubiKey of the key ring”": [
    "为此密钥起个名字，例如“钥匙串上的 YubiKey”"
   ],
+  "Desktop wallpaper": [
+   "桌面壁纸"
+  ],
+  "Desktop: windows, panel and buttons": [
+   "桌面：窗口、面板和按钮"
+  ],
+  "Firefox: colors": [
+   "Firefox：颜色"
+  ],
+  "Firefox: tabs and font": [
+   "Firefox：标签页与字体"
+  ],
+  "Betterbird and Thunderbird": [
+   "Betterbird 与 Thunderbird"
+  ],
+  "Code (the editor)": [
+   "Code（编辑器）"
+  ],
+  "it did not answer": [
+   "未响应"
+  ],
+  "it does not have this theme: open it once with the network on. Check also that the theme is not turned off in «Starting theme»": [
+   "没有此主题：请在联网状态下打开一次。同时检查“起始主题”中是否禁用了该主题"
+  ],
+  "Desktop": [
+   "桌面"
+  ],
+  "See it full screen": [
+   "全屏查看"
+  ],
+  "Click anywhere to go back": [
+   "点击任意处返回"
+  ],
+  "The first row is the theme an app has the first time it is opened: whoever has already chosen one keeps it. Below, take the tick off the themes you do not want to see in the lists.": [
+   "第一行是应用首次打开时使用的主题：已选择过的主题会保留。下方可取消勾选你不想在列表中看到的主题。"
+  ],
+  "Theme at the first opening": [
+   "首次打开的主题"
+  ],
+  "Save, only for this computer": [
+   "仅在此计算机上保存"
+  ],
+  "Save and send to everyone": [
+   "保存并发送给所有人"
+  ],
   "Close": [
    "关闭"
+  ],
+  "Your account decides for everyone: «Save and send to everyone» sends these choices to all the apps, also the ones of your friends.": [
+   "你的账号决定全局：“保存并发送给所有人”会将这些选择应用到所有应用，包括你朋友的应用。"
+  ],
+  "Choose a theme": [
+   "选择主题"
+  ],
+  "Create a theme": [
+   "创建主题"
+  ],
+  "In use now": [
+   "当前正在使用"
+  ],
+  "Starting theme": [
+   "起始主题"
+  ],
+  "Looking at which themes are in use…": [
+   "正在检查正在使用的主题…"
+  ],
+  "Nothing changes until you press a button that says so.": [
+   "在点击相应按钮之前，不会发生任何更改。"
+  ],
+  "Not everything changed:": [
+   "并非所有项都已更改："
+  ],
+  "Themes": [
+   "主题"
+  ],
+  "Something did not change: the rest is done.": [
+   "部分项未更改：其余部分已完成。"
+  ],
+  "The one of the system": [
+   "系统默认"
+  ],
+  "Choose one theme for everything…": [
+   "为所有内容选择一个主题…"
+  ],
+  "Puts back the themes there were before. Pressed again, it redoes the change": [
+   "恢复以前的主题。再次点击可重新应用更改"
+  ],
+  "Undo the last change": [
+   "撤销上一次更改"
+  ],
+  "Look again": [
+   "重新检查"
+  ],
+  "It asks for your password": [
+   "需要输入密码"
+  ],
+  "Kvantum is missing: without it the buttons inside the windows do not change. Install it…": [
+   "缺少 Kvantum：没有它，窗口内的按钮将无法更改。立即安装…"
+  ],
+  "The computer": [
+   "计算机"
+  ],
+  "Our apps": [
+   "我们的应用"
+  ],
+  "My looks: everything as it was the day you saved it": [
+   "我的外观：恢复到你保存当天的所有设置"
+  ],
+  "Change…": [
+   "更改…"
+  ],
+  "Not one of our themes": [
+   "不是我们的主题"
+  ],
+  "changes when you close it and open it again": [
+   "关闭并重新打开后生效"
+  ],
+  "By day {giorno}, in the dark {notte}": [
+   "白天 {giorno}，夜间 {notte}"
+  ],
+  "It does not answer: {e}": [
+   "无响应：{e}"
+  ],
+  "Everything uses the theme «{nome}».": [
+   "所有内容均使用“{nome}”主题。"
+  ],
+  "Not everything uses the same theme.": [
+   "并非所有内容都使用相同的主题。"
+  ],
+  "Puts back colors, windows, panel, icons, fonts and wallpaper. Right click: delete it": [
+   "恢复颜色、窗口、面板、图标、字体和壁纸。右键点击：删除"
+  ],
+  "＋ Save how it is now…": [
+   "＋ 保存当前外观…"
+  ],
+  "Done: now press «Choose one theme for everything…».": [
+   "完成：现在请点击“为所有内容选择一个主题…”。"
+  ],
+  "Installing Kvantum…": [
+   "正在安装 Kvantum…"
+  ],
+  "Done: everything is as it was before the last change.": [
+   "完成：一切已恢复到上次更改前的状态。"
+  ],
+  "Putting back what there was before…": [
+   "正在恢复先前的设置…"
+  ],
+  "Done: «{nome}» is back. The themes of our apps did not change.": [
+   "完成：“{nome}”已恢复。我们的应用主题未更改。"
+  ],
+  "Putting back «{nome}»…": [
+   "正在恢复“{nome}”…"
+  ],
+  "My look": [
+   "我的外观"
+  ],
+  "Name (one already used is replaced):": [
+   "名称（若已存在将覆盖）："
+  ],
+  "Save how it is now": [
+   "保存当前外观"
+  ],
+  "«{nome}» is already there: replace it with how it is now?": [
+   "“{nome}”已存在：是否将其替换为当前外观？"
+  ],
+  "Saved: you find «{nome}» here, and in the menu of the applications.": [
+   "已保存：你可以在此处以及应用菜单中找到“{nome}”。"
+  ],
+  "Saving «{nome}»…": [
+   "正在保存“{nome}”…"
+  ],
+  "Delete «{nome}»…": [
+   "删除“{nome}”…"
+  ],
+  "Delete «{nome}»? What you see now does not change.": [
+   "删除“{nome}”？当前看到的内容不会改变。"
+  ],
+  "Deleted.": [
+   "已删除。"
+  ],
+  "Search by name…": [
+   "按名称搜索…"
+  ],
+  "All the themes": [
+   "全部主题"
+  ],
+  "How our apps look": [
+   "应用外观"
+  ],
+  "How the desktop looks": [
+   "桌面外观"
+  ],
+  "It opens empty and without network: your things are not touched, and closing it everything is as before": [
+   "以空白且离线状态打开：你的文件不会被触及，关闭后一切恢复原样"
+  ],
+  "Try it in the real app": [
+   "在实际应用中试用"
+  ],
+  "Where to use it": [
+   "使用位置"
+  ],
+  "Use this theme": [
+   "使用此主题"
+  ],
+  "Only {app}": [
+   "仅 {app}"
+  ],
+  "This theme works only in our apps: it does not have a version for the desktop yet.": [
+   "此主题仅适用于我们的应用：暂无桌面版。"
+  ],
+  "the mail program": [
+   "邮件客户端"
+  ],
+  "To be closed and opened again, to see it: {cosa}.": [
+   "关闭并重新打开以查看：{cosa}。"
+  ],
+  "A click on a theme only shows it. It is used when you press the button below.": [
+   "点击主题仅作预览。点击下方按钮后才会应用。"
+  ],
+  "Putting on «{nome}»… it can take about ten seconds.": [
+   "正在应用“{nome}”…可能需要大约十秒钟。"
+  ],
+  "Done: «{nome}» is in use. To go back: «In use now» → «Undo the last change».": [
+   "完成：“{nome}”正在使用中。返回方法：“当前正在使用” → “撤销上一次更改”。"
+  ],
+  "{app} is opening with the theme «{nome}». It is a trial: use it, then close it.": [
+   "正在使用“{nome}”主题打开 {app}。这是一次试用：请使用它，然后关闭。"
+  ],
+  "Trial over: nothing has changed.": [
+   "试用结束：未作任何更改。"
+  ],
+  "The trial did not start:": [
+   "试用未能启动："
+  ],
+  "Create a new theme": [
+   "创建新主题"
+  ],
+  "Start from the theme that looks most like the one you want, then change colors, shapes, font and background. The original stays as it is.": [
+   "从最接近你想要的主题开始，然后更改颜色、形状、字体和背景。原主题保持不变。"
+  ],
+  "Create from this one…": [
+   "以此为基础创建…"
+  ],
+  "Your themes": [
+   "你的主题"
+  ],
+  "You have not created any yet.": [
+   "尚未创建任何主题。"
+  ],
+  "Change it…": [
+   "修改…"
+  ],
+  "Delete it": [
+   "删除"
+  ],
+  "Open their folder": [
+   "打开其文件夹"
+  ],
+  "Send the chosen theme to everyone": [
+   "将所选主题发送给所有人"
+  ],
+  "1. Check it in all the apps": [
+   "1. 在所有应用中检查"
+  ],
+  "Opens every app on its own, without showing it, and looks for texts that cannot be read or do not fit": [
+   "在后台独立打开每个应用（不显示界面），并检查无法阅读或排版错位的文字"
+  ],
+  "2. Send it to everyone": [
+   "2. 发送给所有人"
+  ],
+  "It reaches whoever has the apps within a day, without updating them": [
+   "一天内送达所有拥有应用的用户，无需更新应用"
+  ],
+  "Make its desktop version": [
+   "制作桌面版本"
+  ],
+  "Only on this computer: desktop, Firefox, mail and Code can use it too": [
+   "仅在此计算机上：桌面、Firefox、邮件和 Code 也可以使用"
+  ],
+  "Choose a theme on the left.": [
+   "在左侧选择一个主题。"
+  ],
+  "already sent to everyone.": [
+   "已发送给所有人。"
+  ],
+  "only you have it.": [
+   "仅你拥有。"
+  ],
+  "sent, then changed: the others have the old one.": [
+   "已发送但随后被修改：其他人仍在使用旧版本。"
+  ],
+  "Theme saved. To use it: «Choose a theme».": [
+   "主题已保存。使用方法：“选择主题”。"
+  ],
+  "Delete the theme «{nome}»? It disappears from all the apps.": [
+   "要删除主题 «{nome}» 吗？它将从所有应用中消失。"
+  ],
+  "Delete this theme": [
+   "删除此主题"
+  ],
+  "Checking «{nome}» in all the apps: about a minute…": [
+   "正在所有应用中检查“{nome}”：大约一分钟…"
+  ],
+  "Check it in all the apps": [
+   "在所有应用中检查"
+  ],
+  "Name in Italian (the name of the theme is already the English one). It can stay empty:": [
+   "意大利语名称（主题名称默认适用于英语）。可留空："
+  ],
+  "Send it to everyone": [
+   "发送给所有人"
+  ],
+  "Send «{nome}» to everyone who has the apps?": [
+   "是否将“{nome}”发送给所有拥有应用的用户？"
+  ],
+  "Sending «{nome}»: it is checked once more, about a minute…": [
+   "正在发送“{nome}”：最后检查一次，大约一分钟…"
+  ],
+  "Making the desktop version of «{nome}»…": [
+   "正在制作“{nome}”的桌面版…"
+  ],
+  "Done.": [
+   "完成。"
+  ],
+  "Something is wrong: the reason is in the box. Nothing has been sent.": [
+   "出错了：原因见方框内。未发送任何内容。"
   ],
   "Maximize / restore": [
    "最大化 / 还原"
@@ -311,8 +635,26 @@
   "until": [
    "到"
   ],
-  "+ New theme from this one": [
-   "+ 基于此主题创建新主题"
+  "Gallery of the themes…": [
+   "主题图库…"
+  ],
+  "Colors, shapes and background, seeing them right away": [
+   "颜色、形状和背景，即时预览"
+  ],
+  "Create or change a theme…": [
+   "创建或修改主题…"
+  ],
+  "Themes of all the apps…": [
+   "所有应用的主题…"
+  ],
+  "Which themes each app offers, and the standard one": [
+   "各应用提供的主题及标准主题"
+  ],
+  "Look for them now": [
+   "立即检查"
+  ],
+  "Get new themes from GitHub": [
+   "从 GitHub 获取新主题"
   ],
   "Folder of the themes": [
    "主题文件夹"
@@ -332,17 +674,11 @@
   "Valid from the next time you open the app.": [
    "自下次打开应用时生效。"
   ],
-  "Press a small square to change that color.": [
-   "点击一个小方块以更改该颜色。"
+  "New themes: {nomi}": [
+   "新主题：{nomi}"
   ],
-  "To change the colors create a theme of yours from this one.": [
-   "若要更改颜色，请基于当前主题创建您自己的主题。"
-  ],
-  "Name of the theme:": [
-   "主题名称："
-  ],
-  "New theme": [
-   "新主题"
+  "No new themes.": [
+   "没有新主题。"
   ],
   "Languages": [
    "语言"
@@ -373,9 +709,6 @@
   ],
   "Get new and corrected translations from GitHub": [
    "从 GitHub 获取最新及更正的翻译"
-  ],
-  "Look for them now": [
-   "立即检查"
   ],
   "Add a language": [
    "添加语言"
@@ -488,6 +821,153 @@
   "Those keys were of “{nome}”: now it does not have them any more.": [
    "这些按键原属于 “{nome}”：现在它不再拥有这些按键了。"
   ],
+  "Flat": [
+   "扁平"
+  ],
+  "Gel drops": [
+   "凝胶水滴"
+  ],
+  "Glass": [
+   "玻璃"
+  ],
+  "Outline": [
+   "轮廓"
+  ],
+  "Shiny plastic": [
+   "光泽塑料"
+  ],
+  "Solid color": [
+   "纯色"
+  ],
+  "Alien skin": [
+   "异星皮肤"
+  ],
+  "Brushed metal": [
+   "拉丝金属"
+  ],
+  "Chrome": [
+   "铬"
+  ],
+  "Holographic film": [
+   "全息膜"
+  ],
+  "Neon tube": [
+   "霓虹管"
+  ],
+  "Raised": [
+   "浮雕"
+  ],
+  "Clouds": [
+   "云"
+  ],
+  "Green hills": [
+   "青山"
+  ],
+  "None": [
+   "无"
+  ],
+  "Rays of light": [
+   "光芒"
+  ],
+  "Veils of light": [
+   "光纱"
+  ],
+  "Water waves": [
+   "水波"
+  ],
+  "Grooves": [
+   "凹槽"
+  ],
+  "Northern lights": [
+   "极光"
+  ],
+  "Thin lines": [
+   "细线"
+  ],
+  "Wide curves": [
+   "宽曲线"
+  ],
+  "Carbon fiber": [
+   "碳纤维"
+  ],
+  "Grid to the horizon": [
+   "地平线网格"
+  ],
+  "Hexagons": [
+   "六边形"
+  ],
+  "Music bars": [
+   "音乐条"
+  ],
+  "Striped sun": [
+   "条纹太阳"
+  ],
+  "Circuits": [
+   "电路"
+  ],
+  "Contour lines": [
+   "等高线"
+  ],
+  "Graph paper": [
+   "坐标纸"
+  ],
+  "Triangles": [
+   "三角形"
+  ],
+  "Visor": [
+   "面罩"
+  ],
+  "Hazard stripes": [
+   "危险条纹"
+  ],
+  "Living cells": [
+   "活细胞"
+  ],
+  "Old screen": [
+   "旧屏幕"
+  ],
+  "Rain of signs": [
+   "符号雨"
+  ],
+  "Stars": [
+   "星星"
+  ],
+  "Holographic wave": [
+   "全息波"
+  ],
+  "Liquid metal": [
+   "液态金属"
+  ],
+  "Light": [
+   "光"
+  ],
+  "Line": [
+   "线条"
+  ],
+  "Rainbow": [
+   "彩虹"
+  ],
+  "Stripes": [
+   "条纹"
+  ],
+  "Twisted threads": [
+   "交织线"
+  ],
+  "Small lights": [
+   "小灯"
+  ],
+  "Diagonal": [
+   "对角"
+  ],
+  "Downwards": [
+   "向下"
+  ],
+  "From a corner": [
+   "自一角"
+  ],
+  "Sideways": [
+   "横向"
+  ],
   "Background": [
    "背景"
   ],
@@ -545,8 +1025,230 @@
   "Of the system": [
    "系统自带"
   ],
-  "The one of the system": [
-   "系统默认"
+  "Cyberpunk and neon": [
+   "赛博朋克与霓虹"
+  ],
+  "Sky, water, nature": [
+   "天空、水体、自然"
+  ],
+  "The early 2000s": [
+   "2000年代初"
+  ],
+  "Science fiction": [
+   "科幻"
+  ],
+  "Simple": [
+   "简约"
+  ],
+  "Video games": [
+   "电子游戏"
+  ],
+  "Yours": [
+   "你的主题"
+  ],
+  "Themes of all the apps": [
+   "所有应用的主题"
+  ],
+  "Choose which themes each app offers. A theme that is off disappears from the lists; whoever is already using it keeps it.": [
+   "选择每个应用提供的主题。关闭的主题会从列表中消失；正在使用它的人可以继续保留。"
+  ],
+  "Turn off the ones shown": [
+   "关闭显示的主题"
+  ],
+  "Turn on the ones shown": [
+   "开启显示的主题"
+  ],
+  "All the apps": [
+   "所有应用"
+  ],
+  "Standard theme": [
+   "标准主题"
+  ],
+  "Like all the apps": [
+   "与所有应用相同"
+  ],
+  "The one of the app": [
+   "应用自身的主题"
+  ],
+  "Checking your GitHub account…": [
+   "正在检查你的 GitHub 账户…"
+  ],
+  "Apply on this computer": [
+   "在此计算机上应用"
+  ],
+  "Publish for everyone": [
+   "为所有人发布"
+  ],
+  "Everything on": [
+   "全部开启"
+  ],
+  "Your account decides for everyone: «Publish for everyone» sends these choices to all the apps, also the ones of your friends.": [
+   "你的账户将为所有人做决定：「为所有人发布」会把这些选择发送给所有应用，包括你朋友的应用。"
+  ],
+  "Your choices are valid on this computer. The gray boxes were turned off by whoever publishes the themes.": [
+   "你的选择仅在此计算机上生效。灰色方框由主题发布者关闭。"
+  ],
+  "{app} would have no themes left: leave at least one on.": [
+   "{app} 将不剩任何主题：请至少保留一个开启。"
+  ],
+  "Done: the apps of this computer follow these choices, the open ones within a few seconds.": [
+   "完成：此计算机上的应用将遵循这些选择，已打开的应用会在几秒钟内更新。"
+  ],
+  "Send these choices to all the apps, also the ones of your friends?": [
+   "是否将这些选择发送给所有应用，包括你朋友的应用？"
+  ],
+  "Published: every app receives them within a day.": [
+   "已发布：每个应用将在一天内收到更新。"
+  ],
+  "Click a theme and try the app: this window can stay open next to it.": [
+   "点击一个主题并试用应用：此窗口可以保持在它旁边打开。"
+  ],
+  "Title of the window": [
+   "窗口标题"
+  ],
+  "Button": [
+   "按钮"
+  ],
+  "Delete": [
+   "删除"
+  ],
+  "Main button": [
+   "主按钮"
+  ],
+  "A section": [
+   "一个部分"
+  ],
+  "A smaller note": [
+   "较小的注释"
+  ],
+  "Normal text, like the one of the app.": [
+   "普通文本，如应用中的文本。"
+  ],
+  "A box": [
+   "一个复选框"
+  ],
+  "A field to write in": [
+   "输入字段"
+  ],
+  "A choice": [
+   "一个选择"
+  ],
+  "Name": [
+   "名称"
+  ],
+  "Value": [
+   "值"
+  ],
+  "A warning": [
+   "一条警告"
+  ],
+  "An error": [
+   "一个错误"
+  ],
+  "Title strip": [
+   "标题栏"
+  ],
+  "Theme editor": [
+   "主题编辑器"
+  ],
+  "Press a part of the window to change its color. The whole app changes with it.": [
+   "点击窗口的某一部分来更改其颜色。整个应用将随之改变。"
+  ],
+  "My theme": [
+   "我的主题"
+  ],
+  "Name of the theme": [
+   "主题名称"
+  ],
+  "Colors": [
+   "颜色"
+  ],
+  "Shape": [
+   "形状"
+  ],
+  "Buttons made of": [
+   "按钮材质"
+  ],
+  "Corners of the panels": [
+   "面板圆角"
+  ],
+  "Corners of the buttons": [
+   "按钮圆角"
+  ],
+  "How solid the panels are": [
+   "面板实心度"
+  ],
+  "Font of the titles": [
+   "标题字体"
+  ],
+  "Font of the text": [
+   "正文字体"
+  ],
+  "Size of the text": [
+   "文字大小"
+  ],
+  "Buttons in capital letters": [
+   "大写按钮文字"
+  ],
+  "Glossy window buttons": [
+   "光泽窗口按钮"
+  ],
+  "Direction": [
+   "方向"
+  ],
+  "Drawing": [
+   "图案"
+  ],
+  "How visible it is": [
+   "可见度"
+  ],
+  "Colored strip behind the title": [
+   "标题背后的色带"
+  ],
+  "With grooves, like the old music players": [
+   "带凹槽，类似老式音乐播放器"
+  ],
+  "Line under the title": [
+   "标题下方的线条"
+  ],
+  "Lightens or darkens only the colors of the texts, as little as needed": [
+   "仅在必要时尽少调亮或调暗文本颜色"
+  ],
+  "Make it readable": [
+   "使其易于阅读"
+  ],
+  "Undo": [
+   "撤销"
+  ],
+  "Save": [
+   "保存"
+  ],
+  "Color {n}": [
+   "颜色 {n}"
+  ],
+  "One more color": [
+   "增加一种颜色"
+  ],
+  "One color less": [
+   "减少一种颜色"
+  ],
+  "First color of the drawing": [
+   "图案的第一种颜色"
+  ],
+  "Second color of the drawing": [
+   "图案的第二种颜色"
+  ],
+  "Bottom": [
+   "底部"
+  ],
+  "Top": [
+   "顶部"
+  ],
+  "Writing": [
+   "文字"
+  ],
+  "Hard to read: {cosa}": [
+   "难以阅读：{cosa}"
   ],
   "no settings to save": [
    "没有要保存的设置"
@@ -1178,6 +1880,12 @@
   "↻ RELOAD": [
    "↻ 重新加载"
   ],
+  "THEMES": [
+   "主题"
+  ],
+  "One theme for everything, chosen in one place": [
+   "一处选择，全局统一的主题"
+  ],
   "Start with the system, sections to show and automatic updates, app by app": [
    "随系统启动、显示分节以及逐个应用的自动更新"
   ],
@@ -1213,6 +1921,9 @@
   ],
   "COPY": [
    "备份"
+  ],
+  "Open the Themes page": [
+   "打开主题页面"
   ],
   "Settings saved: the new language arrives when you open the launcher again": [
    "设置已保存：重新打开启动器后新语言将生效"
@@ -1276,6 +1987,9 @@
   ],
   "{nome} did not open": [
    "{nome} 未能打开"
+  ],
+  "← BACK TO THE APPS": [
+   "← 返回应用"
   ],
   "▾ LOG": [
    "▾ 日志"
@@ -1613,6 +2327,9 @@
   "moves to version {x} of the organization": [
    "移动到组织的版本 {x}"
   ],
+  "Eraser Themes": [
+   "Eraser 主题"
+  ],
   "Bluetooth keys shared by all the systems of the PC: Linux and Windows, or several Linux": [
    "PC上所有系统共享的蓝牙密钥：Linux 与 Windows，或多个 Linux"
   ],
@@ -1658,11 +2375,26 @@
   "KDE WIDGETS": [
    "KDE 小部件"
   ],
+  "Aqua": [
+   "水蓝"
+  ],
+  "Alien": [
+   "外星人"
+  ],
   "Red alert": [
    "红色警报"
   ],
   "Amber watch": [
    "琥珀色警示"
+  ],
+  "Clear sky": [
+   "晴空"
+  ],
+  "Y2K hologram": [
+   "Y2K 全息"
+  ],
+  "Y2K chrome": [
+   "Y2K 金属"
   ],
   "Green phosphor": [
    "绿色荧光"
@@ -1675,6 +2407,15 @@
   ],
   "Cyberpunk": [
    "Cyberpunk"
+  ],
+  "Horizon": [
+   "地平线"
+  ],
+  "Black glass": [
+   "黑色玻璃"
+  ],
+  "Vista glass": [
+   "Vista 玻璃"
   ]
  }
 }

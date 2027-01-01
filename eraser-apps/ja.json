@@ -1,6 +1,6 @@
 {
  "language": "ja",
- "revision": 9,
+ "revision": 16,
  "texts": {
   "GitHub is not reachable: {e}": [
    "GitHubに接続できません：{e}"
@@ -242,8 +242,332 @@
   "Name to give it, for example “YubiKey of the key ring”": [
    "キーに付ける名前（例：「キーホルダーの YubiKey」）"
   ],
+  "Desktop wallpaper": [
+   "デスクトップの壁紙"
+  ],
+  "Desktop: windows, panel and buttons": [
+   "デスクトップ：ウィンドウ、パネル、ボタン"
+  ],
+  "Firefox: colors": [
+   "Firefox：色"
+  ],
+  "Firefox: tabs and font": [
+   "Firefox：タブとフォント"
+  ],
+  "Betterbird and Thunderbird": [
+   "Betterbird および Thunderbird"
+  ],
+  "Code (the editor)": [
+   "Code（エディター）"
+  ],
+  "it did not answer": [
+   "応答がありませんでした"
+  ],
+  "it does not have this theme: open it once with the network on. Check also that the theme is not turned off in «Starting theme»": [
+   "このテーマはありません。ネットワーク接続をオンにして一度開いてください。「開始時のテーマ」でテーマが無効になっていないことも確認してください"
+  ],
+  "Desktop": [
+   "デスクトップ"
+  ],
+  "See it full screen": [
+   "全画面表示"
+  ],
+  "Click anywhere to go back": [
+   "任意の場所をクリックして戻る"
+  ],
+  "The first row is the theme an app has the first time it is opened: whoever has already chosen one keeps it. Below, take the tick off the themes you do not want to see in the lists.": [
+   "1行目は、アプリを最初に開いたときのテーマです（すでに選択している場合はそれが維持されます）。下のリストで、表示したくないテーマのチェックを外してください。"
+  ],
+  "Theme at the first opening": [
+   "初回起動時のテーマ"
+  ],
+  "Save, only for this computer": [
+   "保存（このコンピューターのみ）"
+  ],
+  "Save and send to everyone": [
+   "保存して全員に送信"
+  ],
   "Close": [
    "閉じる"
+  ],
+  "Your account decides for everyone: «Save and send to everyone» sends these choices to all the apps, also the ones of your friends.": [
+   "あなたのアカウントが全員の設定を決定します。「保存して全員に送信」を選ぶと、これらの選択がすべてのアプリ（友人のアプリも含みます）に送信されます。"
+  ],
+  "Choose a theme": [
+   "テーマを選択"
+  ],
+  "Create a theme": [
+   "テーマを作成"
+  ],
+  "In use now": [
+   "現在使用中"
+  ],
+  "Starting theme": [
+   "開始時のテーマ"
+  ],
+  "Looking at which themes are in use…": [
+   "使用中のテーマを確認中…"
+  ],
+  "Nothing changes until you press a button that says so.": [
+   "対応するボタンを押すまで、何も変更されません。"
+  ],
+  "Not everything changed:": [
+   "すべては変更されませんでした："
+  ],
+  "Themes": [
+   "テーマ"
+  ],
+  "Something did not change: the rest is done.": [
+   "一部変更されなかった項目がありますが、残りは完了しました。"
+  ],
+  "The one of the system": [
+   "システムのもの"
+  ],
+  "Choose one theme for everything…": [
+   "すべてに共通のテーマを選択…"
+  ],
+  "Puts back the themes there were before. Pressed again, it redoes the change": [
+   "以前のテーマに戻します。もう一度押すとやり直します"
+  ],
+  "Undo the last change": [
+   "最後の変更を元に戻す"
+  ],
+  "Look again": [
+   "再確認"
+  ],
+  "It asks for your password": [
+   "パスワードの入力が必要です"
+  ],
+  "Kvantum is missing: without it the buttons inside the windows do not change. Install it…": [
+   "Kvantumが見つかりません。これがないとウィンドウ内のボタンが変わりません。インストールしてください…"
+  ],
+  "The computer": [
+   "コンピューター"
+  ],
+  "Our apps": [
+   "私たちのアプリ"
+  ],
+  "My looks: everything as it was the day you saved it": [
+   "マイ設定：保存した日の状態をそのまま復元"
+  ],
+  "Change…": [
+   "変更…"
+  ],
+  "Not one of our themes": [
+   "私たちのテーマではありません"
+  ],
+  "changes when you close it and open it again": [
+   "閉じてから開き直すと変更されます"
+  ],
+  "By day {giorno}, in the dark {notte}": [
+   "昼間は {giorno}、夜間は {notte}"
+  ],
+  "It does not answer: {e}": [
+   "応答しません：{e}"
+  ],
+  "Everything uses the theme «{nome}».": [
+   "すべてでテーマ「{nome}」を使用しています。"
+  ],
+  "Not everything uses the same theme.": [
+   "すべてで同じテーマを使用しているわけではありません。"
+  ],
+  "Puts back colors, windows, panel, icons, fonts and wallpaper. Right click: delete it": [
+   "色、ウィンドウ、パネル、アイコン、フォント、壁紙を元に戻します。右クリック：削除"
+  ],
+  "＋ Save how it is now…": [
+   "＋ 現在の状態を保存…"
+  ],
+  "Done: now press «Choose one theme for everything…».": [
+   "完了しました。「すべてに共通のテーマを選択…」を押してください。"
+  ],
+  "Installing Kvantum…": [
+   "Kvantumをインストール中…"
+  ],
+  "Done: everything is as it was before the last change.": [
+   "完了：最後の変更前の状態に戻りました。"
+  ],
+  "Putting back what there was before…": [
+   "以前の状態に戻しています…"
+  ],
+  "Done: «{nome}» is back. The themes of our apps did not change.": [
+   "完了：「{nome}」に戻りました。アプリのテーマは変更されませんでした。"
+  ],
+  "Putting back «{nome}»…": [
+   "「{nome}」に戻しています…"
+  ],
+  "My look": [
+   "マイ設定"
+  ],
+  "Name (one already used is replaced):": [
+   "名前（すでに存在する場合は置き換えられます）："
+  ],
+  "Save how it is now": [
+   "現在の状態を保存"
+  ],
+  "«{nome}» is already there: replace it with how it is now?": [
+   "「{nome}」はすでに存在します。現在の状態に置き換えますか？"
+  ],
+  "Saved: you find «{nome}» here, and in the menu of the applications.": [
+   "保存しました。「{nome}」はここおよびアプリケーションメニューから利用できます。"
+  ],
+  "Saving «{nome}»…": [
+   "「{nome}」を保存中…"
+  ],
+  "Delete «{nome}»…": [
+   "「{nome}」を削除…"
+  ],
+  "Delete «{nome}»? What you see now does not change.": [
+   "「{nome}」を削除しますか？現在表示されている画面は変更されません。"
+  ],
+  "Deleted.": [
+   "削除しました。"
+  ],
+  "Search by name…": [
+   "名前で検索…"
+  ],
+  "All the themes": [
+   "すべてのテーマ"
+  ],
+  "How our apps look": [
+   "アプリの見た目"
+  ],
+  "How the desktop looks": [
+   "デスクトップの見た目"
+  ],
+  "It opens empty and without network: your things are not touched, and closing it everything is as before": [
+   "空の状態でネットワークなしで開きます：データは変更されず、閉じればすべて元に戻ります"
+  ],
+  "Try it in the real app": [
+   "実際のアプリで試す"
+  ],
+  "Where to use it": [
+   "使用場所"
+  ],
+  "Use this theme": [
+   "このテーマを使用"
+  ],
+  "Only {app}": [
+   "{app} のみ"
+  ],
+  "This theme works only in our apps: it does not have a version for the desktop yet.": [
+   "このテーマは私たちのアプリでのみ機能します。デスクトップ版はまだありません。"
+  ],
+  "the mail program": [
+   "メールソフト"
+  ],
+  "To be closed and opened again, to see it: {cosa}.": [
+   "確認するには一度閉じて開き直してください：{cosa}"
+  ],
+  "A click on a theme only shows it. It is used when you press the button below.": [
+   "テーマをクリックするとプレビューが表示されます。下のボタンを押すと適用されます。"
+  ],
+  "Putting on «{nome}»… it can take about ten seconds.": [
+   "「{nome}」を適用中… 10秒ほどかかることがあります。"
+  ],
+  "Done: «{nome}» is in use. To go back: «In use now» → «Undo the last change».": [
+   "完了：「{nome}」を使用中です。戻るには：「現在使用中」→「最後の変更を元に戻す」。"
+  ],
+  "{app} is opening with the theme «{nome}». It is a trial: use it, then close it.": [
+   "テーマ「{nome}」で {app} を開いています。これは試用です。使ってみてから閉じてください。"
+  ],
+  "Trial over: nothing has changed.": [
+   "試用が終了しました：何も変更されていません。"
+  ],
+  "The trial did not start:": [
+   "試用を開始できませんでした："
+  ],
+  "Create a new theme": [
+   "新しいテーマを作成"
+  ],
+  "Start from the theme that looks most like the one you want, then change colors, shapes, font and background. The original stays as it is.": [
+   "理想に近いテーマをベースにしてから、色、形状、フォント、背景を変更してください。元のテーマはそのまま維持されます。"
+  ],
+  "Create from this one…": [
+   "これを元に作成…"
+  ],
+  "Your themes": [
+   "マイテーマ"
+  ],
+  "You have not created any yet.": [
+   "まだ作成されていません。"
+  ],
+  "Change it…": [
+   "変更…"
+  ],
+  "Delete it": [
+   "削除"
+  ],
+  "Open their folder": [
+   "フォルダーを開く"
+  ],
+  "Send the chosen theme to everyone": [
+   "選択したテーマを全員に送信"
+  ],
+  "1. Check it in all the apps": [
+   "1. すべてのアプリで確認する"
+  ],
+  "Opens every app on its own, without showing it, and looks for texts that cannot be read or do not fit": [
+   "すべてのアプリを非表示のまま個別に開き、読めないテキストや収まっていないテキストがないか確認します"
+  ],
+  "2. Send it to everyone": [
+   "2. 全員に送信する"
+  ],
+  "It reaches whoever has the apps within a day, without updating them": [
+   "アプリを持っているユーザーに、更新を行わずに1日以内に届きます"
+  ],
+  "Make its desktop version": [
+   "デスクトップ版を作成"
+  ],
+  "Only on this computer: desktop, Firefox, mail and Code can use it too": [
+   "このコンピューターのみ：デスクトップ、Firefox、メール、Codeでも使用できます"
+  ],
+  "Choose a theme on the left.": [
+   "左側からテーマを選択してください。"
+  ],
+  "already sent to everyone.": [
+   "すでに全員に送信済みです。"
+  ],
+  "only you have it.": [
+   "あなただけが持っています。"
+  ],
+  "sent, then changed: the others have the old one.": [
+   "送信後に変更されました。他のユーザーは古いバージョンを持っています。"
+  ],
+  "Theme saved. To use it: «Choose a theme».": [
+   "テーマを保存しました。使用するには：「テーマを選択」。"
+  ],
+  "Delete the theme «{nome}»? It disappears from all the apps.": [
+   "テーマ「{nome}」を削除しますか？すべてのアプリから削除されます。"
+  ],
+  "Delete this theme": [
+   "このテーマを削除"
+  ],
+  "Checking «{nome}» in all the apps: about a minute…": [
+   "すべてのアプリで「{nome}」を確認中：1分ほどかかります…"
+  ],
+  "Check it in all the apps": [
+   "すべてのアプリで確認する"
+  ],
+  "Name in Italian (the name of the theme is already the English one). It can stay empty:": [
+   "イタリア語名（テーマの名前はすでに英語になっています）。空のままでも構いません："
+  ],
+  "Send it to everyone": [
+   "全員に送信する"
+  ],
+  "Send «{nome}» to everyone who has the apps?": [
+   "アプリを持っている全員に「{nome}」を送信しますか？"
+  ],
+  "Sending «{nome}»: it is checked once more, about a minute…": [
+   "「{nome}」を送信中：最終確認を行います。1分ほどかかります…"
+  ],
+  "Making the desktop version of «{nome}»…": [
+   "「{nome}」のデスクトップ版を作成中…"
+  ],
+  "Done.": [
+   "完了。"
+  ],
+  "Something is wrong: the reason is in the box. Nothing has been sent.": [
+   "問題が発生しました。理由はボックス内に表示されています。何も送信されていません。"
   ],
   "Maximize / restore": [
    "最大化 / 元に戻す"
@@ -311,8 +635,26 @@
   "until": [
    "終了時刻"
   ],
-  "+ New theme from this one": [
-   "+ このテーマを元に新しいテーマを作成"
+  "Gallery of the themes…": [
+   "テーマのギャラリー…"
+  ],
+  "Colors, shapes and background, seeing them right away": [
+   "色、形、背景をすぐに確認"
+  ],
+  "Create or change a theme…": [
+   "テーマの作成または変更…"
+  ],
+  "Themes of all the apps…": [
+   "すべてのアプリのテーマ…"
+  ],
+  "Which themes each app offers, and the standard one": [
+   "各アプリが提供するテーマと標準テーマ"
+  ],
+  "Look for them now": [
+   "今すぐ確認する"
+  ],
+  "Get new themes from GitHub": [
+   "GitHub から新しいテーマを取得する"
   ],
   "Folder of the themes": [
    "テーマのフォルダ"
@@ -332,17 +674,11 @@
   "Valid from the next time you open the app.": [
    "アプリを次に開いたときから有効になります。"
   ],
-  "Press a small square to change that color.": [
-   "色を変更するには、小さな四角形をクリックしてください。"
+  "New themes: {nomi}": [
+   "新しいテーマ: {nomi}"
   ],
-  "To change the colors create a theme of yours from this one.": [
-   "色を変更するには、現在のテーマを元にして独自のテーマを作成してください。"
-  ],
-  "Name of the theme:": [
-   "テーマの名前:"
-  ],
-  "New theme": [
-   "新しいテーマ"
+  "No new themes.": [
+   "新しいテーマはありません。"
   ],
   "Languages": [
    "言語"
@@ -373,9 +709,6 @@
   ],
   "Get new and corrected translations from GitHub": [
    "GitHubから新しい修正された翻訳を取得する"
-  ],
-  "Look for them now": [
-   "今すぐ確認する"
   ],
   "Add a language": [
    "言語を追加"
@@ -488,6 +821,153 @@
   "Those keys were of “{nome}”: now it does not have them any more.": [
    "これらのキーは「{nome}」に割り当てられていましたが、現在は割り当てが解除されています。"
   ],
+  "Flat": [
+   "フラット"
+  ],
+  "Gel drops": [
+   "ジェル ドロップ"
+  ],
+  "Glass": [
+   "ガラス"
+  ],
+  "Outline": [
+   "アウトライン"
+  ],
+  "Shiny plastic": [
+   "光沢プラスチック"
+  ],
+  "Solid color": [
+   "単色"
+  ],
+  "Alien skin": [
+   "エイリアン スキン"
+  ],
+  "Brushed metal": [
+   "ヘアライン加工金属"
+  ],
+  "Chrome": [
+   "クローム"
+  ],
+  "Holographic film": [
+   "ホログラム"
+  ],
+  "Neon tube": [
+   "ネオン管"
+  ],
+  "Raised": [
+   "浮き出し"
+  ],
+  "Clouds": [
+   "雲"
+  ],
+  "Green hills": [
+   "緑の丘"
+  ],
+  "None": [
+   "なし"
+  ],
+  "Rays of light": [
+   "光線"
+  ],
+  "Veils of light": [
+   "光のベール"
+  ],
+  "Water waves": [
+   "水面波"
+  ],
+  "Grooves": [
+   "溝"
+  ],
+  "Northern lights": [
+   "オーロラ"
+  ],
+  "Thin lines": [
+   "細い線"
+  ],
+  "Wide curves": [
+   "大きな曲線"
+  ],
+  "Carbon fiber": [
+   "カーボンファイバー"
+  ],
+  "Grid to the horizon": [
+   "地平線へのグリッド"
+  ],
+  "Hexagons": [
+   "六角形"
+  ],
+  "Music bars": [
+   "音楽バー"
+  ],
+  "Striped sun": [
+   "ストライプの太陽"
+  ],
+  "Circuits": [
+   "回路"
+  ],
+  "Contour lines": [
+   "等高線"
+  ],
+  "Graph paper": [
+   "方眼紙"
+  ],
+  "Triangles": [
+   "三角形"
+  ],
+  "Visor": [
+   "バイザー"
+  ],
+  "Hazard stripes": [
+   "警戒色ストライプ"
+  ],
+  "Living cells": [
+   "生体細胞"
+  ],
+  "Old screen": [
+   "古い画面"
+  ],
+  "Rain of signs": [
+   "記号の雨"
+  ],
+  "Stars": [
+   "星"
+  ],
+  "Holographic wave": [
+   "ホログラフィックウェーブ"
+  ],
+  "Liquid metal": [
+   "液体金属"
+  ],
+  "Light": [
+   "光"
+  ],
+  "Line": [
+   "直線"
+  ],
+  "Rainbow": [
+   "レインボー"
+  ],
+  "Stripes": [
+   "ストライプ"
+  ],
+  "Twisted threads": [
+   "ねじれた糸"
+  ],
+  "Small lights": [
+   "小さなライト"
+  ],
+  "Diagonal": [
+   "斜め"
+  ],
+  "Downwards": [
+   "下向き"
+  ],
+  "From a corner": [
+   "角から"
+  ],
+  "Sideways": [
+   "横方向"
+  ],
   "Background": [
    "背景"
   ],
@@ -545,8 +1025,230 @@
   "Of the system": [
    "システムのもの"
   ],
-  "The one of the system": [
-   "システムのもの"
+  "Cyberpunk and neon": [
+   "サイバーパンクとネオン"
+  ],
+  "Sky, water, nature": [
+   "空、水、自然"
+  ],
+  "The early 2000s": [
+   "2000年代初頭"
+  ],
+  "Science fiction": [
+   "SF"
+  ],
+  "Simple": [
+   "シンプル"
+  ],
+  "Video games": [
+   "ビデオゲーム"
+  ],
+  "Yours": [
+   "カスタム"
+  ],
+  "Themes of all the apps": [
+   "すべてのアプリのテーマ"
+  ],
+  "Choose which themes each app offers. A theme that is off disappears from the lists; whoever is already using it keeps it.": [
+   "各アプリが提供するテーマを選択します。オフにしたテーマは一覧から消えますが、現在使用中のユーザーはそのまま保持できます。"
+  ],
+  "Turn off the ones shown": [
+   "表示されているものをオフにする"
+  ],
+  "Turn on the ones shown": [
+   "表示されているものをオンにする"
+  ],
+  "All the apps": [
+   "すべてのアプリ"
+  ],
+  "Standard theme": [
+   "標準テーマ"
+  ],
+  "Like all the apps": [
+   "すべてのアプリと同様"
+  ],
+  "The one of the app": [
+   "アプリのもの"
+  ],
+  "Checking your GitHub account…": [
+   "GitHub アカウントを確認中…"
+  ],
+  "Apply on this computer": [
+   "このコンピューターに適用"
+  ],
+  "Publish for everyone": [
+   "全員向けに公開"
+  ],
+  "Everything on": [
+   "すべてオン"
+  ],
+  "Your account decides for everyone: «Publish for everyone» sends these choices to all the apps, also the ones of your friends.": [
+   "あなたのアカウントの設定が全員に適用されます。「全員向けに公開」を選択すると、これらの選択内容が友人を含むすべてのアプリに送信されます。"
+  ],
+  "Your choices are valid on this computer. The gray boxes were turned off by whoever publishes the themes.": [
+   "選択内容は、このコンピューター上で有効です。灰色のボックスは、テーマの公開者によってオフにされています。"
+  ],
+  "{app} would have no themes left: leave at least one on.": [
+   "{app} にテーマが残らなくなります。少なくとも1つはオンにしてください。"
+  ],
+  "Done: the apps of this computer follow these choices, the open ones within a few seconds.": [
+   "完了しました。このコンピューター上のアプリはこれらの選択に従い、起動中のアプリも数秒以内に反映されます。"
+  ],
+  "Send these choices to all the apps, also the ones of your friends?": [
+   "これらの選択内容を友人を含むすべてのアプリに送信しますか？"
+  ],
+  "Published: every app receives them within a day.": [
+   "公開しました。各アプリに1日以内に反映されます。"
+  ],
+  "Click a theme and try the app: this window can stay open next to it.": [
+   "テーマをクリックしてアプリを試してみてください。このウィンドウは横に開いたままにしておくことができます。"
+  ],
+  "Title of the window": [
+   "ウィンドウのタイトル"
+  ],
+  "Button": [
+   "ボタン"
+  ],
+  "Delete": [
+   "削除"
+  ],
+  "Main button": [
+   "メインボタン"
+  ],
+  "A section": [
+   "セクション"
+  ],
+  "A smaller note": [
+   "小さめのメモ"
+  ],
+  "Normal text, like the one of the app.": [
+   "アプリのような通常テキスト。"
+  ],
+  "A box": [
+   "チェックボックス"
+  ],
+  "A field to write in": [
+   "入力フィールド"
+  ],
+  "A choice": [
+   "選択"
+  ],
+  "Name": [
+   "名前"
+  ],
+  "Value": [
+   "値"
+  ],
+  "A warning": [
+   "警告"
+  ],
+  "An error": [
+   "エラー"
+  ],
+  "Title strip": [
+   "タイトル帯"
+  ],
+  "Theme editor": [
+   "テーマエディター"
+  ],
+  "Press a part of the window to change its color. The whole app changes with it.": [
+   "ウィンドウの一部を押すと色を変更できます。アプリ全体が同時に変更されます。"
+  ],
+  "My theme": [
+   "マイテーマ"
+  ],
+  "Name of the theme": [
+   "テーマの名前"
+  ],
+  "Colors": [
+   "色"
+  ],
+  "Shape": [
+   "形状"
+  ],
+  "Buttons made of": [
+   "ボタンの素材"
+  ],
+  "Corners of the panels": [
+   "パネルの角"
+  ],
+  "Corners of the buttons": [
+   "ボタンの角"
+  ],
+  "How solid the panels are": [
+   "パネルの不透明度"
+  ],
+  "Font of the titles": [
+   "タイトルのフォント"
+  ],
+  "Font of the text": [
+   "テキストのフォント"
+  ],
+  "Size of the text": [
+   "テキストのサイズ"
+  ],
+  "Buttons in capital letters": [
+   "ボタンを大文字にする"
+  ],
+  "Glossy window buttons": [
+   "光沢のあるウィンドウボタン"
+  ],
+  "Direction": [
+   "方向"
+  ],
+  "Drawing": [
+   "デザイン"
+  ],
+  "How visible it is": [
+   "表示の濃さ"
+  ],
+  "Colored strip behind the title": [
+   "タイトルの後ろのカラー帯"
+  ],
+  "With grooves, like the old music players": [
+   "古い音楽プレーヤーのような溝付き"
+  ],
+  "Line under the title": [
+   "タイトルの下の線"
+  ],
+  "Lightens or darkens only the colors of the texts, as little as needed": [
+   "テキストの色のみを必要最小限に明るくまたは暗くする"
+  ],
+  "Make it readable": [
+   "読みやすくする"
+  ],
+  "Undo": [
+   "元に戻す"
+  ],
+  "Save": [
+   "保存"
+  ],
+  "Color {n}": [
+   "色 {n}"
+  ],
+  "One more color": [
+   "色を追加"
+  ],
+  "One color less": [
+   "色を削除"
+  ],
+  "First color of the drawing": [
+   "デザインの1つ目の色"
+  ],
+  "Second color of the drawing": [
+   "デザインの2つ目の色"
+  ],
+  "Bottom": [
+   "下"
+  ],
+  "Top": [
+   "上"
+  ],
+  "Writing": [
+   "文字"
+  ],
+  "Hard to read: {cosa}": [
+   "読みにくい箇所: {cosa}"
   ],
   "no settings to save": [
    "保存する設定がありません"
@@ -1178,6 +1880,12 @@
   "↻ RELOAD": [
    "↻ 再読み込み"
   ],
+  "THEMES": [
+   "テーマ"
+  ],
+  "One theme for everything, chosen in one place": [
+   "1か所で選択する、すべてに共通の1つのテーマ"
+  ],
   "Start with the system, sections to show and automatic updates, app by app": [
    "システム起動時の開始、表示するセクション、アプリごとの自動アップデート"
   ],
@@ -1213,6 +1921,9 @@
   ],
   "COPY": [
    "コピー"
+  ],
+  "Open the Themes page": [
+   "「テーマ」ページを開く"
   ],
   "Settings saved: the new language arrives when you open the launcher again": [
    "設定を保存しました：ランチャーを再度開くと新しい言語が適用されます"
@@ -1276,6 +1987,9 @@
   ],
   "{nome} did not open": [
    "{nome}が開きませんでした"
+  ],
+  "← BACK TO THE APPS": [
+   "← アプリに戻る"
   ],
   "▾ LOG": [
    "▾ ログ"
@@ -1613,6 +2327,9 @@
   "moves to version {x} of the organization": [
    "組織のバージョン {x} に移動します"
   ],
+  "Eraser Themes": [
+   "Eraser Themes"
+  ],
   "Bluetooth keys shared by all the systems of the PC: Linux and Windows, or several Linux": [
    "PC上のすべてのシステム（LinuxとWindows、または複数のLinux）でBluetoothキーを共有します"
   ],
@@ -1658,11 +2375,26 @@
   "KDE WIDGETS": [
    "KDE WIDGETS"
   ],
+  "Aqua": [
+   "アクア"
+  ],
+  "Alien": [
+   "エイリアン"
+  ],
   "Red alert": [
    "レッドアラート"
   ],
   "Amber watch": [
    "アンバーウォッチ"
+  ],
+  "Clear sky": [
+   "クリアスカイ"
+  ],
+  "Y2K hologram": [
+   "Y2K ホログラム"
+  ],
+  "Y2K chrome": [
+   "Y2K クローム"
   ],
   "Green phosphor": [
    "グリーン蛍光"
@@ -1675,6 +2407,15 @@
   ],
   "Cyberpunk": [
    "Cyberpunk"
+  ],
+  "Horizon": [
+   "地平線"
+  ],
+  "Black glass": [
+   "ブラックグラス"
+  ],
+  "Vista glass": [
+   "Vista ガラス"
   ]
  }
 }

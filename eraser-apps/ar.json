@@ -1,6 +1,6 @@
 {
  "language": "ar",
- "revision": 10,
+ "revision": 18,
  "texts": {
   "GitHub is not reachable: {e}": [
    "GitHub لا يستجيب: {e}"
@@ -242,8 +242,332 @@
   "Name to give it, for example “YubiKey of the key ring”": [
    "الاسم المراد تعيينه، مثل “YubiKey الخاص بسلسلة المفاتيح”"
   ],
+  "Desktop wallpaper": [
+   "خلفية سطح المكتب"
+  ],
+  "Desktop: windows, panel and buttons": [
+   "سطح المكتب: النوافذ، اللوحة والأزرار"
+  ],
+  "Firefox: colors": [
+   "Firefox: الألوان"
+  ],
+  "Firefox: tabs and font": [
+   "Firefox: علامات التبويب والخط"
+  ],
+  "Betterbird and Thunderbird": [
+   "Betterbird و Thunderbird"
+  ],
+  "Code (the editor)": [
+   "Code (المحرر)"
+  ],
+  "it did not answer": [
+   "لم يرد"
+  ],
+  "it does not have this theme: open it once with the network on. Check also that the theme is not turned off in «Starting theme»": [
+   "لا يحتوي على هذه السمة: افتحه مرة واحدة مع اتصال الشبكة. تحقق أيضاً من عدم إيقاف السمة في «سمة البدء»"
+  ],
+  "Desktop": [
+   "سطح المكتب"
+  ],
+  "See it full screen": [
+   "عرض ملء الشاشة"
+  ],
+  "Click anywhere to go back": [
+   "انقر في أي مكان للعودة"
+  ],
+  "The first row is the theme an app has the first time it is opened: whoever has already chosen one keeps it. Below, take the tick off the themes you do not want to see in the lists.": [
+   "الصف الأول هو السمة التي تمتلكها التطبيق عند فتحه لأول مرة: من اختار واحدة مسبقاً يحتفظ بها. أدناه، قم بإزالة تحديد السمات التي لا تريد رؤيتها في القوائم."
+  ],
+  "Theme at the first opening": [
+   "السمة عند الفتح الأول"
+  ],
+  "Save, only for this computer": [
+   "حفظ، لهذا الكمبيوتر فقط"
+  ],
+  "Save and send to everyone": [
+   "حفظ وإرسال للجميع"
+  ],
   "Close": [
    "إغلاق"
+  ],
+  "Your account decides for everyone: «Save and send to everyone» sends these choices to all the apps, also the ones of your friends.": [
+   "حسابك يقرر للجميع: «حفظ وإرسال للجميع» يرسل هذه الاختيارات إلى جميع التطبيقات، بما في ذلك تطبيقات أصدقائك."
+  ],
+  "Choose a theme": [
+   "اختر سمة"
+  ],
+  "Create a theme": [
+   "إنشاء سمة"
+  ],
+  "In use now": [
+   "قيد الاستخدام حالياً"
+  ],
+  "Starting theme": [
+   "سمة البدء"
+  ],
+  "Looking at which themes are in use…": [
+   "جاري التحقق من السمات قيد الاستخدام…"
+  ],
+  "Nothing changes until you press a button that says so.": [
+   "لا يتغير شيء حتى تضغط على زر يفيد بذلك."
+  ],
+  "Not everything changed:": [
+   "لم يتغير كل شيء:"
+  ],
+  "Themes": [
+   "السمات"
+  ],
+  "Something did not change: the rest is done.": [
+   "لم يتغير شيء ما: الباقي تم."
+  ],
+  "The one of the system": [
+   "سمة النظام"
+  ],
+  "Choose one theme for everything…": [
+   "اختر سمة واحدة للكل…"
+  ],
+  "Puts back the themes there were before. Pressed again, it redoes the change": [
+   "يعيد السمات التي كانت موجودة من قبل. عند الضغط عليه مرة أخرى، يعيد التغيير"
+  ],
+  "Undo the last change": [
+   "التراجع عن التغيير الأخير"
+  ],
+  "Look again": [
+   "تحقق مرة أخرى"
+  ],
+  "It asks for your password": [
+   "يطلب كلمة المرور الخاصة بك"
+  ],
+  "Kvantum is missing: without it the buttons inside the windows do not change. Install it…": [
+   "Kvantum مفقود: بدونه لا تتغير الأزرار داخل النوافذ. قم بتثبيته…"
+  ],
+  "The computer": [
+   "الكمبيوتر"
+  ],
+  "Our apps": [
+   "تطبيقاتنا"
+  ],
+  "My looks: everything as it was the day you saved it": [
+   "مظهري: كل شيء كما كان في يوم حفظه"
+  ],
+  "Change…": [
+   "تغيير…"
+  ],
+  "Not one of our themes": [
+   "ليس أحد سماتنا"
+  ],
+  "changes when you close it and open it again": [
+   "يتغير عندما تغلقه وتفتحه مرة أخرى"
+  ],
+  "By day {giorno}, in the dark {notte}": [
+   "نهاراً {giorno}، ليلاً {notte}"
+  ],
+  "It does not answer: {e}": [
+   "لا يستجيب: {e}"
+  ],
+  "Everything uses the theme «{nome}».": [
+   "الكل يستخدم السمة «{nome}»."
+  ],
+  "Not everything uses the same theme.": [
+   "ليس كل شيء يستخدم نفس السمة."
+  ],
+  "Puts back colors, windows, panel, icons, fonts and wallpaper. Right click: delete it": [
+   "يعيد الألوان، النوافذ، اللوحة، الأيقونات، الخطوط وخلفية سطح المكتب. انقر بزر الماوس الأيمن: احذفه"
+  ],
+  "＋ Save how it is now…": [
+   "＋ حفظ الوضع الحالي…"
+  ],
+  "Done: now press «Choose one theme for everything…».": [
+   "تم: اضغط الآن على «اختر سمة واحدة للكل…»."
+  ],
+  "Installing Kvantum…": [
+   "جاري تثبيت Kvantum…"
+  ],
+  "Done: everything is as it was before the last change.": [
+   "تم: كل شيء كما كان قبل التغيير الأخير."
+  ],
+  "Putting back what there was before…": [
+   "جاري استعادة ما كان موجوداً من قبل…"
+  ],
+  "Done: «{nome}» is back. The themes of our apps did not change.": [
+   "تم: عاد «{nome}». لم تتغير سمات تطبيقاتنا."
+  ],
+  "Putting back «{nome}»…": [
+   "جاري استعادة «{nome}»…"
+  ],
+  "My look": [
+   "مظهري"
+  ],
+  "Name (one already used is replaced):": [
+   "الاسم (سيتم استبدال الاسم المستخدَم مسبقاً):"
+  ],
+  "Save how it is now": [
+   "حفظ الوضع الحالي"
+  ],
+  "«{nome}» is already there: replace it with how it is now?": [
+   "«{nome}» موجود بالفعل: هل تريد استبداله بالوضع الحالي؟"
+  ],
+  "Saved: you find «{nome}» here, and in the menu of the applications.": [
+   "تم الحفظ: تجد «{nome}» هنا وفي قائمة التطبيقات."
+  ],
+  "Saving «{nome}»…": [
+   "جاري حفظ «{nome}»…"
+  ],
+  "Delete «{nome}»…": [
+   "حذف «{nome}»…"
+  ],
+  "Delete «{nome}»? What you see now does not change.": [
+   "هل تريد حذف «{nome}»؟ ما تراه الآن لن يتغير."
+  ],
+  "Deleted.": [
+   "تم الحذف."
+  ],
+  "Search by name…": [
+   "بحث بالاسم…"
+  ],
+  "All the themes": [
+   "كل السمات"
+  ],
+  "How our apps look": [
+   "مظهر تطبيقاتنا"
+  ],
+  "How the desktop looks": [
+   "مظهر سطح المكتب"
+  ],
+  "It opens empty and without network: your things are not touched, and closing it everything is as before": [
+   "يفتح فارغاً وبدون شبكة: لا يتم المساس بأشياءك، وعند إغلاقه يعود كل شيء كما كان"
+  ],
+  "Try it in the real app": [
+   "جربه في التطبيق الحقيقي"
+  ],
+  "Where to use it": [
+   "مكان الاستخدام"
+  ],
+  "Use this theme": [
+   "استخدام هذه السمة"
+  ],
+  "Only {app}": [
+   "فقط {app}"
+  ],
+  "This theme works only in our apps: it does not have a version for the desktop yet.": [
+   "هذه السمة تعمل فقط في تطبيقاتنا: ليس لها إصدار لسطح المكتب حتى الآن."
+  ],
+  "the mail program": [
+   "برنامج البريد الإلكتروني"
+  ],
+  "To be closed and opened again, to see it: {cosa}.": [
+   "للرؤية، يجب إغلاقه وإعادة فتحه: {cosa}."
+  ],
+  "A click on a theme only shows it. It is used when you press the button below.": [
+   "النقر على السمة يعرضها فقط. يُستخدم عند الضغط على الزر أدناه."
+  ],
+  "Putting on «{nome}»… it can take about ten seconds.": [
+   "جاري تطبيق «{nome}»… قد يستغرق ذلك حوالي عشر ثوانٍ."
+  ],
+  "Done: «{nome}» is in use. To go back: «In use now» → «Undo the last change».": [
+   "تم: «{nome}» قيد الاستخدام. للعودة: «قيد الاستخدام حالياً» ← «التراجع عن التغيير الأخير»."
+  ],
+  "{app} is opening with the theme «{nome}». It is a trial: use it, then close it.": [
+   "يفتح {app} بالسمة «{nome}». إنها تجربة: استخدمها ثم أغلِقها."
+  ],
+  "Trial over: nothing has changed.": [
+   "انتهت التجربة: لم يتغير شيء."
+  ],
+  "The trial did not start:": [
+   "لم تبدأ التجربة:"
+  ],
+  "Create a new theme": [
+   "إنشاء سمة جديدة"
+  ],
+  "Start from the theme that looks most like the one you want, then change colors, shapes, font and background. The original stays as it is.": [
+   "ابدأ بالسمة الأقرب لما تريد، ثم غيّر الألوان، الأشكال، الخط والخلفية. يبقى الأصل كما هو."
+  ],
+  "Create from this one…": [
+   "إنشاء انطلاقاً من هذه…"
+  ],
+  "Your themes": [
+   "سماتك"
+  ],
+  "You have not created any yet.": [
+   "لم تقم بإنشاء أي منها بعد."
+  ],
+  "Change it…": [
+   "تعديل…"
+  ],
+  "Delete it": [
+   "حذف"
+  ],
+  "Open their folder": [
+   "فتح مجلدها"
+  ],
+  "Send the chosen theme to everyone": [
+   "إرسال السمة المختارة للجميع"
+  ],
+  "1. Check it in all the apps": [
+   "1. التحقق منها في جميع التطبيقات"
+  ],
+  "Opens every app on its own, without showing it, and looks for texts that cannot be read or do not fit": [
+   "يفتح كل تطبيق بمفرده، دون عرضه، ويبحث عن النصوص التي لا يمكن قراءتها أو التي لا تتناسب"
+  ],
+  "2. Send it to everyone": [
+   "2. إرسالها للجميع"
+  ],
+  "It reaches whoever has the apps within a day, without updating them": [
+   "تصل إلى من يمتلك التطبيقات خلال يوم، دون تحديثها"
+  ],
+  "Make its desktop version": [
+   "إنشاء إصدار سطح المكتب منها"
+  ],
+  "Only on this computer: desktop, Firefox, mail and Code can use it too": [
+   "على هذا الكمبيوتر فقط: يمكن لسطح المكتب، Firefox، البريد و Code استخدامها أيضاً"
+  ],
+  "Choose a theme on the left.": [
+   "اختر سمة من الجانب الأيسر."
+  ],
+  "already sent to everyone.": [
+   "تم إرسالها للجميع بالفعل."
+  ],
+  "only you have it.": [
+   "تملكها وحدك."
+  ],
+  "sent, then changed: the others have the old one.": [
+   "تم إرسالها ثم تعديلها: لدى الآخرين النسخة القديمة."
+  ],
+  "Theme saved. To use it: «Choose a theme».": [
+   "تم حفظ السمة. لاستخدامها: «اختر سمة»."
+  ],
+  "Delete the theme «{nome}»? It disappears from all the apps.": [
+   "هل تريد حذف السمة «{nome}»؟ ستختفي من جميع التطبيقات."
+  ],
+  "Delete this theme": [
+   "حذف هذه السمة"
+  ],
+  "Checking «{nome}» in all the apps: about a minute…": [
+   "جاري التحقق من «{nome}» في جميع التطبيقات: حوالي دقيقة…"
+  ],
+  "Check it in all the apps": [
+   "التحقق منها في جميع التطبيقات"
+  ],
+  "Name in Italian (the name of the theme is already the English one). It can stay empty:": [
+   "الاسم بالإيطالية (اسم السمة الحالي يُستخدم بالإنجليزية بالفعل). يمكن أن يترك فارغاً:"
+  ],
+  "Send it to everyone": [
+   "إرسالها للجميع"
+  ],
+  "Send «{nome}» to everyone who has the apps?": [
+   "هل تريد إرسال «{nome}» إلى كل من يمتلك التطبيقات؟"
+  ],
+  "Sending «{nome}»: it is checked once more, about a minute…": [
+   "جاري إرسال «{nome}»: يتم التحقق منها مرة أخيرة، حوالي دقيقة…"
+  ],
+  "Making the desktop version of «{nome}»…": [
+   "جاري إنشاء نسخة سطح المكتب من «{nome}»…"
+  ],
+  "Done.": [
+   "تم."
+  ],
+  "Something is wrong: the reason is in the box. Nothing has been sent.": [
+   "هناك خطأ ما: السبب موجود في المربع. لم يتم إرسال أي شيء."
   ],
   "Maximize / restore": [
    "تكبير / استعادة"
@@ -311,8 +635,26 @@
   "until": [
    "حتى"
   ],
-  "+ New theme from this one": [
-   "+ سمة جديدة من هذه السمة"
+  "Gallery of the themes…": [
+   "معرض السمات…"
+  ],
+  "Colors, shapes and background, seeing them right away": [
+   "الألوان والأشكال والخلفية، مع المعاينة الفورية"
+  ],
+  "Create or change a theme…": [
+   "إنشاء أو تعديل سمة…"
+  ],
+  "Themes of all the apps…": [
+   "سمات جميع التطبيقات…"
+  ],
+  "Which themes each app offers, and the standard one": [
+   "السمات التي يقدمها كل تطبيق، والسمة القياسية"
+  ],
+  "Look for them now": [
+   "البحث عنها الآن"
+  ],
+  "Get new themes from GitHub": [
+   "جلب السمات الجديدة من GitHub"
   ],
   "Folder of the themes": [
    "مجلد السمات"
@@ -332,17 +674,11 @@
   "Valid from the next time you open the app.": [
    "يسري اعتباراً من المرة القادمة التي تفتح فيها التطبيق."
   ],
-  "Press a small square to change that color.": [
-   "اضغط على مربع صغير لتغيير هذا اللون."
+  "New themes: {nomi}": [
+   "السمات الجديدة: {nomi}"
   ],
-  "To change the colors create a theme of yours from this one.": [
-   "لتغيير الألوان، أنشئ سمة خاصة بك بناءً على هذه السمة."
-  ],
-  "Name of the theme:": [
-   "اسم السمة:"
-  ],
-  "New theme": [
-   "سمة جديدة"
+  "No new themes.": [
+   "لا توجد سمات جديدة."
   ],
   "Languages": [
    "اللغات"
@@ -373,9 +709,6 @@
   ],
   "Get new and corrected translations from GitHub": [
    "احصل على ترجمات جديدة ومصححة من GitHub"
-  ],
-  "Look for them now": [
-   "البحث عنها الآن"
   ],
   "Add a language": [
    "إضافة لغة"
@@ -488,6 +821,153 @@
   "Those keys were of “{nome}”: now it does not have them any more.": [
    "تلك المفاتيح تخص «{nome}»: لم تعد مخصصة له بعد الآن."
   ],
+  "Flat": [
+   "مسطح"
+  ],
+  "Gel drops": [
+   "قطرات جل"
+  ],
+  "Glass": [
+   "زجاج"
+  ],
+  "Outline": [
+   "مخطط"
+  ],
+  "Shiny plastic": [
+   "بلاستيك لامع"
+  ],
+  "Solid color": [
+   "لون واحد"
+  ],
+  "Alien skin": [
+   "جلد فضائي"
+  ],
+  "Brushed metal": [
+   "معدن مصقول"
+  ],
+  "Chrome": [
+   "كروم"
+  ],
+  "Holographic film": [
+   "فيلم هولوغرافي"
+  ],
+  "Neon tube": [
+   "أنبوب نيون"
+  ],
+  "Raised": [
+   "بارز"
+  ],
+  "Clouds": [
+   "الغيوم"
+  ],
+  "Green hills": [
+   "تلال خضراء"
+  ],
+  "None": [
+   "لا يوجد"
+  ],
+  "Rays of light": [
+   "أشعة الضوء"
+  ],
+  "Veils of light": [
+   "أحجاب الضوء"
+  ],
+  "Water waves": [
+   "أمواج الماء"
+  ],
+  "Grooves": [
+   "حزوز"
+  ],
+  "Northern lights": [
+   "الشفق القطبي"
+  ],
+  "Thin lines": [
+   "خطوط رفيعة"
+  ],
+  "Wide curves": [
+   "منحنيات واسعة"
+  ],
+  "Carbon fiber": [
+   "ألياف الكربون"
+  ],
+  "Grid to the horizon": [
+   "شبكة حتى الأفق"
+  ],
+  "Hexagons": [
+   "سداسيات"
+  ],
+  "Music bars": [
+   "أشرطة موسيقى"
+  ],
+  "Striped sun": [
+   "شمس مقلمة"
+  ],
+  "Circuits": [
+   "دوائر إلكترونية"
+  ],
+  "Contour lines": [
+   "خطوط الكونتور"
+  ],
+  "Graph paper": [
+   "ورق رسم بياني"
+  ],
+  "Triangles": [
+   "مثلثات"
+  ],
+  "Visor": [
+   "قناع"
+  ],
+  "Hazard stripes": [
+   "خطوط تحذيرية"
+  ],
+  "Living cells": [
+   "خلايا حية"
+  ],
+  "Old screen": [
+   "شاشة قديمة"
+  ],
+  "Rain of signs": [
+   "مطر الرموز"
+  ],
+  "Stars": [
+   "النجوم"
+  ],
+  "Holographic wave": [
+   "موجة هولوغرافية"
+  ],
+  "Liquid metal": [
+   "معدن سائل"
+  ],
+  "Light": [
+   "الضوء"
+  ],
+  "Line": [
+   "خط"
+  ],
+  "Rainbow": [
+   "قوس قزح"
+  ],
+  "Stripes": [
+   "خطوط"
+  ],
+  "Twisted threads": [
+   "خيوط مجدولة"
+  ],
+  "Small lights": [
+   "أضواء صغيرة"
+  ],
+  "Diagonal": [
+   "قُطري"
+  ],
+  "Downwards": [
+   "إلى الأسفل"
+  ],
+  "From a corner": [
+   "من الزاوية"
+  ],
+  "Sideways": [
+   "جانبي"
+  ],
   "Background": [
    "الخلفية"
   ],
@@ -545,8 +1025,230 @@
   "Of the system": [
    "للنظام"
   ],
-  "The one of the system": [
-   "سمة النظام"
+  "Cyberpunk and neon": [
+   "سايبربانك ونيون"
+  ],
+  "Sky, water, nature": [
+   "سماء، ماء، طبيعة"
+  ],
+  "The early 2000s": [
+   "بداية الألفينات"
+  ],
+  "Science fiction": [
+   "خيال علمي"
+  ],
+  "Simple": [
+   "بسيطة"
+  ],
+  "Video games": [
+   "ألعاب فيديو"
+  ],
+  "Yours": [
+   "سماتك"
+  ],
+  "Themes of all the apps": [
+   "سمات جميع التطبيقات"
+  ],
+  "Choose which themes each app offers. A theme that is off disappears from the lists; whoever is already using it keeps it.": [
+   "اختر السمات التي يقدمها كل تطبيق. السمة المعطلة تختفي من القوائم؛ أما من يستخدِمها فسيبقى محتفظاً بها."
+  ],
+  "Turn off the ones shown": [
+   "إيقاف المعروضة"
+  ],
+  "Turn on the ones shown": [
+   "تشغيل المعروضة"
+  ],
+  "All the apps": [
+   "كل التطبيقات"
+  ],
+  "Standard theme": [
+   "السمة القياسية"
+  ],
+  "Like all the apps": [
+   "مثل كل التطبيقات"
+  ],
+  "The one of the app": [
+   "سمة التطبيق"
+  ],
+  "Checking your GitHub account…": [
+   "جاري التحقق من حساب GitHub الخاص بك…"
+  ],
+  "Apply on this computer": [
+   "تطبيق على هذا الكمبيوتر"
+  ],
+  "Publish for everyone": [
+   "نشر للجميع"
+  ],
+  "Everything on": [
+   "تشغيل الكل"
+  ],
+  "Your account decides for everyone: «Publish for everyone» sends these choices to all the apps, also the ones of your friends.": [
+   "حسابك يتحكم بالجميع: «نشر للجميع» يرسل هذه الخيارات إلى جميع التطبيقات، بما في ذلك تطبيقات أصدقائك."
+  ],
+  "Your choices are valid on this computer. The gray boxes were turned off by whoever publishes the themes.": [
+   "خياراتك سارية المفعول على هذا الكمبيوتر. المربعات الرمادية تم إيقافها من قِبل ناشر السمات."
+  ],
+  "{app} would have no themes left: leave at least one on.": [
+   "سيبقى {app} بلا سمات: اترك واحداً على الأقل قيد التشغيل."
+  ],
+  "Done: the apps of this computer follow these choices, the open ones within a few seconds.": [
+   "تم: ستتبع تطبيقات هذا الكمبيوتر هذه الخيارات، وستتطابق التطبيقات المفتوحة خلال ثوانٍ معدودة."
+  ],
+  "Send these choices to all the apps, also the ones of your friends?": [
+   "هل تريد إرسال هذه الخيارات إلى جميع التطبيقات، بما فيها تطبيقات أصدقائك؟"
+  ],
+  "Published: every app receives them within a day.": [
+   "تم النشر: سيتلقاها كل تطبيق خلال يوم."
+  ],
+  "Click a theme and try the app: this window can stay open next to it.": [
+   "انقر فوق سمة وجرّب التطبيق: يمكن إبقاء هذه النافذة مفتوحة بجانبه."
+  ],
+  "Title of the window": [
+   "عنوان النافذة"
+  ],
+  "Button": [
+   "زر"
+  ],
+  "Delete": [
+   "حذف"
+  ],
+  "Main button": [
+   "الزر الرئيسي"
+  ],
+  "A section": [
+   "قسم"
+  ],
+  "A smaller note": [
+   "ملاحظة أصغر"
+  ],
+  "Normal text, like the one of the app.": [
+   "نص عادي، مثل نص التطبيق."
+  ],
+  "A box": [
+   "خانة اختيار"
+  ],
+  "A field to write in": [
+   "حقل كتابة"
+  ],
+  "A choice": [
+   "خيار"
+  ],
+  "Name": [
+   "الاسم"
+  ],
+  "Value": [
+   "القيمة"
+  ],
+  "A warning": [
+   "تحذير"
+  ],
+  "An error": [
+   "خطأ"
+  ],
+  "Title strip": [
+   "شريط العنوان"
+  ],
+  "Theme editor": [
+   "محرر السمات"
+  ],
+  "Press a part of the window to change its color. The whole app changes with it.": [
+   "اضغط على جزء من النافذة لتغيير لونه. سيتغير التطبيق بأكمله معه."
+  ],
+  "My theme": [
+   "سمتي"
+  ],
+  "Name of the theme": [
+   "اسم السمة"
+  ],
+  "Colors": [
+   "الألوان"
+  ],
+  "Shape": [
+   "الشكل"
+  ],
+  "Buttons made of": [
+   "أزرار مصنوعة من"
+  ],
+  "Corners of the panels": [
+   "زوايا اللوحات"
+  ],
+  "Corners of the buttons": [
+   "زوايا الأزرار"
+  ],
+  "How solid the panels are": [
+   "درجة تعتيم اللوحات"
+  ],
+  "Font of the titles": [
+   "خط العناوين"
+  ],
+  "Font of the text": [
+   "خط النص"
+  ],
+  "Size of the text": [
+   "حجم النص"
+  ],
+  "Buttons in capital letters": [
+   "أزرار بأحرف كبيرة"
+  ],
+  "Glossy window buttons": [
+   "أزرار نافذة لامعة"
+  ],
+  "Direction": [
+   "الاتجاه"
+  ],
+  "Drawing": [
+   "رسم"
+  ],
+  "How visible it is": [
+   "درجة الوضوح"
+  ],
+  "Colored strip behind the title": [
+   "شريط ملون خلف العنوان"
+  ],
+  "With grooves, like the old music players": [
+   "مع حزوز، مثل مشغلات الموسيقى القديمة"
+  ],
+  "Line under the title": [
+   "خط تحت العنوان"
+  ],
+  "Lightens or darkens only the colors of the texts, as little as needed": [
+   "يفتح أو يُغمق ألوان النصوص فقط، بالقدر اللازم فقط"
+  ],
+  "Make it readable": [
+   "جعله مقروءاً"
+  ],
+  "Undo": [
+   "تراجع"
+  ],
+  "Save": [
+   "حفظ"
+  ],
+  "Color {n}": [
+   "اللون {n}"
+  ],
+  "One more color": [
+   "لون إضافي"
+  ],
+  "One color less": [
+   "تقليل لون واحد"
+  ],
+  "First color of the drawing": [
+   "اللون الأول للرسم"
+  ],
+  "Second color of the drawing": [
+   "اللون الثاني للرسم"
+  ],
+  "Bottom": [
+   "أسفل"
+  ],
+  "Top": [
+   "أعلى"
+  ],
+  "Writing": [
+   "كتابة"
+  ],
+  "Hard to read: {cosa}": [
+   "صعب القراءة: {cosa}"
   ],
   "no settings to save": [
    "لا توجد إعدادات للحفظ"
@@ -1178,6 +1880,12 @@
   "↻ RELOAD": [
    "↻ إعادة تحميل"
   ],
+  "THEMES": [
+   "السمات"
+  ],
+  "One theme for everything, chosen in one place": [
+   "سمة واحدة للكل، تُختار من مكان واحد"
+  ],
   "Start with the system, sections to show and automatic updates, app by app": [
    "البدء مع النظام، الأقسام المراد عرضها والتحديثات التلقائية، تطبيقاً تلو الآخر"
   ],
@@ -1213,6 +1921,9 @@
   ],
   "COPY": [
    "نسخ"
+  ],
+  "Open the Themes page": [
+   "فتح صفحة السمات"
   ],
   "Settings saved: the new language arrives when you open the launcher again": [
    "تم حفظ الإعدادات: ستدخل اللغة الجديدة حيز التنفيذ عند فتح المُشغِّل مرة أخرى"
@@ -1276,6 +1987,9 @@
   ],
   "{nome} did not open": [
    "لم يتم فتح {nome}"
+  ],
+  "← BACK TO THE APPS": [
+   "← العودة إلى التطبيقات"
   ],
   "▾ LOG": [
    "▾ السجل"
@@ -1613,6 +2327,9 @@
   "moves to version {x} of the organization": [
    "ينتقل إلى الإصدار {x} التابع للمنظمة"
   ],
+  "Eraser Themes": [
+   "Eraser Themes"
+  ],
   "Bluetooth keys shared by all the systems of the PC: Linux and Windows, or several Linux": [
    "مفاتيح Bluetooth المشتركة بين جميع أنظمة جهاز الكمبيوتر: Linux و Windows، أو عدة أنظمة Linux"
   ],
@@ -1658,11 +2375,26 @@
   "KDE WIDGETS": [
    "عناصر واجهة مستخدم KDE"
   ],
+  "Aqua": [
+   "أكوا"
+  ],
+  "Alien": [
+   "فضائي"
+  ],
   "Red alert": [
    "تنبيه أحمر"
   ],
   "Amber watch": [
    "مراقبة كهرمانية"
+  ],
+  "Clear sky": [
+   "سماء صافية"
+  ],
+  "Y2K hologram": [
+   "هولوغرام Y2K"
+  ],
+  "Y2K chrome": [
+   "كروم Y2K"
   ],
   "Green phosphor": [
    "فوسفور أخضر"
@@ -1675,6 +2407,15 @@
   ],
   "Cyberpunk": [
    "Cyberpunk"
+  ],
+  "Horizon": [
+   "الأفق"
+  ],
+  "Black glass": [
+   "زجاج أسود"
+  ],
+  "Vista glass": [
+   "زجاج Vista"
   ]
  }
 }

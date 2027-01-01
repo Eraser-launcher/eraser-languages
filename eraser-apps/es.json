@@ -1,6 +1,6 @@
 {
  "language": "es",
- "revision": 9,
+ "revision": 17,
  "texts": {
   "GitHub is not reachable: {e}": [
    "GitHub no responde: {e}"
@@ -242,8 +242,332 @@
   "Name to give it, for example “YubiKey of the key ring”": [
    "Nombre para darle, por ejemplo «YubiKey del llavero»"
   ],
+  "Desktop wallpaper": [
+   "Fondo de escritorio"
+  ],
+  "Desktop: windows, panel and buttons": [
+   "Escritorio: ventanas, panel y botones"
+  ],
+  "Firefox: colors": [
+   "Firefox: colores"
+  ],
+  "Firefox: tabs and font": [
+   "Firefox: pestañas y fuente"
+  ],
+  "Betterbird and Thunderbird": [
+   "Betterbird y Thunderbird"
+  ],
+  "Code (the editor)": [
+   "Code (el editor)"
+  ],
+  "it did not answer": [
+   "no ha respondido"
+  ],
+  "it does not have this theme: open it once with the network on. Check also that the theme is not turned off in «Starting theme»": [
+   "no tiene este tema: ábrelo una vez con la red conectada. Comprueba también que el tema no esté desactivado en «Tema de inicio»"
+  ],
+  "Desktop": [
+   "Escritorio"
+  ],
+  "See it full screen": [
+   "Ver a pantalla completa"
+  ],
+  "Click anywhere to go back": [
+   "Haz clic en cualquier parte para volver"
+  ],
+  "The first row is the theme an app has the first time it is opened: whoever has already chosen one keeps it. Below, take the tick off the themes you do not want to see in the lists.": [
+   "La primera fila es el tema que tiene una aplicación la primera vez que se abre: quien ya haya elegido uno conserva el suyo. Abajo, desmarca los temas que no quieras ver en las listas."
+  ],
+  "Theme at the first opening": [
+   "Tema del primer inicio"
+  ],
+  "Save, only for this computer": [
+   "Guardar, solo para este equipo"
+  ],
+  "Save and send to everyone": [
+   "Guardar y enviar a todos"
+  ],
   "Close": [
    "Cerrar"
+  ],
+  "Your account decides for everyone: «Save and send to everyone» sends these choices to all the apps, also the ones of your friends.": [
+   "Tu cuenta decide por todos: «Guardar y enviar a todos» envía estas elecciones a todas las aplicaciones, incluidas las de tus amigos."
+  ],
+  "Choose a theme": [
+   "Elegir un tema"
+  ],
+  "Create a theme": [
+   "Crear un tema"
+  ],
+  "In use now": [
+   "En uso ahora"
+  ],
+  "Starting theme": [
+   "Tema de inicio"
+  ],
+  "Looking at which themes are in use…": [
+   "Comprobando qué temas están en uso…"
+  ],
+  "Nothing changes until you press a button that says so.": [
+   "No cambia nada hasta que pulses un botón que lo indique."
+  ],
+  "Not everything changed:": [
+   "No todo ha cambiado:"
+  ],
+  "Themes": [
+   "Temas"
+  ],
+  "Something did not change: the rest is done.": [
+   "Algo no ha cambiado: el resto está hecho."
+  ],
+  "The one of the system": [
+   "El del sistema"
+  ],
+  "Choose one theme for everything…": [
+   "Elegir un tema para todo…"
+  ],
+  "Puts back the themes there were before. Pressed again, it redoes the change": [
+   "Restaura los temas que había antes. Si se vuelve a pulsar, rehace el cambio"
+  ],
+  "Undo the last change": [
+   "Deshacer el último cambio"
+  ],
+  "Look again": [
+   "Volver a comprobar"
+  ],
+  "It asks for your password": [
+   "Pide tu contraseña"
+  ],
+  "Kvantum is missing: without it the buttons inside the windows do not change. Install it…": [
+   "Falta Kvantum: sin él, los botones dentro de las ventanas no cambian. Instálalo…"
+  ],
+  "The computer": [
+   "El equipo"
+  ],
+  "Our apps": [
+   "Nuestras aplicaciones"
+  ],
+  "My looks: everything as it was the day you saved it": [
+   "Mi apariencia: todo tal como estaba el día que la guardaste"
+  ],
+  "Change…": [
+   "Cambiar…"
+  ],
+  "Not one of our themes": [
+   "No es un tema nuestro"
+  ],
+  "changes when you close it and open it again": [
+   "cambia al cerrarlo y volverlo a abrir"
+  ],
+  "By day {giorno}, in the dark {notte}": [
+   "De día {giorno}, de noche {notte}"
+  ],
+  "It does not answer: {e}": [
+   "No responde: {e}"
+  ],
+  "Everything uses the theme «{nome}».": [
+   "Todo usa el tema «{nome}»."
+  ],
+  "Not everything uses the same theme.": [
+   "No todo usa el mismo tema."
+  ],
+  "Puts back colors, windows, panel, icons, fonts and wallpaper. Right click: delete it": [
+   "Restaura colores, ventanas, panel, iconos, fuentes y fondo. Clic derecho: eliminar"
+  ],
+  "＋ Save how it is now…": [
+   "＋ Guardar tal como está ahora…"
+  ],
+  "Done: now press «Choose one theme for everything…».": [
+   "Hecho: ahora pulsa «Elegir un tema para todo…»."
+  ],
+  "Installing Kvantum…": [
+   "Instalando Kvantum…"
+  ],
+  "Done: everything is as it was before the last change.": [
+   "Hecho: todo está como antes del último cambio."
+  ],
+  "Putting back what there was before…": [
+   "Restaurando lo que había antes…"
+  ],
+  "Done: «{nome}» is back. The themes of our apps did not change.": [
+   "Hecho: «{nome}» ha vuelto. Los temas de nuestras aplicaciones no han cambiado."
+  ],
+  "Putting back «{nome}»…": [
+   "Restaurando «{nome}»…"
+  ],
+  "My look": [
+   "Mi apariencia"
+  ],
+  "Name (one already used is replaced):": [
+   "Nombre (si ya existe, se sustituye):"
+  ],
+  "Save how it is now": [
+   "Guardar tal como está ahora"
+  ],
+  "«{nome}» is already there: replace it with how it is now?": [
+   "«{nome}» ya existe: ¿sustituirlo por cómo está ahora?"
+  ],
+  "Saved: you find «{nome}» here, and in the menu of the applications.": [
+   "Guardado: encontrarás «{nome}» aquí y en el menú de aplicaciones."
+  ],
+  "Saving «{nome}»…": [
+   "Guardando «{nome}»…"
+  ],
+  "Delete «{nome}»…": [
+   "Eliminar «{nome}»…"
+  ],
+  "Delete «{nome}»? What you see now does not change.": [
+   "¿Eliminar «{nome}»? Lo que ves ahora no cambia."
+  ],
+  "Deleted.": [
+   "Eliminado."
+  ],
+  "Search by name…": [
+   "Buscar por nombre…"
+  ],
+  "All the themes": [
+   "Todos los temas"
+  ],
+  "How our apps look": [
+   "Cómo son las aplicaciones"
+  ],
+  "How the desktop looks": [
+   "Cómo es el escritorio"
+  ],
+  "It opens empty and without network: your things are not touched, and closing it everything is as before": [
+   "Se abre vacío y sin red: tus cosas no se modifican y al cerrarlo todo queda como antes"
+  ],
+  "Try it in the real app": [
+   "Pruébalo en la aplicación real"
+  ],
+  "Where to use it": [
+   "Dónde usarlo"
+  ],
+  "Use this theme": [
+   "Usar este tema"
+  ],
+  "Only {app}": [
+   "Solo {app}"
+  ],
+  "This theme works only in our apps: it does not have a version for the desktop yet.": [
+   "Este tema solo funciona en nuestras aplicaciones: aún no tiene versión para el escritorio."
+  ],
+  "the mail program": [
+   "el programa de correo"
+  ],
+  "To be closed and opened again, to see it: {cosa}.": [
+   "Para verlo, cerrar y volver a abrir: {cosa}."
+  ],
+  "A click on a theme only shows it. It is used when you press the button below.": [
+   "Un clic en un tema solo lo muestra. Se aplica al pulsar el botón de abajo."
+  ],
+  "Putting on «{nome}»… it can take about ten seconds.": [
+   "Aplicando «{nome}»… puede tardar unos diez segundos."
+  ],
+  "Done: «{nome}» is in use. To go back: «In use now» → «Undo the last change».": [
+   "Hecho: «{nome}» está en uso. Para volver: «En uso ahora» → «Deshacer el último cambio»."
+  ],
+  "{app} is opening with the theme «{nome}». It is a trial: use it, then close it.": [
+   "{app} se está abriendo con el tema «{nome}». Es una prueba: úsala y luego ciérrala."
+  ],
+  "Trial over: nothing has changed.": [
+   "Prueba finalizada: no ha cambiado nada."
+  ],
+  "The trial did not start:": [
+   "La prueba no se ha iniciado:"
+  ],
+  "Create a new theme": [
+   "Crear un tema nuevo"
+  ],
+  "Start from the theme that looks most like the one you want, then change colors, shapes, font and background. The original stays as it is.": [
+   "Empieza por el tema que más se parezca al que deseas y luego cambia los colores, las formas, la fuente y el fondo. El original se queda como está."
+  ],
+  "Create from this one…": [
+   "Crear a partir de este…"
+  ],
+  "Your themes": [
+   "Tus temas"
+  ],
+  "You have not created any yet.": [
+   "Aún no has creado ninguno."
+  ],
+  "Change it…": [
+   "Modificar…"
+  ],
+  "Delete it": [
+   "Eliminar"
+  ],
+  "Open their folder": [
+   "Abrir su carpeta"
+  ],
+  "Send the chosen theme to everyone": [
+   "Enviar el tema elegido a todos"
+  ],
+  "1. Check it in all the apps": [
+   "1. Comprobarlo en todas las aplicaciones"
+  ],
+  "Opens every app on its own, without showing it, and looks for texts that cannot be read or do not fit": [
+   "Abre cada aplicación de forma independiente, sin mostrarla, y busca textos que no se lean o no quepan"
+  ],
+  "2. Send it to everyone": [
+   "2. Envíalo a todos"
+  ],
+  "It reaches whoever has the apps within a day, without updating them": [
+   "Llega a quienes tienen las aplicaciones en un plazo de un día, sin actualizarlas"
+  ],
+  "Make its desktop version": [
+   "Crear su versión de escritorio"
+  ],
+  "Only on this computer: desktop, Firefox, mail and Code can use it too": [
+   "Solo en este equipo: el escritorio, Firefox, el correo y Code también pueden usarlo"
+  ],
+  "Choose a theme on the left.": [
+   "Elige un tema a la izquierda."
+  ],
+  "already sent to everyone.": [
+   "ya enviado a todos."
+  ],
+  "only you have it.": [
+   "solo lo tienes tú."
+  ],
+  "sent, then changed: the others have the old one.": [
+   "enviado y modificado después: los demás tienen el antiguo."
+  ],
+  "Theme saved. To use it: «Choose a theme».": [
+   "Tema guardado. Para usarlo: «Elegir un tema»."
+  ],
+  "Delete the theme «{nome}»? It disappears from all the apps.": [
+   "¿Eliminar el tema «{nome}»? Desaparecerá de todas las aplicaciones."
+  ],
+  "Delete this theme": [
+   "Eliminar este tema"
+  ],
+  "Checking «{nome}» in all the apps: about a minute…": [
+   "Comprobando «{nome}» en todas las aplicaciones: unos un minuto…"
+  ],
+  "Check it in all the apps": [
+   "Comprobarlo en todas las aplicaciones"
+  ],
+  "Name in Italian (the name of the theme is already the English one). It can stay empty:": [
+   "Nombre en italiano (el nombre del tema ya vale para el inglés). Puede dejarse vacío:"
+  ],
+  "Send it to everyone": [
+   "Enviar a todos"
+  ],
+  "Send «{nome}» to everyone who has the apps?": [
+   "¿Enviar «{nome}» a todos los que tienen las aplicaciones?"
+  ],
+  "Sending «{nome}»: it is checked once more, about a minute…": [
+   "Enviando «{nome}»: se comprueba una vez más, tardará un minuto…"
+  ],
+  "Making the desktop version of «{nome}»…": [
+   "Creando la versión de escritorio de «{nome}»…"
+  ],
+  "Done.": [
+   "Hecho."
+  ],
+  "Something is wrong: the reason is in the box. Nothing has been sent.": [
+   "Algo va mal: el motivo está en el cuadro. No se ha enviado nada."
   ],
   "Maximize / restore": [
    "Maximizar / Restaurar"
@@ -311,8 +635,26 @@
   "until": [
    "until"
   ],
-  "+ New theme from this one": [
-   "+ Nuevo tema a partir de este"
+  "Gallery of the themes…": [
+   "Galería de temas…"
+  ],
+  "Colors, shapes and background, seeing them right away": [
+   "Colores, formas y fondo, viéndolos de inmediato"
+  ],
+  "Create or change a theme…": [
+   "Crear o cambiar un tema…"
+  ],
+  "Themes of all the apps…": [
+   "Temas de todas las aplicaciones…"
+  ],
+  "Which themes each app offers, and the standard one": [
+   "Qué temas ofrece cada aplicación y el predeterminado"
+  ],
+  "Look for them now": [
+   "Buscar ahora"
+  ],
+  "Get new themes from GitHub": [
+   "Obtener temas nuevos de GitHub"
   ],
   "Folder of the themes": [
    "Carpeta de los temas"
@@ -332,17 +674,11 @@
   "Valid from the next time you open the app.": [
    "Válido a partir de la próxima vez que abras la aplicación."
   ],
-  "Press a small square to change that color.": [
-   "Pulsa un cuadrado pequeño para cambiar ese color."
+  "New themes: {nomi}": [
+   "Temas nuevos: {nomi}"
   ],
-  "To change the colors create a theme of yours from this one.": [
-   "Para cambiar los colores, crea un tema propio a partir de este."
-  ],
-  "Name of the theme:": [
-   "Nombre del tema:"
-  ],
-  "New theme": [
-   "Nuevo tema"
+  "No new themes.": [
+   "No hay temas nuevos."
   ],
   "Languages": [
    "Idiomas"
@@ -373,9 +709,6 @@
   ],
   "Get new and corrected translations from GitHub": [
    "Obtener traducciones nuevas y corregidas de GitHub"
-  ],
-  "Look for them now": [
-   "Buscar ahora"
   ],
   "Add a language": [
    "Añadir un idioma"
@@ -488,6 +821,153 @@
   "Those keys were of “{nome}”: now it does not have them any more.": [
    "Esas teclas pertenecían a «{nome}»: ahora ya no las tiene."
   ],
+  "Flat": [
+   "Plano"
+  ],
+  "Gel drops": [
+   "Gotas de gel"
+  ],
+  "Glass": [
+   "Vidrio"
+  ],
+  "Outline": [
+   "Contorno"
+  ],
+  "Shiny plastic": [
+   "Plástico brillante"
+  ],
+  "Solid color": [
+   "Color sólido"
+  ],
+  "Alien skin": [
+   "Piel alienígena"
+  ],
+  "Brushed metal": [
+   "Metal cepillado"
+  ],
+  "Chrome": [
+   "Cromo"
+  ],
+  "Holographic film": [
+   "Película holográfica"
+  ],
+  "Neon tube": [
+   "Tubo de neón"
+  ],
+  "Raised": [
+   "Relieve"
+  ],
+  "Clouds": [
+   "Nubes"
+  ],
+  "Green hills": [
+   "Colinas verdes"
+  ],
+  "None": [
+   "Ninguno"
+  ],
+  "Rays of light": [
+   "Rayos de luz"
+  ],
+  "Veils of light": [
+   "Velos de luz"
+  ],
+  "Water waves": [
+   "Olas de agua"
+  ],
+  "Grooves": [
+   "Ranuras"
+  ],
+  "Northern lights": [
+   "Aurora boreal"
+  ],
+  "Thin lines": [
+   "Líneas finas"
+  ],
+  "Wide curves": [
+   "Curvas amplias"
+  ],
+  "Carbon fiber": [
+   "Fibra de carbono"
+  ],
+  "Grid to the horizon": [
+   "Cuadrícula hasta el horizonte"
+  ],
+  "Hexagons": [
+   "Hexágonos"
+  ],
+  "Music bars": [
+   "Barras de música"
+  ],
+  "Striped sun": [
+   "Sol de rayas"
+  ],
+  "Circuits": [
+   "Circuitos"
+  ],
+  "Contour lines": [
+   "Líneas de nivel"
+  ],
+  "Graph paper": [
+   "Papel milimetrado"
+  ],
+  "Triangles": [
+   "Triángulos"
+  ],
+  "Visor": [
+   "Visor"
+  ],
+  "Hazard stripes": [
+   "Franjas de peligro"
+  ],
+  "Living cells": [
+   "Células vivas"
+  ],
+  "Old screen": [
+   "Pantalla antigua"
+  ],
+  "Rain of signs": [
+   "Lluvia de signos"
+  ],
+  "Stars": [
+   "Estrellas"
+  ],
+  "Holographic wave": [
+   "Onda holográfica"
+  ],
+  "Liquid metal": [
+   "Metal líquido"
+  ],
+  "Light": [
+   "Luz"
+  ],
+  "Line": [
+   "Línea"
+  ],
+  "Rainbow": [
+   "Arcoíris"
+  ],
+  "Stripes": [
+   "Rayas"
+  ],
+  "Twisted threads": [
+   "Hilos trenzados"
+  ],
+  "Small lights": [
+   "Luces pequeñas"
+  ],
+  "Diagonal": [
+   "Diagonal"
+  ],
+  "Downwards": [
+   "Hacia abajo"
+  ],
+  "From a corner": [
+   "Desde una esquina"
+  ],
+  "Sideways": [
+   "De lado"
+  ],
   "Background": [
    "Fondo"
   ],
@@ -545,8 +1025,230 @@
   "Of the system": [
    "Del sistema"
   ],
-  "The one of the system": [
-   "El del sistema"
+  "Cyberpunk and neon": [
+   "Cyberpunk y neón"
+  ],
+  "Sky, water, nature": [
+   "Cielo, agua, naturaleza"
+  ],
+  "The early 2000s": [
+   "Principios de los 2000"
+  ],
+  "Science fiction": [
+   "Ciencia ficción"
+  ],
+  "Simple": [
+   "Simple"
+  ],
+  "Video games": [
+   "Videojuegos"
+  ],
+  "Yours": [
+   "Tus temas"
+  ],
+  "Themes of all the apps": [
+   "Temas de todas las aplicaciones"
+  ],
+  "Choose which themes each app offers. A theme that is off disappears from the lists; whoever is already using it keeps it.": [
+   "Elige qué temas ofrece cada aplicación. Un tema desactivado desaparece de las listas; quien ya lo esté usando lo conservará."
+  ],
+  "Turn off the ones shown": [
+   "Desactivar los mostrados"
+  ],
+  "Turn on the ones shown": [
+   "Activar los mostrados"
+  ],
+  "All the apps": [
+   "Todas las aplicaciones"
+  ],
+  "Standard theme": [
+   "Tema estándar"
+  ],
+  "Like all the apps": [
+   "Como todas las aplicaciones"
+  ],
+  "The one of the app": [
+   "El de la aplicación"
+  ],
+  "Checking your GitHub account…": [
+   "Comprobando tu cuenta de GitHub…"
+  ],
+  "Apply on this computer": [
+   "Aplicar en este equipo"
+  ],
+  "Publish for everyone": [
+   "Publicar para todos"
+  ],
+  "Everything on": [
+   "Activar todo"
+  ],
+  "Your account decides for everyone: «Publish for everyone» sends these choices to all the apps, also the ones of your friends.": [
+   "Tu cuenta decide por todos: «Publicar para todos» envía estas opciones a todas las aplicaciones, incluidas las de tus amigos."
+  ],
+  "Your choices are valid on this computer. The gray boxes were turned off by whoever publishes the themes.": [
+   "Tus elecciones son válidas en este equipo. Las casillas grises fueron desactivadas por quien publica los temas."
+  ],
+  "{app} would have no themes left: leave at least one on.": [
+   "{app} se quedaría sin temas: deja al menos uno activado."
+  ],
+  "Done: the apps of this computer follow these choices, the open ones within a few seconds.": [
+   "Listo: las aplicaciones de este equipo siguen estas elecciones, las abiertas en unos pocos segundos."
+  ],
+  "Send these choices to all the apps, also the ones of your friends?": [
+   "¿Enviar estas opciones a todas las aplicaciones, incluidas las de tus amigos?"
+  ],
+  "Published: every app receives them within a day.": [
+   "Publicado: cada aplicación las recibe en el plazo de un día."
+  ],
+  "Click a theme and try the app: this window can stay open next to it.": [
+   "Haz clic en un tema y prueba la aplicación: esta ventana puede permanecer abierta al lado."
+  ],
+  "Title of the window": [
+   "Título de la ventana"
+  ],
+  "Button": [
+   "Botón"
+  ],
+  "Delete": [
+   "Eliminar"
+  ],
+  "Main button": [
+   "Botón principal"
+  ],
+  "A section": [
+   "Una sección"
+  ],
+  "A smaller note": [
+   "Una nota más pequeña"
+  ],
+  "Normal text, like the one of the app.": [
+   "Texto normal, como el de la aplicación."
+  ],
+  "A box": [
+   "Una casilla"
+  ],
+  "A field to write in": [
+   "Un campo para escribir"
+  ],
+  "A choice": [
+   "Una opción"
+  ],
+  "Name": [
+   "Nombre"
+  ],
+  "Value": [
+   "Valor"
+  ],
+  "A warning": [
+   "Una advertencia"
+  ],
+  "An error": [
+   "Un error"
+  ],
+  "Title strip": [
+   "Franja de título"
+  ],
+  "Theme editor": [
+   "Editor de temas"
+  ],
+  "Press a part of the window to change its color. The whole app changes with it.": [
+   "Pulsa una parte de la ventana para cambiar su color. Toda la aplicación cambia con él."
+  ],
+  "My theme": [
+   "Mi tema"
+  ],
+  "Name of the theme": [
+   "Nombre del tema"
+  ],
+  "Colors": [
+   "Colores"
+  ],
+  "Shape": [
+   "Forma"
+  ],
+  "Buttons made of": [
+   "Botones hechos de"
+  ],
+  "Corners of the panels": [
+   "Esquinas de los paneles"
+  ],
+  "Corners of the buttons": [
+   "Esquinas de los botones"
+  ],
+  "How solid the panels are": [
+   "Opacidad de los paneles"
+  ],
+  "Font of the titles": [
+   "Fuente de los títulos"
+  ],
+  "Font of the text": [
+   "Fuente del texto"
+  ],
+  "Size of the text": [
+   "Tamaño del texto"
+  ],
+  "Buttons in capital letters": [
+   "Botones en mayúsculas"
+  ],
+  "Glossy window buttons": [
+   "Botones de ventana brillantes"
+  ],
+  "Direction": [
+   "Dirección"
+  ],
+  "Drawing": [
+   "Dibujo"
+  ],
+  "How visible it is": [
+   "Visibilidad"
+  ],
+  "Colored strip behind the title": [
+   "Franja de color detrás del título"
+  ],
+  "With grooves, like the old music players": [
+   "Con ranuras, como los reproductores de música antiguos"
+  ],
+  "Line under the title": [
+   "Línea bajo el título"
+  ],
+  "Lightens or darkens only the colors of the texts, as little as needed": [
+   "Aclara u oscurece solo los colores de los textos, lo menos posible"
+  ],
+  "Make it readable": [
+   "Hacerlo legible"
+  ],
+  "Undo": [
+   "Deshacer"
+  ],
+  "Save": [
+   "Guardar"
+  ],
+  "Color {n}": [
+   "Color {n}"
+  ],
+  "One more color": [
+   "Un color más"
+  ],
+  "One color less": [
+   "Un color menos"
+  ],
+  "First color of the drawing": [
+   "Primer color del dibujo"
+  ],
+  "Second color of the drawing": [
+   "Segundo color del dibujo"
+  ],
+  "Bottom": [
+   "Abajo"
+  ],
+  "Top": [
+   "Arriba"
+  ],
+  "Writing": [
+   "Texto escrito"
+  ],
+  "Hard to read: {cosa}": [
+   "Difícil de leer: {cosa}"
   ],
   "no settings to save": [
    "no hay ajustes que guardar"
@@ -1178,6 +1880,12 @@
   "↻ RELOAD": [
    "↻ RECARGAR"
   ],
+  "THEMES": [
+   "TEMAS"
+  ],
+  "One theme for everything, chosen in one place": [
+   "Un solo tema para todo, elegido en un solo lugar"
+  ],
   "Start with the system, sections to show and automatic updates, app by app": [
    "Iniciar con el sistema, secciones a mostrar y actualizaciones automáticas, aplicación por aplicación"
   ],
@@ -1213,6 +1921,9 @@
   ],
   "COPY": [
    "COPIA"
+  ],
+  "Open the Themes page": [
+   "Abrir la página de Temas"
   ],
   "Settings saved: the new language arrives when you open the launcher again": [
    "Configuración guardada: el nuevo idioma se aplicará al volver a abrir el lanzador"
@@ -1276,6 +1987,9 @@
   ],
   "{nome} did not open": [
    "{nome} no se ha abierto"
+  ],
+  "← BACK TO THE APPS": [
+   "← VOLVER A LAS APLICACIONES"
   ],
   "▾ LOG": [
    "▾ REGISTRO"
@@ -1613,6 +2327,9 @@
   "moves to version {x} of the organization": [
    "pasa a la versión {x} de la organización"
   ],
+  "Eraser Themes": [
+   "Temas Eraser"
+  ],
   "Bluetooth keys shared by all the systems of the PC: Linux and Windows, or several Linux": [
    "Claves Bluetooth compartidas por todos los sistemas del PC: Linux y Windows, o varios Linux"
   ],
@@ -1658,11 +2375,26 @@
   "KDE WIDGETS": [
    "WIDGETS DE KDE"
   ],
+  "Aqua": [
+   "Aqua"
+  ],
+  "Alien": [
+   "Alien"
+  ],
   "Red alert": [
    "Alerta roja"
   ],
   "Amber watch": [
    "Vigía ámbar"
+  ],
+  "Clear sky": [
+   "Cielo despejado"
+  ],
+  "Y2K hologram": [
+   "Holograma Y2K"
+  ],
+  "Y2K chrome": [
+   "Cromo Y2K"
   ],
   "Green phosphor": [
    "Fósforo verde"
@@ -1675,6 +2407,15 @@
   ],
   "Cyberpunk": [
    "Cyberpunk"
+  ],
+  "Horizon": [
+   "Horizonte"
+  ],
+  "Black glass": [
+   "Vidrio negro"
+  ],
+  "Vista glass": [
+   "Vidrio Vista"
   ]
  }
 }
