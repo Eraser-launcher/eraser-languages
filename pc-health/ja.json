@@ -1,6 +1,6 @@
 {
  "language": "ja",
- "revision": 5,
+ "revision": 8,
  "texts": {
   "General": [
    "一般"
@@ -224,6 +224,18 @@
   "% problem": [
    "% で問題"
   ],
+  "Trash bins from:": [
+   "ごみ箱が次以上:"
+  ],
+  "GB (0 = never)": [
+   "GB (0 = なし)"
+  ],
+  "Scheduled backup older than:": [
+   "次の期間より古い予定されたバックアップ:"
+  ],
+  "days (0 = never)": [
+   "日 (0 = なし)"
+  ],
   "Updates waiting:": [
    "保留中のアップデート:"
   ],
@@ -371,6 +383,9 @@
   "No next run planned": [
    "次回の予定はありません"
   ],
+  "Late: last run %1": [
+   "遅延: 最終実行日 %1"
+  ],
   "%1\nNext run %2": [
    "%1\n次回の実行: %2"
   ],
@@ -418,6 +433,15 @@
   ],
   "%1% full, %2 free": [
    "%1% 使用中、空き: %2"
+  ],
+  "Trash bins": [
+   "ごみ箱"
+  ],
+  "%1 to throw away": [
+   "破棄対象: %1"
+  ],
+  "Nothing inside": [
+   "空"
   ],
   "Healthy": [
    "正常"
@@ -472,6 +496,9 @@
   ],
   "Video card temperature": [
    "ビデオカードの温度"
+  ],
+  "Apps to publish": [
+   "公開するアプリ"
   ],
   "Error %1": [
    "エラー %1"

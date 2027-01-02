@@ -1,6 +1,6 @@
 {
  "language": "fr",
- "revision": 5,
+ "revision": 8,
  "texts": {
   "General": [
    "Général"
@@ -224,6 +224,18 @@
   "% problem": [
    "% problème"
   ],
+  "Trash bins from:": [
+   "Corbeilles à partir de :"
+  ],
+  "GB (0 = never)": [
+   "Go (0 = jamais)"
+  ],
+  "Scheduled backup older than:": [
+   "Sauvegarde programmée plus ancienne que :"
+  ],
+  "days (0 = never)": [
+   "jours (0 = jamais)"
+  ],
   "Updates waiting:": [
    "Mises à jour en attente :"
   ],
@@ -372,6 +384,9 @@
   "No next run planned": [
    "Aucune prochaine exécution planifiée"
   ],
+  "Late: last run %1": [
+   "En retard : dernière exécution %1"
+  ],
   "%1\nNext run %2": [
    "%1\nProchaine exécution : %2"
   ],
@@ -419,6 +434,15 @@
   ],
   "%1% full, %2 free": [
    "%1% plein, %2 libre"
+  ],
+  "Trash bins": [
+   "Corbeilles"
+  ],
+  "%1 to throw away": [
+   "%1 à jeter"
+  ],
+  "Nothing inside": [
+   "Vides"
   ],
   "Healthy": [
    "Sain"
@@ -473,6 +497,9 @@
   ],
   "Video card temperature": [
    "Température de la carte graphique"
+  ],
+  "Apps to publish": [
+   "Applications à publier"
   ],
   "Error %1": [
    "Erreur %1"

@@ -1,6 +1,6 @@
 {
  "language": "zh_CN",
- "revision": 5,
+ "revision": 8,
  "texts": {
   "General": [
    "常规"
@@ -224,6 +224,18 @@
   "% problem": [
    "% 问题"
   ],
+  "Trash bins from:": [
+   "回收站达到："
+  ],
+  "GB (0 = never)": [
+   "GB（0 = 从不）"
+  ],
+  "Scheduled backup older than:": [
+   "计划备份早于："
+  ],
+  "days (0 = never)": [
+   "天（0 = 从不）"
+  ],
   "Updates waiting:": [
    "待安装更新："
   ],
@@ -371,6 +383,9 @@
   "No next run planned": [
    "没有计划下次运行"
   ],
+  "Late: last run %1": [
+   "延期：上次运行于 %1"
+  ],
   "%1\nNext run %2": [
    "%1\n下次运行：%2"
   ],
@@ -418,6 +433,15 @@
   ],
   "%1% full, %2 free": [
    "已满 %1%，剩余 %2"
+  ],
+  "Trash bins": [
+   "回收站"
+  ],
+  "%1 to throw away": [
+   "%1 待清理"
+  ],
+  "Nothing inside": [
+   "空"
   ],
   "Healthy": [
    "健康"
@@ -472,6 +496,9 @@
   ],
   "Video card temperature": [
    "显卡温度"
+  ],
+  "Apps to publish": [
+   "要发布的应用程序"
   ],
   "Error %1": [
    "错误 %1"
