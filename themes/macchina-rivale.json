@@ -1,0 +1,40 @@
+{
+ "nome": "Rival machine",
+ "nomi": {
+  "it": "Macchina rivale"
+ },
+ "stile": "libero",
+ "gruppo": "fantascienza",
+ "fondo": "#eff1f1",
+ "pannello": "#ffffff",
+ "pannello2": "#e8ebeb",
+ "bordo": "#8d9496",
+ "primario": "#cf1f17",
+ "primario_testo": "#b01710",
+ "accento": "#7d878a",
+ "secondario": "#17191a",
+ "ok": "#1a6629",
+ "avviso": "#754000",
+ "pericolo": "#9e1218",
+ "testo": "#0c0d0e",
+ "tenue": "#4b5052",
+ "su_primario": "#ffffff",
+ "forma": {
+  "cielo": [
+   "#ffffff",
+   "#e4e7e7"
+  ],
+  "verso": "giu",
+  "materiale": "contorno",
+  "raggio": 1,
+  "bottone": "1px",
+  "titolo": "Hack",
+  "testo": "Hack",
+  "corpo": 12,
+  "spazio": 1,
+  "maiuscole": true,
+  "nastro": "linea",
+  "vetro": 245
+ },
+ "revisione": 1
+}

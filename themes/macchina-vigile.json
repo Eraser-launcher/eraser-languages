@@ -1,0 +1,46 @@
+{
+ "nome": "Watchful machine",
+ "nomi": {
+  "it": "Macchina vigile"
+ },
+ "stile": "libero",
+ "gruppo": "fantascienza",
+ "fondo": "#0b0c0d",
+ "pannello": "#141618",
+ "pannello2": "#1e2123",
+ "bordo": "#5c6367",
+ "primario": "#f7d417",
+ "primario_testo": "#f7d417",
+ "accento": "#8f9a9f",
+ "secondario": "#eef2f3",
+ "ok": "#7fdca0",
+ "avviso": "#ff9d3c",
+ "pericolo": "#ff5c50",
+ "testo": "#f4f6f6",
+ "tenue": "#a8b0b3",
+ "su_primario": "#0b0c0d",
+ "forma": {
+  "cielo": [
+   "#22272a",
+   "#0f1112",
+   "#070808"
+  ],
+  "verso": "tondo",
+  "disegno": "mirino",
+  "tinte": [
+   "#ffffff",
+   "#f7d417"
+  ],
+  "materiale": "contorno",
+  "raggio": 1,
+  "bottone": "1px",
+  "titolo": "Rajdhani",
+  "testo": "Rajdhani",
+  "corpo": 15,
+  "spazio": 1,
+  "maiuscole": true,
+  "nastro": "linea",
+  "vetro": 235
+ },
+ "revisione": 1
+}
